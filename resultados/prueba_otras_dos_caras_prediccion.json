@@ -1,0 +1,15 @@
+{
+ "prueba": 8,
+ "semilla": 20270008,
+ "medida_principal": "acuerdo en la forma (cuerpo y cola), 4b y 5b juntas, contando como fallo los signos que solo ve una pasada",
+ "referencia": "0.917 en 3b y 8a con la versión 1 del protocolo; 0.865 en 4a y 5a con la versión 2",
+ "predicciones": {
+  "P1": "el acuerdo en la forma es de 0.80 o más",
+  "P2": "también lo es en cada una de las dos caras",
+  "P3": "es mayor que 0.865: el protocolo corregido ayuda",
+  "P4": "donde ninguna pasada duda, el acuerdo en la forma es de 0.97 o más",
+  "P5": "la confusión de GR con HD, la más frecuente en la prueba 5 (8 casos), baja a 4 casos o menos"
+ },
+ "que_la_refutaria": "un acuerdo menor que 0.80: el protocolo solo serviría para las caras más claras",
+ "ya_visto": "las dos fotos y 8 de los 37 recortes, para colocar los renglones; ninguna transcripción"
+}
