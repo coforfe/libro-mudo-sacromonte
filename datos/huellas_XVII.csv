@@ -1,0 +1,31 @@
+archivo,url,bytes,md5,md5_coincide_con_figshare,sha256
+XVII 0a = 1r.jpg,https://ndownloader.figshare.com/files/43066912,2349663,0a53e3dc8e6880142d162ad6603f71b3,True,02caeef4aa2632f6c2f4d1706868fb2456a20caff43d48d3cc53d91339d2d768
+XVII 0b = 1v.jpg,https://ndownloader.figshare.com/files/43066921,3731219,c6218a1647d25f1fa4359bbe10f3b640,True,ae4ff89968eee7c638569cfea2ab921a5cd3021b74bd3dfd836d3e421a40c9c9
+XVII 10a.jpg,https://ndownloader.figshare.com/files/43066972,3686088,9b02ed927da7765919979e61658441aa,True,0061eb7b9cdef3ee724f20cb7e5d26df6305f3bb1dca96553857db8af606251c
+XVII 10b.jpg,https://ndownloader.figshare.com/files/43066978,4066072,3ad94a83496be8515c3a16613fe9ae1a,True,a94f0d37235e4255043d487b101ef79dc59879e57ec3bf816ee9344d1cd95c66
+XVII 11a.jpg,https://ndownloader.figshare.com/files/43066984,3787507,ced5858aa4e56d8d4ffba45ce239ab69,True,e671e07248de2e5d444b9c8badd5759f40daa048ea3c5fb6391c700ef3200140
+XVII 11b.jpg,https://ndownloader.figshare.com/files/43066981,3413863,0368e5dad44831a8532420d17e1b255e,True,53e2409e933f1cbf7c36561740da82aedc09a5df28e86d206f124ba19d8a571d
+XVII 12a.jpg,https://ndownloader.figshare.com/files/43066975,2420959,088d619096607ae5682ff7df6f30706b,True,275160720eda1cf08dad3322cd7ed50df7766eacf68affd6e81b6cfeea4a44fc
+XVII 12b.jpg,https://ndownloader.figshare.com/files/43066987,2707499,7aded90b9d1d8b601afc0cf3861077de,True,ea61fa2c9fed5fbc447c6441e070d6974276da800ffc543d45ad6838f599fe03
+XVII 13a.jpg,https://ndownloader.figshare.com/files/43066993,4334942,7bc2f826adf80586316f86871bf98865,True,ef8092606edd1d993bc88d1967e827c25b19adb0b0261f06cffd146e64fd730b
+XVII 13b.jpg,https://ndownloader.figshare.com/files/43066999,4338050,8a50eddcf574546d4fbf8f37787dafd0,True,1a17fba75c66ccc688efa7514202cda38a19f1eedfb5b6f5e8155ba60a41a86a
+XVII 14a = IV (!) 1r.jpg,https://ndownloader.figshare.com/files/43066990,3340539,e061c80d382059ccb4417991486c93c7,True,ab45dc1c1528693fd8e2947922523bc68ec338b71ccf7b8578d76f211c92efc2
+XVII 14b =IV (!) 1v.jpg,https://ndownloader.figshare.com/files/43066996,3533343,d221007e7754f7cffa4c88d7f1013fa8,True,a05d92bee211b07d6099143fc0c2d3e6588ba2bd408bbde4562e043d9594da09
+XVII 1a = 10r.jpg,https://ndownloader.figshare.com/files/43066915,4486882,773004c771dfbffc2255ea0bd6152b6f,True,13f1320dab7d12124b0db7a5aac899f3b40ca263c915113de087edd6ba6240e1
+XVII 1b= 10v .jpg,https://ndownloader.figshare.com/files/43066924,3603437,e78f748ddc104656877a78a678c70eac,True,799e886ca082a919a4cb171de45831e9ccd6f1543cf6dcb7b3c962ba4d1720c1
+XVII 2a =8r .jpg,https://ndownloader.figshare.com/files/43066918,4155931,453d3e34686f8b4f4bc4fde603c7967e,True,4d23ce3e067f4acf95d47c5c195c3ac8490812f54d676bac2b970c5a183d30ac
+XVII 2b =8v.jpg,https://ndownloader.figshare.com/files/43066930,4839092,eb225cf335a09e6d1cd481e5f40f9483,True,3988d3d2d10b2e6eacd58a9c9ddcf05f6246febc2482ded3d4d77cb230dbe14f
+XVII 3a = 7a.jpg,https://ndownloader.figshare.com/files/43066927,4562375,23f0c2f7abd396775c495fb7e4dc3c9a,True,6c115d83e49f109c24122b0519fc697606705f99067c0e247da575688ec53fe4
+XVII 3b = 7b.jpg,https://ndownloader.figshare.com/files/43066933,4713984,119d4bc41b38d6300618dbf11db926a9,True,0050f2407534ea0a5cfeddcd327918c23579a34791f8e922dc31bd2f7937f6c1
+XVII 4a =III 6a.jpg,https://ndownloader.figshare.com/files/43066936,4408286,6d904848d91578aa47d6bbc06d1cad72,True,c18c7a0a74b38b9086f0b4aab0b6992ba327e7a86cc614b1009a7e2c9db6f4c8
+XVII 4b = III 6b 220.jpg,https://ndownloader.figshare.com/files/43066942,4549155,fc560779f30db3377092289fd041dba1,True,1d1a6ff3bcbb1a1d841b3b9de7656f23736f042481e0ddc12474bf14b30ec9aa
+XVII 5a = 5r.jpg,https://ndownloader.figshare.com/files/43066939,3694432,ea5854c34ee82be219ff885bb7f2a13d,True,bd9e7aaf0656122336663e49584800b2b47c8c27dd19cbaa5ab4ebed499dc226
+XVII 5b =5v .jpg,https://ndownloader.figshare.com/files/43066945,4148989,a449e8ba8f9ab7350d650ce074091bf4,True,52c90cb0ce83e1fb631fb0edf563e41d024eb7130031eea2ba73aa0047b6ff7e
+XVII 6a = 4r.jpg,https://ndownloader.figshare.com/files/43066948,3702133,1f25b8941951516c888aae3ff3da13bf,True,819dcbdf1004ccf10f78814093554cc4a53bfd46cd3a6b237c2a515dd37acaaf
+XVII 6b=4v.jpg,https://ndownloader.figshare.com/files/43066951,3635768,17f9e2ae5fa7418c46272738650963be,True,bc385f0dc3b08cc8cdb99c41e3b45be6a3da347dc1285ed8ca0438a631802f1e
+XVII 7a = 2v.jpg,https://ndownloader.figshare.com/files/43066954,3273239,59bdd127004769c41299d3cf46de9ba0,True,81c5f8de7fa31e9fd84be2cba0b93d739a274c5bcd3450829a8b6b34daabbd1f
+XVII 7b.jpg,https://ndownloader.figshare.com/files/43066963,4846798,09f5c6ded4507b73ad575771d95f70f4,True,130e78d9114fe4b9af91d4ff53b4629201b2854d2950eea6b51d2cfede990c50
+XVII 8a = 3r.jpg,https://ndownloader.figshare.com/files/43066960,4290511,cf2f60986cd631159414bda9ac777157,True,f3125c1bb94d54a4a355de63bf32e509588b4e169751bd3b41503f11a71dfdc1
+XVII 8b = 3v.jpg,https://ndownloader.figshare.com/files/43066966,4207386,54bdce4c6c3b342ff4016de7ef4d7e40,True,bfa0d8ce2b88b9e2b665f381deaa9572cd9b950538e22ff65850893718b101f7
+XVII 9a.jpg,https://ndownloader.figshare.com/files/43066957,3319738,79c18b23cd5d116b7c31d9e0a0747698,True,c8a1edff37a1e48f9fae8692e576fb4616c89150f65528c51e89e684e9c47d9a
+XVII 9b.jpg,https://ndownloader.figshare.com/files/43066969,3484279,cb762f67bc1bcac90b6d4e6210d66fb3,True,e398805f7a7b7f2e993acc0cda018d527f2bc3eab9ab7522cee771e4709a44d8

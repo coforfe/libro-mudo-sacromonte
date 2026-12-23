@@ -1,0 +1,2 @@
+prueba,titulo_es,title_en,veredicto_es,verdict_en,fecha,scripts,semillas,resultados,prediccion_registrada,orden,apartado_registro
+0,¿Basta el texto para detectar orden entre signos?,Is there enough text to detect order between signs?,"Sí, si la transcripción no pasa de un 20 % de errores","Yes, if the transcription has no more than 20% of errors",2026-12-23,analisis/potencia.py,20261223,resultados/potencia.csv,,python3 -I analisis/potencia.py .,Prueba 0 · ¿Basta el texto para detectar orden entre signos? (2026-12-23)
