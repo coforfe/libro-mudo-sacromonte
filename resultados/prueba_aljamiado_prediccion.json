@@ -1,0 +1,14 @@
+{
+ "prueba": 18,
+ "semilla": 20270018,
+ "medida_principal": "ventaja por signo de la mejor clave en 4b, 5b, 6a y 6b, buscada en 3b, 8a, 4a y 5a, sobre el mejor de dos rivales sin clave",
+ "criterio": "una clave encaja si su ventaja supera a la de todos los controles negativos de esa lengua y, además, tres búsquedas coinciden en el 60% o más de los signos",
+ "predicciones": {
+  "P1": "ninguna de las 30 combinaciones (5 lenguas, 2 sentidos, 3 maneras de contar) cumple el criterio",
+  "P2": "en ninguna coinciden las tres búsquedas en el 60 % de los signos, aunque se olvide la ventaja",
+  "P3": "la combinación con más ventaja respecto a su umbral es de aljamiado, con o sin puntos"
+ },
+ "que_la_refutaria": "una combinación que cumpla el criterio; aun así no se propondría ninguna lectura sin repetirla en 7a, 7b y 8b",
+ "limite_conocido": "el aljamiado se hace con reglas propias y simplificadas; con otra ortografía los controles se detectan el 17 % de las veces o menos, así que un no solo vale para la probada",
+ "ya_visto": "la prueba 16 en árabe, castellano y latín; ninguna clave de estas lenguas sobre el libro"
+}

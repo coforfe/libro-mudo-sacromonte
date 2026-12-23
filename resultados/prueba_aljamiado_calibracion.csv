@@ -1,0 +1,20 @@
+lengua,texto,modo,textos,ventaja_mediana,ventaja_maxima,coincidencia_mediana,coincidencia_maxima,detectados,signos_bien_leidos
+aljamiado,negativos,,132,-0.206,-0.052,0.431,1.0,,
+aljamiado,"aljamiado, mismo libro",un signo por letra,12,0.134,,1.0,,1.0,1.0
+aljamiado,"aljamiado, mismo libro",dos signos por letra,12,0.132,,1.0,,1.0,0.989
+aljamiado,"aljamiado, otra ortografía",un signo por letra,12,-0.096,,1.0,,0.167,0.817
+aljamiado,"aljamiado, otra ortografía",dos signos por letra,12,-0.17,,0.195,,0.0,0.289
+aljamiado sin puntos,negativos,,132,-0.128,-0.029,0.413,1.0,,
+aljamiado sin puntos,"aljamiado sin puntos, mismo libro",un signo por letra,12,0.091,,1.0,,1.0,1.0
+aljamiado sin puntos,"aljamiado sin puntos, mismo libro",dos signos por letra,12,0.086,,1.0,,1.0,0.995
+aljamiado sin puntos,"aljamiado sin puntos, otra ortografía",un signo por letra,12,-0.069,,1.0,,0.167,0.774
+aljamiado sin puntos,"aljamiado sin puntos, otra ortografía",dos signos por letra,12,-0.122,,0.5,,0.0,0.392
+italiano,negativos,,138,-0.533,-0.052,0.333,1.0,,
+italiano,"italiano, otro libro",un signo por letra,12,0.21,,1.0,,1.0,1.0
+italiano,"italiano, otro libro",dos signos por letra,12,0.151,,1.0,,1.0,0.974
+catalán,negativos,,138,-0.558,-0.064,0.41,1.0,,
+catalán,"catalán, otro libro",un signo por letra,12,0.162,,1.0,,0.917,1.0
+catalán,"catalán, otro libro",dos signos por letra,12,0.178,,0.998,,1.0,0.969
+hebreo,negativos,,138,-0.289,-0.12,0.333,1.0,,
+hebreo,"hebreo, otro libro",un signo por letra,12,0.092,,1.0,,1.0,1.0
+hebreo,"hebreo, otro libro",dos signos por letra,12,-0.272,,0.141,,0.0,0.244
