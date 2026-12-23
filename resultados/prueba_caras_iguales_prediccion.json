@@ -1,0 +1,13 @@
+{
+ "prueba": 26,
+ "semilla": 20270026,
+ "medida_principal": "cambio de las frecuencias de los signos entre las once caras, frente a cambiar renglones enteros entre caras leídas con el mismo protocolo",
+ "predicciones": {
+  "P1": "las frecuencias cambian entre caras más de lo esperado al azar: p de 0.01 o menos",
+  "P2": "el cambio no es mayor que en un solo texto seguido: z por debajo del 95 % de esos controles",
+  "P3": "las secuencias repetidas no se concentran en la misma cara más que en un solo texto seguido: z por debajo del 95 % de esos controles"
+ },
+ "que_la_refutaria": "un cambio como el de los controles con dos lenguas o con libros distintos",
+ "limite_conocido": "una cara peor conservada puede leerse distinto y parecer otro texto",
+ "ya_visto": "las pruebas 9, 13 y 21: hay secuencias que se repiten de unas caras a otras"
+}
