@@ -1,0 +1,9 @@
+texto,trozos,detectado_p01,z_5,z_mediana,z_95
+"castellano, letras",150,1.0,11.0,14.3,17.5
+"árabe, letras sin puntos",150,1.0,4.9,7.7,11.7
+"árabe, letras",150,1.0,5.6,8.6,13.2
+"árabe, letras, tres signos por letra",150,0.74,0.9,3.4,5.5
+"árabe, formas según posición, sin puntos",150,1.0,13.6,16.9,22.2
+"árabe, formas según posición",150,1.0,11.7,15.1,19.9
+al azar,150,0.013,-1.6,0.0,1.5
+"al azar, sin repetir los dos anteriores",150,0.073,-0.5,1.1,2.5

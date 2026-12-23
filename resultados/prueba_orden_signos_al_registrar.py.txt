@@ -1,0 +1,252 @@
+"""Prueba 4: ¿depende cada signo del anterior?
+
+Uso:
+  python3 -I analisis/prueba_orden_signos.py . calibrar     # controles con textos reales y al azar, y predicción
+  python3 -I analisis/prueba_orden_signos.py . comprobar
+
+Usa los signos en que coinciden las dos pasadas de la prueba 1; donde no coinciden, la cadena se corta. Mide la información mutua entre
+signos vecinos y la compara con los mismos signos barajados dentro de cada renglón. Detecta ORDEN, no lengua: un texto inventado
+también puede tenerlo.
+"""
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+
+SEED = 20270004
+ROOT = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(ROOT / "analisis"))
+from orden import Trazado, codificar, consenso, medir, textos  # noqa: E402
+from transcripcion import FORMA, guardar, leer  # noqa: E402
+
+RES = ROOT / "resultados"
+CARAS = ("3b", "8a")
+VECES, TROZOS, VECES_CONTROL, ERROR, ALFA = 5000, 150, 200, 0.05, 0.01
+
+
+def lecturas():
+    return {(c, p): leer(RES / f"prueba_acuerdo_transcripcion_{c}_pasada{p}.csv", c) for c in CARAS for p in (1, 2)}
+
+
+def renglones(medida, pasada=None):
+    l = lecturas()
+    return [r for c in CARAS for r in consenso(l[c, pasada or 1], l[c, pasada or 2], medida)]
+
+
+def aplicar(rs):
+    t = Trazado(rs)
+    x, k = codificar([s for r in rs for s in r if s is not None])
+    return x, k, t
+
+
+def sin_repetir(p, n, rng):
+    """Signos al azar con las frecuencias p, evitando repetir los dos anteriores: orden sin ningún mensaje."""
+    out = []
+    while len(out) < n:
+        c = int(rng.choice(len(p), p=p))
+        if c not in out[-2:]:
+            out.append(c)
+    return np.array(out)
+
+
+def calibrar():
+    rng = np.random.default_rng(SEED)
+    x, k, t = aplicar(renglones(FORMA))
+    p = np.bincount(x, minlength=k) / len(x)
+    fuentes = {n: codificar(s) for n, s in textos(ROOT).items()}
+    filas = []
+
+    def anotar(nombre, sacar, ks):
+        zs, ps = [], []
+        for _ in range(TROZOS):
+            y = sacar()
+            mal = rng.random(len(y)) < ERROR
+            y = np.where(mal, rng.permutation(y), y)
+            y = t.rellenar(y)
+            _, _, z, pv = medir(y, ks, t, rng, VECES_CONTROL)
+            zs.append(z)
+            ps.append(pv)
+        filas.append([nombre, TROZOS, round(float(np.mean(np.array(ps) <= ALFA)), 3), *(round(float(q), 1) for q in np.percentile(zs, [5, 50, 95]))])
+        print(*filas[-1], sep=" | ")
+
+    for nombre, (s, ks) in fuentes.items():
+        def trozo(s=s):
+            i = rng.integers(0, len(s) - t.huecos)
+            return s[i:i + t.huecos].copy()
+        anotar(nombre, trozo, ks)
+        if nombre == "árabe, letras":
+            anotar("árabe, letras, tres signos por letra", lambda: trozo() * 3 + rng.integers(0, 3, t.huecos), ks * 3)
+    anotar("al azar", lambda: rng.choice(k, t.huecos, p=p), k)
+    anotar("al azar, sin repetir los dos anteriores", lambda: sin_repetir(p, t.huecos, rng), k)
+    guardar(RES / "prueba_orden_signos_calibracion.csv", ["texto", "trozos", "detectado_p01", "z_5", "z_mediana", "z_95"], filas)
+    pred = {
+        "prueba": 4, "semilla": SEED, "signos_utilizables": t.n, "parejas_vecinas": len(t.a),
+        "medida_principal": "información mutua entre formas vecinas (cuerpo y cola) en los signos de consenso, frente a 5000 barajados dentro de cada renglón",
+        "predicciones": {
+            "P1": "hay orden: p de 0.01 o menos",
+            "P2": "es más débil que en un texto árabe: z por debajo de la mediana del árabe por formas según la posición, sin puntos",
+            "P3": "los signos de principio y final de renglón no son especiales: p mayor que 0.01",
+            "P4": "se repite el mismo signo dos veces seguidas menos que en los barajados: z menor que cero",
+        },
+        "que_la_refutaria": "p mayor que 0.01 en la medida principal: con este tamaño, un texto con orden de letras se habría detectado casi siempre",
+        "comprobacion_de_artefactos": "se repite sin las parejas en que un signo es D1 o tiene cola I, D u O, porque ahí un mismo trazo puede haberse repartido entre dos signos",
+        "ya_visto": "las transcripciones y sus recuentos; ninguna medida de orden",
+    }
+    (RES / "prueba_orden_signos_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def comprobar():
+    rng = np.random.default_rng(SEED)
+    filas, val = [], {}
+
+    def anotar(nombre, rs, que="orden", salto=1, quitar=None):
+        x, k = codificar([s for r in rs for s in r if s is not None])
+        t = Trazado(rs, salto)
+        if quitar:
+            s = [s for r in rs for s in r if s is not None]
+            ok = np.array([not (quitar(s[i]) or quitar(s[j])) for i, j in zip(t.a, t.b)])
+            # Los signos quitados tampoco se barajan: se sacan de la cadena y se corta en ellos.
+            return anotar(nombre, [[None if (q is None or quitar(q)) else q for q in r] for r in rs], que, salto) if not ok.all() else None
+        r = medir(x, k, t, rng, VECES, que)
+        val[nombre] = r
+        filas.append([nombre, que, len(x), k, len(t.a) if que != "borde" else int((t.lugar != 1).sum()), *(round(v, 4) for v in r[:2]), round(r[2], 2), round(r[3], 4)])
+
+    forma = renglones(FORMA)
+    anotar("consenso, forma", forma)
+    anotar("consenso, forma, sin D1 ni colas I, D, O", forma, quitar=lambda s: s[0] == "D1" or s[1] in "IDO")
+    anotar("consenso, cuerpo", renglones("cuerpo"))
+    anotar("consenso, forma y puntos", renglones("todo (forma y puntos)"))
+    anotar("consenso, solo puntos", renglones("puntos"))
+    anotar("pasada 1 sola, forma", renglones(FORMA, 1))
+    anotar("pasada 2 sola, forma", renglones(FORMA, 2))
+    anotar("solo 3b, forma", forma[:10])
+    anotar("solo 8a, forma", forma[10:])
+    anotar("consenso, forma, a dos signos", forma, salto=2)
+    anotar("consenso, forma, a tres signos", forma, salto=3)
+    anotar("borde de renglón", forma, "borde")
+    anotar("repetidos seguidos", forma, "repetidos")
+    guardar(RES / "prueba_orden_signos.csv", ["caso", "medida", "signos", "tipos", "parejas", "real", "barajado", "z", "p"], filas)
+
+    # Parejas que más se apartan de lo esperado al barajar.
+    x, k, t = aplicar(forma)
+    nombres = sorted(set(s for r in forma for s in r if s is not None))
+    m = t.barajados(x, 2000, rng)
+    esp = np.zeros((k, k))
+    np.add.at(esp, (m[:, t.a].ravel(), m[:, t.b].ravel()), 1 / 2000)
+    obs = np.zeros((k, k))
+    np.add.at(obs, (x[t.a], x[t.b]), 1)
+    dif = (obs - esp) / np.sqrt(esp + 0.5)
+    orden = np.argsort(-np.abs(dif), axis=None)[:30]
+    guardar(RES / "prueba_orden_signos_parejas.csv", ["signo", "siguiente", "veces", "esperadas", "desvio"],
+            [["".join(nombres[i][0]) + "." + nombres[i][1], nombres[j][0] + "." + nombres[j][1], int(obs[i, j]), round(float(esp[i, j]), 2), round(float(dif[i, j]), 2)]
+             for i, j in (divmod(int(o), k) for o in orden)])
+    import csv
+    ref = {f["texto"]: float(f["z_mediana"]) for f in csv.DictReader((RES / "prueba_orden_signos_calibracion.csv").open(encoding="utf-8"))}
+    ver = {"P1": val["consenso, forma"][3] <= ALFA, "P2": val["consenso, forma"][2] < ref["árabe, formas según posición, sin puntos"],
+           "P3": val["borde de renglón"][3] > ALFA, "P4": val["repetidos seguidos"][2] < 0}
+    (RES / "prueba_orden_signos_veredicto.json").write_text(json.dumps(ver, indent=1) + "\n", encoding="utf-8")
+    for f in filas:
+        print(*f, sep=" | ")
+    print(ver)
+
+
+{"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()
+"""Funciones comunes de las pruebas de recuento y de orden (3, 4 y 6). No se ejecuta solo."""
+import numpy as np
+
+from transcripcion import MEDIDAS, NO_UNEN, formas_arabes, palabras_arabe, palabras_castellano, pares_por_renglon
+
+# ---- Esqueleto árabe sin puntos («rasm»): letras que solo se distinguen por los puntos quedan juntas ----
+GRUPOS = {"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ت": "ب", "ث": "ب", "ج": "ح", "خ": "ح", "ذ": "د", "ز": "ر", "ش": "س", "ض": "ص",
+          "ظ": "ط", "غ": "ع", "ة": "ه", "ؤ": "و", "ى": "ي", "ئ": "ي"}
+
+
+def esqueleto(forma):
+    """Forma sin puntos de una letra con su posición. ن y ي se escriben como ب, y ق como ف, al principio y en medio."""
+    c, pos = forma[0], forma[1]
+    c = GRUPOS.get(c, c)
+    if pos in "im":
+        c = {"ن": "ب", "ي": "ب", "ق": "ف"}.get(c, c)
+    return c + pos
+
+
+def textos(raiz):
+    """Textos de comparación, cada uno como lista de signos sin espacios."""
+    ar, es = palabras_arabe(raiz), palabras_castellano(raiz)
+    formas = formas_arabes(ar)
+    esq = [esqueleto(f) for f in formas]
+    return {"castellano, letras": [c for p in es for c in p],
+            "árabe, letras sin puntos": [e[0] for e in esq],
+            "árabe, letras": [f[0] for f in formas],
+            "árabe, formas según posición, sin puntos": esq,
+            "árabe, formas según posición": formas}
+
+
+def codificar(s):
+    tabla = {c: i for i, c in enumerate(sorted(set(s)))}
+    return np.array([tabla[c] for c in s]), len(tabla)
+
+
+def consenso(ra, rb, medida):
+    """Renglones con el signo en que coinciden las dos lecturas y None donde no coinciden (ahí se corta la cadena)."""
+    f = MEDIDAS[medida]
+    return [[f(x) if x and y and f(x) == f(y) else None for x, y in ps] for ps in pares_por_renglon(ra, rb).values()]
+
+
+class Trazado:
+    """Dónde hay signos utilizables en cada renglón y qué parejas son vecinas."""
+
+    def __init__(self, renglones, salto=1):
+        self.hay = [[s is not None for s in r] for r in renglones]
+        self.renglon, self.a, self.b, self.lugar, n = [], [], [], [], 0
+        for k, r in enumerate(self.hay):
+            idx = {}
+            for i, h in enumerate(r):
+                if h:
+                    idx[i] = n
+                    self.renglon.append(k)
+                    self.lugar.append(0 if i == 0 else 2 if i == len(r) - 1 else 1)
+                    n += 1
+            for i in range(len(r) - salto):
+                if all(j in idx for j in range(i, i + salto + 1)):
+                    self.a.append(idx[i])
+                    self.b.append(idx[i + salto])
+        self.n, self.huecos = n, sum(map(len, self.hay))
+        self.renglon, self.a, self.b, self.lugar = map(np.array, (self.renglon, self.a, self.b, self.lugar))
+
+    def rellenar(self, x):
+        """x: tantos signos como huecos. Devuelve solo los que caen en sitios utilizables."""
+        return x[np.array([h for r in self.hay for h in r])]
+
+    def barajados(self, x, veces, rng):
+        """Baraja los signos dentro de cada renglón. Devuelve una matriz (veces, n)."""
+        clave = rng.random((veces, self.n)) + self.renglon
+        return x[np.argsort(clave, axis=1)]
+
+
+def _entropia(c, k):
+    """Entropía de cada fila de códigos c (veces, m) con valores menores que k."""
+    v, m = c.shape
+    n = np.bincount((c + np.arange(v)[:, None] * k).ravel(), minlength=v * k).reshape(v, k) / m
+    return -(n * np.log2(np.where(n > 0, n, 1))).sum(1)
+
+
+def informacion(p, q, kp, kq):
+    """Información mutua, en bits, entre las columnas de códigos p y q; una por fila."""
+    p, q = np.atleast_2d(p), np.atleast_2d(q)
+    return _entropia(p, kp) + _entropia(q, kq) - _entropia(p * kq + q, kp * kq)
+
+
+def medir(x, k, t, rng, veces, que="orden"):
+    """Devuelve valor real, media de los barajados, z y p de una cola (más orden que barajado)."""
+    def f(m):
+        m = np.atleast_2d(m)
+        if que == "orden":
+            return informacion(m[:, t.a], m[:, t.b], k, k)
+        if que == "borde":
+            return informacion(m, np.broadcast_to(t.lugar, m.shape), k, 3)
+        return (m[:, t.a] == m[:, t.b]).mean(1)          # «repetidos»
+    real = float(f(x)[0])
+    nulo = np.concatenate([f(t.barajados(x, min(250, veces - i), rng)) for i in range(0, veces, 250)])
+    return real, float(nulo.mean()), float((real - nulo.mean()) / (nulo.std() + 1e-12)), float((1 + (nulo >= real - 1e-12).sum()) / (veces + 1))

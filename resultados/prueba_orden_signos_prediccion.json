@@ -1,0 +1,16 @@
+{
+ "prueba": 4,
+ "semilla": 20270004,
+ "signos_utilizables": 544,
+ "parejas_vecinas": 491,
+ "medida_principal": "información mutua entre formas vecinas (cuerpo y cola) en los signos de consenso, frente a 5000 barajados dentro de cada renglón",
+ "predicciones": {
+  "P1": "hay orden: p de 0.01 o menos",
+  "P2": "es más débil que en un texto árabe: z por debajo de la mediana del árabe por formas según la posición, sin puntos",
+  "P3": "los signos de principio y final de renglón no son especiales: p mayor que 0.01",
+  "P4": "se repite el mismo signo dos veces seguidas menos que en los barajados: z menor que cero"
+ },
+ "que_la_refutaria": "p mayor que 0.01 en la medida principal: con este tamaño, un texto con orden de letras se habría detectado casi siempre",
+ "comprobacion_de_artefactos": "se repite sin las parejas en que un signo es D1 o tiene cola I, D u O, porque ahí un mismo trazo puede haberse repartido entre dos signos",
+ "ya_visto": "las transcripciones y sus recuentos; ninguna medida de orden"
+}

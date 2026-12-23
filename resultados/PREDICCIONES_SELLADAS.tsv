@@ -6,3 +6,6 @@ prueba	archivo	sha256	fecha	sellado
 2	resultados/prueba_otros_lectores_al_registrar.py.txt	0639a51ccaceb1104648e388f0727796e4b4a371d1bcb0b58fe81ce7942dc50c	2026-12-23T20:45:25+01:00	commit local propio, antes de comprobar
 3	resultados/prueba_signos_distintos_prediccion.json	51cf01e50d7b5125483a4a7a93b95576671411d79d68f1e19fb9abc944755955	2026-12-23T20:47:24+01:00	commit local propio, antes de comprobar
 3	resultados/prueba_signos_distintos_al_registrar.py.txt	f19a267d71bf65320ed5dc30181fb28c0722ac44b9f459d7e9562e336a8317b3	2026-12-23T20:47:24+01:00	commit local propio, antes de comprobar
+4	resultados/prueba_orden_signos_prediccion.json	fa2d7dab1f97156949d1dbb57894df42114392c3bb9cee680971968da62d14cc	2026-12-23T20:47:25+01:00	commit local propio, antes de comprobar
+4	resultados/prueba_orden_signos_al_registrar.py.txt	3dc2dc51a749c33a9ec3d46bd5633f7feed936e4cffd4fda99659bdc7c9c05ea	2026-12-23T20:47:25+01:00	commit local propio, antes de comprobar
+4	resultados/prueba_orden_signos_calibracion.csv	4f141e02b572c32ea0248fe05b24fee2e39be8aebf0eb7300523cc23a2a6daa9	2026-12-23T20:47:25+01:00	commit local propio, antes de comprobar
