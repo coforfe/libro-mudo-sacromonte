@@ -1,0 +1,7 @@
+control,textos,area_mediana,parte_con_p_menor_0.01,nota_maxima_mediana,nota_maxima_95,acierto_en_las_5_primeras
+"castellano, dos signos por letra",40,0.966,1.0,22.8,27.6,0.82
+"árabe, dos signos por letra",40,0.924,1.0,14.4,22.5,0.855
+"árabe sin puntos, dos signos por letra",40,0.915,1.0,15.3,25.7,0.835
+"castellano, cuerpos al azar",40,0.495,0.0,13.1,23.1,0.11
+"árabe, letras de igual cuerpo",40,0.547,0.075,4.5,6.5,0.135
+"árabe, letras de igual cuerpo que además se confunden",40,0.586,0.2,4.7,6.8,0.16

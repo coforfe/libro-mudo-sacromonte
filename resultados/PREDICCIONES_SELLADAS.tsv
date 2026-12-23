@@ -37,3 +37,6 @@ prueba	archivo	sha256	fecha	sellado
 13	resultados/prueba_cortes_prediccion.json	f8ebeab9d4b421570488ca71a6ec5755f8d61919638f60a84cce7335db41724a	2026-12-23T22:28:33+01:00	commit local propio, antes de comprobar
 13	resultados/prueba_cortes_al_registrar.py.txt	4d85ab7db5b2cffb2d212e6b9b2c00a861ce93b8c2b025d2d65365e9bed719f7	2026-12-23T22:28:33+01:00	commit local propio, antes de comprobar
 13	resultados/prueba_cortes_calibracion.csv	c0b43ee47bee42845dff753a6ce557ec5bd734f1fd5a38269a1db3eabb72d1da	2026-12-23T22:28:33+01:00	commit local propio, antes de comprobar
+14	resultados/prueba_variantes_prediccion.json	e60df12bebc31fff849aaacff8f7ddbd6a04ea2048ad0117f6b76734dfed8244	2026-12-23T22:28:33+01:00	commit local propio, antes de comprobar
+14	resultados/prueba_variantes_al_registrar.py.txt	b82800f83e21f2a121c9b499a331610110c63a1225245d1c6e5caaca8b8c63af	2026-12-23T22:28:33+01:00	commit local propio, antes de comprobar
+14	resultados/prueba_variantes_calibracion.csv	9827f4e7b94731b7667487a4b19355aad055fc199814ba258458ffd2a996ea7e	2026-12-23T22:28:33+01:00	commit local propio, antes de comprobar

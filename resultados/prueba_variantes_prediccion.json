@@ -1,0 +1,15 @@
+{
+ "prueba": 14,
+ "semilla": 20270014,
+ "umbral": 23.1,
+ "medida_principal": "si las parejas de igual cuerpo y distinta cola tienen vecinos más parecidos que otras parejas, en ocho caras",
+ "umbral_de_equivalencia": "nota mayor que la máxima del 95 % de los textos sin signos equivalentes",
+ "predicciones": {
+  "P1": "las parejas de igual cuerpo se parecen más que las demás: p de 0.01 o menos en las ocho caras",
+  "P2": "sigue siendo así, con p de 0.01 o menos, sin las parejas que los dos lectores han confundido alguna vez",
+  "P3": "ninguna pareja supera el umbral de equivalencia"
+ },
+ "que_la_refutaria": "que compartir cuerpo no acerque los vecinos: la cola cambiaría entonces el uso del signo",
+ "limite_conocido": "si los lectores confunden dos signos, sus vecinos también se parecen; y letras distintas de uso parecido, como las vocales, dan notas altas",
+ "ya_visto": "las pruebas 3 a 13 en las seis primeras caras, sin mirar parejas concretas de signos equivalentes"
+}
