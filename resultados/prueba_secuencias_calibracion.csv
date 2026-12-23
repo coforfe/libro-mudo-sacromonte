@@ -1,0 +1,7 @@
+texto,trozos,detectado_p01,z_5,z_mediana,z_95
+"castellano, letras",150,0.987,3.3,5.6,8.1
+"árabe, letras sin puntos",150,0.96,3.2,5.5,8.6
+"árabe, letras",150,1.0,4.6,8.2,11.9
+"árabe, formas según posición, sin puntos",150,1.0,4.2,6.9,10.9
+"árabe, formas según posición",150,1.0,5.5,9.1,14.6
+simulado: solo el orden entre vecinos del libro,150,0.007,-1.7,0.1,1.7

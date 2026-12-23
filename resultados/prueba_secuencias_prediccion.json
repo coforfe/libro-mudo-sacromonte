@@ -1,0 +1,14 @@
+{
+ "prueba": 7,
+ "semilla": 20270007,
+ "signos": 1068,
+ "ternas": 822,
+ "medida_principal": "ternas repetidas en el consenso de las cuatro caras, frente a 5000 permutaciones que conservan las parejas de vecinos",
+ "predicciones": {
+  "P1": "hay más ternas repetidas de lo que explican las parejas: p de 0.01 o menos",
+  "P2": "z queda por debajo de la mediana del árabe por letras",
+  "P3": "al menos una terna sale 5 veces o más y en tres caras o más"
+ },
+ "que_la_refutaria": "p mayor que 0.01: el orden no iría más allá de los signos vecinos, como en un texto hecho signo a signo",
+ "ya_visto": "las transcripciones; que un lector señaló en 4a la secuencia TE, LA.P, GR en cinco renglones; las parejas más frecuentes de 3b y 8a. Ningún recuento de ternas"
+}
