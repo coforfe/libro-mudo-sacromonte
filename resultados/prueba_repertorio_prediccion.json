@@ -1,0 +1,14 @@
+{
+ "prueba": 12,
+ "semilla": 20270012,
+ "acierto_en_calibracion": 0.957,
+ "medida_principal": "proporción de lengua entre los 15 textos más parecidos al libro, con los dos grupos igual de probables",
+ "predicciones": {
+  "P1": "el libro queda del lado de la lengua: más de 0.5",
+  "P2": "y con claridad: 0.9 o más",
+  "P3": "en ninguna familia de inventos llega al 1 % la parte de textos tan cercanos al libro como dos textos de una misma lengua entre sí"
+ },
+ "que_la_refutaria": "que el libro quede del lado de los inventos, o que alguna familia dé con facilidad textos como él",
+ "limite_conocido": "con un tipo de invento que no ha visto acierta entre el 33 y el 100 % de las veces, según el tipo: el resultado solo vale contra estas seis familias",
+ "ya_visto": "las medidas del libro en la prueba 11 y que tres repertorios sencillos se repetían de otra manera; no esta comparación"
+}

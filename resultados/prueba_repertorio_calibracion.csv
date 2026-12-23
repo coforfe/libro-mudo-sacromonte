@@ -1,0 +1,14 @@
+texto,bien_clasificado,bien_clasificado_sin_haber_visto_ese_tipo,fuerza_vecinos,fuerza_a_2,fuerza_a_3,fuerza_a_4,repetidos_entre_esperados,ternas_repetidas_de_mas,cercania_de_las_repeticiones
+"castellano, letras",1.0,0.993,0.121,0.045,0.015,0.006,0.354,0.049,0.977
+"árabe, letras sin puntos",0.993,0.933,0.062,0.022,0.011,0.006,0.515,0.047,0.95
+"árabe, letras",0.96,0.88,0.073,0.03,0.015,0.008,0.313,0.068,0.902
+"árabe, formas según posición, sin puntos",0.993,0.973,0.16,0.047,0.022,0.011,0.335,0.056,0.916
+"árabe, formas según posición",0.987,0.973,0.13,0.045,0.022,0.013,0.21,0.065,0.864
+"castellano, letras, dos signos por letra",0.993,0.993,0.072,0.027,0.008,0.001,0.345,0.018,0.987
+"árabe, letras, dos signos por letra",0.987,0.58,0.041,0.013,0.007,0.003,0.315,0.017,0.888
+costumbres entre vecinos,0.98,0.907,0.081,0.006,0.001,-0.0,0.925,0.001,1.002
+costumbres con los dos anteriores,0.91,0.843,0.058,0.013,0.002,0.001,0.939,0.027,0.999
+copia con cambios,0.873,0.327,0.03,0.019,0.014,0.01,0.403,0.051,0.677
+repertorio de palabras inventadas,1.0,1.0,0.152,0.101,0.066,0.036,0.899,0.116,1.007
+repertorio cuidado,0.823,0.657,0.168,0.094,0.059,0.034,0.354,0.109,1.011
+palabras con variaciones,0.973,0.91,0.154,0.089,0.053,0.031,0.821,0.084,0.881
