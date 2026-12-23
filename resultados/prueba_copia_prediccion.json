@@ -1,0 +1,18 @@
+{
+ "prueba": 28,
+ "semilla": 20270028,
+ "medida_principal": "parecido entre renglones cercanos de la misma cara, en cinco medidas, comparado con textos reales, inventos que copian e inventos que no",
+ "acierto_por_grupo": {
+  "texto real": 0.683,
+  "copia lo anterior": 0.467,
+  "invento sin copia": 0.692
+ },
+ "predicciones": {
+  "P1": "los renglones seguidos comparten más secuencias de tres signos de lo esperado: z por encima de 2",
+  "P2": "el libro se parece más a los textos reales que a los inventos que copian",
+  "P3": "las secuencias no vuelven a menos de 20 signos más que en el 95 % de los textos reales"
+ },
+ "que_la_refutaria": "que el libro quede entre los inventos que copian",
+ "limite_conocido": "el orden de las caras no se sabe, así que solo se compara dentro de cada cara; los inventos son de ordenador",
+ "ya_visto": "la prueba 26, de donde salen las dos últimas medidas; su añadido sobre renglones seguidos no vale, porque no descontaba el largo del renglón"
+}
