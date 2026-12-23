@@ -1,0 +1,4 @@
+control,textos,"z, cuerpo anterior","z, cuerpo siguiente","z, cola en el anterior","z, cola en el siguiente","z, lugar en el renglón","detectado, cuerpo anterior","detectado, cuerpo siguiente","detectado, cola en el anterior","detectado, cola en el siguiente","detectado, lugar en el renglón",bien_clasificados
+forma según la posición,80,5.3,5.1,4.0,4.2,-0.4,0.94,0.94,0.75,0.72,0.0,0.963
+cola que es parte de la letra,80,9.8,10.5,3.9,4.1,-0.1,0.99,1.0,0.57,0.64,0.03,0.8
+colas al azar,80,-0.1,-0.1,-0.2,0.2,0.1,0.0,0.0,0.0,0.0,0.05,1.0

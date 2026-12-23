@@ -1,0 +1,14 @@
+{
+ "prueba": 20,
+ "semilla": 20270020,
+ "medida_principal": "información entre la cola y lo que la rodea, a cuerpo igual, en ocho caras",
+ "acierto_en_calibracion": 0.921,
+ "predicciones": {
+  "P1": "la cola depende del cuerpo anterior o del siguiente: p de 0.005 o menos en uno de los dos",
+  "P2": "no depende del lugar en el renglón: p mayor que 0.01",
+  "P3": "el perfil se parece más a una cola que es parte de la letra que a las formas del árabe según la posición"
+ },
+ "que_la_refutaria": "que la cola no dependa de nada fuera de su cuerpo",
+ "limite_conocido": "solo compara tres explicaciones; el sentido de la escritura no se sabe y los controles van mitad y mitad",
+ "ya_visto": "la prueba 14: signos de igual cuerpo y distinta cola no se usan igual"
+}
