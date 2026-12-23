@@ -85,3 +85,7 @@ prueba	archivo	sha256	fecha	sellado
 30	resultados/prueba_letras_con_puntos_prediccion.json	e4080e23196e99683fe64d6a2a515bd26a655d6f47e8cd26be1fd26a5e8318a7	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
 30	resultados/prueba_letras_con_puntos_al_registrar.py.txt	0171c07cf96d873c12cec0c980a276a2ad736f8180a31f39282bcaee27a4485a	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
 30	resultados/prueba_letras_con_puntos_calibracion.csv	1d4262416e301da5e1e267d2947b146610816a0c8ba64e194212fc0d2bd80e1b	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
+27	resultados/prueba_clave_por_cara_prediccion.json	48027e56e8559e74b7edbfda104cc167ae8044c44ffbdab2363b31b42f308b92	2026-12-24T00:59:53+01:00	commit local propio, antes de comprobar
+27	resultados/prueba_clave_por_cara_al_registrar.py.txt	f0dc702aac0a87d941563021accf4fe13a9e3abf0d931042d491fe22c217d831	2026-12-24T00:59:53+01:00	commit local propio, antes de comprobar
+27	resultados/prueba_clave_por_cara_calibracion.csv	941bb9db8f1f48a12261d092d4b2e98c5a54dbf7225a48c50295c0a31b54ac2b	2026-12-24T00:59:53+01:00	commit local propio, antes de comprobar
+27	resultados/prueba_clave_por_cara_umbrales.csv	b3231c92f0804aa449ae9d486f34c4cadef3270f5ac782f4ac9e588f95d33b8d	2026-12-24T00:59:53+01:00	commit local propio, antes de comprobar

@@ -1,0 +1,13 @@
+{
+ "prueba": 27,
+ "semilla": 20270027,
+ "medida_principal": "ventaja por signo, en renglones no usados de la misma cara, de la mejor clave de cada cara sobre el mejor de dos rivales sin clave",
+ "criterio": "encaja si supera la peor media de los tres tipos de control negativo más 3.5 desviaciones; igual para cada cara suelta",
+ "predicciones": {
+  "P1": "ninguna de las 66 combinaciones (11 lenguas o maneras de escribirlas, 2 sentidos, 3 maneras de contar) encaja en el conjunto de las once caras",
+  "P2": "ninguna cara suelta encaja con la misma lengua y el mismo sentido en dos maneras de contar"
+ },
+ "que_la_refutaria": "una combinación que cumpla el criterio; habría que repetirla con otros repartos de renglones antes de proponer nada",
+ "limite_conocido": "cada cara tiene poco texto: los renglones usados y los reservados son vecinos, y una clave que cambie dentro de la cara no se vería",
+ "ya_visto": "las pruebas 16, 18, 19 y 23, con una sola clave para todas las caras; ninguna búsqueda cara a cara"
+}
