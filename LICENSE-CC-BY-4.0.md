@@ -20,7 +20,7 @@ credit, link to the licence and indicate if changes were made. Suggested credit:
 
 ## Third-party material
 
-- **Photographs of the lead tablets.** `figuras/xvii_3b_detalle.jpg`, `figuras/cartilla_signos.png` and the images embedded in
+- **Photographs of the lead tablets.** `figuras/xvii_3b_detalle.jpg`, `figuras/cartilla_signos.png`, `figuras/cartilla_signos_v2.png` and the images embedded in
   `informes/` are crops, with adjusted contrast, of photographs by
   G. A. Wiegers and P. S. van Koningsveld, *Figures for The Lead Books of the Sacromonte and the Parchment of the Torre
   Turpiana* (Brill, 2023), https://doi.org/10.6084/m9.figshare.24138933.v1, licensed under

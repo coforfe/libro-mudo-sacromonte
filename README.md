@@ -2,8 +2,8 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: the first two sides transcribed, out of eleven.** Shapes are recorded, not letters: nothing has been read or deciphered, and
-> it is not known whether there is a message.
+> **Status: four sides transcribed, out of eleven, and a stable order between neighbouring signs.** That does not prove there is a
+> message: nothing has been read or deciphered.
 
 **[Introduction: what the Mute Book is, who has tried to read it, and where things stand](informes/intro_en.html)** (HTML: download it
 and open it in a browser)
@@ -31,7 +31,12 @@ and open it in a browser)
   is no message" will be as valid a result as any other.
 - **How much there is.** 98 lines on 11 sides, counted in the 30 published photographs. That is about 2,800 signs, estimated by eye
   (between 2,300 and 3,300).
-- **It can be transcribed repeatably.** Two independent readings of sides 3b and 8a agree on 92% of the signs (test 1).
+- **It can be transcribed, with caution.** Two readings by the same model agree on 87 to 92% of the signs (tests 1 and 5); a different
+  model, on 79% (test 2).
+- **Each sign depends on the one before, by the same rules on different sides** (tests 4 and 6). The order is similar to that of Arabic
+  counted by letters.
+- **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
+  letters take according to their position (test 3).
 - **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
   errors (test 0). **Order does not mean language:** a text made up by hand can have it too.
 
@@ -42,6 +47,28 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 2 to 6 · 23 December 2026
+
+**In one sentence:** the signs follow an order, and that order is repeated on sides not looked at before; whether it is that of a language
+is not known.
+
+- **There is order between neighbouring signs** (test 4). In 5,000 shuffles, there was never as much. It also appears in the reading by
+  another model.
+- **The order belongs to the book, not to two sides** (test 6). The rules learned on 3b and 8a hold on 4a and 5a, transcribed after the
+  prediction was sealed. They are about as strong as in Arabic by letters, and weaker than in Spanish.
+- **The count of signs falls in between** (test 3). There are 41 shapes without counting dots; in samples of the same size, Arabic has about
+  19 by letters and about 49 by position. Having more signs than letters is not enough to rule out an alphabet.
+- **The transcription holds on new sides** (test 5): 87% agreement on 4a and 5a.
+- **But it depends on the reader** (test 2). Another Claude model agrees on 79%, below the 80% that had been set. On the signs without doubt
+  it rises to 92%.
+
+**Predictions that failed.** None of 21.
+
+**What cannot be claimed.** That there is a language, or that it is Arabic: someone making up a script by hand also falls into habits. Nor
+that the reading is correct, because all the readers are Claude models. A human reading is still needed.
 
 ---
 
@@ -86,21 +113,26 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | Test | Question | Verdict |
 |:---:|---|---|
 | 0 | Is there enough text to detect order between signs? | **Yes**, if the transcription has no more than 20% of errors |
-| 1 | Do two independent transcriptions agree? | **Yes**, on 92% of the signs; still to be tried with other readers |
+| 1 | Do two independent transcriptions agree? | **Yes**, on 92% of the signs; lower with another model (test 2) |
+| 2 | Does a reader from another model transcribe the same? | **Not quite**: 79%, and 92% on the signs without doubt |
+| 3 | Are there too many distinct signs for an alphabet? | **Not clear**: more than letters, fewer than the shapes of Arabic |
+| 4 | Does each sign depend on the one before? | **Yes**, clearly; it does not prove there is a language |
+| 5 | Does the agreement hold on new sides? | **Yes**, on 87% of the signs of 4a and 5a |
+| 6 | Do the order rules of 3b and 8a hold on new sides? | **Yes**, on both new sides |
 
 ## What comes next
 
-1. Test 2: repeat the transcription with readers that are not the same model.
-2. Test 3: count the distinct signs and compare them with Arabic, counting its positional shapes, and with Spanish.
-3. Test 4: measure whether each sign depends on the one before.
-4. Test 5: transcribe two new sides, 4a and 5a, with the corrected protocol.
-5. Test 6: check on them the rules found on the first two.
+1. Test 7: look for sequences of signs that repeat more than the order between neighbours explains.
+2. Test 8: transcribe two more sides, 4b and 5b.
+3. Test 9: check on them the sequences found.
+4. Test 10: find out in which direction the lines were engraved.
+5. Test 11: measure whether the text looks more like a language or like a text made up with simple rules.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
 ## Limits
 
-- Only two sides have been transcribed, and all the readings come from a single Claude model.
+- Only four sides out of eleven have been transcribed, and all the readings come from Claude models. A human reading is still needed.
 - The total number of signs is an estimate, not a count.
 - The order of the tablets and the direction of writing have not been verified. Right to left is to be expected if the script
   imitates Arabic.
@@ -119,7 +151,7 @@ The working files are in Spanish.
 | [`informe_viabilidad.md`](informe_viabilidad.md) | Full feasibility study |
 | [`analisis/recuento_caras.csv`](analisis/recuento_caras.csv) | Contents and number of lines of each side |
 | [`informes/intro_en.html`](informes/intro_en.html) | Introduction: history, attempts at reading it and current situation |
-| [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Transcription rules and the code of each shape |
+| [`analisis/protocolo_transcripcion_v2.md`](analisis/protocolo_transcripcion_v2.md) | Transcription rules and the code of each shape ([version 1](analisis/protocolo_transcripcion.md), used on 3b and 8a) |
 | [`docs/pruebas.csv`](docs/pruebas.csv) | Index of the tests: title and verdict (Spanish and English), scripts, seeds, results and the command to repeat them |
 | [`resultados/`](resultados/) | Results in CSV, with their checksums in `SHA256SUMS` |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Source of every external file: URL, date, licence and SHA-256 |
@@ -135,7 +167,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

@@ -2,8 +2,8 @@
 
 [English](README.md) · **Español**
 
-> **Estado: primeras dos caras transcritas, de once.** Se anotan formas, no letras: nada está leído ni descifrado, y no se sabe si hay
-> un mensaje.
+> **Estado: cuatro caras transcritas, de once, y un orden estable entre signos vecinos.** Eso no demuestra que haya un mensaje: nada está
+> leído ni descifrado.
 
 **[Introducción: qué es el Libro Mudo, quién ha intentado leerlo y dónde estamos](informes/intro_es.html)** (HTML: hay que
 descargarlo y abrirlo en el navegador)
@@ -31,8 +31,12 @@ descargarlo y abrirlo en el navegador)
   comprobar. Si se confirma, «no hay mensaje» será un resultado tan válido como otro.
 - **Cuánto hay.** 98 renglones en 11 caras, contados en las 30 fotos publicadas. Son unos 2.800 signos, estimados a ojo (entre
   2.300 y 3.300).
-- **Se puede transcribir de forma repetible.** Dos lecturas independientes de las caras 3b y 8a coinciden en el 92 % de los signos
-  (prueba 1).
+- **Se puede transcribir, con cautela.** Dos lecturas del mismo modelo coinciden entre el 87 y el 92 % de los signos (pruebas 1 y 5); un
+  modelo distinto, en el 79 % (prueba 2).
+- **Cada signo depende del anterior, y con las mismas reglas en caras distintas** (pruebas 4 y 6). Es un orden parecido al del árabe
+  contado por letras.
+- **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
+  según su posición (prueba 3).
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
   transcripción (prueba 0). **Orden no quiere decir lengua:** un texto inventado a mano también puede tenerlo.
 
@@ -43,6 +47,26 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 2 a 6 · 23 de diciembre de 2026
+
+**En una frase:** los signos siguen un orden, y ese orden se repite en caras que no se habían mirado; no se sabe si es el de una lengua.
+
+- **Hay orden entre signos vecinos** (prueba 4). Al barajarlos 5.000 veces, nunca salió tanto. Aparece también en la lectura de otro modelo.
+- **El orden es del libro, no de dos caras** (prueba 6). Las reglas aprendidas en 3b y 8a valen en 4a y 5a, transcritas después de sellar
+  la predicción. Tienen una fuerza parecida a la del árabe por letras y menor que la del castellano.
+- **El recuento de signos queda en medio** (prueba 3). Hay 41 formas sin contar los puntos; en trozos iguales, el árabe tiene unas 19 por
+  letras y unas 49 según la posición. Tener más signos que letras no basta para descartar un alfabeto.
+- **La transcripción aguanta en caras nuevas** (prueba 5): un 87 % de acuerdo en 4a y 5a.
+- **Pero depende del lector** (prueba 2). Otro modelo de Claude coincide en el 79 %, por debajo del 80 % fijado. En los signos sin duda
+  sube al 92 %.
+
+**Predicciones que fallaron.** Ninguna de las 21.
+
+**Lo que no se puede afirmar.** Que haya una lengua, ni que sea árabe: quien inventa una escritura a mano también coge costumbres. Tampoco
+que la lectura sea la correcta, porque todos los lectores son modelos de Claude. Falta una lectura humana.
 
 ---
 
@@ -87,21 +111,26 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | Prueba | Pregunta | Veredicto |
 |:---:|---|---|
 | 0 | ¿Basta el texto para detectar orden entre signos? | **Sí**, si la transcripción no pasa de un 20 % de errores |
-| 1 | ¿Coinciden dos transcripciones independientes? | **Sí**, en el 92 % de los signos; falta probar con otros lectores |
+| 1 | ¿Coinciden dos transcripciones independientes? | **Sí**, en el 92 % de los signos; con otro modelo baja (prueba 2) |
+| 2 | ¿Transcribe lo mismo un lector de otro modelo? | **No del todo**: el 79 %, y el 92 % en los signos sin duda |
+| 3 | ¿Hay demasiados signos distintos para un alfabeto? | **No está claro**: más que letras, menos que formas tiene el árabe |
+| 4 | ¿Depende cada signo del anterior? | **Sí**, con claridad; no demuestra que haya una lengua |
+| 5 | ¿Se mantiene el acuerdo en caras nuevas? | **Sí**, en el 87 % de los signos de 4a y 5a |
+| 6 | ¿Valen en caras nuevas las reglas de orden de 3b y 8a? | **Sí**, en las dos caras nuevas |
 
 ## Lo siguiente
 
-1. Prueba 2: repetir la transcripción con lectores que no sean el mismo modelo.
-2. Prueba 3: contar los signos distintos y compararlos con el árabe, contando sus formas según la posición, y con el castellano.
-3. Prueba 4: medir si cada signo depende del anterior.
-4. Prueba 5: transcribir dos caras nuevas, la 4a y la 5a, con el protocolo corregido.
-5. Prueba 6: comprobar en ellas las reglas halladas en las dos primeras.
+1. Prueba 7: buscar secuencias de signos que se repitan más de lo que explica el orden entre vecinos.
+2. Prueba 8: transcribir otras dos caras, la 4b y la 5b.
+3. Prueba 9: comprobar en ellas las secuencias halladas.
+4. Prueba 10: averiguar en qué sentido se grabaron los renglones.
+5. Prueba 11: medir si el texto se parece más a una lengua o a un texto inventado con reglas sencillas.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
 ## Límites
 
-- Solo hay dos caras transcritas, y todas las lecturas son de un mismo modelo de Claude.
+- Solo hay cuatro caras transcritas, de once, y todas las lecturas son de modelos de Claude. Falta una lectura humana.
 - El número total de signos es una estimación, no un recuento.
 - El orden de las láminas y el sentido de la escritura no están verificados. Lo esperable es de derecha a izquierda, si imita al
   árabe.
@@ -118,7 +147,7 @@ El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md)
 | [`informe_viabilidad.md`](informe_viabilidad.md) | Estudio de viabilidad completo |
 | [`analisis/recuento_caras.csv`](analisis/recuento_caras.csv) | Contenido y número de renglones de cada cara |
 | [`informes/intro_es.html`](informes/intro_es.html) | Introducción: historia, intentos de lectura y situación actual |
-| [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Reglas de transcripción y códigos de cada forma |
+| [`analisis/protocolo_transcripcion_v2.md`](analisis/protocolo_transcripcion_v2.md) | Reglas de transcripción y códigos de cada forma ([versión 1](analisis/protocolo_transcripcion.md), usada en 3b y 8a) |
 | [`docs/pruebas.csv`](docs/pruebas.csv) | Índice de las pruebas: título y veredicto (español e inglés), scripts, semillas, resultados y orden para repetirlas |
 | [`resultados/`](resultados/) | Resultados en CSV, con sus huellas en `SHA256SUMS` |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de cada archivo externo: URL, fecha, licencia y SHA-256 |
@@ -133,7 +162,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

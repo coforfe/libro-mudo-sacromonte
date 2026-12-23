@@ -1,6 +1,6 @@
-"""Recorta cada renglón de las caras 3b y 8a, ampliado y con una regla de posiciones.
+"""Recorta cada renglón de las caras transcritas, ampliado y con una regla de posiciones.
 
-Uso: python3 -I analisis/recortar_renglones.py .
+Uso: python3 -I analisis/recortar_renglones.py . [caras]     # sin caras, todas las de renglones.csv
 Lee las fotos de datos/raw/figshare/XVII/ y las líneas de base de analisis/renglones.csv (puestas a mano, en píxeles de la foto
 reducida a 1.500 de ancho). Endereza cada renglón, iguala la luz y lo parte en tramos sin solape: cada imagen lleva dos tramos,
 uno encima del otro. Los números rojos son la posición horizontal en píxeles de la foto original, contada desde la izquierda del
@@ -15,7 +15,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 raiz = Path(sys.argv[1])
-FOTOS = {"3b": "XVII 3b = 7b.jpg", "8a": "XVII 8a = 3r.jpg"}
+FOTOS = {"3b": "XVII 3b = 7b.jpg", "8a": "XVII 8a = 3r.jpg", "4a": "XVII 4a =III 6a.jpg", "5a": "XVII 5a = 5r.jpg"}
+elegidas = sys.argv[2:] or list(FOTOS)
 ARRIBA, ABAJO = 62, 46      # margen sobre y bajo la línea de base, en píxeles de la foto reducida
 TRAMO, AMPLIA = 700, 2      # ancho de cada tramo en píxeles de la foto original, y ampliación
 REGLA = 34                  # alto de la franja con la regla
@@ -25,7 +26,7 @@ salida = raiz / "datos/derivados/renglones"
 salida.mkdir(parents=True, exist_ok=True)
 
 grises = {}
-for cara, nombre in FOTOS.items():
+for cara, nombre in ((c, FOTOS[c]) for c in elegidas):
     im = Image.open(raiz / "datos/raw/figshare/XVII" / nombre).convert("L")
     suave = np.asarray(im.filter(ImageFilter.GaussianBlur(1)), dtype=float)
     fondo = np.asarray(im.filter(ImageFilter.GaussianBlur(40)), dtype=float)
@@ -33,6 +34,8 @@ for cara, nombre in FOTOS.items():
 
 n = 0
 for r in csv.DictReader((raiz / "analisis/renglones.csv").open()):
+    if r["cara"] not in elegidas:
+        continue
     im = grises[r["cara"]]
     k = im.width / 1500
     x0, y0, x1, y1 = (float(r[c]) * k for c in ("x_izq", "y_izq", "x_der", "y_der"))

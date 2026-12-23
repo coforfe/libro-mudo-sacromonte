@@ -1,0 +1,13 @@
+caras,medida,signos_pasada1,signos_pasada2,emparejados,sueltos,acuerdo,azar
+4a,cuerpo,325,312,312,13,0.88,0.085
+4a,forma (cuerpo y cola),325,312,312,13,0.852,0.057
+4a,puntos,325,312,312,13,0.902,0.389
+4a,todo (forma y puntos),325,312,312,13,0.815,0.038
+5a,cuerpo,287,290,285,7,0.894,0.099
+5a,forma (cuerpo y cola),287,290,285,7,0.88,0.064
+5a,puntos,287,290,285,7,0.911,0.471
+5a,todo (forma y puntos),287,290,285,7,0.839,0.048
+las dos,cuerpo,612,602,597,20,0.887,0.091
+las dos,forma (cuerpo y cola),612,602,597,20,0.865,0.061
+las dos,puntos,612,602,597,20,0.906,0.425
+las dos,todo (forma y puntos),612,602,597,20,0.827,0.043

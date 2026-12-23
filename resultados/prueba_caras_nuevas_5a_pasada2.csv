@@ -1,0 +1,291 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+5a,1,1,80,D1,0,0,0,0,
+5a,1,2,113,RO,0,0,0,1,falta el ultimo trazo derecho; pegado al signo siguiente
+5a,1,3,159,CH,0,0,0,1,punta aplanada con trazo horizontal grueso; podria ser BA
+5a,1,4,200,PI,0,0,0,1,pata izquierda solo se ve arriba; podria ser GR
+5a,1,5,249,LA,P,0,0,0,
+5a,1,6,299,CH,S,0,0,0,
+5a,1,7,343,TR,0,0,1,0,
+5a,1,8,378,LI,0,0,0,0,
+5a,1,9,427,TE,B,0,0,0,
+5a,1,10,467,LA,P,0,0,0,
+5a,1,11,513,CH,S,2,0,0,
+5a,1,12,557,D1,0,1,0,0,
+5a,1,13,611,PC,0,1,0,1,marca central toca la barra; podria ser PI con dos puntos
+5a,1,14,693,D1,I,0,0,0,
+5a,1,15,712,LA,P,0,0,0,
+5a,1,16,747,PI,0,0,0,0,
+5a,1,17,803,PI,0,0,0,0,
+5a,1,18,865,D1,I,0,0,0,
+5a,1,19,885,LK,0,0,0,0,
+5a,1,20,964,TE,0,0,1,0,segundo punto dudoso
+5a,1,21,1003,LA,P,0,0,0,
+5a,1,22,1077,BA,0,2,0,0,puntos largos
+5a,1,23,1187,CH,0,0,0,0,el lado derecho sigue bajo la linea hasta el pie del signo siguiente
+5a,1,24,1275,D1,I,0,0,0,su oblicua es prolongacion del CH anterior; punto dudoso encima
+5a,1,25,1322,BA,0,2,0,1,lado derecho muy tenue; podria ser GR
+5a,1,26,1383,NN,D,0,0,0,
+5a,2,1,112,BA,0,0,0,0,
+5a,2,2,225,PI,0,0,0,0,
+5a,2,3,297,GR,0,2,0,1,pata en el limite TE/GR
+5a,2,4,355,TR,0,0,1,0,
+5a,2,5,393,LK,0,0,1,0,trazos derechos tenues
+5a,2,6,490,PI,I,0,0,0,baja la pata izquierda
+5a,2,7,553,NN,D,0,0,0,
+5a,2,8,616,GR,0,2,0,0,
+5a,2,9,701,BA,0,0,0,0,
+5a,2,10,759,TE,0,2,0,0,
+5a,2,11,812,TE,0,0,2,0,
+5a,2,12,853,LA,P,0,0,0,
+5a,2,13,946,PI,I,0,0,0,baja la pata izquierda
+5a,2,14,1013,RO,0,0,0,1,lado derecho tenue
+5a,2,15,1068,LI,0,0,0,0,
+5a,2,16,1125,OK,0,0,0,0,
+5a,2,17,1194,NN,D,0,0,0,
+5a,2,18,1280,TE,B,0,0,0,
+5a,2,19,1317,LA,P,0,0,0,
+5a,2,20,1376,CH,S,2,0,0,
+5a,2,21,1451,PC,0,1,0,1,marca central toca la barra; podria ser PI con dos puntos
+5a,2,22,1546,PI,I,0,0,0,baja la pata izquierda
+5a,2,23,1626,RO,0,0,0,0,
+5a,2,24,1695,CH,S,0,0,0,
+5a,2,25,1767,PC,0,1,0,1,marca central toca la barra; podria ser PI con dos puntos
+5a,2,26,1850,NN,D,0,0,0,
+5a,3,1,38,LA,S,0,0,1,cola tenue junto al borde
+5a,3,2,82,NN,D,0,0,0,
+5a,3,3,163,CR,0,3,0,0,trazo corto derecho a x 193
+5a,3,4,214,D1,I,1,0,0,
+5a,3,5,247,OT,O,0,0,1,solo se ve una oblicua bajo la linea hacia la derecha; nada claro encima
+5a,3,6,291,D1,0,0,1,0,
+5a,3,7,326,LA,P,0,0,0,
+5a,3,8,402,LI,I,0,0,0,
+5a,3,9,442,GR,0,2,0,0,
+5a,3,10,485,LA,P,0,1,0,punto bajo el pie a x 511
+5a,3,11,545,D1,I,1,0,0,
+5a,3,12,589,CR,0,3,0,0,trazo corto derecho a x 627
+5a,3,13,654,LA,P,0,0,0,
+5a,3,14,700,OT,O,0,0,1,oblicua bajo la linea hacia la derecha; restos dudosos encima
+5a,3,15,731,D1,0,0,1,0,
+5a,3,16,770,D1,0,1,0,0,
+5a,3,17,807,LA,P,0,0,0,
+5a,3,18,855,GR,0,2,0,0,
+5a,3,19,953,D1,I,0,0,0,
+5a,3,20,980,TE,0,0,0,0,
+5a,3,21,1018,GR,0,2,0,0,
+5a,3,22,1063,D1,I,1,0,0,
+5a,3,23,1115,PI,0,0,0,0,
+5a,3,24,1189,D1,I,0,1,0,
+5a,3,25,1213,D1,0,1,0,0,
+5a,3,26,1240,LA,P,0,0,0,
+5a,3,27,1289,D1,O,0,0,1,no llega a la linea; debajo una V con oblicuas a los dos lados
+5a,3,28,1348,CR,0,3,0,0,trazo corto derecho a x 1380
+5a,3,29,1416,GR,0,2,0,0,
+5a,3,30,1478,PC,0,0,0,1,marca central toca la barra; podria ser PI con punto
+5a,3,31,1566,LI,I,0,0,1,oblicua borrosa
+5a,3,32,1597,LA,P,0,0,0,
+5a,3,33,1637,TR,0,0,1,0,
+5a,3,34,1690,CH,P,0,0,0,lado derecho tenue
+5a,3,35,1746,LA,P,0,0,0,
+5a,3,36,1810,NN,D,0,0,0,
+5a,3,37,1907,TE,B,0,0,0,
+5a,3,38,1945,LA,P,0,0,0,
+5a,3,39,1997,CH,S,2,0,0,
+5a,3,40,2069,D1,I,1,0,0,
+5a,3,41,2106,PI,0,0,1,1,patas inclinadas hacia dentro; podria ser TR
+5a,4,1,54,LA,P,0,0,1,trazo inclinado junto al borde; pie tenue
+5a,4,2,101,D1,I,2,0,0,raya fina sale de la punta a la derecha
+5a,4,3,155,TE,0,0,0,1,pata tenue; la barra llega hasta el D1 siguiente
+5a,4,4,196,D1,0,0,0,0,
+5a,4,5,218,D1,0,1,0,0,
+5a,4,6,259,PI,0,0,0,0,
+5a,4,7,330,NN,D,0,0,0,
+5a,4,8,426,LI,I,0,0,1,oblicua borrosa
+5a,4,9,463,GR,0,2,0,0,
+5a,4,10,537,PI,0,2,0,0,
+5a,4,11,614,HI,0,0,1,1,marca larga sobre la barra a x 605 y oblicua a la derecha de la vertical alta; podria ser PI con LK
+5a,4,12,716,NN,D,0,0,0,
+5a,4,13,800,BA,0,0,0,0,
+5a,4,14,866,D1,I,1,0,0,
+5a,4,15,910,NN,D,0,0,0,
+5a,4,16,980,TE,0,0,2,0,
+5a,4,17,1030,LK,0,0,0,0,el trazo de media altura sigue bajo la linea hasta el pie del signo siguiente
+5a,4,18,1107,D1,I,0,0,1,su oblicua es prolongacion del trazo del LK anterior
+5a,4,19,1156,PI,0,0,0,0,punto dudoso abajo a x 1125
+5a,4,20,1238,OT,O,2,0,1,dos marcas cortas sobre la linea con dos puntos encima y oblicua debajo hacia la derecha
+5a,4,21,1307,CH,S,0,0,0,
+5a,4,22,1370,GR,0,2,0,0,
+5a,4,23,1438,D1,I,0,0,0,
+5a,4,24,1490,GR,0,2,0,0,
+5a,4,25,1536,D1,0,1,0,0,
+5a,4,26,1578,LA,P,0,0,0,
+5a,4,27,1621,PI,0,0,0,0,
+5a,4,28,1680,LI,0,0,0,0,
+5a,4,29,1747,LA,P,0,0,0,
+5a,4,30,1794,TR,0,1,0,0,segundo punto dudoso
+5a,4,31,1855,CH,S,0,0,1,lado derecho casi borrado
+5a,4,32,1912,OK,0,0,0,1,trazos derechos tenues
+5a,4,33,2015,PI,0,0,0,0,
+5a,4,34,2086,D1,0,0,0,0,inclinado como barra /
+5a,4,35,2143,DK,0,0,0,0,
+5a,4,36,2240,D1,I,0,1,0,
+5a,4,37,2288,PI,0,0,0,0,punto dudoso abajo
+5a,5,1,56,LA,P,0,0,0,
+5a,5,2,127,NN,D,0,0,0,
+5a,5,3,194,PI,0,0,0,0,
+5a,5,4,229,D1,0,1,0,0,
+5a,5,5,270,D1,0,0,0,1,trazo muy tenue; puede ser marca
+5a,5,6,335,LI,I,0,0,0,
+5a,5,7,367,LA,P,0,0,0,trazo ancho con dos bordes
+5a,5,8,417,TE,0,0,2,0,
+5a,5,9,482,GR,0,2,0,0,
+5a,5,10,556,PI,0,0,0,0,
+5a,5,11,634,NN,D,0,0,0,
+5a,5,12,692,LA,P,0,0,0,
+5a,5,13,754,CH,P,0,0,0,
+5a,5,14,797,LA,P,0,0,0,
+5a,5,15,855,NN,D,0,0,0,
+5a,5,16,937,TE,B,0,0,0,
+5a,5,17,1013,CH,S,0,0,0,
+5a,5,18,1081,PI,0,0,0,0,
+5a,5,19,1151,PI,0,0,0,1,mas alto que otros PI; podria ser DT
+5a,5,20,1194,LA,P,0,0,0,
+5a,5,21,1238,BA,0,0,0,0,
+5a,5,22,1318,PI,0,0,0,0,
+5a,5,23,1400,CR,0,3,0,0,trazo corto derecho a x 1443
+5a,5,24,1469,LA,P,0,0,0,
+5a,5,25,1517,OT,O,0,0,1,dos marcas cortas sobre la linea y oblicua debajo hacia la derecha
+5a,5,26,1580,CH,S,0,0,0,
+5a,5,27,1650,PC,0,1,0,1,marca central toca la barra; podria ser PI con puntos; raya extra a la izquierda
+5a,5,28,1701,D1,0,1,0,0,
+5a,5,29,1765,D1,O,0,0,1,en V: una oblicua a cada lado se juntan abajo
+5a,5,30,1814,PI,0,0,0,0,
+5a,5,31,1862,OT,O,0,0,1,dos marcas cortas sobre la linea y oblicua debajo hacia la derecha
+5a,5,32,1905,TE,0,0,2,0,
+5a,5,33,1977,GR,0,2,0,0,
+5a,5,34,2063,LI,I,0,0,0,
+5a,5,35,2120,NN,D,0,0,0,
+5a,5,36,2197,CR,0,3,0,1,barra derecha y trazo corto no se ven junto al agujero
+5a,5,37,2304,D1,I,0,0,0,
+5a,6,1,97,CR,0,2,0,0,trazo corto derecho a x 132; tercer punto dudoso
+5a,6,2,191,PI,0,0,0,1,pata izquierda tenue; podria ser GR
+5a,6,3,248,LA,P,0,0,0,
+5a,6,4,280,D1,0,0,1,0,
+5a,6,5,323,D1,0,0,1,0,
+5a,6,6,359,LA,P,0,0,0,
+5a,6,7,377,D1,0,1,0,0,
+5a,6,8,437,CH,S,0,0,0,
+5a,6,9,499,RO,0,0,0,0,
+5a,6,10,573,TE,0,2,0,1,pata casi borrada; puntos pegados a la barra
+5a,6,11,629,LA,S,0,0,0,cola recta larga
+5a,6,12,686,NN,D,0,0,0,
+5a,6,13,754,LA,P,0,0,0,
+5a,6,14,780,D1,0,2,1,0,
+5a,6,15,826,PI,0,0,0,0,
+5a,6,16,871,LA,P,0,0,0,
+5a,6,17,922,LA,P,0,0,0,
+5a,6,18,978,NN,D,0,0,0,
+5a,6,19,1042,LI,0,0,0,0,
+5a,6,20,1069,LA,P,0,0,0,
+5a,6,21,1121,TR,0,0,1,0,
+5a,6,22,1190,OT,O,0,0,1,dos marcas cortas sobre la linea y oblicua larga debajo hasta x 1218
+5a,6,23,1214,LI,0,0,0,0,la oblicua de abajo podria ser su cola
+5a,6,24,1284,NN,D,0,0,0,
+5a,6,25,1346,CR,0,3,0,0,trazo corto derecho a x 1378
+5a,6,26,1421,D1,I,1,0,0,
+5a,6,27,1455,D1,0,1,0,0,
+5a,6,28,1518,NN,D,0,0,0,
+5a,6,29,1588,OT,O,0,0,1,dos marcas cortas sobre la linea y oblicua debajo hacia la derecha
+5a,6,30,1635,D1,0,1,0,0,
+5a,6,31,1703,LA,P,0,0,0,
+5a,6,32,1761,NN,D,0,0,0,
+5a,6,33,1817,D1,0,0,1,0,
+5a,6,34,1869,PI,0,0,0,0,
+5a,6,35,1906,LA,P,0,0,0,
+5a,6,36,1984,D1,I,0,0,0,
+5a,6,37,2012,LA,P,0,1,0,
+5a,6,38,2094,D1,I,0,0,0,
+5a,6,39,2160,NN,D,0,0,0,
+5a,6,40,2241,TE,0,1,0,0,segundo punto dudoso
+5a,6,41,2279,D1,I,0,0,1,junto al borde brillante
+5a,7,1,127,LI,S,0,0,1,cola muy tenue
+5a,7,2,226,OK,0,0,0,1,solo se ve el trazo de media altura y es corto
+5a,7,3,260,D1,0,0,0,0,
+5a,7,4,430,PI,S,0,0,1,baja la pata izquierda; no se ve bien si llega oblicua
+5a,7,5,480,GR,0,2,0,0,
+5a,7,6,525,D1,S,0,0,1,cola tenue
+5a,7,7,565,PI,0,0,0,0,
+5a,7,8,646,D1,I,0,0,1,oblicua rota desde x 623
+5a,7,9,671,D1,0,0,0,0,
+5a,7,10,692,LA,P,0,0,0,
+5a,7,11,755,LA,0,0,1,0,vertical muy fina; trazo corto suelto abajo a x 782
+5a,7,12,828,CR,0,3,0,0,trazo corto derecho a x 866
+5a,7,13,912,GR,0,2,0,0,
+5a,7,14,988,PC,0,0,0,1,marca central toca la barra; podria ser PI con punto
+5a,7,15,1066,GR,0,2,0,0,
+5a,7,16,1153,D1,I,0,0,0,
+5a,7,17,1210,NN,D,0,0,0,
+5a,7,18,1277,GR,0,2,0,0,
+5a,7,19,1348,D1,I,0,0,0,
+5a,7,20,1376,LA,P,0,0,0,
+5a,7,21,1420,NN,D,0,0,0,
+5a,7,22,1491,PI,0,0,0,0,
+5a,7,23,1532,LK,0,0,0,0,trazo de la punta corto
+5a,7,24,1634,LI,I,0,0,0,
+5a,7,25,1665,LA,P,0,0,0,
+5a,7,26,1706,TR,0,0,1,0,punto tenue
+5a,7,27,1767,CH,P,0,0,0,
+5a,7,28,1818,LA,P,0,0,0,
+5a,7,29,1896,TE,B,0,0,0,
+5a,7,30,1973,D1,I,0,0,0,
+5a,7,31,2034,NN,D,0,0,0,
+5a,7,32,2095,PI,0,0,0,0,
+5a,7,33,2140,LI,0,0,0,1,junto al borde
+5a,8,1,148,D1,S,0,0,1,parte alta casi borrada; punto dudoso abajo
+5a,8,2,212,PI,0,0,0,0,
+5a,8,3,348,BA,0,0,0,0,
+5a,8,4,432,CH,S,0,0,0,
+5a,8,5,488,TE,0,2,0,0,
+5a,8,6,533,LA,P,0,0,1,cola borrosa
+5a,8,7,585,PI,0,0,0,0,raya oblicua fina encima
+5a,8,8,650,LA,P,0,0,0,
+5a,8,9,686,D1,0,0,1,0,
+5a,8,10,728,GR,0,2,0,0,
+5a,8,11,778,LI,0,0,0,0,
+5a,8,12,825,PC,0,1,0,1,marca central toca la barra; podria ser PI con puntos
+5a,8,13,907,LI,I,0,0,0,
+5a,8,14,937,GR,0,2,0,0,
+5a,8,15,998,D1,I,0,0,0,
+5a,8,16,1024,D1,0,0,1,0,
+5a,8,17,1060,TE,0,2,0,1,pata en el limite TE/GR
+5a,8,18,1128,D1,I,0,1,0,
+5a,8,19,1165,LA,P,0,0,0,
+5a,8,20,1235,OK,0,0,0,0,
+5a,8,21,1303,D1,0,1,0,0,
+5a,8,22,1353,D1,I,1,0,0,
+5a,8,23,1443,PC,I,0,0,1,marca central toca la barra; podria ser PI con punto
+5a,8,24,1518,TE,0,2,0,0,
+5a,8,25,1562,D1,0,0,0,0,inclinado como barra /
+5a,8,26,1595,OK,0,0,0,0,
+5a,8,27,1656,TE,0,0,2,0,
+5a,8,28,1711,CR,0,3,0,0,trazo corto derecho a x 1743
+5a,8,29,1795,GR,0,2,0,1,pata junto al borde brillante
+5a,9,1,112,PI,0,0,0,0,
+5a,9,2,183,TE,0,0,2,0,
+5a,9,3,240,D1,0,0,1,0,
+5a,9,4,308,OK,0,0,0,1,solo se ve bien el trazo de media altura
+5a,9,5,413,D1,I,0,0,0,
+5a,9,6,444,LA,P,0,0,1,pie abierto a los dos lados; izquierda mas corta
+5a,9,7,503,D1,0,0,0,0,inclinado como barra /
+5a,9,8,570,DK,0,0,0,0,
+5a,9,9,643,LA,P,0,0,0,
+5a,9,10,686,NN,D,0,0,0,
+5a,9,11,750,TR,0,0,1,0,
+5a,9,12,823,TE,0,0,2,0,
+5a,9,13,867,LA,P,0,0,0,
+5a,9,14,945,LI,I,0,0,0,
+5a,9,15,981,LA,B,0,0,0,pie curvo
+5a,9,16,1021,TR,0,0,1,0,
+5a,9,17,1081,LA,P,0,0,1,pie a los dos lados; izquierda menor que la mitad
+5a,9,18,1125,PI,0,0,0,0,
+5a,9,19,1199,CR,0,3,1,0,trazo corto derecho a x 1230
+5a,9,20,1257,LK,0,0,0,1,trazos derechos gastados junto al borde

@@ -1,0 +1,11 @@
+lecturas,signos_a,signos_b,sueltos,cuerpo,forma (cuerpo y cola),puntos,todo (forma y puntos),azar_forma
+Opus 1 con Opus 2,591,586,9,0.931,0.917,0.916,0.863,0.056
+Sonnet 1 con Opus 1,593,591,30,0.832,0.787,0.858,0.731,0.053
+Sonnet 1 con Opus 2,593,586,25,0.839,0.791,0.859,0.736,0.052
+3b: Opus 1 con Opus 2,355,352,5,0.913,0.896,0.921,0.851,0.076
+3b: Sonnet 1 con Opus 1,355,355,20,0.841,0.786,0.841,0.715,0.069
+3b: Sonnet 1 con Opus 2,355,352,19,0.846,0.793,0.851,0.741,0.067
+8a: Opus 1 con Opus 2,236,234,4,0.958,0.949,0.907,0.882,0.049
+8a: Sonnet 1 con Opus 1,238,236,10,0.818,0.789,0.884,0.756,0.049
+8a: Sonnet 1 con Opus 2,238,234,6,0.828,0.787,0.87,0.728,0.045
+8a: Sonnet 1 con Sonnet 2,238,235,9,0.834,0.743,0.842,0.68,0.044

@@ -1,0 +1,14 @@
+caso,medida,signos,tipos,parejas,real,barajado,z,p
+"consenso, forma",orden,544,41,491,1.3581,1.1411,6.16,0.0002
+"consenso, forma, sin D1 ni colas I, D, O",orden,395,29,245,1.4173,1.1927,3.82,0.0002
+"consenso, cuerpo",orden,552,23,504,0.6919,0.5303,5.43,0.0002
+"consenso, forma y puntos",orden,512,69,440,2.2144,2.0639,3.43,0.0006
+"consenso, solo puntos",orden,543,9,492,0.0513,0.0749,-1.89,0.9834
+"pasada 1 sola, forma",orden,591,45,572,1.3162,1.1288,5.93,0.0002
+"pasada 2 sola, forma",orden,586,49,567,1.3984,1.2122,5.78,0.0002
+"solo 3b, forma",orden,319,32,283,1.4637,1.183,5.95,0.0002
+"solo 8a, forma",orden,225,33,208,1.8703,1.7612,2.12,0.0172
+"consenso, forma, a dos signos",orden,544,41,441,1.2812,1.2011,2.01,0.0246
+"consenso, forma, a tres signos",orden,544,41,401,1.2786,1.2619,0.38,0.3439
+borde de renglón,borde,544,41,32,0.1041,0.0784,2.19,0.0216
+repetidos seguidos,repetidos,544,41,491,0.0244,0.0643,-3.83,1.0

@@ -92,8 +92,12 @@ HIPOTESIS = [
 AHORA = [
     ("Este proyecto busca pruebas a favor o en contra de cada una, con método y sin proponer lecturas sueltas. Encontrar orden entre los signos no bastaría: un texto inventado a mano también puede tenerlo.",
      "This project looks for evidence for or against each of them, methodically and without proposing isolated readings. Finding order among the signs would not be enough: a text made up by hand can have it too."),
-    ("Ya sabemos dos cosas. El texto es lo bastante largo para analizarlo, y se puede transcribir de forma repetible: dos lecturas independientes de las caras 3b y 8a coinciden en el 92 % de los signos. Las hizo un mismo modelo de inteligencia artificial, así que falta comprobarlo con otros lectores. Después vendrán las preguntas de fondo: cuántos signos distintos hay y si cada uno depende del anterior.",
-     "We already know two things. The text is long enough to analyse, and it can be transcribed repeatably: two independent readings of sides 3b and 8a agree on 92% of the signs. Both were made by the same artificial intelligence model, so this still has to be checked with other readers. Then come the real questions: how many distinct signs there are, and whether each one depends on the one before."),
+    ("Llevamos transcritas cuatro de las once caras. Un mismo modelo de inteligencia artificial, leyendo dos veces por separado, coincide entre el 87 y el 92 % de los signos; un modelo distinto, en el 79 %. Falta que lo lea una persona.",
+     "Four of the eleven sides have been transcribed so far. One artificial intelligence model, reading twice separately, agrees with itself on 87 to 92% of the signs; a different model agrees on 79%. A person has yet to read it."),
+    ("Cada signo depende del anterior, y las reglas halladas en dos caras se cumplen en otras dos transcritas después. Los signos no están, pues, puestos al azar. Todavía no sabemos si ese orden es el de una lengua o la costumbre de quien inventó la escritura.",
+     "Each sign depends on the one before, and the rules found on two sides hold on two others transcribed later. So the signs were not placed at random. We do not yet know whether that order comes from a language or from the habits of whoever made up the script."),
+    ("El argumento del número de signos queda abierto: hay más signos distintos que letras tiene un alfabeto, pero menos que formas toman las letras árabes según su lugar en la palabra.",
+     "The argument from the number of signs remains open: there are more distinct signs than an alphabet has letters, but fewer than the shapes Arabic letters take according to their place in the word."),
 ]
 FUENTES_T = ("Fuentes", "Sources")
 FUENTES = (

@@ -1,0 +1,11 @@
+texto,caso,trozos,detectado_p01,z_5,z_mediana,z_95,z_99
+"castellano, letras",reglas del mismo texto,150,1.0,9.9,12.1,14.6,16.1
+"castellano, letras",reglas de signos barajados,150,0.087,-1.9,0.2,2.8,4.0
+"árabe, letras sin puntos",reglas del mismo texto,150,1.0,3.7,6.0,7.9,9.2
+"árabe, letras sin puntos",reglas de signos barajados,150,0.067,-1.7,0.1,2.6,3.2
+"árabe, letras",reglas del mismo texto,150,1.0,3.6,5.7,8.0,9.0
+"árabe, letras",reglas de signos barajados,150,0.04,-2.2,0.0,2.1,3.5
+"árabe, formas según posición, sin puntos",reglas del mismo texto,150,1.0,14.0,16.5,19.0,20.3
+"árabe, formas según posición, sin puntos",reglas de signos barajados,150,0.08,-2.1,-0.2,2.6,3.1
+"árabe, formas según posición",reglas del mismo texto,150,1.0,12.4,15.5,19.4,21.1
+"árabe, formas según posición",reglas de signos barajados,150,0.06,-2.3,0.4,2.7,2.9
