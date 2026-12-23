@@ -33,7 +33,7 @@ TITULO = ("El Libro Mudo del Sacromonte", "The Mute Book of the Sacromonte")
 BAJADA = ("Unas láminas de plomo, casi cien renglones y una escritura que nadie ha sabido leer desde 1597. Qué es, quién lo ha intentado y en qué punto estamos.",
           "A few lead tablets, almost a hundred lines and a script nobody has been able to read since 1597. What it is, who has tried, and where things stand.")
 PIE_LAMINA = ("Cara 3b, la primera página de escritura según los editores. Mide unos 7 cm.", "Side 3b, the first page of script according to the editors. It is about 7 cm across.")
-CIFRAS = [("98", ("renglones", "lines")), ("11", ("caras escritas", "inscribed sides")), ("≈ 2.800", ("signos, a ojo", "signs, by eye")), ("0", ("palabras leídas", "words read"))]
+CIFRAS = [("98", ("renglones", "lines")), ("11", ("caras escritas", "inscribed sides")), ("≈ 3.050", ("signos", "signs")), ("0", ("palabras leídas", "words read"))]
 
 SECCIONES = [
     (("Qué es", "What it is"), [
@@ -92,12 +92,12 @@ HIPOTESIS = [
 AHORA = [
     ("Este proyecto busca pruebas a favor o en contra de cada una, con método y sin proponer lecturas sueltas. Encontrar orden entre los signos no bastaría: un texto inventado a mano también puede tenerlo.",
      "This project looks for evidence for or against each of them, methodically and without proposing isolated readings. Finding order among the signs would not be enough: a text made up by hand can have it too."),
-    ("Llevamos transcritas ocho de las once caras. Un mismo modelo de inteligencia artificial, leyendo dos veces por separado, coincide entre el 87 y el 92 % de los signos; un modelo distinto, en el 79 %. Falta que lo lea una persona.",
-     "Eight of the eleven sides have been transcribed so far. One artificial intelligence model, reading twice separately, agrees with itself on 87 to 92% of the signs; a different model agrees on 79%. A person has yet to read it."),
+    ("Las once caras con texto están transcritas. Un mismo modelo de inteligencia artificial, leyendo dos veces por separado, coincide en el 89 % de los signos; un modelo distinto, en el 79 %. Falta que lo lea una persona.",
+     "The eleven sides with text have been transcribed. One artificial intelligence model, reading twice separately, agrees with itself on 89% of the signs; a different model agrees on 79%. A person has yet to read it."),
     ("Los signos no están puestos al azar. Cada uno depende de los anteriores, hay secuencias enteras que se repiten, y lo aprendido en unas caras se cumple en otras transcritas después. En eso el texto se parece a una lengua más que a los inventos que hemos imitado por ordenador, también cuando repiten palabras sin sentido. Un invento muy cuidado todavía podría engañarnos.",
      "The signs were not placed at random. Each one depends on those before it, whole sequences are repeated, and what is learned on some sides holds on others transcribed later. In this the text resembles a language more than the made-up texts we have imitated by computer, even those that repeat meaningless words. A very careful invention could still fool us."),
-    ("Pero no se deja leer cambiando cada signo por una letra. Lo hemos intentado en árabe, castellano y latín, y ninguna clave funciona en las caras que no sirvieron para buscarla. Quedan por probar otras posibilidades: signos que no digan nada, sílabas, o castellano escrito con letras árabes, como hacían los moriscos.",
-     "But it cannot be read by replacing each sign with a letter. We have tried Arabic, Spanish and Latin, and no key works on the sides that were not used to find it. Other possibilities have yet to be tried: signs that say nothing, syllables, or Spanish written in Arabic letters, as the Moriscos did."),
+    ("Pero no se deja leer cambiando cada signo por una letra. Lo hemos intentado en árabe, castellano, latín, italiano, catalán y hebreo, y también con castellano escrito en letras árabes, como hacían los moriscos. Ninguna clave funciona en las caras que no sirvieron para buscarla, ni siquiera suponiendo que algunos signos sean de relleno. Quedan por probar otras posibilidades: que cada signo valga por una sílaba y, con más cuidado que hasta ahora, que una letra tenga varios signos.",
+     "But it cannot be read by replacing each sign with a letter. We have tried Arabic, Spanish, Latin, Italian, Catalan and Hebrew, and also Spanish written in Arabic letters, as the Moriscos did. No key works on the sides that were not used to find it, even if some signs are taken as filler. Other possibilities have yet to be tried: that each sign stands for a syllable and, more carefully than so far, that a letter has several signs."),
     ("El argumento del número de signos queda abierto: hay más signos distintos que letras tiene un alfabeto, pero menos que formas toman las letras árabes según su lugar en la palabra.",
      "The argument from the number of signs remains open: there are more distinct signs than an alphabet has letters, but fewer than the shapes Arabic letters take according to their place in the word."),
 ]

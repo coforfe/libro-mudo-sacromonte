@@ -1,0 +1,7 @@
+texto,sentido,textos,z_cola_siguiente,z_cola_anterior,diferencia,diferencia_5,diferencia_95
+"libro, ocho caras",,1,8.7,0.1,8.6,,
+"libro, 7a, 7b y 8b",,1,1.7,-0.7,2.4,,
+forma según la posición,de izquierda a derecha en la secuencia,40,5.4,3.3,2.0,0.0,4.4
+forma según la posición,al revés,40,3.1,5.4,-2.4,-5.7,0.8
+cola que es parte de la letra,de izquierda a derecha en la secuencia,40,3.4,4.2,0.5,-10.1,7.5
+cola que es parte de la letra,al revés,40,5.4,3.8,1.8,-4.3,14.2

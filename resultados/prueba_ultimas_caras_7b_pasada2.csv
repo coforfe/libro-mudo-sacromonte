@@ -1,0 +1,281 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+7b,1,1,232,TE,0,1,0,0,
+7b,1,2,281,D1,0,1,0,0,
+7b,1,3,375,LA,S,0,0,1,vertical muy debil
+7b,1,4,431,D1,I,0,0,1,vertical casi borrada; oblicua clara
+7b,1,5,491,CH,0,0,0,0,
+7b,1,6,560,TR,0,0,0,1,lado izquierdo asoma por encima de la barra
+7b,1,7,628,NN,D,0,0,0,
+7b,1,8,753,TE,P,0,0,1,pie dudoso
+7b,1,9,856,TE,0,0,1,1,posible cola borrada
+7b,1,10,911,LA,P,0,0,0,
+7b,1,11,998,PC,0,0,0,1,marca central parece tocar la barra; raya blanca ajena
+7b,1,12,1099,LI,0,0,0,0,
+7b,1,13,1165,HI,0,0,0,1,trazo corto sobre el extremo izquierdo de la barra
+7b,1,14,1225,NN,D,0,0,0,
+7b,1,15,1350,TR,0,2,1,1,patas gastadas
+7b,1,16,1418,NN,D,0,1,0,
+7b,1,17,1528,D1,I,0,1,0,
+7b,1,18,1562,D1,0,0,0,1,junto al borde
+7b,1,19,1617,D1,0,0,0,1,trazo muy corto
+7b,2,1,68,BA,0,0,0,0,barra larga hacia el borde
+7b,2,2,160,PI,0,0,0,0,
+7b,2,3,242,GR,0,2,0,0,
+7b,2,4,313,D1,I,0,0,0,
+7b,2,5,366,HI,0,0,0,1,HI o UN
+7b,2,6,440,CH,S,0,0,0,
+7b,2,7,507,TE,0,1,0,1,TE o GR
+7b,2,8,577,HI,0,0,0,1,HI o UN; trazo vertical sobre el extremo izquierdo
+7b,2,9,671,BA,0,0,0,0,
+7b,2,10,735,CH,S,0,0,0,
+7b,2,11,795,TR,0,0,1,0,punto dudoso
+7b,2,12,859,CH,S,0,0,0,
+7b,2,13,930,GR,0,2,0,0,
+7b,2,14,1040,BA,0,0,0,0,
+7b,2,15,1115,CH,S,0,0,0,
+7b,2,16,1187,GR,0,2,0,0,
+7b,2,17,1290,TE,S,0,0,0,
+7b,2,18,1370,D1,I,0,1,0,punto dudoso
+7b,2,19,1408,LA,P,0,0,0,
+7b,2,20,1460,TR,0,1,1,0,punto dudoso
+7b,2,21,1546,PI,0,2,0,0,
+7b,2,22,1603,LA,P,0,0,0,
+7b,2,23,1678,HI,0,0,0,1,HI o UN; trazo vertical sobre el extremo izquierdo
+7b,2,24,1755,NN,D,0,0,0,
+7b,2,25,1885,BA,0,0,1,0,punto dudoso
+7b,2,26,1978,PI,0,2,1,1,PI o TR
+7b,2,27,2044,CH,S,0,0,1,cola corta
+7b,2,28,2088,D1,0,0,0,1,posible barra borrada encima
+7b,2,29,2137,D1,0,0,0,1,trazo muy corto
+7b,3,1,8,XX,D,0,0,1,cuerpo perdido en el borde; solo se ve la oblicua de la cola
+7b,3,2,120,BA,0,0,0,0,
+7b,3,3,203,RO,0,0,0,1,RO o CG
+7b,3,4,259,D1,0,1,0,1,
+7b,3,5,314,CR,0,0,0,1,trazo corto separado a la derecha
+7b,3,6,372,LK,0,0,0,0,
+7b,3,7,442,D1,I,0,0,0,
+7b,3,8,502,PC,0,1,0,0,punto dudoso
+7b,3,9,645,PI,I,3,0,0,
+7b,3,10,748,CH,S,0,0,0,
+7b,3,11,820,TR,0,0,1,0,
+7b,3,12,893,TE,0,0,2,0,
+7b,3,13,985,NN,D,0,0,0,
+7b,3,14,1083,TE,S,0,0,0,
+7b,3,15,1172,D1,I,1,0,0,
+7b,3,16,1216,NN,D,0,0,0,
+7b,3,17,1322,CH,0,0,0,0,
+7b,3,18,1410,TE,0,1,2,0,punto dudoso arriba
+7b,3,19,1465,LK,0,0,0,1,zona danada
+7b,3,20,1566,NN,D,1,0,0,punto dudoso
+7b,3,21,1672,CH,S,0,0,0,
+7b,3,22,1740,CR,0,3,0,1,CR o TE; trazo corto en el extremo derecho
+7b,3,23,1830,PI,0,1,0,0,
+7b,3,24,1917,TE,0,0,2,0,
+7b,3,25,1983,LK,0,0,0,0,su trazo inferior se alinea con la cola siguiente
+7b,3,26,2074,D1,I,0,0,0,
+7b,3,27,2146,PI,0,2,0,0,
+7b,3,28,2288,LI,I,0,0,0,
+7b,3,29,2358,PI,0,2,1,1,cola dudosa
+7b,3,30,2400,XX,0,0,0,1,solo asoma el inicio de una barra
+7b,4,1,36,D1,S,0,2,1,trazo muy debil
+7b,4,2,70,SL,0,0,0,1,oblicua larga; SL o LI
+7b,4,3,144,GR,0,2,0,1,GR o TE
+7b,4,4,211,PI,I,0,0,1,cola compartida en apariencia con el anterior
+7b,4,5,270,LI,0,0,0,0,
+7b,4,6,306,NN,D,0,0,0,
+7b,4,7,412,RO,S,0,0,1,RO o CH
+7b,4,8,453,LI,0,0,0,0,
+7b,4,9,507,GR,0,2,0,0,
+7b,4,10,616,PI,I,1,0,0,
+7b,4,11,665,LI,0,0,0,0,
+7b,4,12,706,NN,D,0,0,0,
+7b,4,13,820,CH,S,1,1,0,punto dudoso
+7b,4,14,861,LI,0,0,0,0,
+7b,4,15,909,GR,0,2,0,0,
+7b,4,16,1015,PI,I,0,0,0,
+7b,4,17,1066,LI,0,0,0,0,
+7b,4,18,1132,CH,S,0,0,0,
+7b,4,19,1213,PI,0,0,1,0,punto dudoso
+7b,4,20,1305,CH,S,0,0,1,angulo grande sin nada dentro; cola debil
+7b,4,21,1410,LK,0,0,0,0,
+7b,4,22,1508,CH,0,0,0,0,
+7b,4,23,1564,DK,0,0,0,0,
+7b,4,24,1676,CH,S,0,1,0,punto dudoso
+7b,4,25,1730,PI,0,0,0,0,raya blanca ajena encima
+7b,4,26,1785,LI,P,0,0,0,
+7b,4,27,1862,CH,0,0,0,0,
+7b,4,28,1920,DK,0,0,0,0,
+7b,4,29,2014,NN,D,1,0,0,
+7b,4,30,2140,RO,0,0,0,0,
+7b,4,31,2252,LA,I,0,0,1,LA o LI
+7b,4,32,2303,D1,0,1,0,0,
+7b,4,33,2378,TE,S,0,0,0,
+7b,4,34,2505,PI,I,1,0,0,
+7b,4,35,2590,D1,P,0,0,1,cuerpo inclinado
+7b,4,36,2690,D1,0,0,0,1,muy debil
+7b,5,1,22,GR,0,0,0,1,cortado en el borde
+7b,5,2,80,D1,I,1,0,0,punto dudoso
+7b,5,3,118,LA,0,0,0,1,
+7b,5,4,182,NN,D,0,0,0,
+7b,5,5,312,RO,0,0,0,1,RO o dos angulos
+7b,5,6,398,GR,0,2,0,1,GR o PI
+7b,5,7,492,CH,0,0,0,1,lado derecho danado
+7b,5,8,538,LI,0,0,0,1,zona danada
+7b,5,9,594,PI,P,1,0,1,patas gastadas
+7b,5,10,667,CH,S,0,0,1,lado derecho gastado
+7b,5,11,738,DT,0,0,0,0,
+7b,5,12,810,NN,D,0,0,0,
+7b,5,13,920,CH,0,0,0,1,lado derecho debil
+7b,5,14,962,LK,0,0,0,1,LK o LD
+7b,5,15,1077,PI,I,0,1,1,pata derecha tapada por un dano
+7b,5,16,1160,OK,0,0,0,0,
+7b,5,17,1270,RO,0,0,0,1,RO o CG
+7b,5,18,1345,LK,0,0,1,0,
+7b,5,19,1474,NN,D,1,0,0,punto dudoso
+7b,5,20,1592,TE,S,0,0,0,
+7b,5,21,1726,PI,I,0,0,0,
+7b,5,22,1802,LA,I,0,0,0,
+7b,5,23,1843,LA,P,0,1,0,
+7b,5,24,1990,TE,B,0,0,0,
+7b,5,25,2103,CH,S,0,0,1,cola confusa
+7b,5,26,2180,PI,0,0,0,0,
+7b,5,27,2252,LA,P,0,0,0,pie separado
+7b,5,28,2315,LA,P,0,0,0,
+7b,5,29,2375,NN,D,1,0,0,
+7b,5,30,2478,TR,0,1,1,0,
+7b,5,31,2580,OK,0,0,0,0,
+7b,5,32,2668,BA,0,1,0,0,punto dudoso
+7b,6,1,42,D1,O,0,1,1,oblicua suelta a la izquierda bajo la linea
+7b,6,2,82,HI,0,1,0,1,HI o CR
+7b,6,3,127,NN,D,0,0,0,
+7b,6,4,220,BA,0,1,1,1,BA o GR
+7b,6,5,285,D1,0,0,1,1,
+7b,6,6,350,CR,0,2,0,1,sin pata visible
+7b,6,7,467,BA,0,0,0,1,BA o GR
+7b,6,8,545,CH,B,0,0,1,B o P
+7b,6,9,608,HD,0,0,1,0,
+7b,6,10,720,PC,0,0,2,1,barra muy larga; quiza dos signos: TE y UN
+7b,6,11,812,TR,I,0,0,1,TR o PI
+7b,6,12,855,CH,D,0,0,1,trazos confusos bajo la linea
+7b,6,13,900,GR,I,2,1,1,oblicua dentro del cuerpo
+7b,6,14,975,TR,0,0,0,0,
+7b,6,15,1030,LD,0,0,0,0,
+7b,6,16,1098,OB,0,0,0,0,
+7b,6,17,1166,PI,0,0,0,0,
+7b,6,18,1225,LK,0,0,0,0,
+7b,6,19,1300,NN,D,0,0,0,
+7b,6,20,1425,RO,0,1,0,0,
+7b,6,21,1540,BA,0,2,0,1,dos trazos verticales largos encima
+7b,6,22,1630,BA,0,1,0,0,
+7b,6,23,1672,LI,0,0,0,0,
+7b,6,24,1760,PI,P,2,0,0,
+7b,6,25,1837,CH,0,0,0,0,
+7b,6,26,1895,DK,0,0,0,0,
+7b,6,27,2005,TE,S,0,0,0,
+7b,6,28,2115,PI,I,0,0,0,
+7b,6,29,2190,GR,0,2,0,0,
+7b,6,30,2273,DT,0,0,0,1,DT o PI
+7b,6,31,2371,D1,I,1,0,0,
+7b,6,32,2420,LK,0,0,0,0,trazo inferior cruza la linea
+7b,6,33,2513,D1,0,0,0,0,
+7b,6,34,2554,LA,P,0,0,1,muy debil junto al borde
+7b,7,1,62,TE,0,0,0,1,muy debil
+7b,7,2,150,CH,S,0,0,1,CH o NN
+7b,7,3,213,D1,0,0,1,0,punto dudoso
+7b,7,4,290,PC,0,0,0,0,
+7b,7,5,417,PC,I,1,0,0,
+7b,7,6,515,GR,0,3,0,0,puntos dudosos
+7b,7,7,610,CR,0,0,0,0,
+7b,7,8,718,GR,0,2,0,0,
+7b,7,9,815,CH,P,0,0,0,
+7b,7,10,866,LK,0,0,0,0,
+7b,7,11,955,LA,P,0,0,0,
+7b,7,12,1020,CH,P,0,0,0,
+7b,7,13,1117,D1,I,0,1,0,
+7b,7,14,1175,PI,0,0,0,0,
+7b,7,15,1300,CH,I,0,1,0,
+7b,7,16,1396,D1,I,1,0,0,
+7b,7,17,1465,BA,0,0,0,0,
+7b,7,18,1591,TR,I,1,0,1,oblicua suelta a su izquierda
+7b,7,19,1657,LA,P,0,0,0,
+7b,7,20,1718,PI,0,0,0,0,
+7b,7,21,1798,NN,D,0,0,0,
+7b,7,22,1888,TE,0,1,2,0,
+7b,7,23,1936,LA,P,0,0,0,
+7b,7,24,1996,NN,D,0,0,0,
+7b,7,25,2088,PI,0,1,0,1,pata izquierda debil
+7b,7,26,2161,CR,0,2,1,0,
+7b,7,27,2235,LK,0,0,0,0,
+7b,7,28,2297,LD,P,0,0,0,
+7b,7,29,2352,PI,0,0,0,1,PI o TE
+7b,7,30,2458,BA,0,0,0,1,BA o CH
+7b,7,31,2507,LA,0,0,0,1,muy debil
+7b,8,1,30,SL,0,0,0,1,junto al borde
+7b,8,2,96,PI,0,2,0,1,pata izquierda debil
+7b,8,3,183,GR,0,2,0,0,
+7b,8,4,250,UN,0,1,0,1,UN o CR; trazo vertical sobre la barra a la izquierda
+7b,8,5,315,NN,D,0,1,0,
+7b,8,6,460,PI,I,0,0,0,
+7b,8,7,550,RO,0,0,0,0,
+7b,8,8,622,TR,0,1,0,0,
+7b,8,9,670,LI,0,0,1,0,
+7b,8,10,725,HD,0,0,1,1,posible hueco entre vertical y barra
+7b,8,11,802,LA,P,0,0,0,
+7b,8,12,877,PI,0,0,0,0,
+7b,8,13,960,NN,D,0,0,0,
+7b,8,14,1037,D1,0,1,0,1,trazo muy corto
+7b,8,15,1120,PI,I,2,0,0,punto dudoso
+7b,8,16,1213,RO,0,0,0,0,
+7b,8,17,1308,CH,S,0,0,0,
+7b,8,18,1350,HI,P,2,0,1,pata izquierda debil
+7b,8,19,1463,D1,I,0,0,0,
+7b,8,20,1514,TE,0,2,0,0,
+7b,8,21,1567,D1,0,1,0,0,
+7b,8,22,1612,LA,P,0,0,0,
+7b,8,23,1666,PI,0,0,0,0,
+7b,8,24,1780,PI,I,0,0,0,
+7b,8,25,1843,LI,0,0,0,0,
+7b,8,26,1909,PC,0,1,1,0,
+7b,8,27,1990,GR,0,3,0,0,puntos dudosos
+7b,8,28,2080,TE,S,1,0,1,cola confusa
+7b,8,29,2172,BA,0,0,0,1,
+7b,8,30,2222,D1,0,1,0,1,
+7b,8,31,2272,CG,0,0,1,1,CG o LK
+7b,9,1,14,XX,0,0,0,1,marcas junto al borde
+7b,9,2,95,OK,0,0,0,1,trazos de la derecha casi borrados
+7b,9,3,212,TE,S,1,0,1,barra con pata izquierda y trazo corto al final
+7b,9,4,268,GR,0,0,0,1,GR o PI
+7b,9,5,355,CR,0,1,0,1,CR o UN; trazo corto a la derecha
+7b,9,6,436,NN,D,0,0,0,
+7b,9,7,529,TE,S,0,0,0,
+7b,9,8,608,LA,D,1,1,1,cola confusa
+7b,9,9,675,CR,0,0,0,1,CR o UN; trazo corto a la derecha
+7b,9,10,752,LA,P,0,0,0,
+7b,9,11,815,PI,D,0,0,1,cuerpo muy gastado
+7b,9,12,884,D1,0,2,0,1,
+7b,9,13,975,LK,0,0,0,1,trazo superior no se ve
+7b,9,14,1062,BA,0,0,2,0,
+7b,9,15,1152,PI,0,1,0,0,punto dudoso
+7b,9,16,1216,LI,0,0,0,1,LI o LA
+7b,9,17,1264,TE,0,0,0,1,pata debil
+7b,9,18,1318,GR,0,1,0,1,
+7b,9,19,1403,D1,I,0,0,0,
+7b,9,20,1464,PI,0,1,0,1,patas casi borradas
+7b,9,21,1527,PI,P,0,0,1,cuerpo pequeno; cola oblicua larga
+7b,9,22,1583,TE,0,2,0,1,TE o GR
+7b,9,23,1643,D1,0,1,0,1,
+7b,9,24,1681,D1,0,0,0,0,
+7b,9,25,1695,D1,0,2,0,0,punto dudoso
+7b,9,26,1775,D1,I,0,0,1,
+7b,10,1,190,CH,0,0,0,1,CH o CG
+7b,10,2,312,D1,I,0,0,0,
+7b,10,3,387,OT,0,1,0,1,vertical alta con curva en U a la izquierda y oblicua gruesa a la derecha
+7b,10,4,493,D1,D,0,0,0,
+7b,10,5,605,TE,0,1,2,0,
+7b,10,6,655,LA,P,0,0,0,
+7b,10,7,712,NN,D,0,0,0,
+7b,10,8,813,UN,0,0,0,0,
+7b,10,9,907,HI,0,1,1,1,vertical derecha debil
+7b,10,10,1000,LK,0,0,0,0,
+7b,10,11,1085,BA,0,0,0,0,
+7b,10,12,1160,XX,0,0,0,1,trazos oblicuos junto al borde

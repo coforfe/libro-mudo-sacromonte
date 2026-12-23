@@ -1,0 +1,112 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+8b,1,1,125,D1,I,0,1,0,
+8b,1,2,173,LA,P,0,0,0,
+8b,1,3,243,CH,S,0,0,0,
+8b,1,4,330,RO,0,0,0,1,trazos interiores convergen sin llegar a cruzarse
+8b,1,5,425,CR,0,0,0,0,
+8b,1,6,492,LA,P,0,0,0,
+8b,1,7,565,NN,D,0,0,1,cola muy tenue; dos puntos dudosos arriba a la derecha
+8b,1,8,620,XX,0,0,0,1,marca vertical muy tenue
+8b,1,9,668,TE,S,0,0,1,trazos discontinuos; barra de 645 a 712
+8b,1,10,760,BA,0,0,0,0,
+8b,1,11,798,LI,0,0,0,0,
+8b,1,12,850,OK,0,0,0,1,lado izquierdo poco inclinado; podría ser LK
+8b,1,13,935,GR,0,2,0,0,
+8b,1,14,970,D1,I,0,0,0,
+8b,1,15,1022,CR,0,0,0,0,trazas muy tenues a la derecha hacia 1070 no anotadas
+8b,2,1,32,PI,0,0,0,1,junto al borde; barra tenue
+8b,2,2,101,D1,I,0,0,0,
+8b,2,3,145,NN,D,0,0,0,
+8b,2,4,224,TE,0,0,2,0,
+8b,2,5,275,LK,0,0,0,0,
+8b,2,6,352,TR,O,1,0,0,oblicua suelta bajo la línea desde la izquierda
+8b,2,7,453,PI,I,0,0,0,
+8b,2,8,529,PC,0,1,0,0,
+8b,2,9,597,D1,0,1,0,0,
+8b,2,10,642,PI,0,0,0,0,punto dudoso debajo
+8b,2,11,712,LK,0,0,0,0,
+8b,2,12,775,TE,S,0,0,0,
+8b,2,13,857,BA,0,0,0,0,
+8b,2,14,899,LI,0,0,0,0,
+8b,2,15,940,NN,D,0,0,0,
+8b,2,16,1018,CR,0,3,0,0,
+8b,2,17,1114,D1,I,1,0,0,
+8b,2,18,1168,NN,D,0,0,0,
+8b,2,19,1297,BA,0,0,0,0,
+8b,2,20,1364,CH,S,0,0,0,
+8b,2,21,1414,D1,0,1,0,0,
+8b,2,22,1479,PC,0,0,0,0,
+8b,2,23,1570,CH,S,0,0,1,cola corta y tenue; punto dudoso sobre la punta
+8b,2,24,1633,PI,0,0,0,0,
+8b,2,25,1700,D1,0,1,0,1,tenue
+8b,2,26,1735,D1,0,0,0,1,tenue junto al borde; posible cola
+8b,3,1,60,LA,I,0,0,1,altura intermedia entre D1 y LA
+8b,3,2,108,NN,D,0,0,0,
+8b,3,3,185,CR,0,3,0,0,
+8b,3,4,290,D1,I,1,0,0,
+8b,3,5,333,NN,D,0,0,0,
+8b,3,6,428,TE,S,0,0,0,
+8b,3,7,497,D1,I,0,1,0,
+8b,3,8,549,GR,0,2,0,1,pata cerca del límite del último cuarto
+8b,3,9,587,LI,0,0,0,0,
+8b,3,10,633,CR,0,3,0,0,
+8b,3,11,695,D1,I,1,0,0,
+8b,3,12,746,PI,0,0,0,0,
+8b,3,13,808,LK,0,0,0,0,
+8b,3,14,904,PI,I,0,0,0,
+8b,3,15,942,LA,P,0,0,0,
+8b,3,16,1000,PI,0,0,0,0,
+8b,3,17,1053,LA,P,0,0,0,
+8b,3,18,1106,NN,D,0,0,0,
+8b,3,19,1227,D1,I,0,1,0,
+8b,3,20,1270,GR,I,2,0,0,
+8b,3,21,1336,PI,0,1,1,0,
+8b,3,22,1395,LK,0,0,0,0,
+8b,3,23,1487,PI,I,0,0,1,pata derecha corta; barra casi unida a la del signo siguiente
+8b,3,24,1541,TE,0,0,2,0,segundo punto tenue
+8b,3,25,1594,LA,P,0,0,0,
+8b,3,26,1646,HD,0,0,1,0,
+8b,3,27,1726,TE,S,0,0,0,
+8b,3,28,1832,LI,I,0,0,0,
+8b,3,29,1877,GR,0,1,0,0,
+8b,3,30,1955,UN,0,0,0,1,pata izquierda tenue; vertical derecha de altura intermedia
+8b,3,31,2004,D1,0,0,0,0,
+8b,3,32,2055,OT,0,0,0,1,UN con pata izquierda que no llega a la línea y oblicua a la derecha
+8b,3,33,2118,NN,D,0,0,1,junto al borde; oblicua izquierda tenue
+8b,4,1,35,TE,B,0,0,1,junto al borde; vertical tenue
+8b,4,2,115,BA,0,0,0,0,
+8b,4,3,168,CH,S,0,0,0,
+8b,4,4,225,PC,0,1,0,0,
+8b,4,5,278,D1,0,1,0,0,
+8b,4,6,307,LA,P,0,0,0,
+8b,4,7,360,GR,0,2,0,0,
+8b,4,8,420,D1,0,1,0,0,
+8b,4,9,468,D1,0,0,1,0,
+8b,4,10,516,UN,0,0,0,0,la vertical izquierda no llega a la línea
+8b,4,11,572,LI,0,0,0,1,ángulo sobre una vertical corta
+8b,4,12,631,PC,0,1,0,1,pata derecha sube por encima de la barra; podría ser D1 aparte
+8b,4,13,687,D1,0,1,0,0,
+8b,4,14,730,PI,0,0,0,0,
+8b,4,15,785,LK,0,0,0,0,
+8b,4,16,868,TR,O,1,0,0,oblicua suelta bajo la línea desde la izquierda
+8b,4,17,940,D1,I,1,0,0,
+8b,4,18,987,HD,0,0,1,0,
+8b,4,19,1065,OT,0,0,0,0,pata izquierda que no llega a la línea y barra y vertical alta con oblicua a la derecha
+8b,4,20,1127,NN,D,0,0,0,
+8b,4,21,1244,TR,I,0,1,0,
+8b,4,22,1311,LI,0,0,0,0,
+8b,4,23,1348,HD,0,0,1,0,
+8b,4,24,1415,LK,0,0,0,0,
+8b,4,25,1503,TR,O,0,0,0,oblicua suelta bajo la línea desde la izquierda
+8b,4,26,1574,LI,I,0,0,0,
+8b,4,27,1622,NN,D,0,0,0,
+8b,4,28,1710,OT,0,0,0,0,pata izquierda que no llega a la línea y barra y vertical alta con oblicua a la derecha
+8b,4,29,1780,TE,S,0,0,0,
+8b,4,30,1868,D1,I,1,0,0,
+8b,4,31,1921,GR,0,2,0,0,
+8b,4,32,1985,PI,0,0,0,0,
+8b,4,33,2055,LI,0,0,0,0,
+8b,4,34,2110,PC,0,1,0,0,
+8b,4,35,2172,LK,0,0,0,0,
+8b,4,36,2254,D1,0,1,0,0,
+8b,4,37,2319,D1,I,0,0,0,

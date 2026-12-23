@@ -5,16 +5,17 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-23)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 16.
-- Transcritas dos veces las caras **3b, 8a, 4a, 5a, 4b, 5b, 6a y 6b**: 75 de los 98 renglones, unos 2.400 signos. Faltan 7a, 7b y 8b.
-- **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9 y 13).
-- **Se parece a una lengua más que a los inventos probados**, incluidos los repertorios de palabras inventadas (prueba 12). Un invento hecho a
-  medida todavía puede pasar.
-- **No encaja ninguna clave sencilla** en árabe, castellano ni latín (prueba 16).
+- Hecho: estudio de viabilidad y pruebas 0 a 21.
+- **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
+- **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
+- **Se parece a una lengua más que a los inventos probados** (prueba 12). Un invento hecho a medida todavía puede pasar.
+- **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en una ortografía de castellano con letras
+  árabes (pruebas 16 y 18), tampoco con signos nulos (prueba 19, sin hebreo).
+- **Ese resultado negativo es fiable si hay un signo por letra, y bastante menos si hay dos** (prueba 17).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 17 a 21, al final de «Pruebas».
+- Siguiente: las pruebas 22 a 26, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -613,17 +614,167 @@ de otro libro.*
   mide la prueba 17.
 - No se propone ninguna lectura.
 
-### Pruebas preparadas (17 a 21)
+### Prueba 17 · ¿Cuántos errores de lectura aguanta la prueba de la clave? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_errores_clave.py` `analisis/prueba_clave.py` `analisis/claves.py` `analisis/anadido_errores_libro.py`
+- **Semilla:** 20270017
+- **Orden:** `python3 -I analisis/prueba_errores_clave.py . comprobar ; python3 -I analisis/anadido_errores_libro.py .`
+- **Resultados:** `resultados/prueba_errores_clave.csv` `resultados/prueba_errores_clave_libro.csv` `resultados/prueba_errores_clave_veredicto.json` `resultados/prueba_errores_clave_dos_lecturas.csv`
+- **Predicción sellada:** `resultados/prueba_errores_clave_prediccion.json`
+
+**Antes de mirar.** Si los lectores se equivocan mucho, la prueba 16 podría no ver una clave que existe. Se escriben textos reales con una clave
+sencilla, se les mete entre un 0 y un 40 % de errores, al azar o siempre entre las mismas parejas de signos, y se cuenta cuántos pasan el
+umbral de la 16. Aparte, se mira en qué parte de los signos usados del libro lee otra cosa el modelo distinto. Predicciones: P1, con un signo
+por letra y un 10 % de errores al azar se detecta el 90 % o más en todos los textos; P2, con un 20 %, el 80 % o más; P3, los errores entre
+las mismas parejas dañan menos; P4, el otro modelo lee otra cosa en menos del 15 %. Sellada en el commit `3a9ed11`, antes de medir.
+
+**Resultado.** **La prueba 16 aguanta si hay un signo por letra, y bastante menos si hay dos.** Se cumple P1; fallan P2, P3 y P4.
+
+| Errores de lectura | Un signo por letra: media | Un signo por letra: peor texto | Dos signos por letra: media | Dos signos por letra: peor texto |
+|:---:|:---:|:---:|:---:|:---:|
+| 0 % | 98 % | 94 % | 99 % | 94 % |
+| 10 % | 98 % | 94 % | 88 % | 50 % |
+| 20 % | 96 % | 75 % | 46 % | 0 % |
+| 30 % | 49 % | 0 % | 1 % | 0 % |
+| 40 % | 1 % | 0 % | 0 % | 0 % |
+
+*Textos con clave que se detectan, con errores al azar. Seis textos de cuatro lenguas, 16 muestras de cada uno.*
+
+- En los signos usados de 3b y 8a, el otro modelo lee otra forma en el 12, el 17 y el 22 % de los casos.
+- **Añadido después de verlo:** parte de eso es inseguridad del otro modelo. En la 8a, que leyó dos veces, sus dos lecturas se apartan de la
+  nuestra en el 11 % de los signos, y coinciden entre sí en el 7 %. El error real probablemente está más cerca de esas cifras que del 22 %.
+
+**Límite.** Un error que cometan todos los lectores no se ve aquí. Para saberlo hace falta un texto cuya solución se conozca (prueba 22) o una
+lectura humana. Con dos signos por letra, la prueba 16 no permite un no rotundo.
+
+### Prueba 18 · ¿Encaja una clave en castellano escrito con letras árabes, o en otras lenguas? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_aljamiado.py` `analisis/mas_lenguas.py` `analisis/prueba_clave.py` `analisis/claves.py`
+- **Semilla:** 20270018
+- **Orden:** `python3 -I analisis/prueba_aljamiado.py . calibrar ; python3 -I analisis/prueba_aljamiado.py . comprobar`
+- **Resultados:** `resultados/prueba_aljamiado.csv` `resultados/prueba_aljamiado_calibracion.csv` `resultados/prueba_aljamiado_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_aljamiado_prediccion.json`
+
+**Antes de mirar.** Como la 16, con castellano en letras árabes (aljamiado, con y sin puntos), italiano, catalán y hebreo. El aljamiado sale del
+*Quijote* con reglas propias y simplificadas. Hay dos mejoras: los controles llevan un 10 % de errores, y una clave solo encaja si además
+tres búsquedas distintas coinciden en el 60 % de los signos. Predicciones: P1, ninguna de las 30 combinaciones encaja; P2, en ninguna coinciden
+las búsquedas; P3, la mejor es de aljamiado. Sellada en el commit `c18a3d8`.
+
+**Resultado.** **No encaja ninguna.** Se cumplen P1 y P3; falla P2.
+
+| Lengua | Mejor ventaja en el libro | Umbral | Controles detectados, un signo por letra | Con dos signos por letra |
+|---|:---:|:---:|:---:|:---:|
+| Aljamiado | −0,085 | −0,052 | 100 % | 100 % |
+| Aljamiado sin puntos | −0,066 | −0,029 | 100 % | 100 % |
+| Hebreo | −0,169 | −0,120 | 100 % | 0 % |
+| Catalán | −0,405 | −0,064 | 92 % | 100 % |
+| Italiano | −0,412 | −0,052 | 100 % | 100 % |
+
+- Las 30 claves predicen peor que no tener ninguna.
+- P2 falla porque, contando solo cuerpos, las búsquedas llegan a menudo a la misma clave. También pasa en textos sin clave: con pocos signos
+  distintos, coincidir no basta. Por eso hacen falta las dos condiciones.
+
+**Límite.**
+
+- **Con otra ortografía, el aljamiado casi no se detecta** (17 % o menos). El no solo vale para la ortografía probada, que no se ha comprobado con
+  ningún manuscrito.
+- No cubre el hebreo con dos signos por letra.
+
+### Prueba 19 · ¿Hay signos que no digan nada? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_nulos.py` `analisis/claves_nulos.py` `analisis/mas_lenguas.py` `analisis/prueba_clave.py`
+- **Semilla:** 20270019
+- **Orden:** `python3 -I analisis/prueba_nulos.py . calibrar ; python3 -I analisis/prueba_nulos.py . comprobar`
+- **Resultados:** `resultados/prueba_nulos.csv` `resultados/prueba_nulos_calibracion.csv` `resultados/prueba_nulos_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_nulos_prediccion.json`
+
+**Antes de mirar.** En las cifras del siglo XVI era corriente meter signos sin valor para despistar. Se busca la mejor clave permitiendo que hasta
+el 40 % del texto sean signos nulos, en ocho lenguas o maneras de escribirlas, con las mismas condiciones que en la 18. La primera búsqueda era
+corta y no hallaba la clave en textos árabes que la tenían; se amplió antes de sellar, y se quitó el hebreo, que seguía sin detectarse.
+Predicciones: P1, ninguna de las 32 combinaciones encaja; P2, todas predicen peor que no tener clave. Sellada en el commit `35035e2`.
+
+**Resultado.** **No: con signos nulos tampoco encaja ninguna clave.** Las dos predicciones se cumplen.
+
+- La mejor es aljamiado sin puntos, de derecha a izquierda: ventaja de −0,071, con el umbral en −0,018.
+- En los controles con un 10 a un 30 % de nulos se detecta entre el 75 y el 100 % de las claves, según la lengua. Sin nulos, entre el 63 y el
+  100 %.
+
+**Límite.** Nulos puestos al azar, entre cuatro signos y con un signo por letra. No cubre nulos puestos con alguna costumbre ni combinados con
+varios signos por letra.
+
+### Prueba 20 · ¿De qué depende la cola? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_cola.py` `analisis/anadido_cola_detalle.py`
+- **Semilla:** 20270020
+- **Orden:** `python3 -I analisis/prueba_cola.py . calibrar ; python3 -I analisis/prueba_cola.py . comprobar ; python3 -I analisis/anadido_cola_detalle.py .`
+- **Resultados:** `resultados/prueba_cola.csv` `resultados/prueba_cola_perfiles.csv` `resultados/prueba_cola_calibracion.csv` `resultados/prueba_cola_veredicto.json` `resultados/prueba_cola_lugares.csv` `resultados/prueba_cola_sentido.csv`
+- **Predicción sellada:** `resultados/prueba_cola_prediccion.json`
+
+**Antes de mirar.** En árabe, muchas letras llevan cola solo al final de palabra. Se mide cuánto informa sobre la cola lo que la rodea, a cuerpo
+igual, y se compara con tres controles: formas árabes según la posición, colas que son parte de la letra y colas al azar. En la calibración
+acierta el 92 %. Predicciones: P1, la cola depende del cuerpo anterior o del siguiente; P2, no depende del lugar en el renglón; P3, se parece más
+a una cola que es parte de la letra. Sellada en el commit `03c5894`.
+
+**Resultado.** **Depende de los signos vecinos; no queda claro a qué tipo de cola se parece.** Se cumplen P1 y P3; falla P2.
+
+| La cola depende de | z | p |
+|---|:---:|:---:|
+| Cuerpo anterior | 10,6 | 0,002 |
+| Cuerpo siguiente | 10,9 | 0,002 |
+| Que el anterior lleve cola | 0,2 | 0,41 |
+| Que el siguiente lleve cola | 8,9 | 0,002 |
+| Lugar en el renglón | 4,3 | 0,002 |
+
+- De los 15 controles más parecidos, 8 tienen la cola como parte de la letra, 4 son formas árabes y 3 llevan colas al azar. Es una mayoría corta.
+- **Añadido después de verlo:** lo del lugar es poca cosa. En los extremos falta sobre todo la cola P, y ahí el borde de la lámina a menudo no deja
+  ver el pie. En las tres caras de la prueba 21 no se aprecia.
+- **Añadido después de verlo:** la cola se relaciona con la del signo siguiente y no con la del anterior. En algunos controles pasa algo parecido
+  en los dos sentidos de escritura, así que no sirve para saber en cuál se grabó.
+
+**Límite.** Solo compara tres explicaciones. En ocho caras hay 59 signos en cada extremo de renglón: pocos para medir bien el lugar.
+
+### Prueba 21 · ¿Se mantienen el acuerdo y las repeticiones en 7a, 7b y 8b? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_ultimas_caras.py` `analisis/recortar_renglones.py`
+- **Semilla:** 20270021
+- **Orden:** `python3 -I analisis/prueba_ultimas_caras.py . comprobar`
+- **Resultados:** `resultados/prueba_ultimas_caras.csv` `resultados/prueba_ultimas_caras_seguros.csv` `resultados/prueba_ultimas_caras_confusiones.csv` `resultados/prueba_ultimas_caras_ternas.csv` `resultados/prueba_ultimas_caras_veredicto.json` `resultados/prueba_ultimas_caras_7a_pasada1.csv` `resultados/prueba_ultimas_caras_7a_pasada2.csv` `resultados/prueba_ultimas_caras_7b_pasada1.csv` `resultados/prueba_ultimas_caras_7b_pasada2.csv` `resultados/prueba_ultimas_caras_8b_pasada1.csv` `resultados/prueba_ultimas_caras_8b_pasada2.csv`
+- **Predicción sellada:** `resultados/prueba_ultimas_caras_prediccion.json`
+
+**Antes de mirar.** Seis lectores del mismo modelo, dos por cara, con la versión 3 del protocolo. Predicciones: P1, un acuerdo de 0,80 o más en
+las tres juntas; P2, de 0,85 o más en 7a y 8b; P3, menor en 7b, la más gastada; P4, 0,97 o más donde nadie duda; P5, las ternas de signos que
+se repiten en las otras ocho caras salen aquí más de lo esperado. Sellada en el commit `02e83e7`, antes de transcribir.
+
+**Resultado.** **Sí, las dos cosas. Las once caras con renglones quedan transcritas.** Las cinco predicciones se cumplen.
+
+| Acuerdo | 7a | 7b | 8b | Las tres |
+|---|:---:|:---:|:---:|:---:|
+| Cuerpo | 0,906 | 0,838 | 0,982 | 0,888 |
+| **Forma (cuerpo y cola)** | **0,885** | **0,807** | **0,982** | **0,867** |
+| Puntos | 0,939 | 0,734 | 0,982 | 0,854 |
+| Forma, donde nadie duda | 0,994 | 0,975 | 1,000 | 0,988 |
+| Signos emparejados | 238 | 276 | 110 | 624 |
+
+- Las ternas ya repetidas en otras caras salen 54 veces, frente a unas 37 esperadas (p = 0,008). Es la tercera vez que se cumple en caras nuevas,
+  después de las pruebas 9 y 13. Por separado solo se nota en 7a.
+- En total hay unos 3.050 signos en 98 renglones, y las dos lecturas coinciden en unos 2.620. La estimación a ojo era de 2.800.
+- Los dos lectores de 8b encontraron tres veces una misma forma que no tiene código en el protocolo. Está anotada como OT.
+- Se revisó el trabajo de los seis lectores: ninguno abrió la lectura de otro.
+
+**Límite.** En 7b, uno de cada tres signos lleva duda y los puntos son poco fiables. Quedan fuera los grupos de signos grabados dentro de los tres
+sellos de 8b. Los lectores son el mismo modelo.
+
+### Pruebas preparadas (22 a 26)
 
 Diseñadas el 2026-12-23. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 17 | ¿Cuántos errores de lectura aguanta la prueba de la clave? | Positivo: textos con clave y del 5 al 40 % de errores, al azar y siempre entre los mismos signos. Negativo: los de la 16 | Que deje de detectar claves con los errores que ya sabemos que hay: la 16 no serviría | Textos de control y las confusiones entre lectores |
-| 18 | ¿Encaja una clave sencilla en castellano escrito con letras árabes, como lo escribían los moriscos, o en otras lenguas? | Positivo: el *Quijote* pasado a letras árabes con reglas fijas, y textos en italiano, catalán y hebreo. Negativo: los de la 16 | Que ninguna pase el umbral, corregido por el número de intentos | Ocho caras y textos del proyecto Voynich, ya guardados |
-| 19 | ¿Hay signos que no digan nada, puestos para despistar? | Positivo: textos con clave y del 10 al 30 % de signos nulos. Negativo: los mismos sin nulos | Que quitar signos no mejore la clave en caras no usadas | Ocho caras |
-| 20 | ¿De qué depende la cola: del signo que la lleva, del vecino o del lugar en el renglón? | Positivo: formas árabes, que cambian según la posición. Negativo: colas repartidas al azar | Que la cola no dependa de nada, fuera de su cuerpo | Ocho caras |
-| 21 | ¿Se mantienen el acuerdo y las repeticiones en las tres caras que faltan (7a, 7b y 8b)? | Como en las pruebas 9 y 15 | Un acuerdo menor del 80 %, probable en 7b, la peor conservada; o que las secuencias no reaparezcan | Fotos ya guardadas |
+| 22 | ¿Cuántos errores cometen de verdad los lectores? | Renglones fabricados con signos recortados de las fotos, en un orden sorteado que solo conoce el ordenador. Los lee otro lector sin saber que son fabricados o cuáles lo son | Más de un 15 % de errores: habría que revisar las pruebas 16, 18 y 19 | Recortes ya guardados |
+| 23 | ¿Encaja una clave sencilla usando las once caras, también con dos signos por letra? | Los de la 16 y la 18, con los errores que mida la 22 | Que ninguna clave gane a los rivales en caras no usadas | Once caras |
+| 24 | ¿Puede cada signo valer por una sílaba? | Positivo: textos reales pasados a sílabas con unos 50 signos. Negativo: los de la 16 | Que ninguna clave de sílabas funcione en caras no usadas, si los controles se detectan | Once caras |
+| 25 | ¿De qué dependen los puntos: del cuerpo, de los vecinos o de nada? | Positivo: puntos de las letras árabes. Negativo: puntos repartidos al azar | Que los puntos no dependan de nada: serían adorno | Once caras, con cuidado en 7b |
+| 26 | ¿Es igual el texto en todas las caras, o cambia de unas a otras? | Positivo: textos reales que cambian de tema o de autor. Negativo: un solo texto troceado | Que las caras difieran más que los trozos de un mismo texto | Once caras |
 
 Pendiente de la persona usuaria:
 
@@ -644,6 +795,8 @@ Pendiente de la persona usuaria:
 | 2026-12-23 | Medir en la prueba 9 cuánto ayudan dos signos anteriores, en vez de contar ternas ya vistas | Con los controles, la primera medida detectaba bastantes menos textos reales |
 | 2026-12-23 | Medir la clave de la prueba 16 frente a dos rivales sin clave | Medida solo frente a las frecuencias, algunos inventos pasaban por textos con clave |
 | 2026-12-23 | Copiar del proyecto Voynich dos textos latinos y uno árabe | La clave necesita controles de otro libro; ya estaban guardados y no hubo descargas |
+| 2026-12-23 | Exigir también que varias búsquedas lleguen a la misma clave | En la prueba 16, una combinación pasó el umbral por azar con una clave distinta en cada búsqueda |
+| 2026-12-23 | Copiar del proyecto Voynich dos textos italianos, dos catalanes y dos hebreos | Ya estaban guardados y no hubo descargas |
 | 2026-12-23 | Introducción en HTML; el resto, sin informes HTML por ahora | Con pocas pruebas bastan este registro y los README |
 
 ## Reproducir
@@ -654,7 +807,7 @@ Desde la raíz del repositorio, con Python 3.11 y numpy 2.4; desde la prueba 13,
 ```bash
 python3 -I analisis/descargar_laminas.py . XVII          # fotos: 115,6 MB; si ya están, solo comprueba las huellas
 python3 -I analisis/potencia.py .                        # prueba 0, alrededor de un minuto
-python3 -I analisis/recortar_renglones.py .              # recortes de las ocho caras, unos segundos
+python3 -I analisis/recortar_renglones.py .              # recortes de las once caras, unos segundos
 python3 -I analisis/generar_cartilla.py .                # figuras/cartilla_signos.png; con «. _v2» o «. _v3», las otras versiones
 python3 -I analisis/prueba_acuerdo_transcripcion.py . calibrar
 python3 -I analisis/prueba_acuerdo_transcripcion.py . comprobar   # prueba 1, unos 40 s
@@ -679,6 +832,13 @@ python3 -I analisis/anadido_variantes_pocas.py .                  # añadido a l
 python3 -I analisis/prueba_caras_6a_6b.py . comprobar             # prueba 15, unos segundos
 python3 -I analisis/prueba_clave.py . comprobar                   # prueba 16, 50 s
 python3 -I analisis/anadido_clave_estable.py .                    # añadido a la prueba 16, 40 s
+python3 -I analisis/prueba_errores_clave.py . comprobar           # prueba 17, un minuto
+python3 -I analisis/anadido_errores_libro.py .                    # añadido a la prueba 17
+python3 -I analisis/prueba_aljamiado.py . comprobar               # prueba 18, unos segundos; «calibrar», un minuto
+python3 -I analisis/prueba_nulos.py . comprobar                   # prueba 19, unos segundos; «calibrar», 4 minutos
+python3 -I analisis/prueba_cola.py . comprobar                    # prueba 20, unos segundos; «calibrar», 40 s
+python3 -I analisis/anadido_cola_detalle.py .                     # añadido a la prueba 20, medio minuto
+python3 -I analisis/prueba_ultimas_caras.py . comprobar           # prueba 21, unos segundos
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

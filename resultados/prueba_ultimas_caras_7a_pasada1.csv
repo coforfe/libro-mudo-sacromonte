@@ -1,0 +1,243 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+7a,1,1,4,XX,S,0,0,1,borde; solo se ve la vertical bajo la linea
+7a,1,2,58,NN,D,0,0,1,junto al borde; oblicua poco visible
+7a,1,3,113,D1,O,0,1,1,oblicua suelta bajo la linea a la derecha
+7a,1,4,197,TR,0,1,0,0,el punto casi toca la barra
+7a,1,5,240,SL,0,0,0,1,oblicua larga paralela a la del signo siguiente
+7a,1,6,272,OK,0,0,0,0,
+7a,1,7,335,GR,0,2,0,0,
+7a,1,8,420,D1,I,0,1,0,
+7a,1,9,447,LA,P,0,0,0,
+7a,1,10,485,LA,P,0,0,0,
+7a,1,11,527,NN,D,0,0,0,
+7a,1,12,592,CH,S,0,0,0,vertical de la cola separada del cuerpo
+7a,1,13,673,OK,0,0,0,0,
+7a,1,14,727,GR,0,2,0,0,
+7a,1,15,783,TE,B,0,0,0,
+7a,1,16,882,PI,I,0,0,0,
+7a,1,17,938,RO,0,0,0,0,
+7a,1,18,986,D1,0,1,0,0,
+7a,1,19,1042,D1,I,0,1,0,
+7a,1,20,1095,NN,D,0,0,0,punto dudoso encima a la derecha
+7a,1,21,1157,D1,0,1,0,1,marca superior toca la punta; podria ser LA
+7a,1,22,1213,PC,0,0,0,1,brillo del borde; punto dudoso encima
+7a,2,1,8,XX,D,0,0,1,borde; solo se ve la oblicua bajo la linea
+7a,2,2,54,D1,0,0,0,1,junto al borde; trazo suelto a su izquierda
+7a,2,3,120,NN,D,0,0,0,
+7a,2,4,220,BA,0,0,0,0,marca corta que toca la punta
+7a,2,5,282,D1,I,0,0,0,punto dudoso encima
+7a,2,6,323,NN,D,0,0,0,
+7a,2,7,387,D1,0,0,1,0,
+7a,2,8,452,PI,I,0,0,0,
+7a,2,9,514,TE,0,0,2,0,
+7a,2,10,585,GR,0,2,0,0,
+7a,2,11,645,D1,I,0,1,0,
+7a,2,12,670,LA,P,0,0,0,
+7a,2,13,725,CH,S,0,0,0,vertical de la cola separada del cuerpo
+7a,2,14,786,OK,0,0,0,0,
+7a,2,15,843,GR,0,1,0,0,otro punto dudoso encima a la izquierda
+7a,2,16,912,CH,0,0,0,0,
+7a,2,17,968,DK,0,0,0,0,
+7a,2,18,1048,NN,D,0,0,0,
+7a,2,19,1176,PI,I,0,0,0,
+7a,2,20,1235,RO,0,0,0,0,
+7a,2,21,1305,RO,0,0,0,1,lado derecho poco visible
+7a,2,22,1363,LA,P,0,0,0,
+7a,2,23,1405,NN,D,0,0,0,
+7a,2,24,1477,TR,O,1,0,1,la oblicua izquierda sigue bajo la linea
+7a,2,25,1525,LA,P,0,0,0,
+7a,2,26,1554,D1,0,1,0,0,
+7a,2,27,1607,SL,0,0,0,1,podria ser D1
+7a,2,28,1655,PI,0,0,0,1,brillo del borde
+7a,3,1,6,TE,B,0,0,1,cortado por el borde; se ve la mitad derecha
+7a,3,2,128,SP,0,0,0,0,
+7a,3,3,207,D1,I,0,0,0,
+7a,3,4,241,SP,0,0,0,0,
+7a,3,5,658,SP,0,0,0,0,
+7a,3,6,747,PI,I,0,0,0,
+7a,3,7,802,SP,0,0,0,0,
+7a,3,8,1030,SP,0,0,0,1,la marca inferior no se distingue
+7a,3,9,1090,UN,0,0,0,1,podria ser PI con un punto que toca
+7a,3,10,1145,SP,0,0,0,0,
+7a,3,11,1165,SP,0,0,0,0,
+7a,3,12,1355,TE,B,0,0,0,
+7a,3,13,1458,D1,I,0,1,0,
+7a,3,14,1495,NN,D,0,0,0,
+7a,3,15,1571,D1,I,1,0,0,casi toca la barra del signo siguiente
+7a,3,16,1610,TR,0,1,0,0,
+7a,3,17,1667,OK,0,0,0,0,
+7a,3,18,1730,LK,0,0,0,1,trazo superior no visible
+7a,3,19,1804,SL,0,0,0,0,
+7a,3,20,1865,D1,I,0,0,1,oblicua muy tenue
+7a,3,21,1925,OK,0,0,0,1,brillo del borde; podria ser CH
+7a,4,1,18,XX,I,0,0,1,borde; cuerpo no visible
+7a,4,2,65,OK,0,0,0,0,
+7a,4,3,130,LK,0,0,0,0,
+7a,4,4,197,CH,0,0,0,1,lado derecho incompleto
+7a,4,5,233,LI,0,0,0,0,punto dudoso a la derecha
+7a,4,6,315,PC,I,2,0,1,la pata derecha es un trazo corto hacia arriba
+7a,4,7,398,GR,0,2,0,0,
+7a,4,8,438,LI,0,0,0,0,
+7a,4,9,464,TE,S,0,0,0,
+7a,4,10,507,BA,0,0,0,0,
+7a,4,11,543,LI,0,0,0,0,
+7a,4,12,598,OK,0,0,0,0,
+7a,4,13,665,GR,0,2,0,0,
+7a,4,14,702,D1,I,0,0,0,
+7a,4,15,739,CR,0,0,0,0,
+7a,4,16,818,UN,0,0,0,0,la vertical izquierda no llega a la linea
+7a,4,17,888,BA,0,0,0,0,
+7a,4,18,945,CH,S,0,0,0,vertical de la cola separada del cuerpo
+7a,4,19,997,PI,0,0,0,0,
+7a,4,20,1062,NN,D,0,0,0,
+7a,4,21,1172,NN,D,0,0,0,
+7a,4,22,1285,RO,0,0,0,0,
+7a,4,23,1357,UN,0,0,0,1,oblicua a la derecha hasta la linea
+7a,4,24,1460,BA,0,0,0,0,
+7a,4,25,1510,LI,0,0,0,0,
+7a,4,26,1570,UN,P,0,0,0,
+7a,4,27,1640,CH,B,0,0,1,cola con barra desigual
+7a,4,28,1690,LK,0,0,0,0,
+7a,4,29,1750,CH,0,0,0,1,lado derecho tenue
+7a,4,30,1805,DK,0,0,0,0,
+7a,4,31,1893,D1,I,0,1,0,
+7a,4,32,1921,LA,P,0,0,0,
+7a,4,33,1965,PI,0,0,0,0,
+7a,4,34,2028,PI,0,1,0,1,cortado por el borde de la foto
+7a,5,1,15,PI,S,0,0,1,cortado por el borde
+7a,5,2,65,LI,0,0,0,0,
+7a,5,3,121,TE,S,0,0,0,
+7a,5,4,207,LI,I,0,0,1,oblicua de la cola tenue
+7a,5,5,250,NN,D,0,0,0,
+7a,5,6,328,HD,0,0,1,0,
+7a,5,7,400,CH,S,0,0,0,vertical de la cola separada del cuerpo
+7a,5,8,450,LK,0,0,0,0,
+7a,5,9,533,LA,I,0,0,0,
+7a,5,10,563,D1,0,1,0,0,
+7a,5,11,612,TR,0,0,1,0,
+7a,5,12,682,D1,I,0,0,0,
+7a,5,13,724,PI,0,0,0,0,
+7a,5,14,795,CH,0,0,0,0,
+7a,5,15,835,LI,0,0,0,0,
+7a,5,16,882,TE,0,0,2,0,
+7a,5,17,950,GR,0,2,0,0,
+7a,5,18,994,D1,0,1,0,0,
+7a,5,19,1028,LK,0,0,0,0,
+7a,5,20,1088,UN,0,0,0,0,la vertical izquierda no llega a la linea
+7a,5,21,1145,NN,D,0,0,0,
+7a,5,22,1241,TE,S,0,0,0,
+7a,5,23,1277,OB,0,0,0,0,
+7a,5,24,1315,D1,I,1,0,0,
+7a,5,25,1346,LA,S,0,0,0,
+7a,5,26,1392,D1,I,0,0,0,
+7a,5,27,1452,PC,0,1,0,0,la vertical central no baja de la barra
+7a,5,28,1515,LK,0,0,0,0,
+7a,5,29,1573,NN,D,0,0,0,
+7a,5,30,1702,PC,I,3,0,0,
+7a,5,31,1770,NN,D,0,0,0,
+7a,5,32,1817,LI,0,0,0,0,
+7a,5,33,1860,HI,0,1,1,1,vertical derecha algo menor que un LA
+7a,5,34,1915,LK,0,0,0,0,
+7a,5,35,1983,LI,I,0,0,0,
+7a,5,36,2010,D1,0,1,0,0,
+7a,5,37,2047,TR,0,0,0,1,cortado por el borde de la foto
+7a,6,1,18,GR,0,0,0,1,cortado por el borde; barra corta suelta a la derecha
+7a,6,2,108,LI,0,0,0,0,
+7a,6,3,150,NN,D,0,0,0,
+7a,6,4,243,TE,S,0,0,0,
+7a,6,5,325,BA,0,0,0,0,
+7a,6,6,370,LI,0,0,0,0,
+7a,6,7,422,TR,0,0,1,0,
+7a,6,8,490,LK,0,0,0,0,
+7a,6,9,577,D1,I,0,1,0,
+7a,6,10,630,PI,0,0,0,0,
+7a,6,11,747,BA,0,0,0,0,
+7a,6,12,787,D1,0,1,0,0,
+7a,6,13,846,D1,I,1,0,0,
+7a,6,14,886,D1,0,2,0,1,dos trazos en angulo encima sin tocar
+7a,6,15,950,OK,0,0,0,0,
+7a,6,16,1027,TE,0,0,2,0,
+7a,6,17,1103,GR,0,2,0,0,
+7a,6,18,1165,LA,P,0,0,0,
+7a,6,19,1215,CH,S,2,0,0,puntos uno sobre otro
+7a,6,20,1265,LI,0,0,0,0,
+7a,6,21,1312,NN,D,0,0,0,
+7a,6,22,1392,UN,0,0,0,0,la vertical izquierda no llega a la linea
+7a,6,23,1448,NN,D,0,0,0,
+7a,6,24,1565,BA,0,0,0,0,
+7a,6,25,1611,D1,0,1,0,0,el punto casi toca
+7a,6,26,1657,PI,0,0,0,0,
+7a,6,27,1732,CH,0,1,0,0,
+7a,6,28,1833,CH,P,0,0,1,lado derecho tenue
+7a,6,29,1888,HD,0,0,0,1,barra poco visible junto a la vertical
+7a,6,30,1968,TE,0,0,0,1,muy tenue
+7a,6,31,2040,GR,0,0,0,1,brillo del borde
+7a,7,1,48,GR,0,1,0,1,tenue; otro punto dudoso encima
+7a,7,2,103,D1,S,1,0,1,oblicua de la cola no visible
+7a,7,3,173,CR,0,0,0,0,
+7a,7,4,270,BA,0,0,0,0,
+7a,7,5,295,LI,0,0,0,0,
+7a,7,6,388,PC,I,3,0,1,la pata derecha es un trazo corto hacia arriba
+7a,7,7,480,GR,0,2,0,0,
+7a,7,8,522,LI,0,0,0,0,
+7a,7,9,567,NN,D,0,0,0,
+7a,7,10,667,TE,S,0,0,0,
+7a,7,11,732,BA,0,0,0,0,
+7a,7,12,764,LI,0,0,0,0,
+7a,7,13,808,CH,S,0,0,0,vertical de la cola separada del cuerpo
+7a,7,14,852,LK,0,0,0,0,
+7a,7,15,930,D1,I,0,2,0,
+7a,7,16,970,PI,0,0,0,0,punto dudoso encima
+7a,7,17,1050,BA,0,0,0,0,
+7a,7,18,1081,D1,0,1,0,0,
+7a,7,19,1138,D1,I,0,0,0,
+7a,7,20,1185,D1,I,0,0,0,
+7a,7,21,1232,PC,0,1,0,1,vertical central no baja a la linea
+7a,7,22,1304,TE,0,0,2,0,
+7a,7,23,1385,TE,0,2,0,1,pata cerca del ultimo cuarto; podria ser GR
+7a,7,24,1442,LA,P,0,0,0,pie tenue
+7a,7,25,1487,GR,0,2,0,0,puntos uno sobre otro
+7a,7,26,1548,LI,0,0,0,0,
+7a,7,27,1590,NN,D,0,0,0,
+7a,7,28,1668,CH,P,0,0,0,
+7a,7,29,1728,HD,0,0,1,0,
+7a,7,30,1787,TE,0,0,2,0,
+7a,8,1,27,UN,0,0,0,0,la vertical izquierda no llega a la linea
+7a,8,2,118,NN,D,0,0,0,
+7a,8,3,200,D1,I,0,1,0,
+7a,8,4,227,LA,P,0,0,0,
+7a,8,5,266,TE,0,0,2,0,
+7a,8,6,303,D1,0,0,0,1,corto; toca el extremo de las barras vecinas
+7a,8,7,328,TR,0,1,0,0,
+7a,8,8,403,CR,0,0,0,0,
+7a,8,9,466,UN,0,0,0,0,la vertical izquierda no llega a la linea
+7a,8,10,512,D1,0,1,0,0,
+7a,8,11,590,PI,S,0,0,0,
+7a,8,12,641,UN,0,0,0,0,la vertical izquierda no llega a la linea
+7a,8,13,698,OK,0,0,0,0,
+7a,8,14,759,TE,0,0,2,0,
+7a,8,15,838,TE,S,0,0,0,
+7a,8,16,905,BA,0,0,0,0,
+7a,8,17,973,D1,I,1,0,0,el punto casi toca
+7a,8,18,1012,CH,S,0,0,0,vertical de la cola separada del cuerpo
+7a,8,19,1073,TR,0,0,1,0,
+7a,8,20,1125,LK,0,0,0,0,
+7a,8,21,1212,D1,I,0,1,0,
+7a,8,22,1272,PI,0,0,0,0,
+7a,8,23,1340,OB,0,0,0,0,
+7a,8,24,1405,CR,0,0,0,0,
+7a,8,25,1485,XX,I,0,0,1,borde; solo se ve la oblicua bajo la linea
+7a,9,1,22,D1,0,0,0,1,borde; muy tenue
+7a,9,2,85,LA,S,0,0,0,
+7a,9,3,153,PC,0,1,0,1,vertical central no baja a la linea
+7a,9,4,212,D1,0,1,0,0,
+7a,9,5,257,TE,0,0,2,0,
+7a,9,6,322,TE,0,0,2,1,barra poco visible
+7a,9,7,382,PI,0,0,0,1,barra poco visible
+7a,9,8,455,UN,0,0,0,0,la vertical izquierda no llega a la linea
+7a,9,9,524,PI,D,0,0,1,patas inclinadas; podria ser NN
+7a,9,10,618,D1,I,0,0,0,
+7a,9,11,655,LA,S,0,0,0,
+7a,9,12,697,GR,0,3,0,1,barra poco visible
+7a,9,13,733,SP,0,0,0,1,marca inferior perdida en el borde
+7a,9,14,756,LI,0,0,0,0,brillo del borde bajo la linea

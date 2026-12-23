@@ -2,8 +2,8 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: eight sides transcribed, out of eleven. The text looks more like a language than like the made-up texts we have tried, but no
-> simple key fits it.** Nothing has been read or deciphered.
+> **Status: all eleven sides with text transcribed. It looks more like a language than like the made-up texts we have tried, but no simple
+> key fits it.** Nothing has been read or deciphered.
 
 **[Introduction: what the Mute Book is, who has tried to read it, and where things stand](informes/intro_en.html)** (HTML: download it
 and open it in a browser)
@@ -29,15 +29,16 @@ and open it in a browser)
 - **The starting hypothesis is that there is no message.** The editors lean towards a mock cipher with no meaning, because it has
   many more distinct signs than the Arabic alphabet has letters. They give no count, so the claim can be checked. If it holds, "there
   is no message" will be as valid a result as any other.
-- **How much there is.** 98 lines on 11 sides, counted in the 30 published photographs. That is about 2,800 signs, estimated by eye
-  (between 2,300 and 3,300).
-- **It can be transcribed, with caution.** Two readings by the same model agree on 87 to 92% of the signs (tests 1, 5, 8 and 15); a different
+- **How much there is.** 98 lines on 11 sides, counted in the 30 published photographs. That is about 3,050 signs, according to the
+  two readings.
+- **It can be transcribed, with caution.** Two readings by the same model agree on 89% of the signs, from 81 to 98% depending on the side; a different
   model, on 79% (test 2).
 - **Each sign depends on the one before, by the same rules on different sides** (tests 4 and 6). The order is similar to that of Arabic
   counted by letters.
-- **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9 and 13). A language behaves like that. A simple
+- **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
   stock of made-up words gives something else; one made to measure could pass (test 12).
-- **No simple key fits.** Replacing each sign with a letter does not work in Arabic, Spanish or Latin (test 16).
+- **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in one way of writing
+  Spanish in Arabic letters (tests 16 and 18). Nor does it if some signs say nothing (test 19).
 - **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
   letters take according to their position (test 3).
 - **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
@@ -50,6 +51,29 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 17 to 21 · 23 December 2026
+
+**In one sentence:** the eleven sides with text have been transcribed, and there is still no key, even with more languages or with filler signs.
+
+- **Transcription complete** (test 21): 98 lines and about 3,050 signs. On the last three sides the readings agree on 87%; on 7b, badly worn, on
+  81%.
+- **The repeated sequences come back on new sides once more** (test 21), for the third time: 54 times, against about 37 expected.
+- **No key fits in Spanish in Arabic letters, Italian, Catalan or Hebrew** (test 18). In all 30 combinations, the key predicts worse than having
+  none.
+- **Nor does one if there are filler signs** that say nothing (test 19).
+- **Can those negatives be trusted?** (test 17). With one sign per letter, yes: the method withstands 10% of reading errors and nearly always
+  20%. With two signs per letter, much less.
+- **The tail depends on the neighbouring signs** (test 20). It is not clear whether it is part of the letter or changes with position, as in Arabic.
+
+**Predictions that failed.** Five of 17. Three in test 17: the method withstands somewhat less than expected, and the other model departs more from
+our reading. One in test 18: several searches reached the same key, although the key did not work. One in test 20: the tail also depends a little on
+the place in the line, perhaps because the edge makes it hard to see.
+
+**What cannot be claimed.** That there is no message. Syllables, and several signs per letter with more text, have yet to be tried. Spanish in
+Arabic letters was tried with one spelling only, and with another the method hardly detects it. Nor is it known how many mistakes the readers share.
 
 ---
 
@@ -176,21 +200,26 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 14 | Are there signs that are variants of the same one? | **None found**: changing the tail changes how the sign is used |
 | 15 | Does the agreement hold on 6a and 6b? | **Yes**, on 89% of the signs |
 | 16 | Does a simple key fit? | **No**, not in Arabic, Spanish or Latin |
+| 17 | How many reading errors can the key test withstand? | **10%, and nearly always 20%**, with one sign per letter; with two, far fewer |
+| 18 | Does a key fit in Spanish written in Arabic letters, or in other languages? | **No**; with another spelling the method would hardly detect it |
+| 19 | Are there signs that say nothing? | **None found**: no key fits with them either |
+| 20 | What does the tail depend on? | **On the neighbouring signs**; whether it is part of the letter is unclear |
+| 21 | Do the agreement and the repetitions hold on 7a, 7b and 8b? | **Yes**: 87% agreement, and the sequences come back |
 
 ## What comes next
 
-1. Test 17: measure how many reading errors the key test can stand.
-2. Test 18: try the key on Spanish written in Arabic letters, as the Moriscos wrote it, and on other languages.
-3. Test 19: look for signs that say nothing, put there to mislead.
-4. Test 20: find out what the tail of each sign depends on.
-5. Test 21: transcribe the three sides still missing: 7a, 7b and 8b.
+1. Test 22: measure the readers' mistakes with fabricated lines whose solution is known.
+2. Test 23: search for the key again with all eleven sides, also with two signs per letter.
+3. Test 24: see whether each sign can stand for a syllable.
+4. Test 25: find out what the dots depend on.
+5. Test 26: check whether the text is the same on every side.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
 ## Limits
 
-- Eight sides out of eleven have been transcribed, and all the readings come from Claude models. A human reading is still needed.
-- The total number of signs is an estimate, not a count.
+- All the readings come from Claude models. A human reading is still needed.
+- Side 7b is badly worn: one sign in three is marked as doubtful.
 - The order of the tablets and the direction of writing have not been verified. Right to left is to be expected if the script
   imitates Arabic.
 - The edition counts 16 tablets and the photographs show 15. The reason is unknown.
@@ -208,7 +237,7 @@ The working files are in Spanish.
 | [`informe_viabilidad.md`](informe_viabilidad.md) | Full feasibility study |
 | [`analisis/recuento_caras.csv`](analisis/recuento_caras.csv) | Contents and number of lines of each side |
 | [`informes/intro_en.html`](informes/intro_en.html) | Introduction: history, attempts at reading it and current situation |
-| [`analisis/protocolo_transcripcion_v3.md`](analisis/protocolo_transcripcion_v3.md) | Transcription rules and the code of each shape, used on 4b, 5b, 6a and 6b ([version 1](analisis/protocolo_transcripcion.md), on 3b and 8a; [version 2](analisis/protocolo_transcripcion_v2.md), on 4a and 5a) |
+| [`analisis/protocolo_transcripcion_v3.md`](analisis/protocolo_transcripcion_v3.md) | Transcription rules and the code of each shape, used from 4b onwards ([version 1](analisis/protocolo_transcripcion.md), on 3b and 8a; [version 2](analisis/protocolo_transcripcion_v2.md), on 4a and 5a) |
 | [`docs/pruebas.csv`](docs/pruebas.csv) | Index of the tests: title and verdict (Spanish and English), scripts, seeds, results and the command to repeat them |
 | [`resultados/`](resultados/) | Results in CSV, with their checksums in `SHA256SUMS` |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Source of every external file: URL, date, licence and SHA-256 |
@@ -224,7 +253,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

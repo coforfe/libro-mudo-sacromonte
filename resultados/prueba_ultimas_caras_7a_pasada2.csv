@@ -1,0 +1,241 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+7a,1,1,8,XX,S,0,0,1,solo se ve la cola junto al borde
+7a,1,2,60,NN,D,0,0,1,parte alta junto al borde
+7a,1,3,113,D1,O,0,1,1,oblicua suelta a la derecha
+7a,1,4,198,TR,0,1,0,0,punto dudoso; roza la barra
+7a,1,5,241,SL,0,0,0,1,oblicua larga paralela al signo siguiente
+7a,1,6,272,OK,0,0,0,0,
+7a,1,7,335,GR,0,2,0,0,
+7a,1,8,421,D1,I,0,1,0,
+7a,1,9,449,LA,P,0,0,0,
+7a,1,10,486,LA,P,0,0,0,
+7a,1,11,523,NN,D,0,0,0,
+7a,1,12,597,CH,S,0,0,0,
+7a,1,13,675,OK,0,0,0,0,
+7a,1,14,728,GR,0,2,0,0,
+7a,1,15,786,TE,B,0,0,0,
+7a,1,16,884,PI,I,0,0,0,
+7a,1,17,941,RO,0,0,0,0,
+7a,1,18,986,D1,0,1,0,0,
+7a,1,19,1042,D1,I,0,1,0,
+7a,1,20,1092,NN,D,0,0,0,
+7a,1,21,1156,LI,0,0,0,1,junto al borde
+7a,1,22,1212,PC,0,0,0,1,barra con tres patas junto al borde
+7a,2,1,57,D1,O,0,0,1,oblicua suelta a la izquierda junto al borde
+7a,2,2,116,NN,D,0,0,0,
+7a,2,3,219,BA,0,0,0,0,
+7a,2,4,281,D1,I,1,0,0,
+7a,2,5,321,NN,D,0,0,0,
+7a,2,6,385,D1,0,0,1,0,
+7a,2,7,453,PI,I,0,0,0,
+7a,2,8,515,TE,0,0,2,0,
+7a,2,9,584,GR,0,2,0,0,
+7a,2,10,644,D1,I,0,1,0,
+7a,2,11,671,LA,P,0,0,0,
+7a,2,12,727,CH,S,0,0,0,
+7a,2,13,785,OK,0,0,0,0,
+7a,2,14,840,GR,0,2,0,0,
+7a,2,15,910,CH,0,0,0,0,
+7a,2,16,965,DK,0,0,0,0,
+7a,2,17,1048,NN,D,0,0,0,
+7a,2,18,1175,PI,I,0,0,0,
+7a,2,19,1233,RO,0,0,0,0,
+7a,2,20,1303,RO,0,0,0,1,lado derecho alto no se ve
+7a,2,21,1362,LA,P,0,0,0,
+7a,2,22,1405,NN,D,0,0,0,
+7a,2,23,1477,TR,0,1,0,0,trazo izquierdo pasa bajo la linea
+7a,2,24,1525,LA,P,0,0,0,
+7a,2,25,1555,D1,0,1,0,0,
+7a,2,26,1607,SL,0,0,0,0,
+7a,2,27,1662,DT,0,0,0,1,junto al borde
+7a,3,1,129,SP,0,0,0,0,
+7a,3,2,208,D1,I,0,0,0,
+7a,3,3,243,SP,0,0,0,0,
+7a,3,4,660,SP,0,0,0,0,
+7a,3,5,749,PI,I,0,0,0,
+7a,3,6,803,SP,0,0,0,0,
+7a,3,7,1026,SP,0,0,0,1,marca de abajo muy tenue
+7a,3,8,1091,HI,0,0,0,1,trazo derecho rebasa mucho la barra
+7a,3,9,1144,SP,0,0,0,0,
+7a,3,10,1166,SP,0,0,0,1,muy cerca del anterior
+7a,3,11,1357,TE,B,0,0,0,
+7a,3,12,1459,D1,I,0,1,0,
+7a,3,13,1495,NN,D,0,0,0,
+7a,3,14,1573,D1,I,1,0,0,
+7a,3,15,1607,TR,0,1,0,0,
+7a,3,16,1668,OK,0,0,0,0,
+7a,3,17,1735,LK,0,0,0,1,trazo de la punta muy tenue
+7a,3,18,1804,SL,0,0,0,0,
+7a,3,19,1865,D1,I,0,0,1,oblicua tenue
+7a,3,20,1920,CH,0,0,0,1,lado derecho tenue
+7a,4,1,15,D1,I,0,0,1,tenue junto al borde
+7a,4,2,68,OK,0,0,0,0,
+7a,4,3,135,LK,0,0,0,1,trazos anchos y gastados
+7a,4,4,197,BA,0,0,0,1,barra muy tenue; puede ser CH
+7a,4,5,232,LI,0,0,0,0,
+7a,4,6,318,PC,I,3,0,0,trazo derecho solo sobre la barra
+7a,4,7,397,GR,0,2,0,0,
+7a,4,8,437,LI,0,0,0,0,
+7a,4,9,463,TE,S,0,0,0,
+7a,4,10,508,BA,0,0,0,0,
+7a,4,11,542,LI,0,0,0,0,
+7a,4,12,595,OK,0,0,0,0,
+7a,4,13,664,TE,0,2,0,1,pata casi en el ultimo cuarto
+7a,4,14,701,D1,I,0,0,0,
+7a,4,15,738,CR,0,0,0,0,
+7a,4,16,815,UN,0,0,0,0,trazo izquierdo no baja a la linea
+7a,4,17,892,BA,0,0,0,0,
+7a,4,18,946,CH,S,0,0,0,
+7a,4,19,998,PI,0,0,0,0,
+7a,4,20,1060,NN,D,0,0,0,
+7a,4,21,1168,NN,D,0,0,0,
+7a,4,22,1286,RO,0,0,0,0,
+7a,4,23,1356,UN,0,0,0,1,trazo izquierdo no baja a la linea; oblicua a la derecha
+7a,4,24,1464,BA,0,0,0,0,
+7a,4,25,1512,LI,0,0,0,0,
+7a,4,26,1570,UN,P,0,0,0,las dos verticales rebasan la barra
+7a,4,27,1640,CH,B,0,0,1,pie a los dos lados; puede ser P
+7a,4,28,1690,LK,0,0,0,0,
+7a,4,29,1753,CH,0,0,0,0,
+7a,4,30,1808,DK,0,0,0,0,
+7a,4,31,1894,D1,I,0,1,0,
+7a,4,32,1921,LA,P,0,0,0,
+7a,4,33,1965,PI,0,0,0,0,
+7a,4,34,2028,TE,0,1,0,1,cortado por el borde; pata a la izquierda
+7a,5,1,22,GR,0,0,0,1,cortado por el borde
+7a,5,2,66,LI,0,0,0,0,
+7a,5,3,122,TE,S,0,0,0,
+7a,5,4,207,LI,I,0,0,1,oblicua tenue
+7a,5,5,253,NN,D,0,0,0,
+7a,5,6,332,HD,0,0,1,0,
+7a,5,7,400,CH,S,0,0,1,cola quebrada
+7a,5,8,453,LK,0,0,0,0,
+7a,5,9,534,LA,I,0,0,0,
+7a,5,10,561,D1,0,1,0,0,
+7a,5,11,612,TR,0,0,1,0,
+7a,5,12,682,D1,I,0,0,0,
+7a,5,13,724,PI,0,0,0,0,
+7a,5,14,797,CH,0,0,0,0,
+7a,5,15,834,LI,0,0,0,0,
+7a,5,16,881,TE,0,0,2,0,
+7a,5,17,953,GR,0,2,0,0,
+7a,5,18,991,D1,0,1,0,0,
+7a,5,19,1028,LK,0,0,0,0,
+7a,5,20,1090,UN,0,0,0,0,trazo izquierdo no baja a la linea
+7a,5,21,1143,NN,D,0,0,0,
+7a,5,22,1240,TE,S,0,0,0,
+7a,5,23,1275,OB,0,0,0,0,
+7a,5,24,1318,D1,I,1,0,0,
+7a,5,25,1346,LA,P,0,0,1,pie tenue
+7a,5,26,1394,D1,I,0,0,0,
+7a,5,27,1452,PC,0,1,0,0,
+7a,5,28,1518,LK,0,0,0,0,
+7a,5,29,1575,NN,D,0,0,0,
+7a,5,30,1702,PC,I,3,0,0,pata derecha rebasa la barra
+7a,5,31,1772,NN,D,0,0,0,
+7a,5,32,1818,LI,0,0,0,0,
+7a,5,33,1860,HI,0,1,1,1,vertical derecha algo menor que un LA
+7a,5,34,1914,LK,0,0,0,0,
+7a,5,35,1984,LI,I,0,0,0,
+7a,5,36,2010,D1,0,1,0,0,
+7a,5,37,2047,TR,0,0,0,1,cortado por el borde; trazo alto encima
+7a,6,1,18,GR,0,0,0,1,cortado por el borde; punto dudoso debajo; barra suelta a la derecha
+7a,6,2,107,LI,0,0,0,0,
+7a,6,3,148,NN,D,0,0,0,
+7a,6,4,244,TE,S,0,0,0,
+7a,6,5,325,BA,0,0,0,0,
+7a,6,6,370,LI,0,0,0,0,
+7a,6,7,420,TR,0,0,1,0,
+7a,6,8,492,LK,0,0,0,0,
+7a,6,9,577,D1,I,0,1,0,
+7a,6,10,631,PI,0,0,0,0,
+7a,6,11,742,BA,0,0,0,0,
+7a,6,12,788,D1,0,1,0,0,
+7a,6,13,847,D1,I,1,0,0,
+7a,6,14,886,LD,0,0,0,1,trazos altos separados de la vertical
+7a,6,15,952,OK,0,0,0,0,
+7a,6,16,1028,TE,0,0,2,0,
+7a,6,17,1102,GR,0,2,0,0,
+7a,6,18,1165,LA,P,0,0,0,
+7a,6,19,1218,CH,S,2,0,0,puntos en columna
+7a,6,20,1264,LI,0,0,0,0,
+7a,6,21,1310,NN,D,0,0,0,
+7a,6,22,1390,UN,0,0,0,0,trazo izquierdo no baja a la linea
+7a,6,23,1448,NN,D,0,0,0,
+7a,6,24,1562,BA,0,0,0,0,
+7a,6,25,1612,D1,0,1,0,0,punto roza el cuerpo
+7a,6,26,1658,PI,0,0,0,0,
+7a,6,27,1735,CH,0,1,0,0,
+7a,6,28,1838,CH,P,0,0,0,
+7a,6,29,1890,HD,0,0,0,1,barra tenue
+7a,6,30,1970,TE,0,0,2,1,barra tenue a la derecha
+7a,6,31,2045,GR,0,0,0,1,cortado por el borde; punto dudoso encima
+7a,7,1,50,GR,0,2,0,1,tenue; un punto dudoso
+7a,7,2,106,D1,S,1,0,1,cola ancha
+7a,7,3,168,CR,0,0,0,0,
+7a,7,4,268,BA,0,0,0,0,
+7a,7,5,294,LI,0,0,0,0,
+7a,7,6,388,PC,I,3,0,0,trazo derecho solo sobre la barra
+7a,7,7,480,GR,0,2,0,0,
+7a,7,8,526,LI,0,0,0,0,
+7a,7,9,560,NN,D,0,0,0,
+7a,7,10,668,TE,S,0,0,0,
+7a,7,11,732,BA,0,0,0,0,
+7a,7,12,764,LI,0,0,0,0,
+7a,7,13,808,CH,P,0,0,1,pie roto o punto
+7a,7,14,848,LK,0,0,0,0,
+7a,7,15,932,D1,I,0,2,0,
+7a,7,16,971,PI,0,0,0,0,
+7a,7,17,1048,BA,0,0,0,0,
+7a,7,18,1083,LA,0,0,0,1,mitad alta corta y quebrada
+7a,7,19,1138,D1,I,0,0,0,
+7a,7,20,1187,D1,I,0,0,0,
+7a,7,21,1232,PC,0,1,0,0,
+7a,7,22,1302,TE,0,0,2,0,
+7a,7,23,1382,TE,0,2,0,1,pata casi en el ultimo cuarto
+7a,7,24,1446,LA,P,0,0,1,pie tenue
+7a,7,25,1488,GR,0,2,0,0,puntos en columna
+7a,7,26,1545,LI,0,0,0,0,
+7a,7,27,1585,NN,D,0,0,0,
+7a,7,28,1670,CH,P,0,0,0,
+7a,7,29,1728,HD,0,0,1,0,
+7a,7,30,1787,TE,0,0,2,0,
+7a,8,1,27,UN,0,0,0,0,trazo izquierdo no baja a la linea
+7a,8,2,112,NN,D,0,0,0,
+7a,8,3,200,D1,I,0,1,0,
+7a,8,4,230,LA,P,0,0,0,
+7a,8,5,268,TE,0,0,2,1,barra roza la vertical alta; posible segunda pata corta
+7a,8,6,324,TR,0,1,0,0,
+7a,8,7,400,CR,0,0,0,0,
+7a,8,8,464,UN,0,0,0,0,trazo izquierdo no baja a la linea
+7a,8,9,508,GR,0,1,0,0,barra seguida con el signo anterior
+7a,8,10,590,PI,S,0,0,1,pata derecha corta no toca la barra
+7a,8,11,642,UN,0,0,0,0,trazo izquierdo no baja a la linea
+7a,8,12,697,OK,0,0,0,0,
+7a,8,13,759,TE,0,0,2,0,
+7a,8,14,840,TE,S,0,0,0,
+7a,8,15,908,BA,0,0,0,0,
+7a,8,16,974,LA,I,0,0,1,mitad alta fina y desplazada
+7a,8,17,1012,CH,S,0,0,0,
+7a,8,18,1073,TR,0,0,1,0,
+7a,8,19,1125,LK,0,0,0,0,
+7a,8,20,1215,D1,I,0,1,0,
+7a,8,21,1273,PI,0,0,0,0,
+7a,8,22,1338,OB,0,0,0,0,
+7a,8,23,1412,CR,O,0,0,1,oblicua suelta a la derecha hasta el borde
+7a,9,1,22,D1,0,0,0,1,muy tenue junto al borde
+7a,9,2,88,LA,S,0,0,0,
+7a,9,3,124,D1,0,0,0,0,
+7a,9,4,150,BA,0,1,0,1,trazos tenues y rotos
+7a,9,5,186,D1,0,0,0,0,
+7a,9,6,212,D1,0,1,0,0,
+7a,9,7,260,TE,0,0,2,0,punto izquierdo tenue
+7a,9,8,324,TE,0,0,2,1,barra tenue
+7a,9,9,383,PI,0,0,0,1,barra tenue; pueden ser dos D1
+7a,9,10,456,UN,0,0,0,1,trazo izquierdo no baja a la linea; derecha alta
+7a,9,11,524,PC,D,0,0,1,barra con tres patas
+7a,9,12,618,D1,I,0,0,0,
+7a,9,13,656,LA,S,0,0,0,cola llega al borde
+7a,9,14,708,D1,0,3,0,0,
+7a,9,15,734,D1,0,0,0,1,marca corta que no llega a la linea
+7a,9,16,756,LI,0,0,0,0,

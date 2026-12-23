@@ -1,0 +1,33 @@
+cuenta,lengua,sentido,ventaja_sobre_el_mejor_rival,umbral,coincidencia,parte_de_nulos,encaja
+cuerpo,castellano,izquierda a derecha,-0.386,-0.028,1.0,0.398,no
+cuerpo,castellano,derecha a izquierda,-0.343,-0.028,0.495,0.409,no
+cuerpo,árabe sin puntos,izquierda a derecha,-0.153,-0.078,0.679,0.331,no
+cuerpo,árabe sin puntos,derecha a izquierda,-0.149,-0.078,0.944,0.134,no
+cuerpo,árabe,izquierda a derecha,-0.366,-0.17,0.643,0.375,no
+cuerpo,árabe,derecha a izquierda,-0.342,-0.17,0.976,0.391,no
+cuerpo,latín,izquierda a derecha,-0.381,-0.167,0.926,0.391,no
+cuerpo,latín,derecha a izquierda,-0.225,-0.167,0.926,0.401,no
+cuerpo,aljamiado,izquierda a derecha,-0.111,-0.012,1.0,0.354,no
+cuerpo,aljamiado,derecha a izquierda,-0.073,-0.012,0.579,0.307,no
+cuerpo,aljamiado sin puntos,izquierda a derecha,-0.085,-0.018,0.427,0.175,no
+cuerpo,aljamiado sin puntos,derecha a izquierda,-0.071,-0.018,0.773,0.175,no
+cuerpo,italiano,izquierda a derecha,-0.391,-0.055,0.627,0.391,no
+cuerpo,italiano,derecha a izquierda,-0.277,-0.055,1.0,0.391,no
+cuerpo,catalán,izquierda a derecha,-0.354,-0.051,0.974,0.391,no
+cuerpo,catalán,derecha a izquierda,-0.304,-0.051,0.619,0.391,no
+forma,castellano,izquierda a derecha,-0.341,-0.028,0.235,0.393,no
+forma,castellano,derecha a izquierda,-0.382,-0.028,0.285,0.354,no
+forma,árabe sin puntos,izquierda a derecha,-0.182,-0.078,0.17,0.266,no
+forma,árabe sin puntos,derecha a izquierda,-0.192,-0.078,0.248,0.38,no
+forma,árabe,izquierda a derecha,-0.255,-0.17,0.557,0.361,no
+forma,árabe,derecha a izquierda,-0.24,-0.17,0.601,0.374,no
+forma,latín,izquierda a derecha,-0.327,-0.167,0.204,0.337,no
+forma,latín,derecha a izquierda,-0.317,-0.167,0.439,0.331,no
+forma,aljamiado,izquierda a derecha,-0.135,-0.012,0.502,0.373,no
+forma,aljamiado,derecha a izquierda,-0.152,-0.012,0.433,0.341,no
+forma,aljamiado sin puntos,izquierda a derecha,-0.128,-0.018,0.6,0.242,no
+forma,aljamiado sin puntos,derecha a izquierda,-0.093,-0.018,0.278,0.285,no
+forma,italiano,izquierda a derecha,-0.357,-0.055,0.426,0.403,no
+forma,italiano,derecha a izquierda,-0.353,-0.055,0.64,0.379,no
+forma,catalán,izquierda a derecha,-0.33,-0.051,0.523,0.426,no
+forma,catalán,derecha a izquierda,-0.305,-0.051,0.33,0.392,no

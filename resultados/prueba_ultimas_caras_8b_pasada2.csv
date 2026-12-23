@@ -1,0 +1,111 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+8b,1,1,124,D1,I,0,1,0,
+8b,1,2,175,LA,P,0,0,0,
+8b,1,3,245,CH,S,0,0,0,
+8b,1,4,333,RO,0,0,0,0,rombo interior con las puntas inferiores casi juntas
+8b,1,5,428,CR,0,0,0,0,
+8b,1,6,492,LA,P,0,0,0,
+8b,1,7,566,NN,D,0,0,0,
+8b,1,8,604,XX,0,0,0,1,muy tenue; quiza vertical alta con trazo a la izquierda
+8b,1,9,666,TE,S,0,0,1,barra tenue y trazo bajo la linea separado
+8b,1,10,757,BA,0,0,0,0,
+8b,1,11,799,LI,0,0,0,0,
+8b,1,12,850,OK,0,0,0,0,
+8b,1,13,928,GR,0,2,0,0,
+8b,1,14,972,D1,I,0,0,0,
+8b,1,15,1024,CR,0,0,0,0,
+8b,2,1,30,PI,0,0,0,1,junto al borde; barra tenue
+8b,2,2,100,D1,I,0,0,0,
+8b,2,3,145,NN,D,0,0,0,
+8b,2,4,225,TE,0,0,2,0,la barra se acerca a la vertical siguiente
+8b,2,5,278,LK,0,0,0,0,
+8b,2,6,355,TR,O,1,0,0,oblicua suelta a la izquierda sin vertical
+8b,2,7,452,PI,I,0,0,0,
+8b,2,8,530,PC,0,1,0,0,
+8b,2,9,598,D1,0,1,0,0,
+8b,2,10,643,PI,0,0,0,0,punto dudoso debajo
+8b,2,11,714,LK,0,0,0,0,
+8b,2,12,773,TE,S,0,0,0,
+8b,2,13,856,BA,0,0,0,0,
+8b,2,14,900,LI,0,0,0,0,
+8b,2,15,940,NN,D,0,0,0,
+8b,2,16,1018,CR,0,3,0,0,
+8b,2,17,1112,D1,I,1,0,0,
+8b,2,18,1166,NN,D,0,0,0,
+8b,2,19,1303,BA,0,0,0,0,
+8b,2,20,1362,CH,S,0,0,0,
+8b,2,21,1414,D1,0,1,0,0,
+8b,2,22,1480,PC,0,0,0,0,
+8b,2,23,1569,CH,S,0,0,1,trazo corto bajo la linea; punto dudoso encima
+8b,2,24,1635,PI,0,0,0,1,oblicua tenue sobre el extremo derecho
+8b,2,25,1700,D1,0,1,0,1,quiza un solo signo con el siguiente
+8b,2,26,1735,D1,0,0,0,1,junto al borde
+8b,3,1,62,LA,I,0,0,1,altura intermedia junto al borde
+8b,3,2,107,NN,D,0,0,0,
+8b,3,3,188,CR,0,3,0,0,
+8b,3,4,291,D1,I,1,0,0,
+8b,3,5,331,NN,D,0,0,1,la oblicua no llega a la linea
+8b,3,6,428,TE,S,0,0,0,
+8b,3,7,497,D1,I,0,1,0,
+8b,3,8,548,GR,0,2,0,0,
+8b,3,9,587,LI,0,0,0,0,
+8b,3,10,633,CR,0,3,0,0,
+8b,3,11,695,D1,I,1,0,0,
+8b,3,12,748,PI,0,0,0,0,
+8b,3,13,808,LK,0,0,0,0,
+8b,3,14,902,PI,I,0,0,0,
+8b,3,15,943,LA,P,0,0,0,
+8b,3,16,998,PI,0,0,0,0,
+8b,3,17,1053,LA,P,0,0,0,
+8b,3,18,1110,NN,D,0,0,0,
+8b,3,19,1229,D1,I,0,1,0,
+8b,3,20,1268,GR,I,2,0,0,
+8b,3,21,1335,PI,0,1,1,0,barra tenue en el centro
+8b,3,22,1395,LK,0,0,0,0,
+8b,3,23,1502,PC,I,0,1,1,vertical central apenas rebasa la barra; quiza PI y TE
+8b,3,24,1595,LA,P,0,0,0,
+8b,3,25,1650,HD,0,0,1,0,
+8b,3,26,1725,TE,S,0,0,0,
+8b,3,27,1838,LI,I,0,0,0,
+8b,3,28,1878,GR,0,1,0,0,
+8b,3,29,1955,UN,0,0,0,1,pata izquierda muy tenue; quiza PC con la vertical siguiente
+8b,3,30,2005,D1,0,0,0,1,quiza pata derecha del anterior
+8b,3,31,2055,OT,0,0,0,1,UN con vertical izquierda sobre la barra y oblicua que cae a la derecha
+8b,3,32,2123,NN,D,0,0,1,borroso junto al borde
+8b,4,1,30,TE,B,0,0,1,junto al borde; pata tenue
+8b,4,2,108,BA,0,0,0,0,
+8b,4,3,168,CH,S,0,0,0,
+8b,4,4,225,PC,0,1,0,0,
+8b,4,5,279,D1,0,1,0,0,
+8b,4,6,307,LA,P,0,0,0,
+8b,4,7,358,GR,0,2,0,0,
+8b,4,8,420,D1,0,1,0,1,corto; no llega claro a la linea
+8b,4,9,467,D1,0,0,1,0,
+8b,4,10,515,UN,0,0,0,0,vertical izquierda acaba en la barra
+8b,4,11,573,LI,0,0,0,1,trazo superior quebrado en angulo sobre vertical corta
+8b,4,12,632,PC,0,1,0,0,
+8b,4,13,687,D1,0,1,0,0,
+8b,4,14,732,PI,0,0,0,0,
+8b,4,15,788,LK,0,0,0,0,
+8b,4,16,868,TR,O,1,0,0,oblicua suelta a la izquierda sin vertical
+8b,4,17,940,D1,I,1,0,0,
+8b,4,18,987,HD,0,0,1,0,
+8b,4,19,1065,OT,0,0,0,1,UN con vertical izquierda sobre la barra y oblicua que cae a la derecha
+8b,4,20,1128,NN,D,0,0,0,
+8b,4,21,1245,TR,I,0,1,0,
+8b,4,22,1310,LI,0,0,0,0,
+8b,4,23,1350,HD,0,0,1,0,
+8b,4,24,1412,LK,0,0,0,0,
+8b,4,25,1502,TR,O,0,0,0,oblicua suelta a la izquierda sin vertical
+8b,4,26,1575,LI,I,0,0,0,
+8b,4,27,1625,NN,D,0,0,0,
+8b,4,28,1710,OT,0,0,0,1,UN con vertical izquierda sobre la barra y oblicua que cae a la derecha; punto dudoso debajo
+8b,4,29,1779,TE,S,0,0,0,
+8b,4,30,1869,D1,I,1,0,0,punto entre este y el anterior
+8b,4,31,1920,GR,0,2,0,0,
+8b,4,32,1987,PI,0,0,0,0,
+8b,4,33,2057,LI,0,0,0,0,
+8b,4,34,2112,PC,0,1,0,0,
+8b,4,35,2180,LK,0,0,0,0,
+8b,4,36,2256,D1,0,1,0,0,
+8b,4,37,2320,D1,I,0,0,1,oblicua tenue

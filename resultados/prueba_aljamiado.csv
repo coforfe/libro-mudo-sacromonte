@@ -1,0 +1,31 @@
+cuenta,lengua,sentido,ventaja_sobre_el_mejor_rival,umbral,coincidencia,encaja
+cuerpo,aljamiado,izquierda a derecha,-0.19,-0.052,0.993,no
+cuerpo,aljamiado,derecha a izquierda,-0.098,-0.052,0.78,no
+cuerpo,aljamiado sin puntos,izquierda a derecha,-0.106,-0.029,1.0,no
+cuerpo,aljamiado sin puntos,derecha a izquierda,-0.132,-0.029,0.989,no
+cuerpo,italiano,izquierda a derecha,-0.46,-0.052,0.529,no
+cuerpo,italiano,derecha a izquierda,-0.522,-0.052,0.765,no
+cuerpo,catalán,izquierda a derecha,-0.539,-0.064,0.749,no
+cuerpo,catalán,derecha a izquierda,-0.523,-0.064,0.848,no
+cuerpo,hebreo,izquierda a derecha,-0.3,-0.12,0.544,no
+cuerpo,hebreo,derecha a izquierda,-0.199,-0.12,0.75,no
+forma,aljamiado,izquierda a derecha,-0.231,-0.052,0.378,no
+forma,aljamiado,derecha a izquierda,-0.188,-0.052,0.511,no
+forma,aljamiado sin puntos,izquierda a derecha,-0.201,-0.029,0.587,no
+forma,aljamiado sin puntos,derecha a izquierda,-0.14,-0.029,0.582,no
+forma,italiano,izquierda a derecha,-0.558,-0.052,0.394,no
+forma,italiano,derecha a izquierda,-0.488,-0.052,0.184,no
+forma,catalán,izquierda a derecha,-0.455,-0.064,0.345,no
+forma,catalán,derecha a izquierda,-0.503,-0.064,0.25,no
+forma,hebreo,izquierda a derecha,-0.263,-0.12,0.174,no
+forma,hebreo,derecha a izquierda,-0.247,-0.12,0.201,no
+forma y puntos,aljamiado,izquierda a derecha,-0.128,-0.052,0.322,no
+forma y puntos,aljamiado,derecha a izquierda,-0.085,-0.052,0.303,no
+forma y puntos,aljamiado sin puntos,izquierda a derecha,-0.066,-0.029,0.486,no
+forma y puntos,aljamiado sin puntos,derecha a izquierda,-0.085,-0.029,0.27,no
+forma y puntos,italiano,izquierda a derecha,-0.423,-0.052,0.24,no
+forma y puntos,italiano,derecha a izquierda,-0.412,-0.052,0.071,no
+forma y puntos,catalán,izquierda a derecha,-0.405,-0.064,0.181,no
+forma y puntos,catalán,derecha a izquierda,-0.421,-0.064,0.088,no
+forma y puntos,hebreo,izquierda a derecha,-0.19,-0.12,0.223,no
+forma y puntos,hebreo,derecha a izquierda,-0.169,-0.12,0.098,no

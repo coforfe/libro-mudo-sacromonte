@@ -1,0 +1,34 @@
+caras,cola,lugar,signos,con_esa_cola,esperados_a_cuerpo_igual,p
+ocho caras,alguna,principio,59,34,31.2,0.4175
+ocho caras,alguna,medio,1985,863,863.7,0.967
+ocho caras,alguna,final,59,18,20.1,0.5319
+ocho caras,P,principio,59,10,13.2,0.0552
+ocho caras,P,medio,1985,293,287.4,0.0016
+ocho caras,P,final,59,1,3.4,0.0196
+ocho caras,I,principio,59,10,9.1,0.8362
+ocho caras,I,medio,1985,277,274.4,0.5035
+ocho caras,I,final,59,4,7.5,0.1524
+ocho caras,D,principio,59,3,3.0,1.0
+ocho caras,D,medio,1985,155,156.0,0.0968
+ocho caras,D,final,59,7,6.0,0.0184
+ocho caras,S,principio,59,7,4.0,0.1288
+ocho caras,S,medio,1985,94,97.4,0.1512
+ocho caras,S,final,59,2,1.6,1.0
+ocho caras,B,principio,59,2,1.7,1.0
+ocho caras,B,medio,1985,38,40.8,0.1416
+ocho caras,B,final,59,4,1.4,0.0744
+"7a, 7b y 8b",alguna,principio,16,6,6.6,0.9386
+"7a, 7b y 8b",alguna,medio,487,218,215.0,0.206
+"7a, 7b y 8b",alguna,final,13,3,5.4,0.1776
+"7a, 7b y 8b",I,principio,16,2,2.3,1.0
+"7a, 7b y 8b",I,medio,487,75,73.7,0.6531
+"7a, 7b y 8b",I,final,13,2,2.9,0.7179
+"7a, 7b y 8b",D,principio,16,1,0.5,1.0
+"7a, 7b y 8b",D,medio,487,52,52.2,1.0
+"7a, 7b y 8b",D,final,13,1,1.3,1.0
+"7a, 7b y 8b",S,principio,16,2,2.4,1.0
+"7a, 7b y 8b",S,medio,487,46,44.8,0.5651
+"7a, 7b y 8b",S,final,13,0,0.8,0.7207
+"7a, 7b y 8b",P,principio,16,0,1.0,0.3071
+"7a, 7b y 8b",P,medio,487,37,35.9,0.2903
+"7a, 7b y 8b",P,final,13,0,0.1,1.0
