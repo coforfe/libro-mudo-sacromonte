@@ -50,3 +50,6 @@ prueba	archivo	sha256	fecha	sellado
 18	resultados/prueba_aljamiado_prediccion.json	bc2e633559daa885dbebf8f0759c5f5c3910c4f9194f5aacfb56091456114f35	2026-12-23T23:19:36+01:00	commit local propio, antes de comprobar
 18	resultados/prueba_aljamiado_al_registrar.py.txt	7d74148445dc2012969aa009392de3da2a07816303d7c7a5bb88e310aefc1aca	2026-12-23T23:19:36+01:00	commit local propio, antes de comprobar
 18	resultados/prueba_aljamiado_calibracion.csv	cfb69825462f977592fb9562376b41156d9aadf2ee8c2e526259619a9391bef5	2026-12-23T23:19:36+01:00	commit local propio, antes de comprobar
+19	resultados/prueba_nulos_prediccion.json	ca6c3da3c94ed011c4a8d16084bdf9bec28d21db5b506cfaf48b8e3cd56e649d	2026-12-23T23:29:47+01:00	commit local propio, antes de comprobar
+19	resultados/prueba_nulos_al_registrar.py.txt	c462a4b3042b47d60e937ea41307da072d540627eacb5acf94753079fd58e55c	2026-12-23T23:29:47+01:00	commit local propio, antes de comprobar
+19	resultados/prueba_nulos_calibracion.csv	68430b5307017279f865e43eac8eb212a1e9260a118b5a2770ee0b430c9f6826	2026-12-23T23:29:47+01:00	commit local propio, antes de comprobar

@@ -1,0 +1,13 @@
+{
+ "prueba": 19,
+ "semilla": 20270019,
+ "medida_principal": "ventaja por signo de la mejor clave con nulos en 4b, 5b, 6a y 6b, buscada en 3b, 8a, 4a y 5a, sobre el mejor de dos rivales sin clave",
+ "criterio": "una clave encaja si su ventaja supera a la de todos los controles negativos de esa lengua y tres búsquedas coinciden en el 60 % o más de los signos",
+ "predicciones": {
+  "P1": "ninguna de las 32 combinaciones (8 lenguas, 2 sentidos, 2 maneras de contar) cumple el criterio",
+  "P2": "la mejor ventaja del libro sigue por debajo de cero: predice peor que no tener clave"
+ },
+ "que_la_refutaria": "una combinación que cumpla el criterio; aun así no se propondría ninguna lectura sin repetirla en 7a, 7b y 8b",
+ "limite_conocido": "nulos puestos al azar y elegidos de cuatro signos; un falsario podría ponerlos con alguna costumbre",
+ "ya_visto": "las pruebas 16 y 18, sin nulos"
+}

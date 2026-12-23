@@ -1,0 +1,41 @@
+lengua,nulos,textos,ventaja_mediana,ventaja_maxima,coincidencia_mediana,detectados,signos_bien_leidos
+castellano,negativos,62,-0.391,-0.028,0.581,,
+castellano,0.0,8,0.235,,1.0,1.0,1.0
+castellano,0.1,8,0.243,,1.0,1.0,1.0
+castellano,0.2,8,0.205,,1.0,1.0,1.0
+castellano,0.3,8,0.186,,1.0,1.0,1.0
+árabe sin puntos,negativos,60,-0.158,-0.078,0.636,,
+árabe sin puntos,0.0,8,0.14,,1.0,1.0,1.0
+árabe sin puntos,0.1,8,0.079,,1.0,0.875,1.0
+árabe sin puntos,0.2,8,0.103,,1.0,1.0,1.0
+árabe sin puntos,0.3,8,0.065,,1.0,1.0,1.0
+árabe,negativos,60,-0.332,-0.17,0.606,,
+árabe,0.0,8,0.116,,0.808,0.625,0.974
+árabe,0.1,8,0.159,,0.899,0.75,0.991
+árabe,0.2,8,0.097,,0.987,1.0,0.989
+árabe,0.3,8,0.114,,0.999,1.0,0.99
+latín,negativos,62,-0.302,-0.167,0.586,,
+latín,0.0,8,0.067,,1.0,0.75,0.997
+latín,0.1,8,0.117,,1.0,0.875,0.994
+latín,0.2,8,0.131,,1.0,1.0,0.997
+latín,0.3,8,0.051,,1.0,1.0,0.987
+aljamiado,negativos,60,-0.129,-0.012,0.663,,
+aljamiado,0.0,8,0.129,,1.0,1.0,1.0
+aljamiado,0.1,8,0.112,,1.0,1.0,1.0
+aljamiado,0.2,8,0.088,,1.0,1.0,1.0
+aljamiado,0.3,8,0.087,,1.0,1.0,1.0
+aljamiado sin puntos,negativos,60,-0.084,-0.018,0.544,,
+aljamiado sin puntos,0.0,8,0.096,,1.0,1.0,1.0
+aljamiado sin puntos,0.1,8,0.072,,1.0,1.0,1.0
+aljamiado sin puntos,0.2,8,0.065,,1.0,1.0,1.0
+aljamiado sin puntos,0.3,8,0.053,,1.0,1.0,1.0
+italiano,negativos,62,-0.348,-0.055,0.629,,
+italiano,0.0,8,0.2,,1.0,1.0,0.996
+italiano,0.1,8,0.188,,1.0,1.0,0.998
+italiano,0.2,8,0.154,,1.0,1.0,1.0
+italiano,0.3,8,0.127,,1.0,1.0,0.999
+catalán,negativos,62,-0.363,-0.051,0.614,,
+catalán,0.0,8,0.134,,1.0,1.0,1.0
+catalán,0.1,8,0.161,,1.0,1.0,0.994
+catalán,0.2,8,0.117,,1.0,1.0,0.997
+catalán,0.3,8,0.1,,1.0,1.0,0.982
