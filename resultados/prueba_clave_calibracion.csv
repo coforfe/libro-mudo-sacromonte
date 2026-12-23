@@ -1,0 +1,17 @@
+lengua,texto,modo,textos,ventaja_mediana,ventaja_maxima,detectados,signos_bien_leidos
+castellano,negativos,,276,-0.606,-0.234,,
+castellano,"castellano, mismo libro",un signo por letra,20,0.283,,1.0,1.0
+castellano,"castellano, mismo libro",dos signos por letra,20,0.41,,1.0,0.987
+árabe sin puntos,negativos,,252,-0.273,-0.123,,
+árabe sin puntos,"árabe sin puntos, mismo libro",un signo por letra,20,0.188,,1.0,1.0
+árabe sin puntos,"árabe sin puntos, mismo libro",dos signos por letra,20,0.167,,1.0,0.985
+árabe sin puntos,"árabe sin puntos, otro libro",un signo por letra,20,0.09,,1.0,0.988
+árabe sin puntos,"árabe sin puntos, otro libro",dos signos por letra,20,0.054,,1.0,0.894
+árabe,negativos,,252,-0.465,-0.195,,
+árabe,"árabe, mismo libro",un signo por letra,20,0.322,,1.0,0.997
+árabe,"árabe, mismo libro",dos signos por letra,20,0.214,,0.85,0.941
+árabe,"árabe, otro libro",un signo por letra,20,0.098,,1.0,0.959
+árabe,"árabe, otro libro",dos signos por letra,20,-0.176,,0.55,0.609
+latín,negativos,,276,-0.496,-0.085,,
+latín,"latín, otro libro",un signo por letra,20,0.142,,0.95,1.0
+latín,"latín, otro libro",dos signos por letra,20,0.226,,0.95,0.977

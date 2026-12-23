@@ -1,0 +1,14 @@
+{
+ "prueba": 16,
+ "semilla": 20270016,
+ "medida_principal": "ventaja por signo de la mejor clave en 4b, 5b, 6a y 6b, buscada en 3b, 8a, 4a y 5a, sobre el mejor de dos rivales sin clave: las frecuencias y los dos signos anteriores",
+ "umbral": "una clave encaja si su ventaja supera a la de todos los controles negativos de esa lengua, recalculados con las ocho caras",
+ "predicciones": {
+  "P1": "ninguna de las 24 combinaciones (4 lenguas, 2 sentidos, 3 maneras de contar) supera el umbral",
+  "P2": "la mejor es alguna de las dos árabes",
+  "P3": "los controles con un signo por letra, también los de otro libro, se detectan el 95 % o más de las veces"
+ },
+ "que_la_refutaria": "una combinación por encima del umbral; aun así no se propondría ninguna lectura sin repetirla en caras nuevas",
+ "que_no_cubre": "varias letras por signo, signos nulos, palabras o sílabas por signo, claves que cambian, otras lenguas ni un árabe muy distinto del de los controles",
+ "ya_visto": "las pruebas 11 y 12, donde el libro se parece al árabe contado por letras; ninguna clave sobre el libro ni las transcripciones de 6a y 6b, salvo su acuerdo"
+}

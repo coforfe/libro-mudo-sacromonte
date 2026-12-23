@@ -1,0 +1,481 @@
+"""Prueba 16: ¿encaja una clave sencilla, que lleve cada signo a una letra, en árabe, castellano o latín?
+
+Uso:
+  python3 -I analisis/prueba_clave.py . calibrar     # sin mirar 6a ni 6b
+  python3 -I analisis/prueba_clave.py . comprobar
+
+Busca la mejor clave en 3b, 8a, 4a y 5a y la mide en 4b, 5b, 6a y 6b, que no han servido para buscarla. La nota es lo que gana la clave por
+signo, en logaritmos, frente al mejor de dos rivales sin clave, aprendidos en las mismas cuatro caras: la frecuencia de cada signo y las
+costumbres con los dos signos anteriores. Si hay clave, saber la lengua ayuda más que esas pocas caras; si no la hay, gana algún rival. Prueba cuatro lenguas (árabe con y sin puntos, castellano y latín),
+los dos sentidos y tres maneras de contar signos. Permite varios signos por letra, pero no varias letras por signo. No escribe lecturas.
+"""
+import json
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+
+SEED = 20270016
+ROOT = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(ROOT / "analisis"))
+from claves import aprender, buscar, nota, textos_clave  # noqa: E402
+from inventos import FAMILIAS  # noqa: E402
+from orden import codificar, consenso  # noqa: E402
+from secuencias import CARAS, NUEVOS, como_el_trazado, con_errores, markov  # noqa: E402
+from transcripcion import CUERPOS, FORMA, formas_arabes, guardar, leer  # noqa: E402
+
+RES = ROOT / "resultados"
+CARAS = {**CARAS, "6a": "prueba_caras_6a_6b", "6b": "prueba_caras_6a_6b"}
+BUSCA, MIDE = ("3b", "8a", "4a", "5a"), ("4b", "5b", "6a", "6b")
+CUENTAS = {"cuerpo": "cuerpo", "forma": FORMA, "forma y puntos": "todo (forma y puntos)"}
+LENGUAS = ("castellano", "árabe sin puntos", "árabe", "latín")
+VUELTAS, INTENTOS, PROCESOS = 40000, 6, 8
+POSITIVOS, NEG_FAMILIA, NEG_VECINOS, NEG_LENGUA = 20, 8, 20, 8
+_T = {}
+
+
+def lenguas():
+    """Tablas de cada lengua y textos de control; se calculan una vez por proceso."""
+    if not _T:
+        for l, (letras, ctl) in textos_clave(ROOT).items():
+            alf = sorted(set(letras))
+            _T[l] = (alf, aprender(letras, alf), ctl)
+    return _T
+
+
+def renglones(caras, cuenta):
+    out = []
+    for c in caras:
+        a, b = (leer(RES / f"{CARAS[c]}_{c}_pasada{p}.csv", c, CUERPOS + NUEVOS) for p in (1, 2))
+        malos = consenso(a, b, "cuerpo")
+        for r, m in zip(consenso(a, b, CUENTAS[cuenta]), malos):
+            out.append([None if s is None or q in NUEVOS else s for s, q in zip(r, m)])
+    return out
+
+
+def numeros(rs, tabla):
+    x, ini = [], []
+    for r in rs:
+        k = 0
+        for s in r:
+            if s is None or s not in tabla:
+                k = 0
+                continue
+            x.append(tabla[s])
+            ini.append(min(k, 2))
+            k += 1
+    return np.array(x), np.array(ini)
+
+
+def sin_clave(xa, ia, xb, ib, veces):
+    """Logaritmo de la probabilidad de xb con las costumbres aprendidas en xa: uno, dos o tres signos seguidos, suavizadas."""
+    k = len(veces)
+    uno, dos, tres = (veces + 0.5) / (veces.sum() + 0.5 * k), np.zeros((k, k)), np.zeros((k, k, k))
+    q = np.where(ia >= 1)[0]
+    np.add.at(dos, (xa[q - 1], xa[q]), 1)
+    q = np.where(ia >= 2)[0]
+    np.add.at(tres, (xa[q - 2], xa[q - 1], xa[q]), 1)
+    p2 = (dos + 10 * uno) / (dos.sum(1, keepdims=True) + 10)
+    p3 = (tres + 5 * p2[None]) / (tres.sum(2, keepdims=True) + 5)
+    t = 0.0
+    for i in range(len(xb)):
+        t += np.log(uno[xb[i]] if ib[i] == 0 else p2[xb[i - 1], xb[i]] if ib[i] == 1 else p3[xb[i - 2], xb[i - 1], xb[i]])
+    return float(t)
+
+
+def ajustar(r1, r2, l, semilla):
+    """En lo reservado: ventaja por signo de la clave sobre el mejor rival, y sobre las frecuencias solas. Además, clave y signos."""
+    _, tablas, _ = lenguas()[l]
+    tipos = sorted({s for r in r1 for s in r if s is not None}, key=str)
+    t = {s: i for i, s in enumerate(tipos)}
+    (xa, ia), (xb, ib) = numeros(r1, t), numeros(r2, t)
+    veces = np.bincount(xa).astype(float)
+    solo = np.log((veces + 0.5) / (veces.sum() + 0.5 * len(veces)))
+    _, clave = buscar(xa, ia, veces, *tablas, VUELTAS, INTENTOS, semilla)
+    con = nota(xb, ib, clave, veces, *tablas)
+    frec = float(solo[xb].sum())
+    return [(con - max(frec, sin_clave(xa, ia, xb, ib, veces))) / len(xb), (con - frec) / len(xb)], clave, tipos, xb
+
+
+def reves(rs):
+    return [r[::-1] for r in rs]
+
+
+def positivo(t):
+    r1, r2, l, texto, modo, i = t
+    rng, s = np.random.default_rng([SEED, 1, i]), lenguas()[l][2][texto]
+    n1, n2 = sum(map(len, r1)), sum(map(len, r2))
+    j = int(rng.integers(0, len(s) - n1 - n2))
+    v = [(c, int(rng.integers(2)) if modo == "dos signos por letra" else 0) for c in s[j:j + n1 + n2]]
+    tabla = {c: q for q, c in enumerate(sorted(set(v)))}
+    y = con_errores([tabla[c] for c in v], rng)
+    (g, _), clave, tipos, xb = ajustar(como_el_trazado(y[:n1], r1), como_el_trazado(y[n1:], r2), l, i)
+    alf, inv = lenguas()[l][0], {q: c[0] for c, q in tabla.items()}
+    return g, float(np.mean([alf[clave[q]] == inv[tipos[q]] for q in xb]))
+
+
+def negativo(t):
+    r1, r2, l, tipo, i = t
+    rng, n1, n2 = np.random.default_rng([SEED, 2, i]), sum(map(len, r1)), sum(map(len, r2))
+    if tipo == "orden entre vecinos del libro":
+        s = markov(r1 if rng.random() < 0.5 else reves(r1), n1 + n2, rng)
+        tabla = {c: q for q, c in enumerate(sorted(set(s), key=str))}
+        s = [tabla[c] for c in s]
+    elif tipo in FAMILIAS:
+        x, _ = codificar([s for r in r1 for s in r if s is not None])
+        s = FAMILIAS[tipo](np.bincount(x) / len(x), n1 + n2, rng)
+    else:
+        q = next(iter(lenguas()[tipo][2].values()))
+        j = int(rng.integers(0, len(q) - n1 - n2))
+        s = codificar(q[j:j + n1 + n2])[0]
+    y = con_errores(s, rng)
+    return ajustar(como_el_trazado(y[:n1], r1), como_el_trazado(y[n1:], r2), l, i)[0][0]
+
+
+def controles(por_cuenta):
+    """Umbral de cada lengua: por encima de todos los negativos y, a la vez, del 5 % más bajo de los positivos."""
+    r1, r2 = por_cuenta["forma"]
+    pos, neg = [], []
+    for l in LENGUAS:
+        for texto in textos_control()[l]:
+            for modo in ("un signo por letra", "dos signos por letra"):
+                pos += [(r1, r2, l, texto, modo, len(pos) + i) for i in range(POSITIVOS)]
+        for c, (a, b) in por_cuenta.items():
+            otras = [q for q in LENGUAS if q != l and not (q.startswith("árabe") and l.startswith("árabe"))]
+            for tipo, n in [(f, NEG_FAMILIA) for f in FAMILIAS] + [("orden entre vecinos del libro", NEG_VECINOS)] + [(q, NEG_LENGUA) for q in otras]:
+                neg += [(a, b, l, tipo, len(neg) + i) for i in range(n)]
+    with ProcessPoolExecutor(PROCESOS) as ex:
+        vp, vn = list(ex.map(positivo, pos, chunksize=5)), np.array(list(ex.map(negativo, neg, chunksize=10)))
+    filas, umbral = [], {}
+    ln = np.array([t[2] for t in neg])
+    tipos = np.array([t[3] for t in neg])
+    for n in dict.fromkeys(tipos):
+        print("  negativo", n, round(float(np.median(vn[tipos == n])), 3), round(float(vn[tipos == n].max()), 3))
+    for l in LENGUAS:
+        techo = float(vn[ln == l].max())
+        filas.append([l, "negativos", "", int((ln == l).sum()), round(float(np.median(vn[ln == l])), 3), round(techo, 3), "", ""])
+        bajos = []
+        for texto, modo in dict.fromkeys((t[3], t[4]) for t in pos if t[2] == l):
+            v = np.array([q for t, q in zip(pos, vp) if t[2:5] == (l, texto, modo)])
+            bajos.append(float(np.percentile(v[:, 0], 5)))
+            filas.append([l, texto, modo, len(v), round(float(np.median(v[:, 0])), 3), "", round(float((v[:, 0] > techo).mean()), 3), round(float(np.median(v[:, 1])), 3)])
+        umbral[l] = techo
+    return filas, umbral
+
+
+def textos_control():
+    return {l: list(v[2]) for l, v in lenguas().items()}
+
+
+CAB = ["lengua", "texto", "modo", "textos", "ventaja_mediana", "ventaja_maxima", "detectados", "signos_bien_leidos"]
+
+
+def calibrar():
+    pc = {c: (renglones(BUSCA, c), renglones(("4b", "5b") * 2, c)) for c in CUENTAS}      # 6a y 6b se suponen como 4b y 5b
+    filas, umbral = controles(pc)
+    guardar(RES / "prueba_clave_calibracion.csv", CAB, filas)
+    for f in filas:
+        print(*f, sep=" | ")
+    pred = {
+        "prueba": 16, "semilla": SEED,
+        "medida_principal": "ventaja por signo de la mejor clave en 4b, 5b, 6a y 6b, buscada en 3b, 8a, 4a y 5a, sobre el mejor de dos rivales sin clave: las frecuencias y los dos signos anteriores",
+        "umbral": "una clave encaja si su ventaja supera a la de todos los controles negativos de esa lengua, recalculados con las ocho caras",
+        "predicciones": {
+            "P1": "ninguna de las 24 combinaciones (4 lenguas, 2 sentidos, 3 maneras de contar) supera el umbral",
+            "P2": "la mejor es alguna de las dos árabes",
+            "P3": "los controles con un signo por letra, también los de otro libro, se detectan el 95 % o más de las veces",
+        },
+        "que_la_refutaria": "una combinación por encima del umbral; aun así no se propondría ninguna lectura sin repetirla en caras nuevas",
+        "que_no_cubre": "varias letras por signo, signos nulos, palabras o sílabas por signo, claves que cambian, otras lenguas ni un árabe muy distinto del de los controles",
+        "ya_visto": "las pruebas 11 y 12, donde el libro se parece al árabe contado por letras; ninguna clave sobre el libro ni las transcripciones de 6a y 6b, salvo su acuerdo",
+    }
+    (RES / "prueba_clave_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def uno_del_libro(t):
+    r1, r2, l, i = t
+    return ajustar(r1, r2, l, i)[0]
+
+
+def comprobar():
+    pc = {c: (renglones(BUSCA, c), renglones(MIDE, c)) for c in CUENTAS}
+    ctl, umbral = controles(pc)
+    guardar(RES / "prueba_clave_controles.csv", CAB, ctl)
+    casos = [(c, l, d) for c in CUENTAS for l in LENGUAS for d in ("izquierda a derecha", "derecha a izquierda")]
+    tareas = [((*(reves(r) if d.startswith("derecha") else r for r in pc[c]), l, i)) for i, (c, l, d) in enumerate(casos)]
+    with ProcessPoolExecutor(PROCESOS) as ex:
+        v = list(ex.map(uno_del_libro, tareas))
+    filas = [[c, l, d, round(b, 3), round(a, 3), round(umbral[l], 3), "sí" if a > umbral[l] else "no"] for (c, l, d), (a, b) in zip(casos, v)]
+    guardar(RES / "prueba_clave.csv", ["cuenta", "lengua", "sentido", "ganancia_sobre_frecuencias", "ventaja_sobre_el_mejor_rival", "umbral", "encaja"], filas)
+    mejor = max(filas, key=lambda f: f[4] - f[5])
+    un = [f[6] for f in ctl if f[2] == "un signo por letra"]
+    ver = {"encajan": sum(f[6] == "sí" for f in filas), "mejor": mejor[:3], "P1": all(f[6] == "no" for f in filas), "P2": mejor[1].startswith("árabe"), "P3": min(un) >= 0.95}
+    (RES / "prueba_clave_veredicto.json").write_text(json.dumps(ver, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for f in ctl + filas:
+        print(*f, sep=" | ")
+    print(ver)
+
+
+if __name__ == "__main__":
+    {"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()
+"""Búsqueda de una clave que lleve cada signo a una letra, para la prueba 16. No se ejecuta solo.
+
+Modelo: las letras siguen las costumbres de una lengua (tres letras seguidas) y cada letra se escribe con uno o varios signos, según la
+frecuencia de cada signo. La clave se busca por templado simulado: cambios al azar que se aceptan si mejoran, y a veces aunque empeoren."""
+import unicodedata
+
+import numpy as np
+from numba import njit
+
+from orden import esqueleto
+from transcripcion import formas_arabes, palabras_castellano
+
+
+def _arabe(raiz, nombre):
+    t = (raiz / "datos/referencia" / nombre).read_text(encoding="utf-8").split("#META#Header#End#")[-1]
+    t = "".join(c for c in t if not unicodedata.combining(c) and c != "\u0640")
+    return [p for q in t.split() for p in "".join(c if "\u0621" <= c <= "\u064a" else " " for c in q).split()]
+
+
+def _latin(raiz, nombre):
+    """Texto latino sin la cabecera ni el pie de Project Gutenberg; j y v se escriben i y u."""
+    t = (raiz / "datos/referencia" / nombre).read_text(encoding="utf-8")
+    t = t[t.index("*** START") + 90:t.rindex("*** END")].lower().replace("j", "i").replace("v", "u").replace("æ", "ae").replace("œ", "oe")
+    t = "".join(c for c in unicodedata.normalize("NFD", t) if not unicodedata.combining(c))
+    return "".join(c if "a" <= c <= "z" else " " for c in t).split()
+
+
+def textos_clave(raiz):
+    """{lengua: (letras para aprenderla, {nombre: letras de control})}. Los controles no están en lo aprendido."""
+    es, rihla, jami = palabras_castellano(raiz), _arabe(raiz, "openiti_ar_ibnbattuta_rihla.txt"), _arabe(raiz, "openiti_ar_ibnbaytar_jami.txt")
+    cesar, descartes = _latin(raiz, "pg218_latin_caesar.txt"), _latin(raiz, "pg23306_latin_descartes.txt")
+    c1, c2 = int(0.7 * len(es)), int(0.7 * len(rihla))
+
+    def letras(ps):
+        return [c for p in ps for c in p]
+
+    def sin_puntos(ps):
+        return [esqueleto(f)[0] for f in formas_arabes(ps)]
+    return {"castellano": (letras(es[:c1]), {"castellano, mismo libro": letras(es[c1:])}),
+            "árabe sin puntos": (sin_puntos(rihla[:c2]), {"árabe sin puntos, mismo libro": sin_puntos(rihla[c2:]), "árabe sin puntos, otro libro": sin_puntos(jami)}),
+            "árabe": (letras(rihla[:c2]), {"árabe, mismo libro": letras(rihla[c2:]), "árabe, otro libro": letras(jami)}),
+            "latín": (letras(cesar), {"latín, otro libro": letras(descartes)})}
+
+
+def aprender(letras, alfabeto):
+    """Tablas de logaritmos P(letra | dos anteriores), P(letra | anterior) y P(letra), suavizadas y con un 5 % de errores."""
+    tabla = {c: i for i, c in enumerate(alfabeto)}
+    x, k = np.array([tabla[c] for c in letras]), len(alfabeto)
+    uno = (np.bincount(x, minlength=k) + 0.5) / (len(x) + 0.5 * k)
+    dos, tres = np.zeros((k, k)), np.zeros((k, k, k))
+    np.add.at(dos, (x[:-1], x[1:]), 1)
+    np.add.at(tres, (x[:-2], x[1:-1], x[2:]), 1)
+    p2 = (dos + 5 * uno) / (dos.sum(1, keepdims=True) + 5)
+    p3 = (tres + 5 * p2[None]) / (tres.sum(2, keepdims=True) + 5)
+    return np.log(0.95 * p3 + 0.05 * uno), np.log(0.95 * p2 + 0.05 * uno), np.log(uno)
+
+
+@njit(cache=False)
+def _termino(i, x, ini, clave, l3, l2, l1):
+    c = clave[x[i]]
+    if ini[i] == 0:
+        return l1[c]
+    if ini[i] == 1:
+        return l2[clave[x[i - 1]], c]
+    return l3[clave[x[i - 2]], clave[x[i - 1]], c]
+
+
+@njit(cache=False)
+def _reparto(clave, veces, m):
+    n = np.zeros(m)
+    for s in range(len(clave)):
+        n[clave[s]] += veces[s]
+    return n
+
+
+@njit(cache=False)
+def nota(x, ini, clave, veces, l3, l2, l1):
+    """Logaritmo de la probabilidad de los signos x con esa clave. ini[i]: puesto en su cadena (0, 1, 2 o más)."""
+    n, t = _reparto(clave, veces, len(l1)), 0.0
+    for i in range(len(x)):
+        t += _termino(i, x, ini, clave, l3, l2, l1) + np.log(veces[x[i]] / n[clave[x[i]]])
+    return t
+
+
+@njit(cache=False)
+def buscar(x, ini, veces, l3, l2, l1, vueltas, intentos, semilla):
+    """Mejor clave hallada. Solo recalcula las letras que toca cada cambio."""
+    np.random.seed(semilla)
+    k, m, n = len(veces), len(l1), len(x)
+    # sitios[s]: puestos cuyo término depende del signo s
+    cuantos, sitios = np.zeros(k, np.int64), np.zeros((k, n), np.int64)
+    for i in range(n):
+        for j in range(ini[i] + 1):
+            s, visto = x[i - j], False
+            for q in range(j):
+                visto = visto or x[i - q] == s
+            if not visto:
+                sitios[s, cuantos[s]] = i
+                cuantos[s] += 1
+    acum, marca = np.cumsum(np.exp(l1)), np.zeros(n, np.int64)
+    mejor, mejor_clave, paso = -1e18, np.zeros(k, np.int64), 0
+    for q in range(intentos):
+        clave = np.zeros(k, np.int64)
+        for s in range(k):
+            clave[s] = min(m - 1, np.searchsorted(acum, np.random.random() * acum[-1]))
+        act, por_letra = nota(x, ini, clave, veces, l3, l2, l1), _reparto(clave, veces, m)
+        for v in range(vueltas):
+            temple = 12.0 * (1 - v / vueltas) ** 2 + 0.3
+            a = np.random.randint(k)
+            b = np.random.randint(k) if np.random.random() < 0.5 else a
+            va, vb = clave[a], clave[b]
+            na, nb = (vb, va) if b != a else (np.random.randint(m), 0)
+            if na == va:
+                continue
+            paso += 1
+            antes = despues = 0.0
+            for s in (a, b):
+                for j in range(cuantos[s]):
+                    i = sitios[s, j]
+                    if marca[i] != paso:
+                        marca[i] = paso
+                        antes += _termino(i, x, ini, clave, l3, l2, l1)
+            clave[a] = na
+            if b != a:
+                clave[b] = nb
+            paso += 1
+            for s in (a, b):
+                for j in range(cuantos[s]):
+                    i = sitios[s, j]
+                    if marca[i] != paso:
+                        marca[i] = paso
+                        despues += _termino(i, x, ini, clave, l3, l2, l1)
+            mueve = veces[a] - (veces[b] if b != a else 0.0)
+            f0 = por_letra[va] * np.log(max(por_letra[va], 1e-9)) + por_letra[na] * np.log(max(por_letra[na], 1e-9))
+            p0, p1 = por_letra[va] - mueve, por_letra[na] + mueve
+            f1 = p0 * np.log(max(p0, 1e-9)) + p1 * np.log(max(p1, 1e-9))
+            d = despues - antes + f0 - f1
+            if d >= 0 or np.random.random() < np.exp(d / temple):
+                act += d
+                por_letra[va], por_letra[na] = p0, p1
+                if act > mejor:
+                    mejor = act
+                    mejor_clave[:] = clave
+            else:
+                clave[a] = va
+                clave[b] = vb
+    return mejor, mejor_clave
+"""Textos inventados por ordenador, por familias, para las pruebas 12, 13 y 16. No se ejecuta solo.
+
+Cada familia sortea sus parámetros en cada texto, para que no valga aprenderse una receta concreta. Todas reciben p, las frecuencias
+de los signos, y devuelven n signos como números."""
+import numpy as np
+
+
+def _sorteo(p, rng, fuerza):
+    """Matriz de costumbres: para cada signo, sus preferidos para seguirle."""
+    k = len(p)
+    m = p * np.exp(fuerza * rng.normal(size=(k, k)))
+    return m / m.sum(1, keepdims=True)
+
+
+def _palabra(p, rng, m=None, corto=1, largo=8):
+    n = int(np.clip(rng.poisson(3.4) + 1, corto, largo))
+    w = [int(rng.choice(len(p), p=p))]
+    while len(w) < n:
+        w.append(int(rng.choice(len(p), p=p if m is None else m[w[-1]])))
+    return w
+
+
+def _zipf(n, rng):
+    q = 1 / (np.arange(n) + rng.uniform(0.5, 4)) ** rng.uniform(0.6, 1.2)
+    return q / q.sum()
+
+
+def vecinos(p, n, rng):
+    """Costumbres entre vecinos, sin más."""
+    m, o = _sorteo(p, rng, rng.uniform(0.4, 1.6)), [int(rng.choice(len(p), p=p))]
+    while len(o) < n:
+        o.append(int(rng.choice(len(p), p=m[o[-1]])))
+    return o
+
+
+def dos_anteriores(p, n, rng):
+    """Costumbres que miran los dos signos anteriores."""
+    k, f1, f2, o, filas = len(p), rng.uniform(0.4, 1.4), rng.uniform(0.4, 1.4), [0, 1], {}
+    base = f1 * rng.normal(size=(k, k))
+    while len(o) < n + 2:
+        c = (o[-2], o[-1])
+        if c not in filas:
+            q = p * np.exp(base[c[1]] + f2 * rng.normal(size=k))
+            filas[c] = q / q.sum()
+        o.append(int(rng.choice(k, p=filas[c])))
+    return o[2:]
+
+
+def copia(p, n, rng):
+    """Copia trozos recientes con cambios; el resto, signos nuevos sin repetir el anterior."""
+    prob, cambio, memoria, o = rng.uniform(0.2, 0.8), rng.uniform(0.02, 0.4), int(rng.integers(60, 600)), []
+    while len(o) < n:
+        largo = int(rng.integers(3, 12))
+        if len(o) > 40 and rng.random() < prob:
+            i = int(rng.integers(max(0, len(o) - memoria), len(o) - 12))
+            o += [int(rng.choice(len(p), p=p)) if rng.random() < cambio else c for c in o[i:i + largo]]
+        else:
+            for _ in range(largo):
+                c = int(rng.choice(len(p), p=p))
+                while o and c == o[-1]:
+                    c = int(rng.choice(len(p), p=p))
+                o.append(c)
+    return o[:n]
+
+
+def repertorio(p, n, rng):
+    """Palabras inventadas al azar que se repiten."""
+    w = int(np.exp(rng.uniform(np.log(25), np.log(600))))
+    lex, q, o = [_palabra(p, rng) for _ in range(w)], _zipf(w, rng), []
+    while len(o) < n:
+        o += lex[int(rng.choice(w, p=q))]
+    return o[:n]
+
+
+def repertorio_cuidado(p, n, rng):
+    """Palabras inventadas que suenan parecido (siguen costumbres), sin decir la misma dos veces seguidas ni juntar signos iguales."""
+    w, m = int(np.exp(rng.uniform(np.log(25), np.log(600)))), _sorteo(p, rng, rng.uniform(0.4, 1.4))
+    m[np.diag_indices(len(p))] *= rng.uniform(0, 0.5)
+    m /= m.sum(1, keepdims=True)
+    lex, q, o, antes = [_palabra(p, rng, m) for _ in range(w)], _zipf(w, rng), [], []
+    while len(o) < n:
+        i = int(rng.choice(w, p=q))
+        if i in antes[-2:] or (o and lex[i][0] == o[-1] and rng.random() < 0.7):
+            continue
+        antes.append(i)
+        o += lex[i]
+    return o[:n]
+
+
+def variaciones(p, n, rng):
+    """Cada palabra sale de otra ya escrita, cambiándole algo de vez en cuando; a veces se inventa una nueva."""
+    m = _sorteo(p, rng, rng.uniform(0.4, 1.4))
+    nueva, cambio, memoria = rng.uniform(0.02, 0.3), rng.uniform(0.1, 0.7), int(rng.integers(15, 300))
+    dichas = [_palabra(p, rng, m) for _ in range(8)]
+    while sum(map(len, dichas)) < n:
+        if rng.random() < nueva:
+            w = _palabra(p, rng, m)
+        else:
+            w = list(dichas[int(rng.integers(max(0, len(dichas) - memoria), len(dichas)))])
+            if rng.random() < cambio:
+                i, que = int(rng.integers(len(w))), rng.random()
+                if que < 0.5:
+                    w[i] = int(rng.choice(len(p), p=p))
+                elif que < 0.75 and len(w) > 2:
+                    del w[i]
+                else:
+                    w.insert(i, int(rng.choice(len(p), p=m[w[i - 1]] if i else p)))
+        dichas.append(w)
+    return [s for w in dichas for s in w][:n]
+
+
+FAMILIAS = {"costumbres entre vecinos": vecinos, "costumbres con los dos anteriores": dos_anteriores, "copia con cambios": copia,
+            "repertorio de palabras inventadas": repertorio, "repertorio cuidado": repertorio_cuidado, "palabras con variaciones": variaciones}
