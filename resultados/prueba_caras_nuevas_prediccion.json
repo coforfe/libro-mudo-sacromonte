@@ -1,0 +1,15 @@
+{
+ "prueba": 5,
+ "semilla": 20270005,
+ "medida_principal": "acuerdo en la forma (cuerpo y cola), 4a y 5a juntas, contando como fallo los signos que solo ve una pasada",
+ "referencia": "0.917 en 3b y 8a con la versión 1 del protocolo",
+ "predicciones": {
+  "P1": "el acuerdo en la forma es de 0.80 o más",
+  "P2": "también lo es en cada una de las dos caras",
+  "P3": "es menor que 0.917: son caras no elegidas por claras",
+  "P4": "donde ninguna pasada duda, el acuerdo en la forma es de 0.97 o más",
+  "P5": "el código nuevo BA lo usan las dos pasadas en el mismo signo al menos 3 veces"
+ },
+ "que_la_refutaria": "un acuerdo menor que 0.80: el protocolo solo serviría para las caras más claras",
+ "ya_visto": "las dos fotos y 7 de los 35 recortes, para colocar los renglones; ninguna transcripción"
+}
