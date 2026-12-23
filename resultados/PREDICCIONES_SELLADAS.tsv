@@ -23,3 +23,6 @@ prueba	archivo	sha256	fecha	sellado
 10	resultados/prueba_sentido_calibracion.csv	5ac412762ff48068e66693fe4f7af25cebc77ab2bf58d563365ebb68d6efa629	2026-12-23T21:19:34+01:00	commit local propio, antes de comprobar
 8	resultados/prueba_otras_dos_caras_prediccion.json	bb8f4f8018c87b535a5de7bbdaba3af1b3ec301de4736f0c4effcc61e4fc29d0	2026-12-23T21:26:18+01:00	commit local propio, antes de comprobar
 8	resultados/prueba_otras_dos_caras_al_registrar.py.txt	3d77f73b51bb82da6695c8ace36a0070c7794a4ac12b8d147605bc28e4bd159d	2026-12-23T21:26:18+01:00	commit local propio, antes de comprobar
+9	resultados/prueba_secuencias_nuevas_prediccion.json	afd110f3bb76678188a25539259680ac0918626b387c6de59fbb63a52a56b633	2026-12-23T21:26:18+01:00	commit local propio, antes de comprobar
+9	resultados/prueba_secuencias_nuevas_al_registrar.py.txt	34e88dd69fed5ff4faf065d6698f3723edefb5a9861c188ba69b576f464302dc	2026-12-23T21:26:18+01:00	commit local propio, antes de comprobar
+9	resultados/prueba_secuencias_nuevas_calibracion.csv	58d391885d1834934f9daa11a8fc86b9fc0b17efe330ff302bc9f850fdd3cb9c	2026-12-23T21:26:18+01:00	commit local propio, antes de comprobar

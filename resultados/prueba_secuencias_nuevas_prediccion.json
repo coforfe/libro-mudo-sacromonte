@@ -1,0 +1,21 @@
+{
+ "prueba": 9,
+ "semilla": 20270009,
+ "medida_principal": "cuánto ayudan en 4b y 5b las ternas aprendidas en 3b, 8a, 4a y 5a, por encima de las parejas de vecinos y frente a dos rivales que las conservan",
+ "ternas_mas_repetidas": [
+  "LA.P TR.0 TE.B",
+  "LI.0 LA.P TR.0",
+  "TE.B LA.P PI.0",
+  "TR.0 TE.B LA.P",
+  "D1.0 PI.0 LA.P",
+  "LA.P D1.I LA.P",
+  "LI.I LA.P TR.0"
+ ],
+ "predicciones": {
+  "P1": "reaparecen más de lo que explican las parejas: p y p_falsas de 0.01 o menos",
+  "P2": "al menos la mitad de las 7 ternas más repetidas (5 veces o más) sale en 4b o 5b",
+  "P3": "z queda por debajo de la mediana del árabe por letras"
+ },
+ "que_la_refutaria": "p o p_falsas mayor que 0.01: las secuencias serían propias de las cuatro primeras caras o la prueba se quedaría corta, según diga la potencia de los controles",
+ "ya_visto": "las secuencias de las cuatro caras (prueba 7) y las fotos de 4b y 5b; ninguna transcripción de 4b o 5b"
+}
