@@ -1,0 +1,13 @@
+{
+ "prueba": 25,
+ "semilla": 20270025,
+ "medida_principal": "información entre los puntos y la forma del signo, y a forma igual, entre los puntos y los signos vecinos, en las once caras",
+ "predicciones": {
+  "P1": "los puntos dependen de la forma del signo: p de 0.005 o menos",
+  "P2": "a forma igual, dependen de la forma anterior o de la siguiente: p de 0.005 o menos en una de las dos",
+  "P3": "no dependen del lugar en el renglón: p mayor que 0.01"
+ },
+ "que_la_refutaria": "que los puntos no dependan ni de la forma ni de los vecinos: serían adorno puesto al azar",
+ "limite_conocido": "solo entran los signos en que las dos lecturas coinciden también en los puntos, que son menos en 7b; un punto borrado no se nota",
+ "ya_visto": "el número total de puntos por signo y el acuerdo de cada cara en los puntos; ninguna relación con la forma"
+}

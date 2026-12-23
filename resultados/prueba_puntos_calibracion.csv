@@ -1,0 +1,5 @@
+control,textos,"z, forma del signo","z, forma anterior","z, forma siguiente","z, puntos en el anterior","z, puntos en el siguiente","z, lugar en el renglón","detectado, forma del signo","detectado, forma anterior","detectado, forma siguiente","detectado, puntos en el anterior","detectado, puntos en el siguiente","detectado, lugar en el renglón"
+puntos de letras árabes,80,153.5,6.8,6.6,2.7,2.3,0.0,1.0,1.0,1.0,0.51,0.36,0.03
+"parte de la letra, con los signos del libro",80,303.9,8.3,8.2,3.1,2.5,-0.2,1.0,0.99,0.99,0.53,0.41,0.01
+adorno según la forma,80,306.0,-0.1,-0.2,-0.2,-0.3,-0.1,1.0,0.0,0.0,0.01,0.03,0.01
+puntos al azar,80,1.2,-0.0,0.1,-0.1,0.0,-0.1,0.11,0.01,0.01,0.0,0.03,0.01
