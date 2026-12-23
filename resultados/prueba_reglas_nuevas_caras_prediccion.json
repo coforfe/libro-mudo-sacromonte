@@ -1,0 +1,13 @@
+{
+ "prueba": 6,
+ "semilla": 20270006,
+ "medida_principal": "puntuación media de las parejas vecinas de 4a y 5a con las reglas aprendidas en 3b y 8a, frente a 5000 barajados dentro de cada renglón (p) y a 1000 juegos de reglas falsas (p_falsas)",
+ "predicciones": {
+  "P1": "las reglas de orden valen en las caras nuevas: p y p_falsas de 0.01 o menos",
+  "P2": "z queda por debajo de la mediana del árabe por formas según la posición, sin puntos, con el mismo reparto",
+  "P3": "siguen valiendo sin contar las repeticiones de un mismo signo: p y p_falsas de 0.01 o menos",
+  "P4": "las reglas de principio y final de renglón no valen en las caras nuevas: p o p_falsas mayor que 0.01"
+ },
+ "que_la_refutaria": "p o p_falsas mayor que 0.01 en la medida principal: el orden visto en 3b y 8a sería propio de esas dos caras",
+ "ya_visto": "el orden de 3b y 8a (prueba 4) y las fotos de 4a y 5a; ninguna transcripción de 4a o 5a"
+}

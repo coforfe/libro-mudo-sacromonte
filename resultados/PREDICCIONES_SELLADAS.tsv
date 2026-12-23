@@ -12,3 +12,6 @@ prueba	archivo	sha256	fecha	sellado
 5	resultados/prueba_caras_nuevas_prediccion.json	b85bc33ab1a367ebc090c62c8ec5544d77a35b14ae1b988f20bb3352b298b1c9	2026-12-23T20:50:40+01:00	commit local propio, antes de comprobar
 5	resultados/prueba_caras_nuevas_al_registrar.py.txt	41f313b7ed2ec57517905c2f31120c6d8d299e117625779401ef7b6356240669	2026-12-23T20:50:40+01:00	commit local propio, antes de comprobar
 5	resultados/prueba_caras_nuevas_protocolo_al_registrar.md	c6f3b8ebecd15edf637511ce5ec041a73a3c21b36ffbd07fb994cf5aba460c4e	2026-12-23T20:50:40+01:00	commit local propio, antes de comprobar
+6	resultados/prueba_reglas_nuevas_caras_prediccion.json	2a548a771a8bcdf4af68490a1b15aa86d2ae42880954409c5b3197c932d65e18	2026-12-23T20:50:40+01:00	commit local propio, antes de comprobar
+6	resultados/prueba_reglas_nuevas_caras_al_registrar.py.txt	dcef39ab669603bc8e4975ef51d4a549f107cf238c77bfc037b5a0961fbfeb18	2026-12-23T20:50:40+01:00	commit local propio, antes de comprobar
+6	resultados/prueba_reglas_nuevas_caras_calibracion.csv	1a7971e3f8bc8d0733bb51bb3861f8348fef3451b72eb59f060b7ec2e968f1f6	2026-12-23T20:50:40+01:00	commit local propio, antes de comprobar
