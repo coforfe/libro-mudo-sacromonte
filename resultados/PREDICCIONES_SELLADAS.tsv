@@ -74,3 +74,7 @@ prueba	archivo	sha256	fecha	sellado
 23	resultados/prueba_clave_once_prediccion.json	8d8072bddbd095cb4117fb4de9a6dbd062d97ee8788354f55bb5a446c6c3436f	2026-12-24T00:03:34+01:00	commit local propio, antes de comprobar
 23	resultados/prueba_clave_once_al_registrar.py.txt	986eaf40d49faa0cdeaca57631554d14eb8c519ce9956cb164a1ba1f0d5ddec1	2026-12-24T00:03:34+01:00	commit local propio, antes de comprobar
 23	resultados/prueba_clave_once_calibracion.csv	cbb5b43c584eb812b694b7f424ee511e60654a232e1232f35c944ff42419337d	2026-12-24T00:03:34+01:00	commit local propio, antes de comprobar
+31	resultados/prueba_protocolo_prediccion.json	965dabfd0e1e86af0f84483ea3fa96a1f251895f3ed0fa5a63fea4c28155b06b	2026-12-24T00:51:11+01:00	commit local propio, antes de comprobar
+31	resultados/prueba_protocolo_al_registrar.py.txt	2bc45b56fa6a3f10b3d4ddfdc64880fddcabc838f37baed99605345fd19a95b9	2026-12-24T00:51:11+01:00	commit local propio, antes de comprobar
+31	resultados/prueba_protocolo_solucion.csv	61ab865fed9b4bd42a475c0039d9599cf83b9ba3c37ac6df281d430dead7d8be	2026-12-24T00:51:11+01:00	commit local propio, antes de comprobar
+31	resultados/prueba_protocolo_renglones.csv	f02bb96e88bba22ba0ca17caf8c8a6c978a7a4775883684382c2e27fbd72bae2	2026-12-24T00:51:11+01:00	commit local propio, antes de comprobar

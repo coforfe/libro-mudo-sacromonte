@@ -1,0 +1,13 @@
+{
+ "prueba": 31,
+ "semilla": 20270031,
+ "medida_principal": "parte de los signos con la forma (cuerpo y cola) mal leída, no vista o de más; media de los dos lectores de cada versión, renglón a renglón",
+ "predicciones": {
+  "P1": "el error medio con la versión 4 es menor que con la versión 3, con p de 0.05 o menos al cambiar de signo las diferencias de los diez renglones",
+  "P2": "las confusiones entre CG y RO bajan a la mitad o menos",
+  "P3": "los puntos mal contados también bajan"
+ },
+ "que_la_refutaria": "que el error no baje",
+ "limite_conocido": "los dibujos siguen el protocolo; que baje el error en ellos no asegura que baje igual en las fotos. La mitad de los signos son de los difíciles",
+ "ya_visto": "los errores de la prueba 22, de los que salen las reglas nuevas; ninguna lectura de estos renglones"
+}
