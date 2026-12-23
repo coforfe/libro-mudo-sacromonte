@@ -1,0 +1,196 @@
+"""Prueba 21: ¿se mantienen el acuerdo y las repeticiones en las tres caras que faltaban (7a, 7b y 8b)?
+
+Uso:
+  python3 -I analisis/prueba_ultimas_caras.py . calibrar     # predicción
+  python3 -I analisis/prueba_ultimas_caras.py . comprobar
+
+El acuerdo se mide como en las pruebas 8 y 15, con la misma versión 3 del protocolo. Las repeticiones: cuántas veces salen en las tres caras
+nuevas las ternas de signos que ya se repetían en las otras ocho, frente a textos que solo siguen las parejas de vecinos de las caras nuevas.
+"""
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+import numpy as np
+
+SEED = 20270021
+ROOT = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(ROOT / "analisis"))
+from secuencias import CARAS as FUENTE  # noqa: E402
+from secuencias import cadenas, como_el_trazado, markov, ternas  # noqa: E402
+from transcripcion import CUERPOS, FORMA, MEDIDAS, acuerdo, barajar, guardar, leer  # noqa: E402
+
+RES = ROOT / "resultados"
+CARAS, VECES = ("7a", "7b", "8b"), 5000
+CUERPOS_V3 = CUERPOS + ["BA", "SP", "OB", "SL"]
+FUENTE.update({"6a": "prueba_caras_6a_6b", "6b": "prueba_caras_6a_6b", **{c: "prueba_ultimas_caras" for c in CARAS}})
+OCHO = ("3b", "8a", "4a", "5a", "4b", "5b", "6a", "6b")
+
+
+def calibrar():
+    pred = {
+        "prueba": 21, "semilla": SEED,
+        "medida_principal": "acuerdo en la forma (cuerpo y cola), las tres caras juntas, contando como fallo los signos que solo ve una pasada",
+        "referencia": "0.917 en 3b y 8a; 0.865 en 4a y 5a; 0.896 en 4b y 5b; 0.894 en 6a y 6b",
+        "predicciones": {
+            "P1": "el acuerdo en la forma es de 0.80 o más en las tres caras juntas",
+            "P2": "es de 0.85 o más en 7a y en 8b",
+            "P3": "en 7b, la peor conservada, es menor que en las otras dos",
+            "P4": "donde ninguna pasada duda, el acuerdo en la forma es de 0.97 o más",
+            "P5": "las ternas que se repiten en las otras ocho caras salen en estas tres más de lo esperado: p de 0.01 o menos",
+        },
+        "que_la_refutaria": "un acuerdo menor que 0.80, o que las ternas no reaparezcan",
+        "ya_visto": "las tres fotos y 10 de los 42 recortes, para colocar los renglones; ninguna transcripción",
+        "que_queda_fuera": "los grupos de signos grabados dentro de los tres sellos de 8b",
+    }
+    (RES / "prueba_ultimas_caras_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def comprobar():
+    rng = np.random.default_rng(SEED)
+    pas = {(c, p): leer(RES / f"prueba_ultimas_caras_{c}_pasada{p}.csv", c, CUERPOS_V3) for c in CARAS for p in (1, 2)}
+    grupos = {c: (pas[c, 1], pas[c, 2]) for c in CARAS}
+    grupos["las tres"] = tuple({(c, r): s for c in CARAS for r, s in pas[c, p].items()} for p in (1, 2))
+    filas, dudas, val, seg, f = [], [], {}, {}, MEDIDAS[FORMA]
+    for g, (a, b) in grupos.items():
+        pares, m = acuerdo(a, b)
+        val[g] = m
+        azar = [acuerdo(a, barajar(b, rng))[1] for _ in range(100)]
+        ambos = [(x, y) for x, y in pares if x and y]
+        for k in MEDIDAS:
+            filas.append([g, k, sum(map(len, a.values())), sum(map(len, b.values())), len(ambos), len(pares) - len(ambos), round(m[k], 3),
+                          round(float(np.mean([z[k] for z in azar])), 3)])
+        s = [(x, y) for x, y in ambos if not x["duda"] and not y["duda"]]
+        seg[g] = sum(f(x) == f(y) for x, y in s) / len(s)
+        dudas.append([g, len(s), len(ambos), round(seg[g], 3)])
+    guardar(RES / "prueba_ultimas_caras.csv", ["caras", "medida", "signos_pasada1", "signos_pasada2", "emparejados", "sueltos", "acuerdo", "azar"], filas)
+    guardar(RES / "prueba_ultimas_caras_seguros.csv", ["caras", "pares_sin_duda", "pares", "acuerdo_forma_en_pares_sin_duda"], dudas)
+    ambos = [(x, y) for x, y in acuerdo(*grupos["las tres"])[0] if x and y]
+    conf = Counter(tuple(sorted((x["cuerpo"], y["cuerpo"]))) for x, y in ambos if x["cuerpo"] != y["cuerpo"])
+    guardar(RES / "prueba_ultimas_caras_confusiones.csv", ["cuerpo_a", "cuerpo_b", "veces"], [[*k, v] for k, v in sorted(conf.items(), key=lambda t: (-t[1], t[0]))])
+    viejas = Counter(ternas([r for v in cadenas(RES, OCHO).values() for r in v]))
+    sabidas = {t for t, v in viejas.items() if v >= 2}
+    cs, rep, p5 = cadenas(RES, CARAS), [], 1.0
+    for nom, cc in [("las tres", CARAS)] + [(c, (c,)) for c in CARAS]:
+        rs = [r for c in cc for r in cs[c]]
+        n = sum(map(len, rs))
+        real = sum(t in sabidas for t in ternas(rs))
+        nulo = np.array([sum(t in sabidas for t in ternas(como_el_trazado(markov(rs, n, rng), rs))) for _ in range(VECES)])
+        p = float((1 + (nulo >= real).sum()) / (VECES + 1))
+        p5 = p if nom == "las tres" else p5
+        rep.append([nom, len(ternas(rs)), real, round(float(nulo.mean()), 1), round(p, 4)])
+    guardar(RES / "prueba_ultimas_caras_ternas.csv", ["caras", "ternas", "ya_repetidas_en_otras", "esperadas", "p"], rep)
+    v = val["las tres"][FORMA]
+    ver = {"acuerdo_forma": round(v, 3), "P1": v >= 0.80, "P2": min(val[c][FORMA] for c in ("7a", "8b")) >= 0.85,
+           "P3": val["7b"][FORMA] < min(val[c][FORMA] for c in ("7a", "8b")), "P4": seg["las tres"] >= 0.97, "P5": p5 <= 0.01}
+    (RES / "prueba_ultimas_caras_veredicto.json").write_text(json.dumps(ver, indent=1) + "\n", encoding="utf-8")
+    for x in filas + dudas + rep:
+        print(*x, sep=" | ")
+    print(conf.most_common(12), ver, sep="\n")
+
+
+{"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()
+# Protocolo de transcripción (versión 3, 2026-12-23)
+
+Corrige las ambigüedades que señalaron los lectores de la prueba 5 en la [versión 2](protocolo_transcripcion_v2.md). Añade dos códigos,
+OB y SL, y aclara cuándo una barra junto a una vertical alta es un signo o dos.
+
+Se transcribe lo que se ve, sin suponer qué letra es ni qué lengua. Ejemplos de cada código en
+[`figuras/cartilla_signos_v3.png`](../figuras/cartilla_signos_v3.png).
+
+## Qué es un signo
+
+Cada renglón va sobre una línea horizontal incisa. Un signo es un **cuerpo** (lo que hay sobre la línea), con su **cola** (lo que baja de
+la línea) y sus **puntos**. Se anotan de izquierda a derecha según la foto; no dice nada del sentido de la lectura.
+
+- Trazos que se tocan por encima de la línea y encajan juntos en un código de la tabla son un solo signo.
+- Dos trazos cortos verticales sueltos son dos signos D1.
+- Una cola se asigna al cuerpo cuya vertical continúa. Una oblicua suelta bajo la línea se asigna al cuerpo a cuyo pie llega o del que
+  sale; si no toca ninguno, al más cercano. Un trazo nunca
+  se cuenta en dos signos: si continúa el lado de un cuerpo, es de ese cuerpo.
+- El realce de la foto dibuja los dos bordes de un trazo ancho. Dos líneas paralelas pegadas son un solo trazo.
+- Una barra larga suelta por encima de varios signos no es un signo ni un punto: se apunta «barra encima» en la nota del signo que
+  quede bajo su centro.
+- La línea incisa, las manchas, los brillos del borde y el agujero de la lámina no son signos. El sello pequeño sobre el primer
+  renglón de la 3b tampoco.
+
+## Cuerpos
+
+| Código | Forma |
+|:---:|---|
+| LA | Vertical alta sola |
+| LD | Vertical alta con un trazo que cae a la derecha desde la punta, y nada más |
+| LK | Vertical alta con dos trazos a la derecha: uno desde la punta y otro desde media altura |
+| LI | Vertical alta con un trazo que cae a la izquierda desde la punta (como un 1) |
+| HD | Vertical alta con barra a media altura hacia la derecha, con o sin pata al final |
+| HI | Lo mismo hacia la izquierda: pata, barra y vertical alta a la derecha |
+| DT | Dos verticales altas bajo una barra ancha |
+| DK | DT con un trazo oblicuo a la derecha de la segunda vertical |
+| D1 | Vertical corta sola (diente) |
+| TE | Barra con una sola pata, hacia el centro |
+| GR | Barra con una sola pata, en el extremo derecho |
+| PI | Barra con dos patas |
+| CR | Barra cruzada por una vertical que la rebasa, sin patas; el trazo corto del extremo derecho va incluido |
+| PC | Barra con dos patas, cruzada en medio por una vertical que la rebasa |
+| UN | Dos verticales unidas por una barra a media altura; al menos una rebasa la barra |
+| TR | Triángulo con la barra arriba y la punta en la línea |
+| CH | Ángulo con la punta arriba, sin nada dentro |
+| CG | Ángulo grande con uno o más trazos dentro |
+| OK | Oblicua que sube a la derecha, con un trazo que cae desde la punta y otro desde media altura |
+| RO | Rombo con patas: ángulos encajados que se cruzan |
+| NN | Oblicua que sube hasta la punta de una vertical (como media N) |
+| BA | Barra corta sobre un ángulo desplazado a su derecha: la barra asoma por la izquierda |
+| SP | Par de marcas cortas sin cuerpo, una sobre la línea y otra debajo; se anota con 0 puntos |
+| OB | Dos marcas cortas sobre la línea y una oblicua debajo, sin cuerpo; se anota con cola 0 y 0 puntos |
+| SL | Oblicua corta sola sobre la línea, que sube a la derecha y no toca otro trazo |
+| OT | Otra forma: describirla en la nota |
+| XX | Hay un signo, pero no se distingue |
+
+## Fronteras entre códigos parecidos
+
+- **D1 o LA.** LA sobresale claramente por encima de las barras de los signos vecinos; D1, no.
+- **TE o GR.** GR si la pata sale del último cuarto de la barra, a la derecha. En cualquier otro sitio, TE.
+- **PI o TR.** TR si las dos patas se juntan en la línea. Si llegan separadas, PI, aunque alguna esté inclinada.
+- **PI o UN.** UN solo si alguna vertical rebasa la barra al menos un cuarto de su altura. Vale aunque la otra no llegue a la línea.
+- **PC o CR.** PC si hay una pata a la izquierda que toca la barra; si no la hay, CR. La vertical central puede acabar en la barra o
+  llegar a la línea. Si el trazo de la izquierda no toca la barra, es un D1 aparte.
+- **RO, OK o CG.** RO si hay trazos que se cruzan, o dos ángulos completos encajados. OK si solo la oblicua izquierda llega a la línea
+  como lado grande y los demás trazos caen de ella, paralelos. CG si hay un ángulo completo con trazos dentro que no se cruzan.
+- **LI, NN o CH.** LI: vertical con un trazo que no llega a la línea. NN: vertical y oblicua, las dos hasta la línea. CH: dos oblicuas.
+- **HD o HI, o dos signos.** Un solo signo si la barra toca la vertical alta. Si queda cualquier hueco, son dos: LA y, aparte, TE, GR o PI.
+- **UN o HI.** HI si la vertical derecha es alta como un LA; UN si solo rebasa un poco la barra.
+- **PI o PC con marca en el centro.** Si la marca toca la barra, PC. Si queda un hueco, es un punto y el cuerpo es PI.
+- **Barra con una sola pata a la izquierda.** TE.
+
+## Colas
+
+| Código | Forma |
+|:---:|---|
+| 0 | Sin cola |
+| P | La vertical baja y acaba en un pie hacia la derecha |
+| B | La vertical baja y acaba en una barra a los dos lados; la parte izquierda mide al menos la mitad que la derecha. Si no, es P |
+| S | La vertical baja sin pie |
+| I | La vertical baja y una oblicua llega a su pie desde la izquierda |
+| D | La vertical baja y una oblicua sale de su pie hacia la derecha |
+| O | Otra: describirla en la nota |
+
+- **I o D sin tocar.** Valen también si la oblicua se queda cerca del pie sin llegar a tocarlo.
+- **Cola en V.** Dos oblicuas que se juntan bajo la línea, sin vertical que baje: O, con «V» en la nota.
+
+## Puntos
+
+Número de puntos sueltos encima del cuerpo y debajo de la línea (0, 1, 2, 3…). Cuentan las marcas cortas y separadas. En la duda entre
+punto y mancha, no se cuenta. Un punto se asigna al signo que tiene justo encima o debajo; si queda a medio camino, al de su izquierda.
+Una marca que toca el cuerpo no es un punto. Si un punto es dudoso, se escribe «punto dudoso» en la nota y no se toca la columna `duda`.
+
+## Archivo
+
+CSV con las columnas `cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota`:
+
+- `x`: posición del centro del cuerpo según la regla roja del recorte (píxeles de la foto original);
+- `duda`: 1 si el cuerpo o la cola no son seguros, 0 si lo son. Los puntos no cuentan aquí;
+- `nota`: breve, sin comas.
+
+Cada cara se transcribe dos veces, sin que una pasada vea la otra. La primera va del primer renglón al último y la segunda, al revés.
+Las dos pasadas no se corrigen después de compararlas.

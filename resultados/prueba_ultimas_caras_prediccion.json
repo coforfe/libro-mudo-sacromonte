@@ -1,0 +1,16 @@
+{
+ "prueba": 21,
+ "semilla": 20270021,
+ "medida_principal": "acuerdo en la forma (cuerpo y cola), las tres caras juntas, contando como fallo los signos que solo ve una pasada",
+ "referencia": "0.917 en 3b y 8a; 0.865 en 4a y 5a; 0.896 en 4b y 5b; 0.894 en 6a y 6b",
+ "predicciones": {
+  "P1": "el acuerdo en la forma es de 0.80 o más en las tres caras juntas",
+  "P2": "es de 0.85 o más en 7a y en 8b",
+  "P3": "en 7b, la peor conservada, es menor que en las otras dos",
+  "P4": "donde ninguna pasada duda, el acuerdo en la forma es de 0.97 o más",
+  "P5": "las ternas que se repiten en las otras ocho caras salen en estas tres más de lo esperado: p de 0.01 o menos"
+ },
+ "que_la_refutaria": "un acuerdo menor que 0.80, o que las ternas no reaparezcan",
+ "ya_visto": "las tres fotos y 10 de los 42 recortes, para colocar los renglones; ninguna transcripción",
+ "que_queda_fuera": "los grupos de signos grabados dentro de los tres sellos de 8b"
+}
