@@ -1,0 +1,15 @@
+{
+ "prueba": 22,
+ "semilla": 20270022,
+ "medida_principal": "parte de los signos con la forma (cuerpo y cola) mal leída, no vista o de más, en nueve renglones dibujados de solución conocida",
+ "predicciones": {
+  "P1": "cada lector se equivoca en el 15 % o menos de los signos",
+  "P2": "de los signos en que coinciden los dos, está mal el 5 % o menos",
+  "P3": "donde además nadie duda, está mal el 2 % o menos",
+  "P4": "la dificultad se parece a la real: los dos lectores coinciden entre el 80 y el 95 % en los dibujados (en las once caras, el 89 %)"
+ },
+ "que_la_refutaria": "más de un 15 % de errores por lector o más de un 5 % en lo coincidente: habría que revisar las pruebas 16, 18 y 19",
+ "limite_conocido": "los dibujos siguen el protocolo al pie de la letra, y los signos reales no siempre; una forma real mal definida en el protocolo no se detecta aquí",
+ "cambio_sobre_lo_preparado": "signos dibujados en vez de recortados: la solución de un recorte vendría de los mismos lectores",
+ "ya_visto": "tres muestras de dibujo hechas para ajustar la fuerza del trazo; ninguna lectura"
+}

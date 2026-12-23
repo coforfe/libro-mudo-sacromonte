@@ -57,3 +57,7 @@ prueba	archivo	sha256	fecha	sellado
 20	resultados/prueba_cola_al_registrar.py.txt	7e6785578ca8beaad93f789d4ca0bd48a4d61baf7caf552e3136f422e034d46f	2026-12-23T23:30:53+01:00	commit local propio, antes de comprobar
 20	resultados/prueba_cola_calibracion.csv	d992763e956d8af10dad5268d28133680a1e5c40c389007549f4928c5e23dd29	2026-12-23T23:30:53+01:00	commit local propio, antes de comprobar
 20	resultados/prueba_cola_perfiles.csv	4a9814b08ff319665e276b5c53b3c54b9527034ff133431dfb256b2a3fac1ac8	2026-12-23T23:30:53+01:00	commit local propio, antes de comprobar
+22	resultados/prueba_lectores_prediccion.json	941ea28ccf4082e85b6d0f16aeb363f4a3e859f1de8702ec0e271adf425559c9	2026-12-23T23:50:50+01:00	commit local propio, antes de comprobar
+22	resultados/prueba_lectores_al_registrar.py.txt	03db8ddf7042e54d6b54eccad1e987478c93e5327e17f744fc63d4571d5fd4c0	2026-12-23T23:50:50+01:00	commit local propio, antes de comprobar
+22	resultados/prueba_lectores_solucion.csv	fa8277232f920ab65ea9814a0f26dc6f99106949ecc9f9606cb71fd47e7e0cdb	2026-12-23T23:50:50+01:00	commit local propio, antes de comprobar
+22	resultados/prueba_lectores_origen.csv	3c9e310e20a1fca23340ead301537551c77bafc7fff9d35fcb6924a42f43cca0	2026-12-23T23:50:50+01:00	commit local propio, antes de comprobar
