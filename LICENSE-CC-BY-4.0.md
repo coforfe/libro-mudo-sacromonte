@@ -5,6 +5,7 @@ Copyright (c) 2026 Carlos Ortega
 Everything in this repository that is not code is licensed under the
 **Creative Commons Attribution 4.0 International licence (CC BY 4.0)**. This covers:
 
+- the introductions in `informes/`;
 - `README.md`, `README.es.md`, `informe_libro_mudo.md` and `informe_viabilidad.md`;
 - `datos/PROCEDENCIA.md` and the checksum lists in `datos/`;
 - the counts in `analisis/recuento_caras.csv`, the index in `docs/` and the results in `resultados/`;
@@ -19,10 +20,11 @@ credit, link to the licence and indicate if changes were made. Suggested credit:
 
 ## Third-party material
 
-- **Photographs of the lead tablets.** `figuras/xvii_3b_detalle.jpg` is a crop, with adjusted contrast, of a photograph by
+- **Photographs of the lead tablets.** `figuras/xvii_3b_detalle.jpg`, `figuras/cartilla_signos.png` and the images embedded in
+  `informes/` are crops, with adjusted contrast, of photographs by
   G. A. Wiegers and P. S. van Koningsveld, *Figures for The Lead Books of the Sacromonte and the Parchment of the Torre
   Turpiana* (Brill, 2023), https://doi.org/10.6084/m9.figshare.24138933.v1, licensed under
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the authors of the photograph when you reuse it.
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the authors of the photographs when you reuse them.
 - **Reference texts and the 2024 edition.** They are not included here. Each keeps its own licence, as listed in
   `datos/PROCEDENCIA.md`.
 

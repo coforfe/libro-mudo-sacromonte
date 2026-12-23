@@ -1,0 +1,356 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+3b,1,1,122,OT,0,1,1,1,dos puntos sin cuerpo al inicio
+3b,1,2,193,TE,P,0,0,0,
+3b,1,3,270,TE,0,0,0,1,trazo muy fino
+3b,1,4,305,CH,0,0,0,0,
+3b,1,5,369,D1,0,0,1,0,
+3b,1,6,430,LD,P,0,0,0,
+3b,1,7,500,CG,0,0,0,0,
+3b,1,8,603,D1,I,0,0,0,
+3b,1,9,633,D1,0,1,0,0,
+3b,1,10,675,LD,0,0,0,0,
+3b,1,11,780,TR,I,0,1,0,
+3b,1,12,866,PI,0,0,0,0,
+3b,1,13,940,LK,0,0,0,0,
+3b,1,14,1008,PI,0,0,0,1,barra a la izquierda y dos patas en angulo
+3b,1,15,1080,TR,0,0,1,1,lado derecho borroso
+3b,1,16,1147,UN,0,0,0,1,barra muy debil
+3b,1,17,1230,TR,0,0,1,0,
+3b,1,18,1299,PI,0,0,0,1,la pata izquierda rebasa un poco la barra
+3b,1,19,1363,TE,B,0,0,0,
+3b,1,20,1437,OT,0,1,1,1,dos puntos sin cuerpo al final
+3b,2,1,77,LA,P,0,0,0,
+3b,2,2,160,CG,0,0,0,1,lado izquierdo casi vertical
+3b,2,3,225,LD,0,0,0,0,
+3b,2,4,262,CG,0,0,0,1,contorno redondeado
+3b,2,5,304,LA,P,0,0,1,tambien llega oblicua desde la izquierda
+3b,2,6,372,D1,I,0,0,1,cuerpo muy corto
+3b,2,7,415,PI,0,0,0,0,
+3b,2,8,478,TE,0,0,2,0,
+3b,2,9,545,CH,P,0,0,0,
+3b,2,10,586,D1,0,1,0,1,punto pegado a la punta; podria ser vertical alta
+3b,2,11,635,TE,0,0,2,0,
+3b,2,12,684,D1,0,0,1,0,
+3b,2,13,713,LA,P,1,0,0,punto alargado a la derecha
+3b,2,14,782,CH,P,0,0,1,pie separado de la vertical
+3b,2,15,822,LA,P,0,0,0,
+3b,2,16,897,PI,I,0,0,0,
+3b,2,17,956,PI,0,2,0,0,
+3b,2,18,1008,D1,I,0,0,0,
+3b,2,19,1057,PI,0,0,0,1,la pata izquierda rebasa un poco la barra
+3b,2,20,1115,D1,0,1,0,0,
+3b,2,21,1145,LA,P,0,0,0,
+3b,2,22,1186,TE,0,0,2,0,
+3b,2,23,1240,LK,0,1,0,0,punto alargado a la derecha
+3b,2,24,1305,TR,I,0,0,1,posibles puntos debiles encima
+3b,2,25,1385,D1,I,0,0,0,
+3b,2,26,1437,OK,0,0,0,0,
+3b,2,27,1500,CH,P,0,0,0,
+3b,2,28,1536,LA,P,0,0,0,
+3b,2,29,1569,NN,D,0,0,0,
+3b,2,30,1648,TE,P,1,0,0,
+3b,2,31,1733,CH,I,1,0,1,
+3b,2,32,1798,PI,0,0,0,1,trazo corto sobre la barra
+3b,2,33,1866,PI,0,0,0,0,
+3b,2,34,1931,RO,0,0,0,1,duda con CG
+3b,2,35,1993,CH,0,0,0,0,
+3b,2,36,2047,D1,B,0,0,0,
+3b,3,1,64,LA,P,0,0,0,
+3b,3,2,127,CG,0,0,0,0,
+3b,3,3,206,PI,0,2,0,0,
+3b,3,4,278,LK,0,0,0,0,
+3b,3,5,335,LA,P,0,0,0,
+3b,3,6,363,D1,0,0,0,1,muy junto al siguiente; podria ser un solo trazo ancho
+3b,3,7,374,D1,0,0,1,1,muy junto al anterior
+3b,3,8,413,LD,0,0,0,0,
+3b,3,9,453,CR,0,3,0,0,
+3b,3,10,521,D1,I,0,0,0,
+3b,3,11,553,LA,P,0,0,0,
+3b,3,12,603,TR,0,0,0,0,
+3b,3,13,677,TE,B,0,0,0,
+3b,3,14,724,LA,P,0,0,0,
+3b,3,15,757,D1,0,3,0,1,puntos en columna; el mas alto dudoso
+3b,3,16,813,UN,0,0,0,0,
+3b,3,17,857,D1,0,0,0,0,
+3b,3,18,898,GR,0,0,0,1,punta sobre la barra; duda con CR
+3b,3,19,983,PI,I,0,0,0,
+3b,3,20,1055,OK,0,0,0,1,trazo corto extra a la derecha
+3b,3,21,1117,D1,0,0,1,1,oblicua corta unida al pie
+3b,3,22,1175,CH,S,0,0,0,
+3b,3,23,1267,D1,I,0,0,0,
+3b,3,24,1322,PI,0,0,1,1,punto bajo la pata izquierda
+3b,3,25,1404,TE,0,0,2,0,
+3b,3,26,1441,CH,P,0,0,0,
+3b,3,27,1478,HD,0,0,0,0,
+3b,3,28,1557,TE,0,0,2,0,
+3b,3,29,1612,LA,P,0,0,0,
+3b,3,30,1662,TR,0,0,1,0,
+3b,3,31,1727,TE,P,0,0,0,
+3b,3,32,1778,LA,P,0,0,0,
+3b,3,33,1838,PI,0,4,0,0,
+3b,3,34,1908,TR,0,0,1,0,
+3b,3,35,1985,D1,I,0,0,1,toca casi la barra siguiente
+3b,3,36,2033,CR,0,0,0,1,zona danada
+3b,3,37,2087,LA,P,0,0,0,
+3b,3,38,2128,D1,0,2,0,0,
+3b,3,39,2187,OK,0,0,0,0,
+3b,3,40,2260,PI,0,0,0,0,
+3b,4,1,132,LA,P,0,0,0,
+3b,4,2,205,OK,0,0,0,0,
+3b,4,3,253,D1,0,0,1,0,
+3b,4,4,304,PI,0,0,0,0,
+3b,4,5,387,D1,I,0,1,1,posible punto pequeno encima
+3b,4,6,415,LA,P,0,0,0,
+3b,4,7,457,PI,0,0,0,0,
+3b,4,8,518,PI,0,0,0,0,
+3b,4,9,586,D1,I,0,0,0,
+3b,4,10,604,LI,0,0,0,0,
+3b,4,11,645,LA,P,0,0,0,
+3b,4,12,680,D1,0,1,0,0,
+3b,4,13,755,CH,P,0,0,0,
+3b,4,14,807,D1,0,0,0,1,toca la barra siguiente
+3b,4,15,842,CR,0,1,0,1,la vertical no llega a la linea
+3b,4,16,897,LA,P,0,0,0,
+3b,4,17,973,D1,I,0,1,1,oblicua separada
+3b,4,18,1008,LA,P,0,0,0,
+3b,4,19,1057,TE,0,0,2,0,
+3b,4,20,1103,LI,0,0,0,0,
+3b,4,21,1142,LA,P,0,0,0,
+3b,4,22,1184,TR,0,0,1,0,
+3b,4,23,1249,TR,0,1,0,0,
+3b,4,24,1319,TE,B,0,0,0,
+3b,4,25,1365,LA,P,0,0,0,
+3b,4,26,1408,PI,0,3,0,0,
+3b,4,27,1467,NN,D,0,0,1,vertical de la cola muy debil
+3b,4,28,1554,TE,0,5,0,1,barra muy ancha y pata minima
+3b,4,29,1632,LA,P,0,0,0,
+3b,4,30,1692,D1,0,2,0,0,
+3b,4,31,1750,CR,0,0,0,0,
+3b,4,32,1808,D1,0,0,0,1,posible punto encima
+3b,4,33,1851,LA,P,0,0,0,
+3b,4,34,1917,RO,0,0,0,1,falta un trazo interior; duda con CG
+3b,4,35,1996,LD,0,0,0,0,
+3b,4,36,2052,LD,I,0,0,0,
+3b,4,37,2073,D1,0,1,0,1,punto alargado junto al signo anterior
+3b,4,38,2135,PI,0,0,0,0,
+3b,4,39,2206,TE,0,0,2,0,
+3b,4,40,2280,TR,0,1,0,1,punto dudoso
+3b,4,41,2336,LA,P,0,0,0,
+3b,4,42,2373,D1,0,1,0,0,
+3b,4,43,2428,PI,0,0,1,0,
+3b,4,44,2492,D1,I,1,0,1,punto a medio camino del anterior
+3b,5,1,143,TE,0,0,0,1,junto al agujero
+3b,5,2,197,LI,0,0,0,0,
+3b,5,3,246,LA,P,0,0,0,
+3b,5,4,295,TR,0,0,1,0,
+3b,5,5,377,TE,B,0,0,0,
+3b,5,6,416,LA,P,0,0,0,
+3b,5,7,471,PI,0,4,0,0,
+3b,5,8,535,OK,0,0,0,0,
+3b,5,9,577,D1,I,0,0,0,
+3b,5,10,615,LA,P,0,0,0,
+3b,5,11,677,PI,0,2,0,0,
+3b,5,12,737,UN,0,0,0,1,la vertical izquierda no baja de la barra
+3b,5,13,792,D1,0,0,0,1,doble contorno
+3b,5,14,826,PI,0,0,0,1,mancha encima
+3b,5,15,913,OK,0,0,0,0,
+3b,5,16,975,LD,0,0,0,0,
+3b,5,17,993,D1,0,1,0,0,
+3b,5,18,1013,D1,0,0,0,1,trazo debil
+3b,5,19,1067,CG,0,0,0,1,duda con OK mas CH
+3b,5,20,1137,HD,0,0,0,1,barra corta y pata que no llega a la linea
+3b,5,21,1248,OK,0,0,0,1,muy borroso
+3b,5,22,1290,D1,0,1,0,1,punto casi pegado
+3b,5,23,1347,D1,I,0,0,1,cola borrosa
+3b,5,24,1406,LI,I,0,0,0,
+3b,5,25,1465,NN,D,1,0,0,
+3b,5,26,1552,CR,0,3,0,0,
+3b,5,27,1615,D1,I,0,0,0,
+3b,5,28,1648,LA,P,0,0,0,
+3b,5,29,1690,D1,0,0,1,0,
+3b,5,30,1725,LA,P,0,0,0,
+3b,5,31,1773,LA,P,0,0,0,
+3b,5,32,1823,PI,0,0,0,0,
+3b,5,33,1875,D1,0,0,1,0,
+3b,5,34,1910,LA,P,0,0,0,
+3b,5,35,1973,LI,I,0,0,1,cola debil
+3b,5,36,2014,LA,P,0,0,0,
+3b,5,37,2055,TR,0,0,1,0,
+3b,5,38,2139,TE,B,0,0,0,
+3b,5,39,2187,LA,P,0,0,0,
+3b,5,40,2244,PI,0,4,0,0,
+3b,5,41,2311,TR,0,0,1,0,
+3b,5,42,2377,TE,0,0,2,0,
+3b,5,43,2452,TE,0,0,2,0,
+3b,5,44,2508,D1,0,0,1,0,
+3b,5,45,2555,OK,0,0,0,1,junto al borde
+3b,6,1,52,LI,I,0,0,0,
+3b,6,2,98,LA,P,0,0,0,
+3b,6,3,130,TR,0,0,0,1,falta el lado derecho
+3b,6,4,185,OK,0,0,0,0,
+3b,6,5,228,LI,0,0,0,0,
+3b,6,6,280,CH,P,0,0,0,
+3b,6,7,346,CH,0,0,0,1,el trazo derecho no llega a la linea
+3b,6,8,393,LI,I,0,0,0,
+3b,6,9,426,LA,P,0,0,0,
+3b,6,10,468,TR,0,0,1,0,
+3b,6,11,548,TE,B,0,0,0,
+3b,6,12,599,LA,P,0,0,0,
+3b,6,13,638,PI,0,4,0,0,
+3b,6,14,715,PC,0,0,0,0,
+3b,6,15,775,D1,0,1,0,0,
+3b,6,16,842,OK,0,0,0,0,
+3b,6,17,880,LA,P,0,0,0,
+3b,6,18,960,PI,I,0,0,1,pata derecha muy debil
+3b,6,19,988,LI,0,0,0,0,
+3b,6,20,1052,NN,D,0,0,1,duda con CH
+3b,6,21,1159,D1,I,1,0,0,
+3b,6,22,1195,LA,P,0,0,0,
+3b,6,23,1250,CR,0,0,0,0,
+3b,6,24,1318,D1,0,1,0,0,
+3b,6,25,1378,D1,I,0,1,1,vertical de la cola desplazada
+3b,6,26,1435,CR,0,3,0,0,
+3b,6,27,1528,CR,0,3,0,0,
+3b,6,28,1610,PI,0,0,0,0,
+3b,6,29,1685,GR,0,2,0,0,
+3b,6,30,1766,PI,I,0,0,0,
+3b,6,31,1810,LI,0,0,0,0,
+3b,6,32,1862,NN,D,0,0,0,
+3b,6,33,1992,PI,I,0,0,0,
+3b,6,34,2041,LI,0,0,0,0,
+3b,6,35,2105,PC,0,0,0,0,
+3b,6,36,2218,LD,I,0,0,1,oblicua suelta a su izquierda; no hay vertical bajo la linea
+3b,6,37,2280,D1,I,0,0,0,
+3b,6,38,2325,NN,D,0,0,1,vertical alta; la oblicua la toca bajo la punta
+3b,6,39,2428,OK,0,0,0,0,su oblicua se prolonga en la cola anterior
+3b,6,40,2488,GR,0,1,0,1,punto debil
+3b,6,41,2557,XX,I,0,0,1,solo se ve la cola junto al borde
+3b,7,1,45,LA,P,0,0,1,pie debil
+3b,7,2,98,D1,I,2,0,0,
+3b,7,3,147,PI,0,0,0,1,duda con TR
+3b,7,4,183,LA,P,0,0,0,
+3b,7,5,250,D1,I,0,0,0,
+3b,7,6,275,LA,P,0,0,0,
+3b,7,7,328,OK,0,0,0,0,
+3b,7,8,409,NN,D,0,0,0,
+3b,7,9,499,LA,P,0,0,0,
+3b,7,10,542,D1,0,2,1,1,marcas de arriba irregulares
+3b,7,11,608,PI,0,0,0,1,pata derecha debil
+3b,7,12,675,PI,0,0,0,1,barra a la izquierda y dos patas en angulo
+3b,7,13,758,PI,0,0,0,0,
+3b,7,14,806,GR,0,0,0,1,barra separada de la pata
+3b,7,15,868,D1,I,0,0,0,
+3b,7,16,912,NN,D,0,0,0,
+3b,7,17,1017,D1,I,0,0,1,toca la barra siguiente; duda con PC
+3b,7,18,1052,CR,0,3,0,1,
+3b,7,19,1122,LA,P,0,0,0,
+3b,7,20,1177,D1,0,0,1,0,
+3b,7,21,1218,DT,0,0,0,0,
+3b,7,22,1286,PI,0,0,0,1,barra a la izquierda y dos patas en angulo
+3b,7,23,1355,PI,0,2,0,0,
+3b,7,24,1392,LA,P,0,0,0,
+3b,7,25,1453,PI,0,0,0,1,barra a la izquierda y dos patas en angulo
+3b,7,26,1485,LI,0,0,0,0,
+3b,7,27,1543,PC,0,1,0,1,la vertical central no llega a la linea
+3b,7,28,1612,PI,0,1,0,0,
+3b,7,29,1660,D1,0,0,1,0,
+3b,7,30,1688,LI,0,0,0,0,
+3b,7,31,1739,NN,D,0,0,0,
+3b,7,32,1888,PI,I,2,1,0,
+3b,7,33,1977,RO,O,0,0,1,el lado derecho baja y forma una V con otra oblicua
+3b,7,34,2067,TE,0,2,0,1,pata descentrada
+3b,7,35,2100,LI,0,1,0,1,punto dudoso
+3b,7,36,2158,PC,0,1,0,1,la vertical central no llega a la linea
+3b,7,37,2214,NN,D,0,0,0,
+3b,7,38,2298,RO,0,0,0,0,su oblicua se prolonga en la cola anterior
+3b,7,39,2387,OK,0,0,0,0,
+3b,7,40,2434,D1,0,0,0,1,doble contorno; junto al borde
+3b,8,1,100,LA,P,0,0,0,
+3b,8,2,183,RO,0,0,0,0,
+3b,8,3,264,LA,P,0,0,0,
+3b,8,4,313,UN,0,2,0,1,duda con PI
+3b,8,5,358,LA,P,0,0,0,
+3b,8,6,418,TR,0,1,1,1,el punto toca la barra
+3b,8,7,486,TE,B,0,0,0,
+3b,8,8,532,LA,P,0,0,0,
+3b,8,9,588,PI,0,4,0,0,
+3b,8,10,661,CH,0,0,0,0,
+3b,8,11,725,TR,0,0,1,0,
+3b,8,12,770,LA,P,0,0,0,
+3b,8,13,813,D1,0,2,1,0,
+3b,8,14,868,CG,0,0,0,1,duda con OK
+3b,8,15,938,PI,0,0,0,1,pata izquierda muy corta
+3b,8,16,1013,PI,0,0,0,1,barra a la izquierda y dos patas en angulo
+3b,8,17,1068,D1,0,1,0,0,
+3b,8,18,1130,TE,0,0,2,0,
+3b,8,19,1188,CH,P,0,0,0,
+3b,8,20,1239,D1,0,0,0,0,
+3b,8,21,1287,TE,0,0,2,0,
+3b,8,22,1336,D1,0,0,1,0,
+3b,8,23,1368,LA,P,0,0,0,
+3b,8,24,1427,TR,0,0,0,0,
+3b,8,25,1512,PI,0,0,0,1,barra a la izquierda y dos patas en angulo
+3b,8,26,1588,TE,0,0,2,0,
+3b,8,27,1620,LI,0,0,0,0,
+3b,8,28,1680,PI,0,0,0,0,
+3b,8,29,1760,PI,0,0,0,0,mayor que los otros
+3b,8,30,1835,TR,0,1,0,0,
+3b,8,31,1917,TE,B,0,0,0,
+3b,8,32,1978,LA,P,0,0,0,
+3b,8,33,2026,PI,0,4,0,0,
+3b,8,34,2107,CH,0,0,0,0,
+3b,8,35,2173,TR,0,0,0,0,
+3b,8,36,2240,PI,0,0,0,1,junto al borde
+3b,9,1,67,LA,P,0,0,1,pie debil
+3b,9,2,117,CH,P,0,0,1,pie separado
+3b,9,3,163,RO,0,0,0,1,duda con CG
+3b,9,4,226,LI,I,0,0,0,
+3b,9,5,270,D1,0,1,0,0,
+3b,9,6,322,TR,0,0,1,1,lado izquierdo casi vertical; duda con PI
+3b,9,7,397,TE,0,0,2,0,
+3b,9,8,468,PI,0,0,0,0,
+3b,9,9,540,D1,I,0,0,1,dos oblicuas bajo la linea en V
+3b,9,10,593,TE,0,0,2,0,
+3b,9,11,656,PI,0,2,0,0,
+3b,9,12,696,LI,0,0,0,0,
+3b,9,13,733,LA,P,0,0,0,
+3b,9,14,780,GR,0,2,0,0,
+3b,9,15,856,TE,0,0,2,0,
+3b,9,16,886,LI,0,0,0,0,
+3b,9,17,921,LA,P,0,0,0,
+3b,9,18,957,TR,0,0,1,1,punto junto al pie anterior
+3b,9,19,1025,TE,S,0,0,0,
+3b,9,20,1086,PI,0,0,0,1,barra a la izquierda y dos patas en angulo
+3b,9,21,1128,LI,0,0,0,0,
+3b,9,22,1187,HD,0,0,1,0,
+3b,9,23,1243,D1,0,0,1,0,
+3b,9,24,1292,LK,0,0,0,0,
+3b,9,25,1355,PI,I,2,0,0,
+3b,9,26,1433,CH,P,0,0,0,
+3b,9,27,1488,UN,0,1,0,1,duda con HI
+3b,9,28,1568,LI,I,0,0,0,
+3b,9,29,1609,LA,P,0,0,1,pie como continuacion de la vertical
+3b,9,30,1712,CH,I,0,0,0,
+3b,9,31,1762,LA,P,0,0,0,
+3b,9,32,1792,HD,0,0,0,1,la barra asoma a la izquierda; doble contorno
+3b,9,33,1867,PI,0,0,0,0,
+3b,9,34,1932,LD,0,0,0,1,junto al borde
+3b,10,1,100,LA,P,0,0,0,
+3b,10,2,195,RO,0,0,0,0,
+3b,10,3,292,CH,S,0,0,1,trazo derecho muy debil
+3b,10,4,340,D1,0,0,1,0,
+3b,10,5,381,TR,0,1,0,1,lado izquierdo curvo
+3b,10,6,457,TE,B,0,0,0,
+3b,10,7,512,LA,P,0,0,0,
+3b,10,8,566,PI,0,2,0,0,
+3b,10,9,640,CR,0,3,0,0,
+3b,10,10,706,D1,0,0,1,0,
+3b,10,11,754,PI,0,0,0,1,pata izquierda manchada
+3b,10,12,817,LA,P,0,0,0,
+3b,10,13,857,PI,0,4,0,0,
+3b,10,14,935,CR,0,3,0,0,
+3b,10,15,1003,D1,0,0,1,0,
+3b,10,16,1065,TE,0,0,2,0,
+3b,10,17,1113,D1,0,0,1,0,
+3b,10,18,1175,OK,0,0,0,0,
+3b,10,19,1250,NN,I,0,0,1,oblicua corta y lejos de la vertical

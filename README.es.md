@@ -2,8 +2,11 @@
 
 [English](README.md) · **Español**
 
-> **Estado: solo hay un estudio de viabilidad.** Nada está transcrito ni descifrado, y todavía no se ha hecho ninguna prueba sobre
-> los signos del libro.
+> **Estado: primeras dos caras transcritas, de once.** Se anotan formas, no letras: nada está leído ni descifrado, y no se sabe si hay
+> un mensaje.
+
+**[Introducción: qué es el Libro Mudo, quién ha intentado leerlo y dónde estamos](informes/intro_es.html)** (HTML: hay que
+descargarlo y abrirlo en el navegador)
 
 **Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) ·
 [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
@@ -28,6 +31,8 @@
   comprobar. Si se confirma, «no hay mensaje» será un resultado tan válido como otro.
 - **Cuánto hay.** 98 renglones en 11 caras, contados en las 30 fotos publicadas. Son unos 2.800 signos, estimados a ojo (entre
   2.300 y 3.300).
+- **Se puede transcribir de forma repetible.** Dos lecturas independientes de las caras 3b y 8a coinciden en el 92 % de los signos
+  (prueba 1).
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
   transcripción (prueba 0). **Orden no quiere decir lengua:** un texto inventado a mano también puede tenerlo.
 
@@ -38,6 +43,27 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Prueba 1 · 23 de diciembre de 2026
+
+![Cartilla con un ejemplo real de cada forma: 21 cuerpos y 5 colas](figuras/cartilla_signos.png)
+
+*Las formas con que se transcribe: cuerpos sobre la línea y colas bajo ella. Son códigos descriptivos, no letras. Fotos: Wiegers y Van
+Koningsveld (Brill, 2023), CC BY 4.0; recortadas y con la luz igualada.*
+
+**En una frase:** dos lecturas independientes de las caras 3b y 8a dan casi lo mismo, así que se puede seguir transcribiendo.
+
+- **Coinciden en el 92 % de los signos** (cuerpo y cola). El mínimo para seguir era el 80 %, y por azar saldría un 6 %.
+- **Donde ningún lector dudó, coinciden:** 415 de 416 signos. Las diferencias están casi todas donde alguno dudó.
+- **Hay más formas que letras árabes:** 33 vistas dos o más veces, frente a 28 letras. Todavía no da la razón a los editores, porque las
+  letras árabes cambian de forma según su posición. Lo mide la prueba 3.
+
+**Predicciones que fallaron.** Una de cuatro: se esperaba un acuerdo de entre el 60 y el 80 %, y fue mayor.
+
+**Lo que no se puede afirmar.** Que la lectura sea la correcta. Los cuatro lectores son el mismo modelo de Claude y pueden compartir
+errores; la prueba 2 lo comprobará con otros. Las dos caras son, además, de las más claras.
 
 ---
 
@@ -56,22 +82,27 @@ El detalle, con las páginas de la edición, está en [`informe_viabilidad.md`](
 
 ## Todas las pruebas, en orden
 
-La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Libro Mudo empezarán en la 1.
+La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Libro Mudo empiezan en la 1.
 
 | Prueba | Pregunta | Veredicto |
 |:---:|---|---|
 | 0 | ¿Basta el texto para detectar orden entre signos? | **Sí**, si la transcripción no pasa de un 20 % de errores |
+| 1 | ¿Coinciden dos transcripciones independientes? | **Sí**, en el 92 % de los signos; falta probar con otros lectores |
 
 ## Lo siguiente
 
-1. Fijar la lista de signos con dos caras claras, la 3b y la 8a, anotando por separado la forma y los puntos.
-2. Transcribirlas dos veces por separado y medir el acuerdo. Si coincide menos del 80 % de los signos, parar o replantear.
-3. Transcribir el resto y sellar la predicción de la primera prueba: ¿hay orden entre signos vecinos?
-4. Comparar con las láminas en árabe legible de los otros plomos y con escrituras inventadas.
+1. Prueba 2: repetir la transcripción con lectores que no sean el mismo modelo.
+2. Prueba 3: contar los signos distintos y compararlos con el árabe, contando sus formas según la posición, y con el castellano.
+3. Prueba 4: medir si cada signo depende del anterior.
+4. Prueba 5: transcribir dos caras nuevas, la 4a y la 5a, con el protocolo corregido.
+5. Prueba 6: comprobar en ellas las reglas halladas en las dos primeras.
+
+El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
 ## Límites
 
-- El número de signos es una estimación, no un recuento.
+- Solo hay dos caras transcritas, y todas las lecturas son de un mismo modelo de Claude.
+- El número total de signos es una estimación, no un recuento.
 - El orden de las láminas y el sentido de la escritura no están verificados. Lo esperable es de derecha a izquierda, si imita al
   árabe.
 - La edición cuenta 16 láminas y las fotos muestran 15. No se sabe por qué.
@@ -86,6 +117,8 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | [`informe_libro_mudo.md`](informe_libro_mudo.md) | Registro de trabajo, prueba a prueba, con cada orden, cada semilla y cada decisión |
 | [`informe_viabilidad.md`](informe_viabilidad.md) | Estudio de viabilidad completo |
 | [`analisis/recuento_caras.csv`](analisis/recuento_caras.csv) | Contenido y número de renglones de cada cara |
+| [`informes/intro_es.html`](informes/intro_es.html) | Introducción: historia, intentos de lectura y situación actual |
+| [`analisis/protocolo_transcripcion.md`](analisis/protocolo_transcripcion.md) | Reglas de transcripción y códigos de cada forma |
 | [`docs/pruebas.csv`](docs/pruebas.csv) | Índice de las pruebas: título y veredicto (español e inglés), scripts, semillas, resultados y orden para repetirlas |
 | [`resultados/`](resultados/) | Resultados en CSV, con sus huellas en `SHA256SUMS` |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de cada archivo externo: URL, fecha, licencia y SHA-256 |
@@ -98,8 +131,9 @@ bajan con el primer script; los dos textos que usa la prueba 0, de las direccion
 ```bash
 python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
+python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0
+python3 -I analisis/verificar_resultados.py . repetir 0 1
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

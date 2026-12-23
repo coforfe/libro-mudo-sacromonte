@@ -1,0 +1,237 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+8a,1,1,100,LA,0,0,0,1,mitad superior muy fina
+8a,1,2,160,PC,0,0,0,1,central corta que no baja a la linea
+8a,1,3,205,LK,0,0,0,0,
+8a,1,4,284,NN,D,0,0,0,
+8a,1,5,372,RO,0,0,0,1,trazos interiores casi convergen; podria ser CG
+8a,1,6,448,NN,D,0,0,0,
+8a,1,7,508,LA,P,0,0,0,
+8a,1,8,565,PI,0,0,0,0,
+8a,1,9,653,RO,0,0,0,1,trazos interiores casi convergen; podria ser CG
+8a,1,10,735,RO,0,0,0,1,dos angulos cruzados con puntas separadas
+8a,1,11,820,TR,0,1,0,1,lado derecho tenue
+8a,1,12,876,PI,0,0,0,0,
+8a,1,13,950,OT,0,0,0,1,angulo con barra corta a la izquierda desde la punta
+8a,1,14,1014,CH,S,0,0,0,
+8a,1,15,1080,NN,D,0,0,0,
+8a,1,16,1145,GR,0,0,0,1,posible punto encima no contado
+8a,1,17,1228,UN,0,0,0,1,borde claro; trazos altos sobre la barra
+8a,1,18,1288,NN,D,0,0,0,
+8a,2,1,78,D1,I,0,1,1,borde de la lamina
+8a,2,2,138,PI,0,0,0,0,
+8a,2,3,224,CH,S,0,0,0,
+8a,2,4,288,CR,0,0,0,0,
+8a,2,5,391,D1,I,1,0,0,
+8a,2,6,425,LK,0,0,0,0,
+8a,2,7,495,D1,I,0,1,0,
+8a,2,8,542,GR,0,2,0,0,
+8a,2,9,585,D1,0,1,0,0,
+8a,2,10,618,TE,0,0,2,0,
+8a,2,11,693,CH,S,0,0,0,
+8a,2,12,753,TR,0,1,0,0,
+8a,2,13,838,D1,I,0,1,0,
+8a,2,14,890,GR,0,2,0,0,
+8a,2,15,960,CH,S,0,0,0,
+8a,2,16,1010,LK,O,0,0,1,oblicua suelta bajo la linea a la derecha
+8a,2,17,1108,TR,0,1,0,0,
+8a,2,18,1195,OT,0,0,0,1,angulo con barra corta a la izquierda desde la punta
+8a,2,19,1260,D1,I,1,0,0,
+8a,2,20,1322,CH,0,0,0,1,lado derecho tenue
+8a,2,21,1375,LA,P,0,0,0,
+8a,2,22,1430,UN,0,0,0,0,
+8a,2,23,1500,TE,S,0,0,0,
+8a,2,24,1608,D1,I,0,0,1,podria formar un solo signo con el siguiente
+8a,2,25,1632,TR,0,1,0,1,lado izquierdo pegado al signo anterior
+8a,2,26,1682,GR,0,2,0,0,
+8a,2,27,1772,RO,0,0,1,1,dos angulos cruzados con puntas separadas; trazo suelto debajo
+8a,2,28,1853,PC,0,1,0,1,central corta que no baja a la linea
+8a,3,1,122,OK,0,0,0,0,
+8a,3,2,203,CR,0,3,0,0,
+8a,3,3,273,PI,0,0,0,0,
+8a,3,4,327,TE,0,0,2,0,
+8a,3,5,403,CR,0,3,0,0,
+8a,3,6,462,LA,P,0,0,0,
+8a,3,7,525,CH,S,0,0,0,
+8a,3,8,587,TR,0,0,1,0,
+8a,3,9,644,TR,0,1,0,0,
+8a,3,10,725,CH,0,0,0,0,
+8a,3,11,777,DK,0,0,0,0,
+8a,3,12,846,D1,0,1,0,0,
+8a,3,13,918,D1,I,0,1,0,
+8a,3,14,965,PI,0,0,0,0,
+8a,3,15,1037,GR,0,2,0,0,
+8a,3,16,1105,NN,D,0,0,0,
+8a,3,17,1190,TE,0,0,2,0,
+8a,3,18,1290,PC,0,0,0,0,
+8a,3,19,1397,RO,0,0,0,1,dos angulos cruzados con puntas separadas
+8a,3,20,1457,LK,0,0,0,0,
+8a,3,21,1507,D1,0,1,0,1,punto tenue
+8a,3,22,1568,D1,I,1,0,0,
+8a,3,23,1612,TR,0,1,0,1,punto tenue
+8a,3,24,1670,CG,0,0,0,1,trazos interiores confusos
+8a,3,25,1735,GR,0,2,0,0,
+8a,3,26,1826,D1,I,0,1,0,
+8a,3,27,1875,PI,0,0,0,0,
+8a,3,28,1942,TR,0,1,0,0,
+8a,3,29,2023,TE,S,0,1,0,
+8a,3,30,2087,LA,P,0,0,0,
+8a,3,31,2162,PC,0,0,0,0,
+8a,3,32,2230,LK,0,0,0,1,trazos de la derecha tenues
+8a,4,1,95,CH,0,0,0,0,
+8a,4,2,160,DK,0,0,0,0,
+8a,4,3,262,TE,S,0,0,0,
+8a,4,4,358,PI,I,0,0,0,
+8a,4,5,416,GR,0,2,0,0,
+8a,4,6,455,LI,0,0,0,0,
+8a,4,7,510,PC,0,1,0,1,central corta que no baja a la linea
+8a,4,8,627,PC,I,0,0,1,central corta que no baja a la linea
+8a,4,9,708,GR,0,2,0,0,
+8a,4,10,772,PI,0,0,0,0,
+8a,4,11,855,CR,0,3,0,0,
+8a,4,12,938,CH,0,0,0,0,
+8a,4,13,1005,DK,0,0,0,0,
+8a,4,14,1100,NN,D,0,0,0,
+8a,4,15,1185,LA,P,0,0,0,
+8a,4,16,1255,RO,0,0,0,0,
+8a,4,17,1328,LI,0,0,0,0,
+8a,4,18,1430,PI,I,0,0,0,
+8a,4,19,1502,CH,0,1,0,1,posible punto debajo no contado
+8a,4,20,1575,TR,0,0,0,0,
+8a,4,21,1625,D1,0,0,1,0,
+8a,4,22,1653,LA,P,0,0,0,
+8a,4,23,1712,UN,0,0,0,0,
+8a,4,24,1773,LA,P,0,0,0,
+8a,4,25,1830,TR,0,0,1,0,
+8a,4,26,1873,OT,0,0,0,1,rombo alto sobre una pata corta
+8a,4,27,1942,UN,0,0,0,1,barra no visible
+8a,4,28,2065,GR,0,0,0,1,trazos confusos en la pata
+8a,4,29,2130,NN,D,0,0,1,oblicua izquierda poco clara
+8a,4,30,2235,D1,I,1,0,0,
+8a,4,31,2300,PC,0,1,0,1,central corta que no baja a la linea
+8a,4,32,2357,LK,0,0,0,0,
+8a,5,1,60,D1,S,0,1,1,borde de la lamina; muy tenue
+8a,5,2,103,GR,0,2,0,0,
+8a,5,3,165,CH,P,0,0,0,
+8a,5,4,208,LK,0,0,0,0,
+8a,5,5,287,NN,D,0,0,0,
+8a,5,6,372,TE,S,0,0,0,
+8a,5,7,438,D1,I,0,0,0,
+8a,5,8,495,NN,D,0,0,0,
+8a,5,9,556,D1,0,0,1,0,
+8a,5,10,590,LK,0,0,1,0,
+8a,5,11,677,LI,I,0,0,0,
+8a,5,12,709,LA,P,0,0,0,
+8a,5,13,763,TE,0,0,2,0,
+8a,5,14,818,LA,P,0,0,0,
+8a,5,15,883,PI,0,0,0,0,
+8a,5,16,935,NN,D,0,0,0,
+8a,5,17,995,LI,0,0,0,0,
+8a,5,18,1065,RO,0,0,0,1,dos angulos cruzados con puntas separadas
+8a,5,19,1150,LK,0,0,0,0,
+8a,5,20,1228,D1,I,0,1,0,
+8a,5,21,1284,PI,0,0,0,0,
+8a,5,22,1395,PI,I,0,0,0,
+8a,5,23,1462,RO,0,0,0,0,
+8a,5,24,1542,HI,0,1,0,0,
+8a,5,25,1625,D1,I,1,0,0,
+8a,5,26,1678,HD,0,0,1,1,punto de abajo tenue
+8a,5,27,1757,GR,0,2,0,0,
+8a,5,28,1828,LA,P,0,0,0,
+8a,5,29,1877,NN,D,0,0,0,
+8a,5,30,1940,D1,0,0,1,0,
+8a,5,31,1996,PI,0,0,0,0,
+8a,5,32,2045,LA,P,0,0,0,
+8a,5,33,2122,D1,I,0,1,0,
+8a,5,34,2182,GR,0,2,0,0,
+8a,5,35,2240,CH,P,0,0,0,
+8a,5,36,2287,LK,0,0,0,0,
+8a,5,37,2390,LI,I,2,0,1,puntos a la izquierda del cuerpo y bajos
+8a,5,38,2475,LA,D,0,0,1,junto al agujero; parte alta quiza perdida
+8a,6,1,76,D1,0,1,0,1,borde de la lamina
+8a,6,2,185,NN,D,0,0,0,
+8a,6,3,250,D1,0,0,1,0,
+8a,6,4,277,LK,0,0,0,0,
+8a,6,5,370,D1,I,0,1,1,punto pegado al pie de la cola
+8a,6,6,425,PI,0,0,0,0,
+8a,6,7,525,PI,I,0,0,0,
+8a,6,8,595,RO,0,0,0,1,trazos interiores no convergen del todo; podria ser CG
+8a,6,9,669,D1,S,0,1,0,
+8a,6,10,728,NN,D,0,0,0,
+8a,6,11,831,HI,0,1,0,0,
+8a,6,12,921,D1,I,1,0,0,
+8a,6,13,976,HD,0,0,1,0,
+8a,6,14,1057,GR,0,2,0,0,
+8a,6,15,1138,TE,S,0,0,0,
+8a,6,16,1235,TE,0,0,2,0,
+8a,6,17,1303,NN,D,0,0,0,
+8a,6,18,1418,PC,0,0,0,0,
+8a,6,19,1533,RO,0,0,0,1,dos angulos cruzados con puntas separadas
+8a,6,20,1592,LK,0,0,0,0,
+8a,6,21,1713,PI,I,0,0,0,
+8a,6,22,1797,RO,0,0,0,0,
+8a,6,23,1865,GR,0,2,0,0,
+8a,6,24,1937,GR,0,2,0,0,
+8a,6,25,1988,LI,0,0,0,0,
+8a,6,26,2038,NN,D,0,0,0,
+8a,6,27,2121,LA,P,0,0,0,
+8a,6,28,2184,LA,P,0,0,0,
+8a,6,29,2260,NN,D,0,0,0,
+8a,6,30,2340,D1,I,1,0,1,punto tenue
+8a,6,31,2380,TR,0,1,0,0,
+8a,6,32,2440,XX,0,0,0,1,se ve una oblicua larga; resto danado
+8a,7,1,152,D1,I,0,1,0,
+8a,7,2,237,NN,D,0,0,0,
+8a,7,3,352,CH,S,0,0,0,
+8a,7,4,410,LI,0,0,0,0,
+8a,7,5,461,HD,0,0,1,0,
+8a,7,6,515,LA,P,0,0,0,
+8a,7,7,565,CG,0,0,0,1,trazos interiores muy cortos; podria ser RO
+8a,7,8,640,GR,0,2,0,0,
+8a,7,9,718,TR,0,1,0,0,
+8a,7,10,797,PI,I,0,0,0,
+8a,7,11,872,CG,0,0,0,0,
+8a,7,12,968,D1,I,1,0,0,
+8a,7,13,1010,LA,P,0,0,0,
+8a,7,14,1049,D1,0,0,1,0,
+8a,7,15,1073,LK,0,0,0,0,
+8a,7,16,1145,D1,0,1,0,0,
+8a,7,17,1204,PI,0,0,0,0,
+8a,7,18,1297,CH,0,1,0,0,
+8a,7,19,1368,LA,P,0,0,0,
+8a,7,20,1477,OK,0,0,0,0,
+8a,7,21,1548,GR,0,2,0,0,
+8a,7,22,1605,LI,0,0,0,0,
+8a,7,23,1663,NN,D,0,0,0,
+8a,7,24,1737,LA,P,0,0,0,
+8a,7,25,1822,TE,0,0,0,1,marca debajo a la derecha no contada
+8a,7,26,1871,LA,P,0,0,1,el pie tambien baja a la izquierda; podria ser B
+8a,7,27,1927,PI,0,0,0,0,
+8a,7,28,1980,LI,0,0,0,0,
+8a,7,29,2060,RO,0,0,0,1,dos angulos encajados; zona gastada
+8a,7,30,2130,LK,0,0,0,1,trazo de la punta no visible
+8a,7,31,2235,LI,I,0,0,1,zona danada
+8a,7,32,2278,LA,P,0,0,1,zona danada; pie incompleto
+8a,8,1,146,TE,B,0,0,0,
+8a,8,2,825,OT,0,1,1,1,dos trazos cortos sin cuerpo; uno encima y otro debajo de la linea
+8a,8,3,911,PI,I,0,0,0,
+8a,8,4,985,LK,0,0,0,0,
+8a,8,5,1050,OT,0,1,1,1,dos trazos cortos sin cuerpo; uno encima y otro debajo de la linea
+8a,8,6,1638,HI,0,0,0,0,
+8a,8,7,1933,TE,S,0,0,1,borde de la lamina; barra tenue
+8a,9,1,118,CH,0,0,0,1,borde de la lamina; lado derecho casi perdido
+8a,9,2,218,CH,S,0,0,0,
+8a,9,3,292,PI,0,0,0,0,
+8a,9,4,365,NN,D,0,0,0,
+8a,9,5,490,CH,0,0,0,0,
+8a,9,6,545,DK,0,0,0,0,
+8a,9,7,658,UN,0,0,0,0,
+8a,9,8,738,TR,0,0,0,1,lado izquierdo muy abierto y separado de la barra
+8a,9,9,822,LI,0,0,0,0,
+8a,9,10,882,UN,P,0,0,0,
+8a,9,11,975,D1,I,0,1,0,
+8a,9,12,1007,LA,P,0,0,0,
+8a,9,13,1070,CH,S,0,0,0,
+8a,9,14,1148,RO,0,0,0,0,
+8a,9,15,1235,CR,0,0,0,0,
+8a,9,16,1307,LA,0,0,0,0,
+8a,9,17,1390,TE,0,0,0,1,borde de la lamina
