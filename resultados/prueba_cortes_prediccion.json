@@ -1,0 +1,13 @@
+{
+ "prueba": 13,
+ "semilla": 20270013,
+ "medida_principal": "veces que las unidades de tres signos o más, halladas en las seis primeras caras, salen en 6a y 6b, frente a textos que solo siguen las parejas de 6a y 6b",
+ "visto_en_los_controles": "con este tamaño los cortes no son fiables: en textos reales se acierta alrededor de un tercio de los que se proponen",
+ "predicciones": {
+  "P1": "las unidades reaparecen en 6a y 6b más de lo esperado: p de 0.01 o menos",
+  "P2": "en las seis caras hay más unidades repetidas que en textos que solo siguen las parejas de vecinos: p de 0.01 o menos",
+  "P3": "el largo medio de las unidades del libro cae entre el 5 y el 95 % de alguno de los textos reales"
+ },
+ "que_la_refutaria": "que las unidades no reaparezcan en 6a y 6b",
+ "ya_visto": "la prueba 9, que da lo mismo con ternas en 4b y 5b; de 6a y 6b, solo el acuerdo entre lectores"
+}

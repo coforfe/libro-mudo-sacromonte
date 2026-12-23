@@ -1,0 +1,10 @@
+texto,veces_el_tamano,textos,precision,cobertura,F,F_al_azar,largo_medio,largo_5,largo_95
+"castellano, letras",1,24,0.366,0.779,0.497,0.315,1.792,1.71,1.87
+"castellano, letras",2,12,0.372,0.833,0.515,0.315,1.746,1.7,1.8
+"castellano, letras",5,8,0.395,0.867,0.543,0.32,1.745,1.71,1.79
+"árabe, letras",1,24,0.311,0.751,0.44,0.315,1.678,1.57,1.76
+"árabe, letras",2,12,0.3,0.827,0.44,0.324,1.521,1.47,1.58
+"árabe, letras",5,8,0.313,0.888,0.462,0.336,1.45,1.4,1.5
+"árabe, letras sin puntos",1,24,0.283,0.707,0.404,0.317,1.638,1.54,1.72
+"árabe, letras sin puntos",2,12,0.285,0.812,0.422,0.33,1.468,1.38,1.52
+"árabe, letras sin puntos",5,8,0.271,0.834,0.408,0.33,1.398,1.36,1.43
