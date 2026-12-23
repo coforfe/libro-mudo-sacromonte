@@ -1,0 +1,15 @@
+{
+ "prueba": 15,
+ "semilla": 20270015,
+ "medida_principal": "acuerdo en la forma (cuerpo y cola), 6a y 6b juntas, contando como fallo los signos que solo ve una pasada",
+ "referencia": "0.917 en 3b y 8a con la versión 1 del protocolo; 0.865 en 4a y 5a con la versión 2; 0.896 en 4b y 5b con la versión 3",
+ "predicciones": {
+  "P1": "el acuerdo en la forma es de 0.80 o más",
+  "P2": "también lo es en cada una de las dos caras",
+  "P3": "queda entre 0.85 y 0.93: el acuerdo ya no depende de cambiar el protocolo",
+  "P4": "donde ninguna pasada duda, el acuerdo en la forma es de 0.97 o más",
+  "P5": "el acuerdo es mayor en 6b que en 6a, cuya mitad inferior está más gastada"
+ },
+ "que_la_refutaria": "un acuerdo menor que 0.80: el protocolo solo serviría para las caras más claras",
+ "ya_visto": "las dos fotos y 8 de los recortes, para colocar los renglones; ninguna transcripción"
+}
