@@ -5,14 +5,16 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-23)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 11.
-- Transcritas dos veces las caras **3b, 8a, 4a, 5a, 4b y 5b**: 56 de los 98 renglones, unos 1.840 signos. Faltan cinco caras con renglones.
-- **Los signos siguen un orden, se repiten secuencias enteras y las dos cosas valen en caras distintas** (pruebas 4, 6, 7 y 9).
-- **Se parece a una lengua y no a tres inventos sencillos** (prueba 11). Pero un repertorio de palabras inventadas daría lo mismo.
+- Hecho: estudio de viabilidad y pruebas 0 a 16.
+- Transcritas dos veces las caras **3b, 8a, 4a, 5a, 4b, 5b, 6a y 6b**: 75 de los 98 renglones, unos 2.400 signos. Faltan 7a, 7b y 8b.
+- **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9 y 13).
+- **Se parece a una lengua más que a los inventos probados**, incluidos los repertorios de palabras inventadas (prueba 12). Un invento hecho a
+  medida todavía puede pasar.
+- **No encaja ninguna clave sencilla** en árabe, castellano ni latín (prueba 16).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 12 a 16, al final de «Pruebas».
+- Siguiente: las pruebas 17 a 21, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -446,17 +448,182 @@ predicciones se cumplen.
 - Un falsario que repitiera palabras inventadas daría lo mismo. Eso es lo que hay que separar ahora (prueba 12).
 - Los inventos son de ordenador; faltan textos inventados por personas.
 
-### Pruebas preparadas (12 a 16)
+### Prueba 12 · ¿Se distingue una lengua de un repertorio de palabras inventadas? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_repertorio.py` `analisis/inventos.py` `analisis/anadido_invento_a_medida.py`
+- **Semilla:** 20270012
+- **Orden:** `python3 -I analisis/prueba_repertorio.py . calibrar ; python3 -I analisis/prueba_repertorio.py . comprobar ; python3 -I analisis/anadido_invento_a_medida.py .`
+- **Resultados:** `resultados/prueba_repertorio.csv` `resultados/prueba_repertorio_mas_parecidos.csv` `resultados/prueba_repertorio_calibracion.csv` `resultados/prueba_repertorio_veredicto.json` `resultados/prueba_repertorio_a_medida.csv`
+- **Predicción sellada:** `resultados/prueba_repertorio_prediccion.json`
+
+**Antes de mirar.** La prueba 11 dejó un agujero: un repertorio de palabras sin sentido pasaba por lengua. Aquí se comparan siete medidas (cuánto
+depende cada signo de los cuatro anteriores, cuánto se repite y a qué distancia) con las de 1.050 textos reales y 1.800 inventados de seis tipos,
+todos con el trazado del libro. Decide la mayoría entre los 15 más parecidos. En la calibración acierta el 95,7 %. Predicciones: P1, el libro
+queda del lado de la lengua; P2, con 0,9 o más; P3, en ningún tipo de invento llega al 1 % la parte de textos tan cercanos al libro como lo
+están entre sí dos textos de una misma lengua. Sellada en el commit `a7facdb`.
+
+**Resultado.** **El libro queda del lado de la lengua también frente a repertorios inventados.** Las tres predicciones se cumplen.
+
+- Los 15 textos más parecidos son de lengua: 12 en árabe contado por letras y 3 en árabe sin puntos.
+- Quedan cerca del libro el 49 % de los textos en árabe por letras, el 35 % en árabe sin puntos y el 9 % en castellano. De los inventados,
+  el 0,7 % o menos.
+- **Añadido después de verlo:** se hicieron dos inventos a medida para parecerse al libro. Uno sigue costumbres que miran los dos signos
+  anteriores y evita repetir signo; el otro es un repertorio cuidado de 300 a 5.000 palabras. Pasan por lengua el 70 y el 69 % de las veces, y
+  quedan cerca del libro el 19 y el 10 %. Con ellos en la comparación, 12 de los 15 más parecidos siguen siendo de lengua.
+
+**Límite.**
+
+- Solo vale contra los inventos probados. Con un tipo que no ha visto, acierta entre el 33 y el 100 % de las veces.
+- Un invento hecho a medida puede engañarla. Lo que se puede decir es que tendría que ser elaborado.
+- Parecerse al árabe en estas medidas no identifica la lengua: solo se ha comparado con árabe y castellano.
+
+### Prueba 13 · ¿Se puede cortar el texto en unidades parecidas a palabras? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_cortes.py` `analisis/cortes.py`
+- **Semilla:** 20270013
+- **Orden:** `python3 -I analisis/prueba_cortes.py . calibrar ; python3 -I analisis/prueba_cortes.py . comprobar`
+- **Resultados:** `resultados/prueba_cortes.csv` `resultados/prueba_cortes_unidades.csv` `resultados/prueba_cortes_calibracion.csv` `resultados/prueba_cortes_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_cortes_prediccion.json`
+
+**Antes de mirar.** Un método que busca solo las unidades que más se repiten corta textos reales sin espacios, cuyos cortes se conocen. Después corta
+las seis primeras caras. Predicciones: P1, las unidades de tres signos o más reaparecen en 6a y 6b más que en textos que solo siguen las
+parejas de vecinos de esas caras (p de 0,01 o menos); P2, en las seis caras hay más unidades repetidas que en esos textos; P3, su largo medio
+es como el de algún texto real. Sellada en el commit `258a2b8`, con 6a y 6b ya transcritas pero sin haber mirado más que el acuerdo entre
+lectores.
+
+**Resultado.** **No se puede cortar con fiabilidad**, aunque **hay secuencias que reaparecen en las caras nuevas**. Las tres predicciones se
+cumplen.
+
+| Texto real | Tamaño, en veces el de las seis caras | Cortes propuestos que son buenos (%) | Cortes verdaderos hallados (%) |
+|---|:---:|:---:|:---:|
+| Castellano, letras | 1 | 37 | 78 |
+| Castellano, letras | 5 | 40 | 87 |
+| Árabe, letras | 1 | 31 | 75 |
+| Árabe, letras | 5 | 31 | 89 |
+| Árabe, letras sin puntos | 1 | 28 | 71 |
+| Árabe, letras sin puntos | 5 | 27 | 83 |
+
+- En los textos reales, unos dos de cada tres cortes propuestos son falsos. Tener cinco veces más texto apenas lo arregla.
+- En el libro, las unidades halladas en seis caras salen 14 veces en 6a y 6b, frente a unas 6,4 esperadas (p = 0,009).
+- Hay 47 unidades distintas que se repiten en las seis caras, frente a unas 26 esperadas (p = 0,005).
+
+**Límite.** Estas unidades **no son palabras**: con este método, en un texto real, la mayoría tampoco lo serían. Lo que añade la prueba es que las
+repeticiones de la 7 y la 9 se cumplen en dos caras más.
+
+### Prueba 14 · ¿Hay signos que sean variantes de uno mismo? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_variantes.py` `analisis/anadido_variantes_pocas.py`
+- **Semilla:** 20270014
+- **Orden:** `python3 -I analisis/prueba_variantes.py . calibrar ; python3 -I analisis/prueba_variantes.py . comprobar ; python3 -I analisis/anadido_variantes_pocas.py .`
+- **Resultados:** `resultados/prueba_variantes.csv` `resultados/prueba_variantes_parejas.csv` `resultados/prueba_variantes_calibracion.csv` `resultados/prueba_variantes_veredicto.json` `resultados/prueba_variantes_pocas.csv`
+- **Predicción sellada:** `resultados/prueba_variantes_prediccion.json`
+
+**Antes de mirar.** Si dos signos son maneras de escribir lo mismo, deben llevar vecinos parecidos. Se compara cada pareja de signos frecuentes (12
+veces o más) en las ocho caras. Control positivo: textos reales con dos signos por letra. Negativos: grupos de letras al azar, y letras árabes
+que solo se distinguen por los puntos. Predicciones: P1, las parejas de igual cuerpo y distinta cola se parecen más que las demás (p de 0,01 o
+menos); P2, también sin las que han confundido los lectores; P3, ninguna pareja supera el umbral de equivalencia. Sellada en el commit
+`fa06933`.
+
+**Resultado.** **No: cambiar la cola cambia el uso del signo.** Fallan P1 y P2; se cumple P3.
+
+| Parejas comparadas con las demás | Número de parejas | Área (0,5 es azar) | p |
+|---|:---:|:---:|:---:|
+| Igual cuerpo, distinta cola | 9 | 0,55 | 0,64 |
+| Igual cuerpo, sin las confundidas por los lectores | 7 | 0,57 | 0,54 |
+| Igual cola, distinto cuerpo | 110 | 0,56 | 0,07 |
+
+- En los controles con dos signos por letra, el área es de 0,92 a 0,97 y se detecta siempre.
+- La pareja más parecida es TE.B y TE.S, la misma forma con dos colas (nota 7,1). Queda lejos del umbral (23,1), que es exigente. Es la
+  única candidata a ser un mismo signo.
+- **Añadido después de verlo:** el libro solo tiene nueve parejas de este tipo. Con nueve parejas, los controles se siguen detectando en los 120
+  textos probados.
+
+**Límite.** Solo entran 24 signos frecuentes. No descarta variantes entre signos raros ni entre cuerpos distintos que se escriban igual de vez
+en cuando. Y que la cola cambie el uso no dice qué significa.
+
+### Prueba 15 · ¿Se mantiene el acuerdo en 6a y 6b? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_caras_6a_6b.py` `analisis/recortar_renglones.py`
+- **Semilla:** 20270015
+- **Orden:** `python3 -I analisis/prueba_caras_6a_6b.py . comprobar`
+- **Resultados:** `resultados/prueba_caras_6a_6b.csv` `resultados/prueba_caras_6a_6b_seguros.csv` `resultados/prueba_caras_6a_6b_confusiones.csv` `resultados/prueba_caras_6a_6b_veredicto.json` `resultados/prueba_caras_6a_6b_6a_pasada1.csv` `resultados/prueba_caras_6a_6b_6a_pasada2.csv` `resultados/prueba_caras_6a_6b_6b_pasada1.csv` `resultados/prueba_caras_6a_6b_6b_pasada2.csv`
+- **Predicción sellada:** `resultados/prueba_caras_6a_6b_prediccion.json`
+
+**Antes de mirar.** Cuatro lectores del mismo modelo, dos por cara, con la versión 3 del protocolo sin ningún cambio; la segunda lectura va del
+último renglón al primero. Predicciones: P1, un acuerdo de 0,80 o más; P2, también en cada cara; P3, entre 0,85 y 0,93; P4, 0,97 o más donde
+nadie duda; P5, mayor en 6b que en 6a. Sellada en el commit `5898e14`, antes de transcribir.
+
+**Resultado.** **Sí: el acuerdo es del 89 %.** Las cinco predicciones se cumplen.
+
+| Acuerdo | 6a | 6b | Las dos |
+|---|:---:|:---:|:---:|
+| Cuerpo | 0,917 | 0,926 | 0,921 |
+| **Forma (cuerpo y cola)** | **0,886** | **0,903** | **0,894** |
+| Puntos | 0,907 | 0,961 | 0,932 |
+| Forma, donde nadie duda | 0,985 | 1,000 | 0,992 |
+| Signos emparejados | 284 | 254 | 538 |
+
+- Con las tres versiones del protocolo, el acuerdo en ocho caras va del 87 al 92 %.
+- Ya hay unos 2.400 signos en ocho caras; las dos lecturas coinciden en unos 2.100.
+- Se revisó el trabajo de los cuatro lectores: ninguno abrió la lectura de otro.
+
+**Límite.** Los lectores son el mismo modelo y pueden compartir errores. En 6a hay más dudas (una de cada cuatro) que en 6b (una de cada seis).
+
+### Prueba 16 · ¿Encaja una clave sencilla? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_clave.py` `analisis/claves.py` `analisis/inventos.py` `analisis/anadido_clave_estable.py`
+- **Semilla:** 20270016
+- **Orden:** `python3 -I analisis/prueba_clave.py . calibrar ; python3 -I analisis/prueba_clave.py . comprobar ; python3 -I analisis/anadido_clave_estable.py .`
+- **Resultados:** `resultados/prueba_clave.csv` `resultados/prueba_clave_controles.csv` `resultados/prueba_clave_calibracion.csv` `resultados/prueba_clave_veredicto.json` `resultados/prueba_clave_estable.csv`
+- **Predicción sellada:** `resultados/prueba_clave_prediccion.json`
+
+**Antes de mirar.** Busca la mejor clave que lleve cada signo a una letra, con uno o varios signos por letra, en 3b, 8a, 4a y 5a. Luego la mide en
+4b, 5b, 6a y 6b, frente a dos rivales sin clave: la frecuencia de cada signo y las costumbres con los dos anteriores. Prueba árabe con y sin
+puntos, castellano y latín, en los dos sentidos y con tres maneras de contar signos: 24 combinaciones. Positivos: textos reales escritos con
+signos cambiados, también de otro libro. Negativos: los seis inventos, textos con las parejas del libro y la lengua equivocada. El umbral de
+cada lengua es el mejor de sus 252 o 276 negativos. Predicciones: P1, ninguna combinación pasa; P2, la mejor es árabe; P3, los controles con un
+signo por letra se detectan el 95 % o más. Sellada en el commit `9f9ae40`, con 6a y 6b transcritas pero sin haber mirado más que el
+acuerdo entre lectores.
+
+**Resultado.** **No encaja ninguna clave sencilla.** Pero **P1 falla**: una de las 24 combinaciones pasa el umbral, por muy poco. P2 y P3 se cumplen.
+
+| Lengua | Mejor ventaja en el libro | Umbral | Textos con clave, un signo por letra (mediana) |
+|---|:---:|:---:|:---:|
+| Árabe sin puntos | −0,131 | −0,139 | 0,194 y 0,101 |
+| Árabe | −0,256 | −0,248 | 0,326 y 0,107 |
+| Latín | −0,315 | −0,121 | 0,145 |
+| Castellano | −0,408 | −0,217 | 0,275 |
+
+*Ventaja por signo sobre el mejor rival, en logaritmos. Por debajo de cero, la clave predice peor que no tener clave. En árabe, el segundo valor es
+de otro libro.*
+
+- En las 24 combinaciones, la clave predice **peor** que no tener ninguna. La que pasa es árabe sin puntos, de derecha a izquierda, contando también
+  los puntos.
+- **Añadido después de verlo:** se buscó esa clave 20 veces desde puntos distintos. En un texto con clave, dos búsquedas coinciden en casi
+  todos los signos (entre 0,77 y 1). En el libro coinciden en 0,30, como en textos sin clave (entre 0,21 y 0,31). No hay una clave: hay veinte
+  distintas. Lo que pasó el umbral se explica por azar.
+- En los controles, el método recupera más del 97 % de las letras con un signo por letra.
+
+**Límite.**
+
+- Descarta un signo por letra, o varios signos por letra, en esas lenguas y con un texto parecido a los de control. No descarta signos que no
+  digan nada, sílabas, palabras, claves que cambien, otras lenguas ni castellano escrito con letras árabes.
+- Con dos signos por letra y otro libro en árabe, la detección baja al 75 %.
+- Los errores de lectura se simulan al 5 % y al azar. Si los lectores comparten más errores, el método podría no ver una clave que existe. Lo
+  mide la prueba 17.
+- No se propone ninguna lectura.
+
+### Pruebas preparadas (17 a 21)
 
 Diseñadas el 2026-12-23. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 12 | ¿Se distingue una lengua de un repertorio de palabras inventadas que se repiten? | Positivo: textos reales, a los que siguen apareciendo palabras nuevas y variantes de las ya vistas. Negativo: repertorios inventados, también evitando repetirse | Que los dos controles no se separen con este tamaño, o que el libro quede entre ambos | Las seis caras |
-| 13 | ¿Se puede cortar el texto en unidades parecidas a palabras? | Positivo: textos reales sin espacios, cuyos cortes se conocen. Negativo: textos que solo siguen las parejas de vecinos | Que los cortes no acierten en los textos reales, o que no se repitan en caras no usadas | Las seis caras |
-| 14 | ¿Hay signos que sean variantes de uno mismo? | Positivo: formas árabes de una misma letra y textos con dos signos por letra. Negativo: letras distintas | Que no se recuperen las variantes conocidas de los controles | Las seis caras |
-| 15 | ¿Se mantiene el acuerdo en otras dos caras, la 6a y la 6b? | Como en las pruebas 5 y 8 | Un acuerdo menor del 80 % | Fotos ya guardadas |
-| 16 | ¿Encaja una clave sencilla, un signo por letra, en árabe o en castellano? | Positivo: textos reales escritos con signos cambiados, del mismo tamaño. Negativo: textos inventados y claves al azar | Que la clave hallada en cuatro caras no valga en las demás. Sin eso no se propondrá ninguna lectura | Resultados de la 14 y la 15 |
+| 17 | ¿Cuántos errores de lectura aguanta la prueba de la clave? | Positivo: textos con clave y del 5 al 40 % de errores, al azar y siempre entre los mismos signos. Negativo: los de la 16 | Que deje de detectar claves con los errores que ya sabemos que hay: la 16 no serviría | Textos de control y las confusiones entre lectores |
+| 18 | ¿Encaja una clave sencilla en castellano escrito con letras árabes, como lo escribían los moriscos, o en otras lenguas? | Positivo: el *Quijote* pasado a letras árabes con reglas fijas, y textos en italiano, catalán y hebreo. Negativo: los de la 16 | Que ninguna pase el umbral, corregido por el número de intentos | Ocho caras y textos del proyecto Voynich, ya guardados |
+| 19 | ¿Hay signos que no digan nada, puestos para despistar? | Positivo: textos con clave y del 10 al 30 % de signos nulos. Negativo: los mismos sin nulos | Que quitar signos no mejore la clave en caras no usadas | Ocho caras |
+| 20 | ¿De qué depende la cola: del signo que la lleva, del vecino o del lugar en el renglón? | Positivo: formas árabes, que cambian según la posición. Negativo: colas repartidas al azar | Que la cola no dependa de nada, fuera de su cuerpo | Ocho caras |
+| 21 | ¿Se mantienen el acuerdo y las repeticiones en las tres caras que faltan (7a, 7b y 8b)? | Como en las pruebas 9 y 15 | Un acuerdo menor del 80 %, probable en 7b, la peor conservada; o que las secuencias no reaparezcan | Fotos ya guardadas |
 
 Pendiente de la persona usuaria:
 
@@ -475,17 +642,19 @@ Pendiente de la persona usuaria:
 | 2026-12-23 | Versión 2 del protocolo, en archivo aparte | La 1 quedó sellada con la prueba 1 |
 | 2026-12-23 | Versión 3 del protocolo, también en archivo aparte | La 2 quedó sellada con la prueba 5 |
 | 2026-12-23 | Medir en la prueba 9 cuánto ayudan dos signos anteriores, en vez de contar ternas ya vistas | Con los controles, la primera medida detectaba bastantes menos textos reales |
+| 2026-12-23 | Medir la clave de la prueba 16 frente a dos rivales sin clave | Medida solo frente a las frecuencias, algunos inventos pasaban por textos con clave |
+| 2026-12-23 | Copiar del proyecto Voynich dos textos latinos y uno árabe | La clave necesita controles de otro libro; ya estaban guardados y no hubo descargas |
 | 2026-12-23 | Introducción en HTML; el resto, sin informes HTML por ahora | Con pocas pruebas bastan este registro y los README |
 
 ## Reproducir
 
-Desde la raíz del repositorio, con Python 3.11 y numpy 2.4. Antes hay que tener los archivos de
+Desde la raíz del repositorio, con Python 3.11 y numpy 2.4; desde la prueba 13, también scipy 1.17 y numba 0.65. Antes hay que tener los archivos de
 [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md).
 
 ```bash
 python3 -I analisis/descargar_laminas.py . XVII          # fotos: 115,6 MB; si ya están, solo comprueba las huellas
 python3 -I analisis/potencia.py .                        # prueba 0, alrededor de un minuto
-python3 -I analisis/recortar_renglones.py .              # recortes de las seis caras, unos segundos
+python3 -I analisis/recortar_renglones.py .              # recortes de las ocho caras, unos segundos
 python3 -I analisis/generar_cartilla.py .                # figuras/cartilla_signos.png; con «. _v2» o «. _v3», las otras versiones
 python3 -I analisis/prueba_acuerdo_transcripcion.py . calibrar
 python3 -I analisis/prueba_acuerdo_transcripcion.py . comprobar   # prueba 1, unos 40 s
@@ -502,6 +671,14 @@ python3 -I analisis/prueba_secuencias_nuevas.py . comprobar       # prueba 9, 20
 python3 -I analisis/prueba_sentido.py . comprobar                 # prueba 10, unos segundos
 python3 -I analisis/prueba_lengua_o_invento.py . comprobar        # prueba 11, 25 s
 python3 -I analisis/anadido_otros_inventos.py .                   # añadido a las pruebas 9 y 11, un minuto
+python3 -I analisis/prueba_repertorio.py . comprobar              # prueba 12; «calibrar» primero
+python3 -I analisis/anadido_invento_a_medida.py .                 # añadido a la prueba 12
+python3 -I analisis/prueba_cortes.py . comprobar                  # prueba 13, unos segundos
+python3 -I analisis/prueba_variantes.py . comprobar               # prueba 14, unos segundos; «calibrar», 30 s
+python3 -I analisis/anadido_variantes_pocas.py .                  # añadido a la prueba 14, 15 s
+python3 -I analisis/prueba_caras_6a_6b.py . comprobar             # prueba 15, unos segundos
+python3 -I analisis/prueba_clave.py . comprobar                   # prueba 16, 50 s
+python3 -I analisis/anadido_clave_estable.py .                    # añadido a la prueba 16, 40 s
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

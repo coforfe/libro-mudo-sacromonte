@@ -2,8 +2,8 @@
 
 [English](README.md) · **Español**
 
-> **Estado: seis caras transcritas, de once. El texto se comporta como una lengua en lo que hemos medido, pero también lo haría un
-> repertorio de palabras inventadas.** Nada está leído ni descifrado.
+> **Estado: ocho caras transcritas, de once. El texto se parece a una lengua más que a los inventos que hemos probado, pero no encaja en él
+> ninguna clave sencilla.** Nada está leído ni descifrado.
 
 **[Introducción: qué es el Libro Mudo, quién ha intentado leerlo y dónde estamos](informes/intro_es.html)** (HTML: hay que
 descargarlo y abrirlo en el navegador)
@@ -31,12 +31,13 @@ descargarlo y abrirlo en el navegador)
   comprobar. Si se confirma, «no hay mensaje» será un resultado tan válido como otro.
 - **Cuánto hay.** 98 renglones en 11 caras, contados en las 30 fotos publicadas. Son unos 2.800 signos, estimados a ojo (entre
   2.300 y 3.300).
-- **Se puede transcribir, con cautela.** Dos lecturas del mismo modelo coinciden entre el 87 y el 92 % de los signos (pruebas 1, 5 y 8); un
+- **Se puede transcribir, con cautela.** Dos lecturas del mismo modelo coinciden entre el 87 y el 92 % de los signos (pruebas 1, 5, 8 y 15); un
   modelo distinto, en el 79 % (prueba 2).
 - **Cada signo depende del anterior, y con las mismas reglas en caras distintas** (pruebas 4 y 6). Es un orden parecido al del árabe
   contado por letras.
-- **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7 y 9). Así se comporta una lengua, pero también alguien
-  que repitiera palabras inventadas (prueba 11).
+- **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9 y 13). Así se comporta una lengua. Un
+  repertorio sencillo de palabras inventadas da otra cosa; uno hecho a medida podría pasar (prueba 12).
+- **No encaja una clave sencilla.** Ni en árabe, ni en castellano, ni en latín se puede cambiar cada signo por una letra (prueba 16).
 - **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
   según su posición (prueba 3).
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
@@ -49,6 +50,29 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 12 a 16 · 23 de diciembre de 2026
+
+**En una frase:** el texto sigue pareciéndose a una lengua cuando se compara con inventos más elaborados, pero cambiar cada signo por una letra
+no funciona en ninguna de las lenguas probadas.
+
+- **Se parece a una lengua más que a seis tipos de invento** (prueba 12), incluidos los repertorios de palabras sin sentido que engañaban a la prueba
+  11. Los 15 textos más parecidos son árabes. Añadido después: dos inventos hechos a medida sí se le acercan a veces.
+- **No encaja una clave sencilla** (prueba 16). En las 24 combinaciones probadas, la mejor clave predice peor que no tener ninguna. En
+  textos reales del mismo tamaño, el método recupera casi todas las letras.
+- **La cola cambia el uso del signo** (prueba 14). Los signos con el mismo cuerpo y distinta cola no son dos maneras de escribir lo mismo.
+- **No se puede cortar en palabras** (prueba 13): en textos reales, dos de cada tres cortes salen mal. Las secuencias repetidas sí reaparecen
+  en las dos caras nuevas.
+- **La transcripción aguanta** (prueba 15): un 89 % de acuerdo en 6a y 6b.
+
+**Predicciones que fallaron.** Tres de 17. Dos en la prueba 14: se esperaba que los signos de igual cuerpo se usaran de forma parecida. Una en la
+16: una de las 24 claves pasó el umbral por muy poco. Al repetir la búsqueda sale cada vez una clave distinta, así que se explica por azar.
+
+**Lo que no se puede afirmar.** Que no haya mensaje: quedan por probar signos que no digan nada, sílabas, otras lenguas y castellano escrito con
+letras árabes. Tampoco que lo haya, ni que la lengua sea el árabe. Y si los lectores comparten muchos errores, la prueba 16 podría no ver una
+clave que existe.
 
 ---
 
@@ -144,20 +168,25 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 9 | ¿Reaparecen en 4b y 5b las secuencias de las otras caras? | **Sí**, y más de lo que se esperaba |
 | 10 | ¿En qué sentido se grabaron los renglones? | **No está claro**: indicio débil de derecha a izquierda |
 | 11 | ¿Se parece más a una lengua o a un texto inventado con reglas sencillas? | **A una lengua**, pero unas palabras inventadas que se repiten darían lo mismo |
+| 12 | ¿Se distingue una lengua de un repertorio de palabras inventadas? | **Sí, y el libro se parece a una lengua**; un invento a medida puede pasar |
+| 13 | ¿Se puede cortar el texto en unidades parecidas a palabras? | **No con fiabilidad**; las secuencias repetidas sí reaparecen en 6a y 6b |
+| 14 | ¿Hay signos que sean variantes de uno mismo? | **No se han encontrado**: cambiar la cola cambia el uso del signo |
+| 15 | ¿Se mantiene el acuerdo en 6a y 6b? | **Sí**, en el 89 % de los signos |
+| 16 | ¿Encaja una clave sencilla? | **No**, ni en árabe, ni en castellano, ni en latín |
 
 ## Lo siguiente
 
-1. Prueba 12: buscar algo que distinga una lengua de un repertorio de palabras inventadas.
-2. Prueba 13: intentar cortar el texto en unidades parecidas a palabras.
-3. Prueba 14: buscar signos que sean variantes de uno mismo.
-4. Prueba 15: transcribir otras dos caras, la 6a y la 6b.
-5. Prueba 16: ver si encaja una clave sencilla, un signo por letra, en árabe o en castellano.
+1. Prueba 17: medir cuántos errores de lectura aguanta la prueba de la clave.
+2. Prueba 18: probar la clave con castellano escrito en letras árabes, como lo escribían los moriscos, y con otras lenguas.
+3. Prueba 19: buscar signos que no digan nada, puestos para despistar.
+4. Prueba 20: averiguar de qué depende la cola de cada signo.
+5. Prueba 21: transcribir las tres caras que faltan: 7a, 7b y 8b.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
 ## Límites
 
-- Solo hay seis caras transcritas, de once, y todas las lecturas son de modelos de Claude. Falta una lectura humana.
+- Hay ocho caras transcritas, de once, y todas las lecturas son de modelos de Claude. Falta una lectura humana.
 - El número total de signos es una estimación, no un recuento.
 - El orden de las láminas y el sentido de la escritura no están verificados. Lo esperable es de derecha a izquierda, si imita al
   árabe.
@@ -174,22 +203,22 @@ El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md)
 | [`informe_viabilidad.md`](informe_viabilidad.md) | Estudio de viabilidad completo |
 | [`analisis/recuento_caras.csv`](analisis/recuento_caras.csv) | Contenido y número de renglones de cada cara |
 | [`informes/intro_es.html`](informes/intro_es.html) | Introducción: historia, intentos de lectura y situación actual |
-| [`analisis/protocolo_transcripcion_v3.md`](analisis/protocolo_transcripcion_v3.md) | Reglas de transcripción y códigos de cada forma, usadas en 4b y 5b ([versión 1](analisis/protocolo_transcripcion.md), en 3b y 8a; [versión 2](analisis/protocolo_transcripcion_v2.md), en 4a y 5a) |
+| [`analisis/protocolo_transcripcion_v3.md`](analisis/protocolo_transcripcion_v3.md) | Reglas de transcripción y códigos de cada forma, usadas en 4b, 5b, 6a y 6b ([versión 1](analisis/protocolo_transcripcion.md), en 3b y 8a; [versión 2](analisis/protocolo_transcripcion_v2.md), en 4a y 5a) |
 | [`docs/pruebas.csv`](docs/pruebas.csv) | Índice de las pruebas: título y veredicto (español e inglés), scripts, semillas, resultados y orden para repetirlas |
 | [`resultados/`](resultados/) | Resultados en CSV, con sus huellas en `SHA256SUMS` |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de cada archivo externo: URL, fecha, licencia y SHA-256 |
 
 ## Cómo reproducirlo
 
-Hace falta Python 3.11 con numpy 2.4. Las fotos (115,6 MB), la edición y los textos de referencia no se incluyen. Las fotos se
-bajan con el primer script; los dos textos que usa la prueba 0, de las direcciones de [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md).
+Hace falta Python 3.11 con numpy 2.4, scipy 1.17 y numba 0.65. Las fotos (115,6 MB), la edición y los textos de referencia no se incluyen. Las fotos se
+bajan con el primer script; los textos de comparación, de las direcciones de [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md).
 
 ```bash
 python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

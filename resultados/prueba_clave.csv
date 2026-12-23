@@ -1,0 +1,25 @@
+cuenta,lengua,sentido,ganancia_sobre_frecuencias,ventaja_sobre_el_mejor_rival,umbral,encaja
+cuerpo,castellano,izquierda a derecha,-0.57,-0.608,-0.217,no
+cuerpo,castellano,derecha a izquierda,-0.651,-0.651,-0.217,no
+cuerpo,árabe sin puntos,izquierda a derecha,-0.185,-0.223,-0.139,no
+cuerpo,árabe sin puntos,derecha a izquierda,-0.217,-0.217,-0.139,no
+cuerpo,árabe,izquierda a derecha,-0.401,-0.439,-0.248,no
+cuerpo,árabe,derecha a izquierda,-0.446,-0.446,-0.248,no
+cuerpo,latín,izquierda a derecha,-0.432,-0.47,-0.121,no
+cuerpo,latín,derecha a izquierda,-0.396,-0.396,-0.121,no
+forma,castellano,izquierda a derecha,-0.498,-0.584,-0.217,no
+forma,castellano,derecha a izquierda,-0.445,-0.52,-0.217,no
+forma,árabe sin puntos,izquierda a derecha,-0.171,-0.257,-0.139,no
+forma,árabe sin puntos,derecha a izquierda,-0.198,-0.273,-0.139,no
+forma,árabe,izquierda a derecha,-0.26,-0.347,-0.248,no
+forma,árabe,derecha a izquierda,-0.306,-0.381,-0.248,no
+forma,latín,izquierda a derecha,-0.387,-0.474,-0.121,no
+forma,latín,derecha a izquierda,-0.356,-0.431,-0.121,no
+forma y puntos,castellano,izquierda a derecha,-0.463,-0.463,-0.217,no
+forma y puntos,castellano,derecha a izquierda,-0.408,-0.408,-0.217,no
+forma y puntos,árabe sin puntos,izquierda a derecha,-0.203,-0.203,-0.139,no
+forma y puntos,árabe sin puntos,derecha a izquierda,-0.131,-0.131,-0.139,sí
+forma y puntos,árabe,izquierda a derecha,-0.255,-0.256,-0.248,no
+forma y puntos,árabe,derecha a izquierda,-0.329,-0.329,-0.248,no
+forma y puntos,latín,izquierda a derecha,-0.315,-0.315,-0.121,no
+forma y puntos,latín,derecha a izquierda,-0.379,-0.379,-0.121,no

@@ -1,0 +1,15 @@
+texto,textos,parte_de_lengua,parte_cercana_al_libro,fuerza_vecinos,fuerza_a_2,fuerza_a_3,fuerza_a_4,repetidos_entre_esperados,ternas_repetidas_de_mas,cercania_de_las_repeticiones
+Libro Mudo (seis caras),,1.0,,0.073,0.028,0.004,-0.002,0.348,0.068,0.938
+"castellano, letras",150,1.0,0.0933,0.121,0.045,0.015,0.006,0.354,0.049,0.977
+"árabe, letras sin puntos",150,1.0,0.3467,0.062,0.022,0.011,0.006,0.515,0.047,0.95
+"árabe, letras",150,1.0,0.4933,0.073,0.03,0.015,0.008,0.313,0.068,0.902
+"árabe, formas según posición, sin puntos",150,1.0,0.0067,0.16,0.047,0.022,0.011,0.335,0.056,0.916
+"árabe, formas según posición",150,1.0,0.0133,0.13,0.045,0.022,0.013,0.21,0.065,0.864
+"castellano, letras, dos signos por letra",150,1.0,0.0133,0.072,0.027,0.008,0.001,0.345,0.018,0.987
+"árabe, letras, dos signos por letra",150,0.96,0.0,0.041,0.013,0.007,0.003,0.315,0.017,0.888
+costumbres entre vecinos,300,0.0,0.0,0.081,0.006,0.001,-0.0,0.925,0.001,1.002
+costumbres con los dos anteriores,300,0.0,0.0033,0.058,0.013,0.002,0.001,0.939,0.027,0.999
+copia con cambios,300,0.0,0.0,0.03,0.019,0.014,0.01,0.403,0.051,0.677
+repertorio de palabras inventadas,300,0.0,0.0,0.152,0.101,0.066,0.036,0.899,0.116,1.007
+repertorio cuidado,300,0.0,0.0067,0.168,0.094,0.059,0.034,0.354,0.109,1.011
+palabras con variaciones,300,0.0,0.0,0.154,0.089,0.053,0.031,0.821,0.084,0.881

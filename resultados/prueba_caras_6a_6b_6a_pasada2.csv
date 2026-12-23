@@ -1,0 +1,288 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+6a,1,1,73,CH,S,0,0,0,
+6a,1,2,127,TR,0,0,1,1,trazos tenues
+6a,1,3,205,TR,0,1,0,0,
+6a,1,4,280,BA,0,0,0,0,
+6a,1,5,326,TE,0,0,2,0,
+6a,1,6,378,LI,0,0,0,0,
+6a,1,7,414,TR,0,0,1,0,punto dudoso
+6a,1,8,472,TE,0,0,2,0,punto dudoso
+6a,1,9,527,D1,0,0,1,0,punto dudoso
+6a,1,10,582,OK,0,0,0,0,
+6a,1,11,650,D1,I,0,0,0,
+6a,1,12,677,LA,P,0,0,0,
+6a,1,13,750,TR,I,0,1,1,oblicua de la cola tenue
+6a,1,14,808,PI,0,0,0,0,
+6a,1,15,859,D1,0,0,0,0,
+6a,1,16,930,LI,0,0,0,1,marca corta suelta a la izquierda y oblicua tenue debajo
+6a,2,1,95,TR,O,1,0,1,oblicua suelta a la izquierda
+6a,2,2,137,LA,P,0,0,0,
+6a,2,3,190,PI,0,1,0,0,
+6a,2,4,311,PI,I,0,0,0,
+6a,2,5,354,LI,0,0,0,0,
+6a,2,6,406,PC,0,1,0,0,marca central toca la barra
+6a,2,7,465,LA,P,0,0,0,
+6a,2,8,518,UN,0,0,0,1,la vertical izquierda es corta y tenue; quizá GR con puntos
+6a,2,9,578,NN,D,0,0,0,
+6a,2,10,645,OB,0,0,0,0,
+6a,2,11,705,CR,0,3,0,0,trazo corto a la derecha
+6a,2,12,787,TR,0,1,0,1,barra casi invisible
+6a,2,13,829,D1,0,0,1,0,
+6a,2,14,897,TR,O,1,0,1,oblicua suelta a la izquierda
+6a,2,15,947,LA,P,0,0,0,
+6a,2,16,1002,PI,0,0,0,0,
+6a,2,17,1085,PI,S,0,0,1,barra tenue
+6a,2,18,1137,LI,0,0,0,0,
+6a,2,19,1195,PC,0,1,0,0,marca central toca la barra
+6a,2,20,1260,TE,0,0,2,0,
+6a,2,21,1356,GR,0,0,0,1,pata oblicua desde el extremo derecho
+6a,2,22,1435,TE,0,0,2,0,
+6a,2,23,1502,PI,0,0,0,0,
+6a,2,24,1546,LI,0,0,0,0,
+6a,2,25,1606,PC,0,0,0,1,marca central toca la barra; junto al borde
+6a,3,1,55,D1,O,0,2,1,oblicua suelta que no toca
+6a,3,2,95,TE,0,0,2,0,
+6a,3,3,135,D1,I,0,0,0,
+6a,3,4,180,PI,0,1,0,0,punto a medio camino
+6a,3,5,235,LA,P,0,0,0,
+6a,3,6,276,LA,P,0,0,0,
+6a,3,7,319,PI,0,0,0,0,
+6a,3,8,375,UN,0,2,0,0,la vertical izquierda no llega a la línea
+6a,3,9,510,PI,I,0,0,0,
+6a,3,10,585,RO,0,0,0,0,
+6a,3,11,645,LI,0,0,0,0,
+6a,3,12,705,TE,0,0,2,0,
+6a,3,13,755,LI,0,0,0,0,
+6a,3,14,813,TR,0,0,1,1,barra corta y lado izquierdo tenue
+6a,3,15,864,LA,P,0,0,0,
+6a,3,16,905,PI,0,0,0,0,
+6a,3,17,982,TE,S,0,0,1,mancha junto a la cola
+6a,3,18,1040,D1,0,0,0,0,
+6a,3,19,1090,NN,D,0,0,0,
+6a,3,20,1158,GR,0,2,0,0,
+6a,3,21,1209,D1,0,1,0,0,punto dudoso
+6a,3,22,1237,D1,0,0,1,1,altura intermedia
+6a,3,23,1260,GR,0,0,0,1,barra corta
+6a,3,24,1295,LK,0,0,0,1,vertical algo inclinada; quizá OK
+6a,3,25,1380,PI,I,0,0,0,
+6a,3,26,1425,LI,0,2,0,0,punto dudoso
+6a,3,27,1474,PC,0,0,0,0,marca central toca la barra
+6a,3,28,1552,TE,0,0,2,0,
+6a,3,29,1593,D1,0,0,1,0,punto dudoso
+6a,3,30,1623,LA,P,0,0,0,
+6a,3,31,1675,OK,0,0,0,1,quizá RO con el trazo siguiente
+6a,3,32,1713,D1,0,0,1,0,
+6a,3,33,1745,LA,P,0,0,0,
+6a,3,34,1812,OK,0,0,0,0,
+6a,3,35,1889,TE,0,2,0,0,punto dudoso
+6a,3,36,1970,GR,0,0,0,1,zona rugosa junto al borde
+6a,3,37,2020,D1,0,0,0,1,junto al borde
+6a,4,1,50,TE,0,0,0,1,junto al borde
+6a,4,2,121,PI,0,0,0,0,
+6a,4,3,187,CH,S,0,0,0,
+6a,4,4,227,LA,B,0,0,1,quizá cola P
+6a,4,5,275,PI,0,0,0,0,
+6a,4,6,329,LA,P,0,0,0,
+6a,4,7,380,CH,S,2,0,0,punto dudoso
+6a,4,8,460,RO,0,0,0,0,
+6a,4,9,541,CR,0,0,0,0,trazo corto a la derecha
+6a,4,10,630,PI,I,0,0,0,
+6a,4,11,680,RO,0,0,0,1,parte izquierda confusa
+6a,4,12,720,GR,0,2,0,0,hueco pequeño entre barra y pata
+6a,4,13,757,LI,0,0,0,0,
+6a,4,14,812,PC,0,1,0,0,marca central toca la barra
+6a,4,15,896,TE,0,0,2,0,
+6a,4,16,952,D1,0,0,1,0,
+6a,4,17,1012,OK,0,0,0,0,
+6a,4,18,1090,NN,D,0,0,0,
+6a,4,19,1237,PI,I,0,0,0,
+6a,4,20,1303,OK,0,0,0,0,
+6a,4,21,1359,D1,0,1,0,0,
+6a,4,22,1405,D1,I,1,0,0,
+6a,4,23,1463,NN,D,0,0,0,
+6a,4,24,1533,OB,0,0,0,0,
+6a,4,25,1577,D1,0,1,0,0,
+6a,4,26,1649,D1,I,1,0,0,
+6a,4,27,1704,CH,0,0,0,0,
+6a,4,28,1762,DK,0,0,0,0,
+6a,4,29,1862,CH,S,0,0,0,
+6a,4,30,1911,D1,0,1,0,1,trazos tenues
+6a,4,31,1970,PC,0,0,0,1,marca central toca la barra; quizá PI con un punto
+6a,4,32,2023,LA,P,0,0,1,altura intermedia
+6a,4,33,2086,D1,I,0,1,0,punto dudoso
+6a,4,34,2115,LA,P,0,0,0,
+6a,4,35,2172,BA,0,0,0,0,
+6a,4,36,2226,D1,0,0,0,1,junto al borde
+6a,5,1,74,CR,I,0,0,1,vertical tenue; oblicua no toca
+6a,5,2,145,PC,0,1,0,1,marca toca la barra; quizá PI con 2 puntos
+6a,5,3,230,TE,0,0,2,0,
+6a,5,4,277,D1,0,0,1,0,
+6a,5,5,300,LA,B,0,0,1,quizá cola P
+6a,5,6,345,NN,D,0,0,0,
+6a,5,7,445,PI,I,0,0,0,
+6a,5,8,515,RO,0,0,0,0,
+6a,5,9,588,GR,0,2,0,0,
+6a,5,10,637,LI,0,0,0,0,
+6a,5,11,661,D1,0,0,0,0,
+6a,5,12,702,GR,0,2,0,0,un punto a medio camino
+6a,5,13,770,D1,0,1,0,0,
+6a,5,14,820,GR,0,2,0,0,
+6a,5,15,886,TR,0,0,1,0,
+6a,5,16,942,D1,I,1,0,0,
+6a,5,17,972,LK,0,0,0,0,
+6a,5,18,1048,TE,0,0,2,0,
+6a,5,19,1095,D1,0,0,0,0,
+6a,5,20,1127,LA,B,0,0,1,quizá cola P
+6a,5,21,1174,TE,0,0,2,0,
+6a,5,22,1227,D1,0,0,0,0,
+6a,5,23,1287,OK,0,0,0,0,
+6a,5,24,1363,OB,0,0,0,1,la oblicua podría ser cola I del siguiente
+6a,5,25,1398,D1,S,0,0,1,cola interrumpida
+6a,5,26,1438,TE,0,0,2,0,
+6a,5,27,1467,D1,S,0,1,1,trazo fino; punto dudoso
+6a,5,28,1525,GR,0,2,0,0,
+6a,5,29,1603,TR,0,1,0,0,
+6a,5,30,1665,NN,D,0,0,0,
+6a,5,31,1740,TE,0,0,3,0,
+6a,5,32,1800,LA,P,0,0,0,
+6a,5,33,1845,PI,0,2,0,0,
+6a,5,34,1915,LI,0,0,0,0,
+6a,5,35,1958,TR,0,0,0,0,
+6a,5,36,2068,PI,S,0,0,1,pata izquierda no visible sobre la línea
+6a,5,37,2145,RO,0,0,0,1,zona rugosa
+6a,5,38,2212,GR,0,2,0,0,
+6a,5,39,2273,TR,0,1,0,0,
+6a,6,1,78,PI,I,0,0,0,
+6a,6,2,150,RO,0,0,0,1,lado derecho muy tenue
+6a,6,3,243,LI,0,0,0,0,
+6a,6,4,311,D1,I,1,0,0,
+6a,6,5,356,TR,0,1,0,0,
+6a,6,6,442,PC,0,0,0,1,vertical central partida en la barra
+6a,6,7,520,TE,0,0,1,0,
+6a,6,8,581,D1,I,0,1,0,
+6a,6,9,612,LA,P,0,0,0,
+6a,6,10,665,NN,D,0,0,0,
+6a,6,11,782,OK,0,0,0,0,
+6a,6,12,848,CH,S,0,0,0,
+6a,6,13,890,LA,B,0,0,0,
+6a,6,14,912,D1,0,1,0,0,
+6a,6,15,968,PC,0,1,0,1,marca central toca la barra; quizá PI con 2 puntos
+6a,6,16,1075,PI,I,0,0,0,
+6a,6,17,1145,RO,0,0,0,0,
+6a,6,18,1195,D1,0,0,1,0,
+6a,6,19,1221,LA,P,0,0,0,
+6a,6,20,1268,TR,0,1,0,0,
+6a,6,21,1378,PI,I,1,0,0,punto dudoso
+6a,6,22,1450,RO,0,0,0,0,
+6a,6,23,1502,D1,0,1,0,0,
+6a,6,24,1545,CH,P,0,0,0,
+6a,6,25,1608,PC,0,1,0,0,marca central toca la barra
+6a,6,26,1668,TE,0,0,2,0,
+6a,6,27,1725,D1,I,0,1,0,
+6a,6,28,1752,LA,P,0,0,0,
+6a,6,29,1805,TE,S,0,0,0,
+6a,6,30,1867,CH,S,0,0,0,
+6a,6,31,1928,GR,0,2,0,0,punto dudoso
+6a,6,32,1982,RO,0,0,0,0,
+6a,6,33,2062,CR,0,0,1,0,trazo corto a la derecha
+6a,6,34,2168,CR,0,0,0,0,trazo corto a la derecha
+6a,6,35,2265,LI,I,0,0,0,
+6a,6,36,2297,OK,0,0,0,1,trazo bajo no visible; junto al borde
+6a,7,1,152,PI,S,0,0,0,
+6a,7,2,210,SP,0,0,0,1,marca de arriba tenue
+6a,7,3,870,SP,0,0,0,0,
+6a,7,4,982,HI,S,0,0,0,la cola sale de la pata izquierda
+6a,7,5,1042,SP,0,0,0,0,
+6a,7,6,1222,TE,B,0,0,0,
+6a,7,7,1325,PI,S,0,0,0,
+6a,7,8,1382,GR,0,2,0,0,
+6a,7,9,1433,OK,0,0,0,0,
+6a,7,10,1517,PI,0,0,0,0,
+6a,7,11,1557,LK,0,0,0,0,
+6a,7,12,1630,D1,I,0,0,0,
+6a,7,13,1672,GR,0,2,0,1,zona rugosa
+6a,7,14,1727,D1,I,0,0,1,oblicua tenue
+6a,7,15,1782,PI,0,2,0,1,barra no visible en el centro; quizá TE y D1
+6a,7,16,1840,LA,0,0,0,0,
+6a,7,17,1926,TE,0,1,0,0,
+6a,7,18,1977,D1,0,0,0,0,
+6a,7,19,2004,LA,S,0,0,1,posible pie suelto a la derecha
+6a,7,20,2060,OK,0,0,0,0,
+6a,7,21,2113,D1,0,2,1,0,
+6a,7,22,2146,LA,P,0,0,0,
+6a,7,23,2197,TR,0,0,0,0,
+6a,8,1,68,PI,0,2,0,0,
+6a,8,2,122,SL,0,0,0,1,oblicua larga; no se ven otros trazos
+6a,8,3,235,GR,0,2,0,0,
+6a,8,4,297,UN,0,0,0,1,la vertical izquierda no llega a la línea
+6a,8,5,350,NN,D,0,0,0,
+6a,8,6,490,PI,S,0,0,1,segunda barra corta encima; pata izquierda tenue
+6a,8,7,570,RO,0,0,0,1,lado derecho tenue
+6a,8,8,661,D1,S,1,0,0,
+6a,8,9,710,NN,D,0,0,0,
+6a,8,10,790,PI,0,2,0,0,
+6a,8,11,837,LA,P,0,0,0,
+6a,8,12,907,CH,0,0,0,0,
+6a,8,13,960,DK,0,0,0,0,la oblicua rebasa la línea
+6a,8,14,1052,PI,S,0,0,0,
+6a,8,15,1128,RO,0,0,0,0,
+6a,8,16,1198,TR,0,1,0,0,
+6a,8,17,1275,TE,0,2,0,1,zona rugosa
+6a,8,18,1350,D1,S,0,0,1,cola interrumpida
+6a,8,19,1385,GR,0,2,0,0,
+6a,8,20,1425,D1,0,1,1,0,
+6a,8,21,1470,PI,0,0,0,0,
+6a,8,22,1537,NN,D,0,0,0,
+6a,8,23,1615,PI,0,0,1,0,punto dudoso; trazo largo suelto
+6a,8,24,1670,DT,0,0,0,0,
+6a,8,25,1750,BA,0,0,0,1,barra muy tenue; quizá CH
+6a,8,26,1823,D1,I,1,0,0,punto dudoso
+6a,8,27,1888,TE,0,2,0,0,
+6a,8,28,1948,D1,0,0,0,0,
+6a,8,29,2015,PC,S,0,0,1,junto al borde; pata derecha no visible
+6a,9,1,65,TE,0,0,2,0,
+6a,9,2,208,GR,0,0,0,1,pata oblicua desde el extremo derecho
+6a,9,3,252,D1,0,0,0,0,
+6a,9,4,330,CR,0,3,0,0,punto dudoso
+6a,9,5,425,PI,I,0,0,1,barra y pata derecha tenues
+6a,9,6,506,RO,0,0,0,1,lado derecho y trazo interior tenues
+6a,9,7,562,D1,0,0,0,0,
+6a,9,8,605,PI,0,0,0,0,
+6a,9,9,687,D1,S,0,2,0,punto dudoso
+6a,9,10,740,GR,0,2,0,0,
+6a,9,11,788,D1,S,1,0,0,
+6a,9,12,830,TR,0,1,0,0,
+6a,9,13,892,OK,0,0,0,0,
+6a,9,14,965,LK,0,0,0,1,solo se ve el trazo bajo
+6a,9,15,1018,NN,D,0,0,0,
+6a,9,16,1115,TE,B,0,0,0,
+6a,9,17,1197,D1,S,0,0,0,
+6a,9,18,1245,GR,0,2,0,0,
+6a,9,19,1274,D1,0,0,1,0,punto dudoso
+6a,9,20,1327,D1,0,0,0,1,zona rugosa
+6a,9,21,1348,D1,0,0,0,1,zona rugosa
+6a,9,22,1380,PI,0,0,0,1,zona rugosa
+6a,9,23,1445,PI,0,0,0,1,zona rugosa
+6a,9,24,1492,LK,0,0,0,1,zona rugosa
+6a,9,25,1560,D1,I,1,0,0,
+6a,9,26,1612,PI,0,2,0,0,
+6a,9,27,1662,D1,0,1,0,1,junto al borde
+6a,10,1,60,NN,D,0,0,0,
+6a,10,2,125,D1,0,0,1,0,
+6a,10,3,168,CH,B,0,0,1,lado derecho muy tenue
+6a,10,4,250,LI,S,0,0,0,trazo izquierdo algo separado
+6a,10,5,300,HI,0,2,0,0,punto dudoso
+6a,10,6,353,LI,S,0,0,1,trazo izquierdo muy corto; quizá LA
+6a,10,7,425,D1,I,0,1,0,
+6a,10,8,482,PI,0,0,0,0,
+6a,10,9,552,SL,0,0,0,0,
+6a,10,10,600,DT,0,0,0,0,
+6a,10,11,695,PI,S,0,0,1,barra tenue; quizá D1 y GR
+6a,10,12,738,LI,0,0,0,0,
+6a,10,13,788,PI,0,2,0,0,
+6a,10,14,870,GR,0,1,0,1,pata oblicua desde el extremo derecho
+6a,10,15,965,CR,I,0,0,1,la vertical acaba en la barra; trazo corto a la derecha
+6a,10,16,1043,RO,0,0,0,1,lado derecho alto tenue
+6a,10,17,1108,TE,0,2,0,1,la barra casi toca el signo siguiente
+6a,10,18,1138,LI,0,0,0,0,
+6a,10,19,1178,XX,0,0,0,1,trazos cortos junto al borde

@@ -1,0 +1,8 @@
+texto,textos,coincidencia_mediana,coincidencia_minima,coincidencia_maxima,ventaja_mediana,ventaja_minima,ventaja_maxima
+"libro, derecha a izquierda",1,0.295,0.295,0.295,-0.137,-0.19,-0.072
+"libro, izquierda a derecha",1,0.308,0.308,0.308,-0.129,-0.176,-0.092
+"árabe sin puntos, mismo libro, un signo por letra",10,1.0,1.0,1.0,0.186,0.108,0.21
+"árabe sin puntos, mismo libro, dos signos por letra",10,1.0,0.765,1.0,0.18,-0.071,0.24
+"árabe sin puntos, otro libro, un signo por letra",10,1.0,1.0,1.0,0.102,0.022,0.16
+"árabe sin puntos, otro libro, dos signos por letra",10,0.902,0.819,1.0,0.045,-0.096,0.142
+solo parejas de vecinos del libro,10,0.275,0.207,0.309,-0.503,-0.646,-0.38

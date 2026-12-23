@@ -1,0 +1,4 @@
+texto,textos,parejas_medias,area_mediana,area_5,parte_con_p_menor_0.01
+"castellano, letras",40,9.0,0.983,0.961,1.0
+"árabe, letras",40,9.0,0.969,0.86,1.0
+"árabe, letras sin puntos",40,9.0,0.969,0.9,1.0
