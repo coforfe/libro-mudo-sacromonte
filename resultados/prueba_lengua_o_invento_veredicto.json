@@ -1,0 +1,9 @@
+{
+ "acierto": 0.996,
+ "probabilidad_de_lengua": 1.0,
+ "textos_de_lengua_mas_lejanos_que_el_libro": 0.893,
+ "inventos_mas_lejanos_que_el_libro": 0.0,
+ "P1": true,
+ "P2": true,
+ "P3": true
+}

@@ -15,7 +15,8 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 raiz = Path(sys.argv[1])
-FOTOS = {"3b": "XVII 3b = 7b.jpg", "8a": "XVII 8a = 3r.jpg", "4a": "XVII 4a =III 6a.jpg", "5a": "XVII 5a = 5r.jpg"}
+FOTOS = {"3b": "XVII 3b = 7b.jpg", "8a": "XVII 8a = 3r.jpg", "4a": "XVII 4a =III 6a.jpg", "5a": "XVII 5a = 5r.jpg",
+         "4b": "XVII 4b = III 6b 220.jpg", "5b": "XVII 5b =5v .jpg"}
 elegidas = sys.argv[2:] or list(FOTOS)
 ARRIBA, ABAJO = 62, 46      # margen sobre y bajo la línea de base, en píxeles de la foto reducida
 TRAMO, AMPLIA = 700, 2      # ancho de cada tramo en píxeles de la foto original, y ampliación

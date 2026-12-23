@@ -1,0 +1,8 @@
+texto,mas_larga,de_cinco_o_mas,fraccion_igual_o_mayor
+libro,7,8,
+"castellano, letras",6.6,7.7,0.554
+"árabe, letras sin puntos",6.4,5.4,0.228
+"árabe, letras",5.6,2.9,0.04
+"árabe, formas según posición, sin puntos",5.7,3.3,0.059
+"árabe, formas según posición",5.5,1.9,0.01
+simulado: solo el orden entre vecinos del libro,4.9,2.0,0.01

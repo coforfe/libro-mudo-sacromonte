@@ -2,8 +2,8 @@
 
 [English](README.md) · **Español**
 
-> **Estado: cuatro caras transcritas, de once, y un orden estable entre signos vecinos.** Eso no demuestra que haya un mensaje: nada está
-> leído ni descifrado.
+> **Estado: seis caras transcritas, de once. El texto se comporta como una lengua en lo que hemos medido, pero también lo haría un
+> repertorio de palabras inventadas.** Nada está leído ni descifrado.
 
 **[Introducción: qué es el Libro Mudo, quién ha intentado leerlo y dónde estamos](informes/intro_es.html)** (HTML: hay que
 descargarlo y abrirlo en el navegador)
@@ -31,10 +31,12 @@ descargarlo y abrirlo en el navegador)
   comprobar. Si se confirma, «no hay mensaje» será un resultado tan válido como otro.
 - **Cuánto hay.** 98 renglones en 11 caras, contados en las 30 fotos publicadas. Son unos 2.800 signos, estimados a ojo (entre
   2.300 y 3.300).
-- **Se puede transcribir, con cautela.** Dos lecturas del mismo modelo coinciden entre el 87 y el 92 % de los signos (pruebas 1 y 5); un
+- **Se puede transcribir, con cautela.** Dos lecturas del mismo modelo coinciden entre el 87 y el 92 % de los signos (pruebas 1, 5 y 8); un
   modelo distinto, en el 79 % (prueba 2).
 - **Cada signo depende del anterior, y con las mismas reglas en caras distintas** (pruebas 4 y 6). Es un orden parecido al del árabe
   contado por letras.
+- **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7 y 9). Así se comporta una lengua, pero también alguien
+  que repitiera palabras inventadas (prueba 11).
 - **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
   según su posición (prueba 3).
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
@@ -47,6 +49,26 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 7 a 11 · 23 de diciembre de 2026
+
+**En una frase:** el texto repite secuencias como una lengua y no como los inventos más sencillos, pero todavía no se puede distinguir de
+unas palabras inventadas que se repiten.
+
+- **Se repiten secuencias de tres signos** (prueba 7): 174 veces, frente a unas 132 que explicaría el orden entre vecinos.
+- **Reaparecen en caras nuevas** (prueba 9). Lo aprendido en cuatro caras sirve en 4b y 5b, transcritas después de sellar la predicción, y con
+  más fuerza que en casi todos los textos de comparación.
+- **Se parece a una lengua y no a tres inventos sencillos** (prueba 11): signos al azar, costumbres entre vecinos y copia con cambios. De lo
+  que se ha probado, lo más parecido es el árabe contado por letras. No es una identificación: solo se ha comparado con árabe y castellano.
+- **Esa prueba tiene un agujero.** Añadido después: un repertorio de palabras sin sentido que se repiten pasa por lengua el 99 % de las veces.
+- **La transcripción mejora** (prueba 8): un 90 % de acuerdo en 4b y 5b. En la 5b aparecen tres signos grabados entre dos renglones.
+- **El sentido sigue sin saberse** (prueba 10). Los huecos junto al borde dan un indicio débil de derecha a izquierda, solo en dos caras.
+
+**Predicciones que fallaron.** Una de 17: se esperaba que las secuencias reaparecieran con menos fuerza que en árabe, y fue con más.
+
+**Lo que no se puede afirmar.** Que haya un mensaje, ni que la lengua sea el árabe. Tampoco que las secuencias repetidas sean palabras.
 
 ---
 
@@ -117,20 +139,25 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 4 | ¿Depende cada signo del anterior? | **Sí**, con claridad; no demuestra que haya una lengua |
 | 5 | ¿Se mantiene el acuerdo en caras nuevas? | **Sí**, en el 87 % de los signos de 4a y 5a |
 | 6 | ¿Valen en caras nuevas las reglas de orden de 3b y 8a? | **Sí**, en las dos caras nuevas |
+| 7 | ¿Se repiten secuencias de tres signos más de lo esperable? | **Sí**: 174 veces, frente a unas 132 |
+| 8 | ¿Se mantiene el acuerdo en otras dos caras? | **Sí**, en el 90 % de los signos de 4b y 5b |
+| 9 | ¿Reaparecen en 4b y 5b las secuencias de las otras caras? | **Sí**, y más de lo que se esperaba |
+| 10 | ¿En qué sentido se grabaron los renglones? | **No está claro**: indicio débil de derecha a izquierda |
+| 11 | ¿Se parece más a una lengua o a un texto inventado con reglas sencillas? | **A una lengua**, pero unas palabras inventadas que se repiten darían lo mismo |
 
 ## Lo siguiente
 
-1. Prueba 7: buscar secuencias de signos que se repitan más de lo que explica el orden entre vecinos.
-2. Prueba 8: transcribir otras dos caras, la 4b y la 5b.
-3. Prueba 9: comprobar en ellas las secuencias halladas.
-4. Prueba 10: averiguar en qué sentido se grabaron los renglones.
-5. Prueba 11: medir si el texto se parece más a una lengua o a un texto inventado con reglas sencillas.
+1. Prueba 12: buscar algo que distinga una lengua de un repertorio de palabras inventadas.
+2. Prueba 13: intentar cortar el texto en unidades parecidas a palabras.
+3. Prueba 14: buscar signos que sean variantes de uno mismo.
+4. Prueba 15: transcribir otras dos caras, la 6a y la 6b.
+5. Prueba 16: ver si encaja una clave sencilla, un signo por letra, en árabe o en castellano.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
 ## Límites
 
-- Solo hay cuatro caras transcritas, de once, y todas las lecturas son de modelos de Claude. Falta una lectura humana.
+- Solo hay seis caras transcritas, de once, y todas las lecturas son de modelos de Claude. Falta una lectura humana.
 - El número total de signos es una estimación, no un recuento.
 - El orden de las láminas y el sentido de la escritura no están verificados. Lo esperable es de derecha a izquierda, si imita al
   árabe.
@@ -147,7 +174,7 @@ El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md)
 | [`informe_viabilidad.md`](informe_viabilidad.md) | Estudio de viabilidad completo |
 | [`analisis/recuento_caras.csv`](analisis/recuento_caras.csv) | Contenido y número de renglones de cada cara |
 | [`informes/intro_es.html`](informes/intro_es.html) | Introducción: historia, intentos de lectura y situación actual |
-| [`analisis/protocolo_transcripcion_v2.md`](analisis/protocolo_transcripcion_v2.md) | Reglas de transcripción y códigos de cada forma ([versión 1](analisis/protocolo_transcripcion.md), usada en 3b y 8a) |
+| [`analisis/protocolo_transcripcion_v3.md`](analisis/protocolo_transcripcion_v3.md) | Reglas de transcripción y códigos de cada forma, usadas en 4b y 5b ([versión 1](analisis/protocolo_transcripcion.md), en 3b y 8a; [versión 2](analisis/protocolo_transcripcion_v2.md), en 4a y 5a) |
 | [`docs/pruebas.csv`](docs/pruebas.csv) | Índice de las pruebas: título y veredicto (español e inglés), scripts, semillas, resultados y orden para repetirlas |
 | [`resultados/`](resultados/) | Resultados en CSV, con sus huellas en `SHA256SUMS` |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Origen de cada archivo externo: URL, fecha, licencia y SHA-256 |
@@ -162,7 +189,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

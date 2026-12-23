@@ -1,0 +1,8 @@
+medida,renglones,valor,p
+"apretamiento, derecha menos izquierda (logaritmo)",36,0.007,0.8554
+"hueco al borde, izquierda menos derecha (fracción del renglón)",37,0.017,0.0026
+"desigualdad del hueco, izquierda menos derecha",37,0.0113,0.0812
+hueco al borde en 3b,10,0.0128,0.2128
+hueco al borde en 8a,9,-0.0038,0.5627
+hueco al borde en 4a,9,0.038,0.0046
+hueco al borde en 5a,9,0.0215,0.0406

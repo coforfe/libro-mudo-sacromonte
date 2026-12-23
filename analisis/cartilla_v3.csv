@@ -1,0 +1,31 @@
+tipo,codigo,cara,renglon,x0,x1,definicion
+cuerpo,LA,3b,3,35,125,vertical alta sola
+cuerpo,LD,3b,2,195,250,"vertical alta con un trazo que cae a la derecha desde la punta, y nada más"
+cuerpo,LK,8a,5,570,640,"vertical alta con dos trazos a la derecha: uno desde la punta y otro desde media altura"
+cuerpo,LI,8a,5,960,1015,"vertical alta con un trazo que cae a la izquierda desde la punta (como un 1)"
+cuerpo,HD,8a,6,935,1015,"vertical alta con barra a media altura hacia la derecha, con o sin pata al final"
+cuerpo,HI,8a,6,790,865,"lo mismo hacia la izquierda: pata, barra y vertical alta a la derecha"
+cuerpo,DT,3b,7,1165,1280,"dos verticales altas bajo una barra ancha"
+cuerpo,DK,8a,4,105,225,"DT con un trazo oblicuo a la derecha de la segunda vertical"
+cuerpo,D1,8a,6,235,265,"vertical corta sola (diente). Dos dientes seguidos son dos signos"
+cuerpo,TE,8a,3,295,362,"barra con una sola pata, hacia el centro"
+cuerpo,PI,8a,6,395,460,"barra con dos patas"
+cuerpo,GR,8a,4,390,440,"barra con una sola pata, en el extremo derecho"
+cuerpo,CR,8a,3,165,250,"barra cruzada por una vertical que la rebasa, sin patas; el trazo corto del extremo derecho va incluido"
+cuerpo,PC,8a,3,1240,1340,"barra con dos patas, cruzada en medio por una vertical que la rebasa"
+cuerpo,UN,3b,3,780,845,"dos verticales unidas por una barra a media altura; al menos una rebasa la barra"
+cuerpo,TR,3b,3,560,630,"triángulo con la barra arriba y la punta en la línea"
+cuerpo,CH,8a,3,495,555,"ángulo con la punta arriba, sin nada dentro"
+cuerpo,CG,3b,3,80,190,"ángulo grande con uno o más trazos dentro que no salen del lado izquierdo"
+cuerpo,OK,3b,3,2140,2215,"oblicua que sube a la derecha, con un trazo que cae desde la punta y otro desde media altura"
+cuerpo,RO,8a,4,1205,1310,"rombo con patas: ángulos encajados que se cruzan"
+cuerpo,NN,8a,5,260,330,"oblicua que sube hasta la punta de una vertical (como media N)"
+cuerpo,BA,3b,7,1410,1492,barra corta sobre un ángulo desplazado a su derecha
+cuerpo,SP,3b,1,85,165,par de marcas sin cuerpo: una sobre la línea y otra debajo
+cuerpo,OB,5a,6,1545,1630,dos marcas cortas sobre la línea y una oblicua debajo sin cuerpo
+cuerpo,SL,5a,9,465,540,oblicua corta sola sobre la línea que sube a la derecha
+cola,P,3b,3,315,395,"la vertical baja de la línea y acaba en un pie hacia la derecha"
+cola,B,3b,3,640,699,"la vertical baja y acaba en una barra a los dos lados"
+cola,S,8a,6,1105,1175,"la vertical baja sin pie"
+cola,I,8a,6,335,390,"la vertical baja y una oblicua llega a su pie desde la izquierda"
+cola,D,8a,6,145,225,"la vertical baja y una oblicua sale de su pie hacia la derecha"

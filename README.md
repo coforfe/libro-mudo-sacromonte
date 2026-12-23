@@ -2,8 +2,8 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: four sides transcribed, out of eleven, and a stable order between neighbouring signs.** That does not prove there is a
-> message: nothing has been read or deciphered.
+> **Status: six sides transcribed, out of eleven. The text behaves like a language in everything measured so far, but so would a stock of
+> made-up words.** Nothing has been read or deciphered.
 
 **[Introduction: what the Mute Book is, who has tried to read it, and where things stand](informes/intro_en.html)** (HTML: download it
 and open it in a browser)
@@ -31,10 +31,12 @@ and open it in a browser)
   is no message" will be as valid a result as any other.
 - **How much there is.** 98 lines on 11 sides, counted in the 30 published photographs. That is about 2,800 signs, estimated by eye
   (between 2,300 and 3,300).
-- **It can be transcribed, with caution.** Two readings by the same model agree on 87 to 92% of the signs (tests 1 and 5); a different
+- **It can be transcribed, with caution.** Two readings by the same model agree on 87 to 92% of the signs (tests 1, 5 and 8); a different
   model, on 79% (test 2).
 - **Each sign depends on the one before, by the same rules on different sides** (tests 4 and 6). The order is similar to that of Arabic
   counted by letters.
+- **Whole sequences are repeated too, and they come back on new sides** (tests 7 and 9). A language behaves like that, but so would someone
+  repeating made-up words (test 11).
 - **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
   letters take according to their position (test 3).
 - **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
@@ -47,6 +49,27 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 7 to 11 · 23 December 2026
+
+**In one sentence:** the text repeats sequences as a language does, and unlike the simplest made-up texts, but it cannot yet be told apart
+from made-up words that are repeated.
+
+- **Sequences of three signs are repeated** (test 7): 174 times, against about 132 that the order between neighbours would explain.
+- **They come back on new sides** (test 9). What is learned on four sides holds on 4b and 5b, transcribed after the prediction was sealed, and
+  more strongly than in almost all the comparison texts.
+- **It looks like a language and not like three simple made-up texts** (test 11): random signs, habits between neighbours, and copying with
+  changes. Of what has been tested, the closest is Arabic counted by letters. This is not an identification: only Arabic and Spanish were
+  compared.
+- **That test has a hole.** Added later: a stock of meaningless words that are repeated passes for a language 99% of the time.
+- **The transcription improves** (test 8): 90% agreement on 4b and 5b. On 5b there are three signs engraved between two lines.
+- **The direction is still unknown** (test 10). The gaps next to the edge give a weak hint of right to left, on two sides only.
+
+**Predictions that failed.** One of 17: the sequences were expected to come back more weakly than in Arabic, and they did so more strongly.
+
+**What cannot be claimed.** That there is a message, or that the language is Arabic. Nor that the repeated sequences are words.
 
 ---
 
@@ -119,20 +142,25 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 4 | Does each sign depend on the one before? | **Yes**, clearly; it does not prove there is a language |
 | 5 | Does the agreement hold on new sides? | **Yes**, on 87% of the signs of 4a and 5a |
 | 6 | Do the order rules of 3b and 8a hold on new sides? | **Yes**, on both new sides |
+| 7 | Are sequences of three signs repeated more than expected? | **Yes**: 174 times, against about 132 |
+| 8 | Does the agreement hold on two more sides? | **Yes**, on 90% of the signs of 4b and 5b |
+| 9 | Do the sequences of the other sides come back on 4b and 5b? | **Yes**, and more than expected |
+| 10 | In which direction were the lines engraved? | **Not clear**: a weak hint of right to left |
+| 11 | Does it look more like a language or like a text made up with simple rules? | **Like a language**, but made-up words that are repeated would look the same |
 
 ## What comes next
 
-1. Test 7: look for sequences of signs that repeat more than the order between neighbours explains.
-2. Test 8: transcribe two more sides, 4b and 5b.
-3. Test 9: check on them the sequences found.
-4. Test 10: find out in which direction the lines were engraved.
-5. Test 11: measure whether the text looks more like a language or like a text made up with simple rules.
+1. Test 12: look for something that tells a language from a stock of made-up words.
+2. Test 13: try to cut the text into units similar to words.
+3. Test 14: look for signs that are variants of the same one.
+4. Test 15: transcribe two more sides, 6a and 6b.
+5. Test 16: see whether a simple key, one sign per letter, fits Arabic or Spanish.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
 ## Limits
 
-- Only four sides out of eleven have been transcribed, and all the readings come from Claude models. A human reading is still needed.
+- Only six sides out of eleven have been transcribed, and all the readings come from Claude models. A human reading is still needed.
 - The total number of signs is an estimate, not a count.
 - The order of the tablets and the direction of writing have not been verified. Right to left is to be expected if the script
   imitates Arabic.
@@ -151,7 +179,7 @@ The working files are in Spanish.
 | [`informe_viabilidad.md`](informe_viabilidad.md) | Full feasibility study |
 | [`analisis/recuento_caras.csv`](analisis/recuento_caras.csv) | Contents and number of lines of each side |
 | [`informes/intro_en.html`](informes/intro_en.html) | Introduction: history, attempts at reading it and current situation |
-| [`analisis/protocolo_transcripcion_v2.md`](analisis/protocolo_transcripcion_v2.md) | Transcription rules and the code of each shape ([version 1](analisis/protocolo_transcripcion.md), used on 3b and 8a) |
+| [`analisis/protocolo_transcripcion_v3.md`](analisis/protocolo_transcripcion_v3.md) | Transcription rules and the code of each shape, used on 4b and 5b ([version 1](analisis/protocolo_transcripcion.md), on 3b and 8a; [version 2](analisis/protocolo_transcripcion_v2.md), on 4a and 5a) |
 | [`docs/pruebas.csv`](docs/pruebas.csv) | Index of the tests: title and verdict (Spanish and English), scripts, seeds, results and the command to repeat them |
 | [`resultados/`](resultados/) | Results in CSV, with their checksums in `SHA256SUMS` |
 | [`datos/PROCEDENCIA.md`](datos/PROCEDENCIA.md) | Source of every external file: URL, date, licence and SHA-256 |
@@ -167,7 +195,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

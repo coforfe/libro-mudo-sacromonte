@@ -1,0 +1,9 @@
+medida,real,esperado,z,fraccion_igual_o_mayor
+"ternas repetidas, permutando dentro de cada cara",174,133.8,6.22,0.0002
+"lo mismo, sin la 3b",88,63.1,4.66,0.0002
+secuencia más larga en dos caras; comparación: simulado: solo el orden entre vecinos del libro,6,4.9,,0.1262
+"secuencia más larga en dos caras; comparación: castellano, letras",6,7.8,,0.9601
+"secuencia más larga en dos caras; comparación: árabe, letras sin puntos",6,7.9,,0.9302
+"secuencia más larga en dos caras; comparación: árabe, letras",6,7.6,,0.8837
+"secuencia más larga en dos caras; comparación: árabe, formas según posición, sin puntos",6,7.5,,0.9037
+"secuencia más larga en dos caras; comparación: árabe, formas según posición",6,7.3,,0.8704
