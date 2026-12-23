@@ -1,0 +1,14 @@
+{
+ "prueba": 11,
+ "semilla": 20270011,
+ "acierto_en_calibracion": 0.991,
+ "medida_principal": "probabilidad de «lengua» que da el clasificador al consenso de las seis caras, y distancia a los textos de cada grupo",
+ "predicciones": {
+  "P1": "con el tamaño real, el clasificador acierta el 90 % o más de los controles",
+  "P2": "el libro queda del lado de la lengua: probabilidad mayor que 0.5",
+  "P3": "el libro cae dentro del 95 % de los textos del grupo en que queda, no lejos de los dos"
+ },
+ "que_la_refutaria": "un acierto menor del 90 % o que el libro quede fuera de los dos grupos: la prueba no permitiría elegir",
+ "limite_conocido": "los inventos son de ordenador; una persona puede inventar de otra manera, así que «se parece a una lengua» no significa que lo sea",
+ "ya_visto": "el orden entre vecinos y las ternas de las cuatro primeras caras; ningún rasgo de 4b y 5b ni la clasificación del libro"
+}

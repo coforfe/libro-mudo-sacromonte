@@ -1,0 +1,11 @@
+fuente,bien_clasificada,z_vecinos,z_a_dos_signos,z_ternas,repetidos_entre_esperados,cercania_de_las_repeticiones
+"castellano, letras",1.0,37.13,12.87,7.3,0.32,0.98
+"castellano, letras, dos signos por letra",1.0,18.56,5.93,3.36,0.34,0.97
+"árabe, letras sin puntos",1.0,20.06,6.03,7.1,0.49,0.94
+"árabe, letras",1.0,19.46,7.12,10.49,0.31,0.9
+"árabe, letras, dos signos por letra",0.917,10.52,2.66,3.67,0.32,0.91
+"árabe, formas según posición, sin puntos",1.0,41.55,10.75,9.36,0.34,0.91
+"árabe, formas según posición",1.0,35.25,10.76,13.18,0.18,0.86
+inventado: azar sin repetirse,1.0,3.21,1.87,0.58,0.1,1.01
+inventado: costumbres entre vecinos,0.992,17.18,0.91,0.24,0.91,0.99
+inventado: copia con cambios,0.992,4.96,2.27,3.88,0.3,0.79
