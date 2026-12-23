@@ -1,0 +1,14 @@
+{
+ "prueba": 1,
+ "semilla": 20270001,
+ "medida_principal": "acuerdo en la forma (cuerpo y cola), las dos caras juntas, contando como fallo los signos que solo ve una pasada",
+ "regla_de_parada": "si es menor que 0.80, no se transcribe el resto con este protocolo",
+ "predicciones": {
+  "P1": "el acuerdo en la forma queda entre 0.60 y 0.80: no llega al umbral",
+  "P2": "el acuerdo en el cuerpo solo es de al menos 0.70",
+  "P3": "el acuerdo en los puntos es menor que el acuerdo en el cuerpo",
+  "P4": "más de 28 formas distintas (letras del alfabeto árabe) aparecen al menos dos veces con las dos pasadas de acuerdo"
+ },
+ "que_la_refutaria": "un acuerdo en la forma de 0.80 o más haría utilizable el protocolo; uno menor que 0.60, inservible",
+ "ya_visto": "las 30 fotos en pequeño y 12 de los 37 recortes, con los que se hizo la cartilla; ninguna transcripción"
+}

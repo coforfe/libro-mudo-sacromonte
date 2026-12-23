@@ -1,0 +1,4 @@
+prueba	archivo	sha256	fecha	sellado
+1	resultados/prueba_acuerdo_transcripcion_prediccion.json	4d28e15576abc7c4888ab497e4f692387c41bfeea99304732e13fbae1f94634f	2026-12-23T20:32:25+01:00	commit local propio, antes de comprobar
+1	resultados/prueba_acuerdo_transcripcion_al_registrar.py.txt	c214bde085608b251f973dc98764883da3f1b26cef604ed97e30318890ef6cd6	2026-12-23T20:32:25+01:00	commit local propio, antes de comprobar
+1	resultados/prueba_acuerdo_transcripcion_protocolo_al_registrar.md	8aa3e5230478b8f78ec7c86c27ccd52e41f1945d3b4840a92f334fa60a4e9ec5	2026-12-23T20:32:25+01:00	commit local propio, antes de comprobar
