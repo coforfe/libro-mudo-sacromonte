@@ -1,0 +1,14 @@
+{
+ "prueba": 17,
+ "semilla": 20270017,
+ "medida_principal": "parte de los textos con clave que pasan el umbral de la prueba 16, según los errores de lectura",
+ "predicciones": {
+  "P1": "con un signo por letra y un 10 % de errores al azar se detecta el 90 % o más, en las cuatro lenguas y en todos los textos",
+  "P2": "con un 20 % al azar, todavía el 80 % o más",
+  "P3": "los errores entre las mismas parejas hacen menos daño que los errores al azar con la misma tasa",
+  "P4": "en los signos usados del libro, el lector de otro modelo lee otra forma en menos del 15 %"
+ },
+ "que_la_refutaria": "que la detección caiga por debajo del 80 % con los errores que se estiman en el libro: la prueba 16 no serviría",
+ "limite_conocido": "un error que cometan todos los lectores de los dos modelos no se ve en esta estimación",
+ "ya_visto": "la detección con un 5 % de errores al azar (prueba 16) y el acuerdo del otro modelo: 79 % en todos los signos, 92 % en los que nadie duda (prueba 2)"
+}

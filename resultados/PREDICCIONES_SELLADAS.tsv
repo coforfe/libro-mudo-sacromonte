@@ -45,3 +45,5 @@ prueba	archivo	sha256	fecha	sellado
 16	resultados/prueba_clave_calibracion.csv	c66bc5731af63ddcdd045d8ac956caa4b093e925f644f90e8f38bccc73d8f7b4	2026-12-23T22:28:33+01:00	commit local propio, antes de comprobar
 21	resultados/prueba_ultimas_caras_prediccion.json	4e1e33b430d2eb0c2db7ab0c5a1d8ed4e83a569913849ef53a84bafb0c718f71	2026-12-23T23:13:19+01:00	commit local propio, antes de comprobar
 21	resultados/prueba_ultimas_caras_al_registrar.py.txt	efb195f0e62e3208f907c2bbf6bb0cabdcf672567f20315056588838f6f36760	2026-12-23T23:13:19+01:00	commit local propio, antes de comprobar
+17	resultados/prueba_errores_clave_prediccion.json	86dff797e775a5a7d95c61e509d6acf7abfb8646660684b5d2ba15353fd424d0	2026-12-23T23:15:17+01:00	commit local propio, antes de comprobar
+17	resultados/prueba_errores_clave_al_registrar.py.txt	766f2cb9886a167f04e2bd6584afd4858e65d3f1003588e2b9454951f3ae166f	2026-12-23T23:15:17+01:00	commit local propio, antes de comprobar
