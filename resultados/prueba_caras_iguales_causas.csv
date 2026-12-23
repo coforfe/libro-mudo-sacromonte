@@ -1,0 +1,5 @@
+cuenta,renglones,z_frecuencias,p,z_repeticiones,p_repeticiones
+forma completa,98,9.8,0.001,8.2,0.001
+solo el cuerpo,98,8.9,0.001,8.2,0.001
+signos confundibles juntos,98,9.2,0.001,5.5,0.001
+sin renglones con secuencias largas repetidas,62,4.6,0.001,4.7,0.001

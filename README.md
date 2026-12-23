@@ -13,7 +13,7 @@ and open it in a browser)
 
 ## Summary
 
-*Last updated: 23 December 2026.*
+*Last updated: 24 December 2026.*
 
 ![Upper half of side 3b: five lines of geometric signs with dots, engraved on incised lines](figuras/xvii_3b_detalle.jpg)
 
@@ -37,8 +37,11 @@ and open it in a browser)
   counted by letters.
 - **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
   stock of made-up words gives something else; one made to measure could pass (test 12).
-- **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in one way of writing
-  Spanish in Arabic letters (tests 16 and 18). Nor does it if some signs say nothing (test 19).
+- **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
+  Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
+  (test 24).
+- **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25).
+- **The text changes from one side to another** more than a single running text does (test 26).
 - **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
   letters take according to their position (test 3).
 - **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
@@ -51,6 +54,29 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 22 to 26 · 24 December 2026
+
+**In one sentence:** the dots follow rules and the text changes from side to side, but no key holds up, with letters or with syllables.
+
+- **The readers get one sign in ten wrong, and nearly always the same ones** (test 22). This was measured with drawn lines whose solution is
+  known. On lightly worn lines they miss 2%; on badly worn ones, 20 to 24%.
+- **No key holds up with all eleven sides** (test 23). The method now detects nearly all the keys in the controls, also with two signs per letter.
+  Three combinations narrowly passed the threshold, and all three fell when the key was searched for on other sides.
+- **Syllables do not fit either** (test 24), in five languages.
+- **The dots depend on the shape of the sign** (test 25). Of the 24 most used shapes, 11 hardly ever carry them and 5 carry them more than 80% of the
+  time. Arabic also has letters with dots and letters without them.
+- **The text is not the same on every side** (test 26). The difference is larger than in a single running text and does not seem to come from the
+  reading.
+
+**Predictions that failed.** Eight of 14. Three in test 22: the readers agree more than expected, also in their mistakes. Two in test 23, because of the
+three false alarms. One in test 25: the dots depend a little on the place in the line. Two in test 26: so much difference between sides was not
+expected.
+
+**What cannot be claimed.** That the dots tell letters apart: a rule for decoration would give almost the same result. Nor why the text changes between
+sides: it may be the subject, repeated formulas, another hand or another way of inventing. Nor that there is no message.
 
 ---
 
@@ -205,20 +231,25 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 19 | Are there signs that say nothing? | **None found**: no key fits with them either |
 | 20 | What does the tail depend on? | **On the neighbouring signs**; whether it is part of the letter is unclear |
 | 21 | Do the agreement and the repetitions hold on 7a, 7b and 8b? | **Yes**: 87% agreement, and the sequences come back |
+| 22 | How many mistakes do the readers really make? | **One sign in ten**, and nearly always both on the same ones |
+| 23 | Does a key fit using all eleven sides, also with two signs per letter? | **No**: there were three false alarms, ruled out with other sides |
+| 24 | Can each sign stand for a syllable? | **No** in the languages where the method can detect it |
+| 25 | What do the dots depend on? | **On the shape of the sign**; they are not random |
+| 26 | Is the text the same on every side? | **No**: it changes more than a single running text |
 
 ## What comes next
 
-1. Test 22: measure the readers' mistakes with fabricated lines whose solution is known.
-2. Test 23: search for the key again with all eleven sides, also with two signs per letter.
-3. Test 24: see whether each sign can stand for a syllable.
-4. Test 25: find out what the dots depend on.
-5. Test 26: check whether the text is the same on every side.
+1. Test 27: search for a different key on each side.
+2. Test 28: see whether the engraver was copying what had just been written.
+3. Test 29: try to imitate all the book's measurements with a single made-up recipe.
+4. Test 30: count how many letters there would be if the dots tell signs apart.
+5. Test 31: check whether a clearer protocol reduces the mistakes.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
 ## Limits
 
-- All the readings come from Claude models. A human reading is still needed.
+- All the readings come from Claude models, which tend to miss the same signs (test 22). A human reading is still needed.
 - Side 7b is badly worn: one sign in three is marked as doubtful.
 - The order of the tablets and the direction of writing have not been verified. Right to left is to be expected if the script
   imitates Arabic.
@@ -253,7 +284,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

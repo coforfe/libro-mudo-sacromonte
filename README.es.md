@@ -13,7 +13,7 @@ descargarlo y abrirlo en el navegador)
 
 ## Resumen
 
-*Última actualización: 23 de diciembre de 2026.*
+*Última actualización: 24 de diciembre de 2026.*
 
 ![Mitad superior de la cara 3b: cinco renglones de signos geométricos con puntos, grabados sobre líneas incisas](figuras/xvii_3b_detalle.jpg)
 
@@ -37,8 +37,11 @@ descargarlo y abrirlo en el navegador)
   contado por letras.
 - **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9, 13 y 21). Así se comporta una lengua. Un
   repertorio sencillo de palabras inventadas da otra cosa; uno hecho a medida podría pasar (prueba 12).
-- **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en una manera de
-  escribir castellano con letras árabes (pruebas 16 y 18). Tampoco si algunos signos no dicen nada (prueba 19).
+- **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
+  escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
+  una sílaba (prueba 24).
+- **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25).
+- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26).
 - **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
   según su posición (prueba 3).
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
@@ -51,6 +54,27 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 22 a 26 · 24 de diciembre de 2026
+
+**En una frase:** los puntos siguen reglas y el texto cambia de una cara a otra, pero ninguna clave aguanta, ni con letras ni con sílabas.
+
+- **Los lectores fallan en uno de cada diez signos, y casi siempre en los mismos** (prueba 22). Se midió con renglones dibujados, de solución
+  conocida. En los poco gastados fallan un 2 %; en los muy gastados, entre un 20 y un 24 %.
+- **Ninguna clave se sostiene con las once caras** (prueba 23). Ahora el método detecta casi todas las claves de los controles, también con dos
+  signos por letra. Tres combinaciones pasaron el umbral por poco, y las tres cayeron al buscar la clave con otras caras.
+- **Tampoco encajan sílabas** (prueba 24), en cinco lenguas.
+- **Los puntos dependen de la forma del signo** (prueba 25). De las 24 formas más usadas, 11 no los llevan casi nunca y 5 los llevan más del 80 % de
+  las veces. En árabe también hay letras con puntos y letras sin ellos.
+- **El texto no es igual en todas las caras** (prueba 26). La diferencia es mayor que en un solo texto seguido y no parece venir de la lectura.
+
+**Predicciones que fallaron.** Ocho de 14. Tres en la 22: los lectores coinciden más de lo esperado, también en los errores. Dos en la 23, por las tres
+falsas alarmas. Una en la 25: los puntos dependen un poco del lugar en el renglón. Dos en la 26: no se esperaba tanta diferencia entre caras.
+
+**Lo que no se puede afirmar.** Que los puntos distingan letras: una regla de adorno daría casi lo mismo. Ni por qué cambia el texto entre caras: puede
+ser el asunto, unas fórmulas repetidas, otra mano u otra manera de inventar. Tampoco que no haya mensaje.
 
 ---
 
@@ -202,20 +226,25 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 19 | ¿Hay signos que no digan nada? | **No se han encontrado**: con ellos tampoco encaja ninguna clave |
 | 20 | ¿De qué depende la cola? | **De los signos vecinos**; no está claro si es parte de la letra |
 | 21 | ¿Se mantienen el acuerdo y las repeticiones en 7a, 7b y 8b? | **Sí**: el 87 % de acuerdo, y las secuencias reaparecen |
+| 22 | ¿Cuántos errores cometen de verdad los lectores? | **Uno de cada diez signos**, y casi siempre los dos en lo mismo |
+| 23 | ¿Encaja una clave usando las once caras, también con dos signos por letra? | **No**: hubo tres falsas alarmas, descartadas con otras caras |
+| 24 | ¿Puede cada signo valer por una sílaba? | **No** en las lenguas en que el método lo detecta |
+| 25 | ¿De qué dependen los puntos? | **De la forma del signo**; no están puestos al azar |
+| 26 | ¿Es igual el texto en todas las caras? | **No**: cambia más que un solo texto seguido |
 
 ## Lo siguiente
 
-1. Prueba 22: medir los errores de los lectores con renglones fabricados cuya solución se conoce.
-2. Prueba 23: buscar de nuevo la clave con las once caras, también con dos signos por letra.
-3. Prueba 24: ver si cada signo puede valer por una sílaba.
-4. Prueba 25: averiguar de qué dependen los puntos.
-5. Prueba 26: comprobar si el texto es igual en todas las caras.
+1. Prueba 27: buscar una clave distinta en cada cara.
+2. Prueba 28: ver si quien grababa copiaba lo que acababa de escribir.
+3. Prueba 29: intentar imitar todas las medidas del libro con una sola receta inventada.
+4. Prueba 30: contar cuántas letras habría si los puntos distinguen signos.
+5. Prueba 31: comprobar si un protocolo más claro reduce los errores.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
 ## Límites
 
-- Todas las lecturas son de modelos de Claude. Falta una lectura humana.
+- Todas las lecturas son de modelos de Claude, y suelen fallar en los mismos signos (prueba 22). Falta una lectura humana.
 - La cara 7b está muy gastada: uno de cada tres signos lleva duda.
 - El orden de las láminas y el sentido de la escritura no están verificados. Lo esperable es de derecha a izquierda, si imita al
   árabe.
@@ -247,7 +276,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

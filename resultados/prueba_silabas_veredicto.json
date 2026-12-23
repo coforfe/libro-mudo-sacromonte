@@ -1,0 +1,15 @@
+{
+ "combinaciones": 54,
+ "encajan": 0,
+ "superan_solo_la_ventaja": 12,
+ "mejor": [
+  "forma y puntos",
+  "árabe, con vocal larga",
+  "izquierda a derecha",
+  -0.153,
+  -0.199,
+  0.101
+ ],
+ "P1": true,
+ "P2": true
+}

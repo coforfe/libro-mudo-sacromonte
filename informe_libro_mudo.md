@@ -3,19 +3,21 @@
 Registro prueba a prueba, con cada orden, cada semilla y cada decisión. El resumen está en [`README.es.md`](README.es.md); el
 estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
-## Estado (2026-12-23)
+## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 21.
+- Hecho: estudio de viabilidad y pruebas 0 a 26.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parece a una lengua más que a los inventos probados** (prueba 12). Un invento hecho a medida todavía puede pasar.
-- **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en una ortografía de castellano con letras
-  árabes (pruebas 16 y 18), tampoco con signos nulos (prueba 19, sin hebreo).
-- **Ese resultado negativo es fiable si hay un signo por letra, y bastante menos si hay dos** (prueba 17).
+- **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
+  árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24).
+- **Los puntos dependen de la forma del signo**: unas formas los llevan casi siempre y otras casi nunca (prueba 25).
+- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). No se sabe por qué.
+- **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 22 a 26, al final de «Pruebas».
+- Siguiente: las pruebas 27 a 31, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -764,22 +766,183 @@ se repiten en las otras ocho caras salen aquí más de lo esperado. Sellada en e
 **Límite.** En 7b, uno de cada tres signos lleva duda y los puntos son poco fiables. Quedan fuera los grupos de signos grabados dentro de los tres
 sellos de 8b. Los lectores son el mismo modelo.
 
-### Pruebas preparadas (22 a 26)
+### Prueba 22 · ¿Cuántos errores cometen de verdad los lectores? (2026-12-23)
 
-Diseñadas el 2026-12-23. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
+- **Scripts:** `analisis/prueba_lectores.py` `analisis/renglones_dibujados.py`
+- **Semilla:** 20270022
+- **Orden:** `python3 -I analisis/prueba_lectores.py . calibrar ; python3 -I analisis/prueba_lectores.py . comprobar`
+- **Resultados:** `resultados/prueba_lectores.csv` `resultados/prueba_lectores_confusiones.csv` `resultados/prueba_lectores_veredicto.json` `resultados/prueba_lectores_solucion.csv` `resultados/prueba_lectores_origen.csv` `resultados/prueba_lectores_z1_pasada1.csv` `resultados/prueba_lectores_z1_pasada2.csv`
+- **Predicción sellada:** `resultados/prueba_lectores_prediccion.json`
+
+**Antes de mirar.** Hasta ahora solo se sabía si dos lecturas coinciden, no si aciertan. Se dibujan nueve renglones de 28 signos en orden sorteado,
+con los trazos que pide el protocolo, sobre fotos de láminas lisas del mismo libro y con tres grados de desgaste. Van mezclados con tres
+renglones de verdad, y a los dos lectores no se les dice de dónde sale cada uno. Estaba previsto recortar signos de las fotos, pero su
+solución habría venido de los mismos lectores. Predicciones: P1, cada lector falla en el 15 % o menos; P2, donde coinciden, está mal el
+5 % o menos; P3, si además nadie duda, el 2 % o menos; P4, coinciden entre el 80 y el 95 %, como en las caras. Sellada en el commit `d24a394`.
+
+**Resultado.** **Se equivocan en uno de cada diez signos, y casi siempre los dos en lo mismo.** Se cumple P1; fallan P2, P3 y P4.
+
+| Renglones dibujados | Signos | Error del lector 1 | Error del lector 2 | Mal, aunque coincidan | Mal, sin duda de nadie |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Poco desgaste | 84 | 2 % | 2 % | 2 % | 0 % |
+| Desgaste medio | 84 | 5 % | 5 % | 5 % | 3 % |
+| Mucho desgaste | 84 | 24 % | 20 % | 18 % | 10 % |
+| **Los nueve** | **252** | **10 %** | **9 %** | **8 %** | **4 %** |
+
+- Los dos coinciden en el 98 % de los signos dibujados. **Que dos lecturas coincidan no garantiza que acierten.**
+- La mayoría de los errores está en los renglones más gastados. Los más repetidos: confundir CG con RO, donde el protocolo es ambiguo, y tomar
+  por parte del cuerpo un punto que toca la barra.
+- El 10 % de error es el que se supuso en los controles de las pruebas 18 y 19. Esas dos no hay que rehacerlas por este motivo.
+- En los tres renglones de verdad, estas lecturas coinciden con las de antes entre el 82 y el 97 %.
+
+**Límite.** Los dibujos son más regulares que los signos grabados: por eso los lectores coinciden más (P4). El error en las caras puede ser mayor. No
+detecta formas reales que el protocolo defina mal.
+
+### Prueba 23 · ¿Encaja una clave sencilla usando las once caras, también con dos signos por letra? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_clave_once.py` `analisis/claves_once.py` `analisis/mas_lenguas.py` `analisis/anadido_candidatas.py`
+- **Semilla:** 20270023
+- **Orden:** `python3 -I analisis/prueba_clave_once.py . calibrar ; python3 -I analisis/prueba_clave_once.py . comprobar ; python3 -I analisis/anadido_candidatas.py .`
+- **Resultados:** `resultados/prueba_clave_once.csv` `resultados/prueba_clave_once_calibracion.csv` `resultados/prueba_clave_once_veredicto.json` `resultados/prueba_clave_once_candidatas.csv`
+- **Predicción sellada:** `resultados/prueba_clave_once_prediccion.json`
+
+**Antes de mirar.** Repite las pruebas 16 y 18 con las once caras: la clave se busca en siete y se mide en 6b, 7a, 7b y 8b. La búsqueda es más larga,
+cuenta con los errores de lectura y añade otra ortografía de castellano en letras árabes. Los controles llevan un 10 % de errores, como midió la
+prueba 22. Predicciones: P1, ninguna de las 66 combinaciones encaja; P2, todas predicen peor que no tener clave. Sellada en el
+commit `73eb4c9`.
+
+**Resultado.** **No queda ninguna clave en pie, pero hubo tres falsas alarmas.** Fallan P1 y P2.
+
+- **Los controles se detectan mucho mejor que antes:** el 100 % con un signo por letra en las once maneras de escribir, y también con dos signos por
+  letra, salvo en hebreo (75 %). En la prueba 16 esto último era lo más flojo.
+- Tres combinaciones pasaron el umbral por muy poco: aljamiado con y sin puntos, contando solo cuerpos, y árabe, contando la forma.
+- **Añadido después de verlo.** Los controles no contaban solo cuerpos ni imitaban que las caras difieren entre sí (prueba 26). Antes de seguir se fijó
+  una regla: ganar a 60 controles nuevos y repetir la misma clave con otros seis repartos de caras.
+
+| Candidata | Ventaja con seis repartos | Umbral nuevo | Misma letra entre repartos | ¿Se sostiene? |
+|---|:---:|:---:|:---:|:---:|
+| Aljamiado, solo cuerpos | −0,028 | −0,001 | 51 % | No |
+| Aljamiado sin puntos, solo cuerpos | −0,017 | 0,001 | 77 % | No |
+| Árabe, forma | −0,112 | −0,094 | 41 % | No |
+| Controles con clave verdadera | 0,089 a 0,298 | los mismos | 100 % | Sí, los tres |
+
+- Las tres claves dejan de servir en cuanto se cambian las caras. Una clave verdadera no hace eso. No se propone ninguna lectura.
+
+**Límite.** Los errores de los controles son al azar. No cubre claves que cambien de una cara a otra, que después de la prueba 26 es lo primero que hay
+que mirar, ni ortografías de aljamiado distintas de las dos probadas.
+
+### Prueba 24 · ¿Puede cada signo valer por una sílaba? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_silabas.py` `analisis/claves_once.py` `analisis/silabas.py`
+- **Semilla:** 20270024
+- **Orden:** `python3 -I analisis/prueba_silabas.py . calibrar ; python3 -I analisis/prueba_silabas.py . comprobar`
+- **Resultados:** `resultados/prueba_silabas.csv` `resultados/prueba_silabas_calibracion.csv` `resultados/prueba_silabas_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_silabas_prediccion.json`
+
+**Antes de mirar.** Con 60 formas distintas, el libro podría ser un silabario. Se parten textos en sílabas sencillas (consonante y vocal), con y sin
+las consonantes finales, y en árabe en letras con su vocal larga. Un texto igual de largo tendría entre 65 y 94 signos distintos. La clave se
+busca y se mide como en la prueba 23. Predicciones: P1, ninguna de las 54 combinaciones encaja; P2, todas predicen peor que no tener clave.
+Sellada en el commit `f534444`.
+
+**Resultado.** **No encaja ninguna.** Las dos predicciones se cumplen.
+
+| Manera de partir | Controles detectados |
+|---|:---:|
+| Castellano, con o sin finales | 100 % |
+| Árabe, con vocal larga | 100 % |
+| Catalán, con finales | 100 % |
+| Latín, con finales | 88 % |
+| Italiano, con finales | 88 % |
+| Latín, sin finales | 38 % |
+| Italiano, sin finales | 13 % |
+| Catalán, sin finales | 13 % |
+
+- La mejor ventaja del libro es de −0,146. Doce combinaciones superan el umbral de los controles, todas contando también los puntos, pero sus búsquedas
+  dan claves distintas (coinciden entre el 7 y el 40 % de los signos). Es lo que pasa cuando no hay clave.
+
+**Límite.** El no vale poco en latín, italiano y catalán sin finales. No cubre el árabe con vocales breves ni varios signos por sílaba.
+
+### Prueba 25 · ¿De qué dependen los puntos? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_puntos.py` `analisis/prueba_cola.py`
+- **Semilla:** 20270025
+- **Orden:** `python3 -I analisis/prueba_puntos.py . calibrar ; python3 -I analisis/prueba_puntos.py . comprobar`
+- **Resultados:** `resultados/prueba_puntos.csv` `resultados/prueba_puntos_por_forma.csv` `resultados/prueba_puntos_perfiles.csv` `resultados/prueba_puntos_calibracion.csv` `resultados/prueba_puntos_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_puntos_prediccion.json`
+
+**Antes de mirar.** En árabe, los puntos distinguen letras de igual trazo. Se mide si los puntos dependen de la forma del signo y, a forma igual, si
+dependen de los vecinos. Controles: letras árabes, puntos que son parte de la letra, adorno que solo depende de la forma y puntos al azar.
+Predicciones: P1, dependen de la forma; P2, también de los vecinos; P3, no del lugar en el renglón. Sellada en el commit `0fc6692`.
+
+**Resultado.** **Dependen sobre todo de la forma, y no están puestos al azar.** Se cumplen P1 y P2; falla P3.
+
+| Los puntos dependen de | z | p |
+|---|:---:|:---:|
+| Forma del signo | 134,1 | 0,002 |
+| Forma anterior | 3,2 | 0,002 |
+| Forma siguiente | 3,7 | 0,002 |
+| Puntos en el anterior | 3,7 | 0,002 |
+| Puntos en el siguiente | 0,6 | 0,26 |
+| Lugar en el renglón | 3,5 | 0,004 |
+
+- **Hay formas con puntos y formas sin ellos.** De las 24 más usadas, 11 no los llevan casi nunca (LA, NN, LI, OK, RO…) y 5 los llevan más del 80 % de
+  las veces (TE, GR, TR, D1 y HD).
+- **El sitio también importa.** GR los lleva encima; TE, casi siempre debajo; D1 y TR, a los dos lados.
+- En árabe pasa algo parecido: unas letras llevan puntos y otras no. Pero la dependencia de los vecinos es más débil que en los controles donde el punto
+  es parte de la letra (z de unos 8). Queda entre esos controles y el adorno que solo depende de la forma.
+- El resultado no cambia sin la 7b.
+
+**Límite.** Una regla de adorno inventada («este signo siempre lleva un punto») daría casi lo mismo. Un punto borrado cuenta como ausente.
+
+### Prueba 26 · ¿Es igual el texto en todas las caras? (2026-12-23)
+
+- **Scripts:** `analisis/prueba_caras_iguales.py` `analisis/anadido_caras_detalle.py`
+- **Semilla:** 20270026
+- **Orden:** `python3 -I analisis/prueba_caras_iguales.py . calibrar ; python3 -I analisis/prueba_caras_iguales.py . comprobar ; python3 -I analisis/anadido_caras_detalle.py .`
+- **Resultados:** `resultados/prueba_caras_iguales.csv` `resultados/prueba_caras_iguales_por_cara.csv` `resultados/prueba_caras_iguales_calibracion.csv` `resultados/prueba_caras_iguales_veredicto.json` `resultados/prueba_caras_iguales_causas.csv` `resultados/prueba_caras_iguales_cercania.csv` `resultados/prueba_caras_iguales_signos.csv` `resultados/prueba_caras_iguales_largas.csv`
+- **Predicción sellada:** `resultados/prueba_caras_iguales_prediccion.json`
+
+**Antes de mirar.** Se mide cuánto cambian las frecuencias de los signos de una cara a otra, y si las secuencias que se repiten lo hacen dentro de la
+misma cara. El valor de referencia sale de cambiar renglones enteros de cara, solo entre las leídas con el mismo protocolo. Predicciones: P1, las
+frecuencias cambian; P2, no más que en un solo texto seguido; P3, las repeticiones tampoco se concentran más que en él. Sellada en el
+commit `cd4fd0b`.
+
+**Resultado.** **No es igual: cambia mucho de una cara a otra.** Se cumple P1; fallan P2 y P3.
+
+| Texto | z de las frecuencias | z de las repeticiones |
+|---|:---:|:---:|
+| **Libro Mudo** | **10,0** | **8,0** |
+| Un solo texto seguido (mediana y 95 %) | 1,0 y 3,1 | 1,6 y 3,3 |
+| Un libro distinto en cada cara | 2,2 y 5,2 | 2,9 y 6,0 |
+| Dos lenguas, una en cada cara | 5,0 y 8,6 | 4,4 y 6,6 |
+| Invento con las costumbres del libro | −0,1 y 1,4 | 0,2 y 1,8 |
+
+- 3b y 8a son muy distintas entre sí. De las siete leídas con el último protocolo, la que más se aparta es 6a.
+- **Añadido después de verlo:** no parece un efecto de la lectura. Juntando los signos que se confunden al leer, la diferencia casi no baja (z de 9,2).
+- **Añadido después de verlo:** parte viene de renglones que repiten secuencias largas, de cinco a nueve signos. Sin esos 36 renglones la z baja a 4,6, en
+  parte porque queda menos texto.
+- **Añadido después de verlo:** los renglones seguidos comparten más signos (52 %) que los de la misma cara en cualquier orden (49 %) y que los de caras
+  distintas (45 %).
+
+**Límite.** Puede deberse a que cambia el asunto, a fórmulas que se repiten, a otra mano o a otra manera de inventar. La prueba no distingue entre
+estas causas. Cada cara la leyeron lectores distintos, y eso puede sumar algo.
+
+### Pruebas preparadas (27 a 31)
+
+Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 22 | ¿Cuántos errores cometen de verdad los lectores? | Renglones fabricados con signos recortados de las fotos, en un orden sorteado que solo conoce el ordenador. Los lee otro lector sin saber que son fabricados o cuáles lo son | Más de un 15 % de errores: habría que revisar las pruebas 16, 18 y 19 | Recortes ya guardados |
-| 23 | ¿Encaja una clave sencilla usando las once caras, también con dos signos por letra? | Los de la 16 y la 18, con los errores que mida la 22 | Que ninguna clave gane a los rivales en caras no usadas | Once caras |
-| 24 | ¿Puede cada signo valer por una sílaba? | Positivo: textos reales pasados a sílabas con unos 50 signos. Negativo: los de la 16 | Que ninguna clave de sílabas funcione en caras no usadas, si los controles se detectan | Once caras |
-| 25 | ¿De qué dependen los puntos: del cuerpo, de los vecinos o de nada? | Positivo: puntos de las letras árabes. Negativo: puntos repartidos al azar | Que los puntos no dependan de nada: serían adorno | Once caras, con cuidado en 7b |
-| 26 | ¿Es igual el texto en todas las caras, o cambia de unas a otras? | Positivo: textos reales que cambian de tema o de autor. Negativo: un solo texto troceado | Que las caras difieran más que los trozos de un mismo texto | Once caras |
+| 27 | ¿Encaja una clave distinta en cada cara? | Positivo: textos reales con una clave nueva por cara. Negativo: los de la 23, con caras que difieren entre sí | Que ninguna clave gane a los rivales en renglones no usados de su misma cara | Once caras; quizá solo haya texto bastante en las largas |
+| 28 | ¿Se copia lo que se acaba de escribir? Los renglones seguidos comparten más signos | Positivo: inventos que copian y cambian lo anterior. Negativo: textos reales, también con fórmulas | Que el parecido no baje con la distancia, o que baje igual que en textos reales | Once caras |
+| 29 | ¿Puede una receta inventada imitarlo todo a la vez: orden, repeticiones, colas, puntos y cambios entre caras? | Textos reales con las mismas medidas | Que alguna receta caiga dentro de los valores del libro en todas | Once caras |
+| 30 | ¿Cuántas letras habría si los puntos distinguen signos, como en árabe? | Positivo: letras árabes con sus puntos. Negativo: puntos de adorno según la forma | Que separar por puntos no ayude a predecir los signos vecinos | Once caras |
+| 31 | ¿Reduce los errores un protocolo más claro? Aclara CG, RO y las marcas que tocan la barra | Renglones dibujados nuevos, leídos con la versión 3 y con la nueva | Que el error no baje | Dibujos nuevos |
 
 Pendiente de la persona usuaria:
 
 - permiso para descargar la foto del renglón del libro 16, que según su propio texto tiene 22 letras;
-- una lectura humana de unos renglones, el mejor control que falta.
+- una lectura humana de unos renglones. Después de la prueba 22 importa más: los lectores fallan juntos.
 
 ## Decisiones
 
@@ -797,6 +960,8 @@ Pendiente de la persona usuaria:
 | 2026-12-23 | Copiar del proyecto Voynich dos textos latinos y uno árabe | La clave necesita controles de otro libro; ya estaban guardados y no hubo descargas |
 | 2026-12-23 | Exigir también que varias búsquedas lleguen a la misma clave | En la prueba 16, una combinación pasó el umbral por azar con una clave distinta en cada búsqueda |
 | 2026-12-23 | Copiar del proyecto Voynich dos textos italianos, dos catalanes y dos hebreos | Ya estaban guardados y no hubo descargas |
+| 2026-12-23 | Medir los errores con signos dibujados, no recortados | La solución de un recorte vendría de los mismos lectores |
+| 2026-12-24 | Una clave candidata debe salir igual con varios repartos de caras | En la prueba 23, tres combinaciones pasaron el umbral con un solo reparto y ninguna aguantó otros |
 | 2026-12-23 | Introducción en HTML; el resto, sin informes HTML por ahora | Con pocas pruebas bastan este registro y los README |
 
 ## Reproducir
@@ -839,6 +1004,13 @@ python3 -I analisis/prueba_nulos.py . comprobar                   # prueba 19, u
 python3 -I analisis/prueba_cola.py . comprobar                    # prueba 20, unos segundos; «calibrar», 40 s
 python3 -I analisis/anadido_cola_detalle.py .                     # añadido a la prueba 20, medio minuto
 python3 -I analisis/prueba_ultimas_caras.py . comprobar           # prueba 21, unos segundos
+python3 -I analisis/prueba_lectores.py . comprobar                # prueba 22, unos segundos; «calibrar» dibuja los renglones
+python3 -I analisis/prueba_clave_once.py . comprobar              # prueba 23, medio minuto; «calibrar», 3 minutos y medio
+python3 -I analisis/anadido_candidatas.py .                       # añadido a la prueba 23, 3 minutos
+python3 -I analisis/prueba_silabas.py . comprobar                 # prueba 24, medio minuto; «calibrar», minuto y medio
+python3 -I analisis/prueba_puntos.py . comprobar                  # prueba 25, unos segundos; «calibrar», un minuto
+python3 -I analisis/prueba_caras_iguales.py . comprobar           # prueba 26, unos segundos; «calibrar», 10 s
+python3 -I analisis/anadido_caras_detalle.py .                    # añadido a la prueba 26, unos segundos
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

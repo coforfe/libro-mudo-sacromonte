@@ -1,0 +1,55 @@
+cuenta,lengua,sentido,ventaja_sobre_el_mejor_rival,umbral,coincidencia,encaja
+cuerpo,"castellano, sin finales",izquierda a derecha,-0.617,-0.186,0.385,no
+cuerpo,"castellano, sin finales",derecha a izquierda,-0.59,-0.186,0.936,no
+cuerpo,"castellano, con finales",izquierda a derecha,-0.71,-0.185,0.411,no
+cuerpo,"castellano, con finales",derecha a izquierda,-0.703,-0.185,0.707,no
+cuerpo,"latín, sin finales",izquierda a derecha,-0.572,-0.161,0.386,no
+cuerpo,"latín, sin finales",derecha a izquierda,-0.595,-0.161,1.0,no
+cuerpo,"latín, con finales",izquierda a derecha,-0.66,-0.276,0.96,no
+cuerpo,"latín, con finales",derecha a izquierda,-0.681,-0.276,0.333,no
+cuerpo,"italiano, sin finales",izquierda a derecha,-0.777,-0.189,0.681,no
+cuerpo,"italiano, sin finales",derecha a izquierda,-0.778,-0.189,0.916,no
+cuerpo,"italiano, con finales",izquierda a derecha,-0.871,-0.238,0.937,no
+cuerpo,"italiano, con finales",derecha a izquierda,-0.937,-0.238,0.426,no
+cuerpo,"catalán, sin finales",izquierda a derecha,-0.549,-0.191,0.74,no
+cuerpo,"catalán, sin finales",derecha a izquierda,-0.525,-0.191,0.375,no
+cuerpo,"catalán, con finales",izquierda a derecha,-0.651,-0.288,1.0,no
+cuerpo,"catalán, con finales",derecha a izquierda,-0.62,-0.288,1.0,no
+cuerpo,"árabe, con vocal larga",izquierda a derecha,-0.442,-0.199,0.89,no
+cuerpo,"árabe, con vocal larga",derecha a izquierda,-0.463,-0.199,1.0,no
+forma,"castellano, sin finales",izquierda a derecha,-0.3,-0.186,0.243,no
+forma,"castellano, sin finales",derecha a izquierda,-0.265,-0.186,0.707,no
+forma,"castellano, con finales",izquierda a derecha,-0.399,-0.185,0.459,no
+forma,"castellano, con finales",derecha a izquierda,-0.355,-0.185,0.187,no
+forma,"latín, sin finales",izquierda a derecha,-0.246,-0.161,0.787,no
+forma,"latín, sin finales",derecha a izquierda,-0.267,-0.161,0.275,no
+forma,"latín, con finales",izquierda a derecha,-0.428,-0.276,0.445,no
+forma,"latín, con finales",derecha a izquierda,-0.418,-0.276,0.365,no
+forma,"italiano, sin finales",izquierda a derecha,-0.397,-0.189,0.053,no
+forma,"italiano, sin finales",derecha a izquierda,-0.411,-0.189,0.16,no
+forma,"italiano, con finales",izquierda a derecha,-0.574,-0.238,0.452,no
+forma,"italiano, con finales",derecha a izquierda,-0.497,-0.238,0.343,no
+forma,"catalán, sin finales",izquierda a derecha,-0.279,-0.191,0.501,no
+forma,"catalán, sin finales",derecha a izquierda,-0.271,-0.191,0.368,no
+forma,"catalán, con finales",izquierda a derecha,-0.349,-0.288,0.219,no
+forma,"catalán, con finales",derecha a izquierda,-0.343,-0.288,0.278,no
+forma,"árabe, con vocal larga",izquierda a derecha,-0.249,-0.199,0.25,no
+forma,"árabe, con vocal larga",derecha a izquierda,-0.25,-0.199,0.063,no
+forma y puntos,"castellano, sin finales",izquierda a derecha,-0.187,-0.186,0.11,no
+forma y puntos,"castellano, sin finales",derecha a izquierda,-0.146,-0.186,0.065,no
+forma y puntos,"castellano, con finales",izquierda a derecha,-0.238,-0.185,0.15,no
+forma y puntos,"castellano, con finales",derecha a izquierda,-0.178,-0.185,0.123,no
+forma y puntos,"latín, sin finales",izquierda a derecha,-0.154,-0.161,0.163,no
+forma y puntos,"latín, sin finales",derecha a izquierda,-0.146,-0.161,0.15,no
+forma y puntos,"latín, con finales",izquierda a derecha,-0.343,-0.276,0.244,no
+forma y puntos,"latín, con finales",derecha a izquierda,-0.312,-0.276,0.184,no
+forma y puntos,"italiano, sin finales",izquierda a derecha,-0.185,-0.189,0.296,no
+forma y puntos,"italiano, sin finales",derecha a izquierda,-0.175,-0.189,0.19,no
+forma y puntos,"italiano, con finales",izquierda a derecha,-0.304,-0.238,0.096,no
+forma y puntos,"italiano, con finales",derecha a izquierda,-0.268,-0.238,0.277,no
+forma y puntos,"catalán, sin finales",izquierda a derecha,-0.165,-0.191,0.19,no
+forma y puntos,"catalán, sin finales",derecha a izquierda,-0.18,-0.191,0.259,no
+forma y puntos,"catalán, con finales",izquierda a derecha,-0.257,-0.288,0.273,no
+forma y puntos,"catalán, con finales",derecha a izquierda,-0.254,-0.288,0.398,no
+forma y puntos,"árabe, con vocal larga",izquierda a derecha,-0.153,-0.199,0.101,no
+forma y puntos,"árabe, con vocal larga",derecha a izquierda,-0.177,-0.199,0.15,no

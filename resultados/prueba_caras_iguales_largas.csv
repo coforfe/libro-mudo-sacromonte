@@ -1,0 +1,31 @@
+secuencia,signos,veces,donde
+LA.P CH.S LI.0 NN.D D1.I LA.P PI.0 PI.0 D1.I,9,2,4b renglón 7; 4b renglón 9
+LI.I LA.P TR.0 CH.P LA.P NN.D TE.B,7,2,5a renglón 3; 5b renglón 7
+D1.I LA.P PI.0 PI.0 D1.I DT.0,6,2,4a renglón 4; 4b renglón 9
+D1.I LA.P PI.0 PI.0 D1.I LK.0,6,2,5a renglón 1; 4b renglón 7
+GR.0 D1.I PI.0 D1.I D1.0 LA.P,6,2,5a renglón 3; 6b renglón 5
+LA.P LA.P NN.D LI.0 LA.P TR.0,6,2,5a renglón 6; 4b renglón 7
+LA.P NN.D D1.0 PI.0 LA.P D1.I,6,2,8a renglón 5; 5a renglón 6
+LI.I LA.P TR.0 TE.B D1.I GR.0,6,2,5b renglón 3; 5b renglón 5
+LI.I LA.P TR.0 TE.B LA.P PI.0,6,2,3b renglón 5; 3b renglón 6
+PI.0 LA.P D1.0 GR.0 LI.0 PC.0,6,2,5a renglón 8; 5b renglón 4
+PI.I GR.0 D1.I PI.0 D1.I D1.0,6,2,4b renglón 3; 6b renglón 5
+TE.0 CH.P D1.0 TE.0 D1.0 LA.P,6,2,3b renglón 2; 3b renglón 8
+TE.0 GR.0 UN.0 CH.S TR.0 LI.0,6,2,4a renglón 5; 4b renglón 7
+TR.0 TE.B LA.P PI.0 CH.0 TR.0,6,2,3b renglón 8; 3b renglón 8
+CH.0 DK.0 LI.I LA.P TR.0,5,2,5b renglón 5; 5b renglón 7
+CH.0 DK.0 TE.S PI.I GR.0,5,2,8a renglón 4; 7b renglón 6
+D1.I LA.P CH.S RO.0 CR.0,5,2,8a renglón 9; 8b renglón 1
+D1.I LA.P PI.0 PI.0 D1.I,5,6,3b renglón 4; 4a renglón 4; 5a renglón 1; 4b renglón 7; 4b renglón 9; 4b renglón 9
+GR.0 D1.I PI.0 D1.I D1.0,5,3,5a renglón 3; 4b renglón 3; 6b renglón 5
+LA.P NN.D LI.0 LA.P TR.0,5,4,4a renglón 5; 4a renglón 6; 5a renglón 6; 4b renglón 7
+LA.P PI.0 PI.I LI.0 PC.0,5,2,6a renglón 2; 7b renglón 8
+LA.P TR.0 TE.B LA.P PI.0,5,4,3b renglón 5; 3b renglón 5; 3b renglón 6; 3b renglón 8
+LI.0 NN.D CR.0 D1.I NN.D,5,2,6b renglón 5; 8b renglón 2
+LI.I LA.P TR.0 CH.P LA.P,5,3,5a renglón 3; 5a renglón 7; 5b renglón 7
+LK.0 D1.I PI.0 PI.I RO.0,5,2,8a renglón 5; 8a renglón 6
+NN.D CH.S D1.I PI.0 D1.I,5,2,5b renglón 8; 6b renglón 6
+PI.0 D1.I D1.0 LA.P LA.0,5,2,5a renglón 7; 5b renglón 7
+PI.I GR.0 D1.I PI.0 D1.I,5,3,4b renglón 3; 5b renglón 3; 6b renglón 5
+PI.I OK.0 D1.0 D1.I NN.D,5,2,4b renglón 5; 6a renglón 4
+TE.0 D1.0 OK.0 D1.I LA.P,5,2,5a renglón 9; 6a renglón 1

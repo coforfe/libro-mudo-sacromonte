@@ -1,0 +1,7 @@
+cuenta,lengua,sentido,texto,ventaja,umbral_nuevo,negativos_que_la_igualan,ventaja_en_seis_repartos,misma_letra_entre_repartos,se_sostiene
+cuerpo,aljamiado,izquierda a derecha,libro,-0.005,-0.001,1,-0.028,0.51,no
+cuerpo,aljamiado,izquierda a derecha,control con clave,,-0.001,,0.154,1.0,sí
+cuerpo,aljamiado sin puntos,izquierda a derecha,libro,0.029,0.001,0,-0.017,0.771,no
+cuerpo,aljamiado sin puntos,izquierda a derecha,control con clave,,0.001,,0.089,1.0,sí
+forma,árabe,derecha a izquierda,libro,-0.033,-0.094,0,-0.112,0.407,no
+forma,árabe,derecha a izquierda,control con clave,,-0.094,,0.298,0.999,sí
