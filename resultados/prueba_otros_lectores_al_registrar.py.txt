@@ -1,0 +1,227 @@
+"""Prueba 2: ¿transcribe lo mismo un lector que no sea el mismo modelo?
+
+Uso:
+  python3 -I analisis/prueba_otros_lectores.py . calibrar     # control y predicción
+  python3 -I analisis/prueba_otros_lectores.py . comprobar
+
+Los cuatro lectores de la prueba 1 eran Claude Opus 5.6. Aquí lee Claude Sonnet 5.6, con el mismo protocolo y el mismo encargo: la 3b
+una vez y la 8a dos. Las dos lecturas de la 8a separan «lee distinto» (se parece a sí mismo y no a Opus) de «lee peor» (no se parece
+ni a sí mismo).
+"""
+import json
+import sys
+from collections import Counter
+from pathlib import Path
+
+import numpy as np
+
+SEED = 20270002
+ROOT = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(ROOT / "analisis"))
+from transcripcion import FORMA, MEDIDAS, acuerdo, barajar, guardar, leer  # noqa: E402
+
+RES = ROOT / "resultados"
+CARAS = ("3b", "8a")
+N_AZAR = 300
+
+
+def juntas(p):
+    return {(c, r): s for c in CARAS for r, s in p[c].items()}
+
+
+def opus():
+    return [{c: leer(RES / f"prueba_acuerdo_transcripcion_{c}_pasada{p}.csv", c) for c in CARAS} for p in (1, 2)]
+
+
+def calibrar():
+    a, b = map(juntas, opus())
+    rng = np.random.default_rng(SEED)
+    base = acuerdo(a, b)[1][FORMA]
+    azar = float(np.mean([acuerdo(a, barajar(b, rng))[1][FORMA] for _ in range(50)]))
+    print("control positivo (Opus con Opus)", round(base, 3), "| control negativo (barajado)", round(azar, 3))
+    pred = {
+        "prueba": 2, "semilla": SEED,
+        "medida_principal": "acuerdo en la forma (cuerpo y cola) entre el lector nuevo y cada pasada de Opus, media de las dos pasadas, caras 3b y 8a juntas",
+        "umbral": 0.80,
+        "controles": {"positivo_opus_con_opus": round(base, 3), "negativo_barajado": round(azar, 3)},
+        "predicciones": {
+            "P1": "el acuerdo medio en la forma queda entre 0.60 y 0.80: por debajo del umbral",
+            "P2": "ese acuerdo es menor que el de Opus con Opus en al menos 0.10",
+            "P3": "en los signos en que coinciden las dos pasadas de Opus y ninguna dudó, el lector nuevo coincide en 0.85 o más",
+            "P4": "el lector nuevo se parece a sí mismo en la 8a menos que Opus a sí mismo en la 8a: lee peor, no solo distinto",
+        },
+        "que_la_refutaria": "un acuerdo de 0.80 o más: la lectura no depende de ese modelo concreto",
+        "limite_conocido": "los dos modelos son de la misma familia (Claude); no sustituyen a una persona",
+        "ya_visto": "las cuatro transcripciones de Opus y su acuerdo; ninguna de Sonnet",
+    }
+    (RES / "prueba_otros_lectores_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def comprobar():
+    rng = np.random.default_rng(SEED)
+    o = opus()
+    s1 = {"3b": leer(RES / "prueba_otros_lectores_3b_sonnet1.csv", "3b"), "8a": leer(RES / "prueba_otros_lectores_8a_sonnet1.csv", "8a")}
+    s2 = {"8a": leer(RES / "prueba_otros_lectores_8a_sonnet2.csv", "8a")}
+    casos = {"Opus 1 con Opus 2": (juntas(o[0]), juntas(o[1])), "Sonnet 1 con Opus 1": (juntas(s1), juntas(o[0])),
+             "Sonnet 1 con Opus 2": (juntas(s1), juntas(o[1]))}
+    for c in CARAS:
+        casos[f"{c}: Opus 1 con Opus 2"] = (o[0][c], o[1][c])
+        casos[f"{c}: Sonnet 1 con Opus 1"] = (s1[c], o[0][c])
+        casos[f"{c}: Sonnet 1 con Opus 2"] = (s1[c], o[1][c])
+    casos["8a: Sonnet 1 con Sonnet 2"] = (s1["8a"], s2["8a"])
+    filas, val = [], {}
+    for n, (a, b) in casos.items():
+        pares, m = acuerdo(a, b)
+        azar = float(np.mean([acuerdo(a, barajar(b, rng))[1][FORMA] for _ in range(N_AZAR if "8a" not in n else 50)]))
+        val[n] = m[FORMA]
+        filas.append([n, sum(map(len, a.values())), sum(map(len, b.values())), sum(1 for x, y in pares if not (x and y)),
+                      *(round(m[k], 3) for k in MEDIDAS), round(azar, 3)])
+    guardar(RES / "prueba_otros_lectores.csv", ["lecturas", "signos_a", "signos_b", "sueltos", *MEDIDAS, "azar_forma"], filas)
+
+    # Signos en que coinciden las dos pasadas de Opus: ¿qué ve el lector nuevo ahí?
+    f = MEDIDAS[FORMA]
+    ref = {r: [] for r in casos["Opus 1 con Opus 2"][0]}
+    seguros = set()
+    from transcripcion import pares_por_renglon
+    for r, ps in pares_por_renglon(*casos["Opus 1 con Opus 2"]).items():
+        for x, y in ps:
+            if x and y and f(x) == f(y):
+                ref[r].append(x)
+                if not x["duda"] and not y["duda"]:
+                    seguros.add((r, x["x"]))
+    cuenta, conf = Counter(), Counter()
+    for r, ps in pares_por_renglon(ref, juntas(s1)).items():
+        for x, y in ps:
+            if x:
+                g = "sin duda" if (r, x["x"]) in seguros else "con duda"
+                cuenta[g, "total"] += 1
+                cuenta[g, "bien"] += bool(y) and f(x) == f(y)
+                if y and x["cuerpo"] != y["cuerpo"]:
+                    conf[x["cuerpo"], y["cuerpo"]] += 1
+    guardar(RES / "prueba_otros_lectores_consenso.csv", ["signos_en_que_coincide_opus", "total", "coincide_sonnet", "fraccion"],
+            [[g, cuenta[g, "total"], cuenta[g, "bien"], round(cuenta[g, "bien"] / cuenta[g, "total"], 3)] for g in ("sin duda", "con duda")])
+    guardar(RES / "prueba_otros_lectores_confusiones.csv", ["opus", "sonnet", "veces"], [[*k, v] for k, v in sorted(conf.items(), key=lambda t: (-t[1], t[0]))])
+    medio = (val["Sonnet 1 con Opus 1"] + val["Sonnet 1 con Opus 2"]) / 2
+    ver = {"acuerdo_medio": round(medio, 3), "P1": 0.60 <= medio < 0.80, "P2": bool(val["Opus 1 con Opus 2"] - medio >= 0.10),
+           "P3": cuenta["sin duda", "bien"] / cuenta["sin duda", "total"] >= 0.85,
+           "P4": bool(val["8a: Sonnet 1 con Sonnet 2"] < val["8a: Opus 1 con Opus 2"]), "llega_al_umbral": bool(medio >= 0.80)}
+    (RES / "prueba_otros_lectores_veredicto.json").write_text(json.dumps(ver, indent=1) + "\n", encoding="utf-8")
+    for x in filas:
+        print(*x, sep=" | ")
+    print(dict(cuenta), conf.most_common(12), ver, sep="\n")
+
+
+{"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()
+"""Funciones comunes para trabajar con las transcripciones: leerlas, emparejar dos lecturas y medir su acuerdo.
+
+No se ejecuta solo. Los scripts de las pruebas 2 en adelante lo cargan. `emparejar` y `acuerdo` son las mismas funciones de
+`prueba_acuerdo_transcripcion.py`, que no se toca porque está sellado con la prueba 1.
+"""
+import csv
+import sys
+import unicodedata
+
+import numpy as np
+
+MAX_DX, HUECO, DISTINTO = 45, 0.6, 0.3
+MEDIDAS = {
+    "cuerpo": lambda s: s["cuerpo"],
+    "forma (cuerpo y cola)": lambda s: (s["cuerpo"], s["cola"]),
+    "puntos": lambda s: (s["arriba"], s["abajo"]),
+    "todo (forma y puntos)": lambda s: (s["cuerpo"], s["cola"], s["arriba"], s["abajo"]),
+}
+FORMA = "forma (cuerpo y cola)"
+CUERPOS = "LA LD LK LI HD HI DT DK D1 TE GR PI CR PC UN TR CH CG OK RO NN OT XX".split()
+COLAS = "0 P B S I D O".split()
+
+
+def emparejar(a, b):
+    """Alineación de menor coste entre dos renglones ordenados por x. Devuelve pares (i, j), con None si falta uno."""
+    n, m = len(a), len(b)
+    c = np.zeros((n + 1, m + 1))
+    c[:, 0], c[0, :] = np.arange(n + 1) * HUECO, np.arange(m + 1) * HUECO
+    paso = np.zeros((n + 1, m + 1), int)
+    paso[1:, 0], paso[0, 1:] = 1, 2
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            dx = abs(a[i - 1]["x"] - b[j - 1]["x"])
+            par = c[i - 1, j - 1] + dx / MAX_DX + DISTINTO * (a[i - 1]["cuerpo"] != b[j - 1]["cuerpo"]) if dx <= MAX_DX else np.inf
+            op = (par, c[i - 1, j] + HUECO, c[i, j - 1] + HUECO)
+            paso[i, j] = int(np.argmin(op))
+            c[i, j] = op[paso[i, j]]
+    pares, i, j = [], n, m
+    while i or j:
+        p = paso[i, j]
+        i, j = i - (p != 2), j - (p != 1)
+        pares.append((i if p != 2 else None, j if p != 1 else None))
+    return pares[::-1]
+
+
+def pares_por_renglon(ra, rb):
+    """{renglón: [(signo de a, signo de b)]}, con None donde solo lo ve una lectura."""
+    return {r: [(ra[r][i] if i is not None else None, rb[r][j] if j is not None else None)
+                for i, j in emparejar(ra.get(r, []), rb.get(r, []))] for r in sorted(set(ra) | set(rb))}
+
+
+def acuerdo(ra, rb):
+    """Devuelve los pares y, por medida, aciertos / (pares + signos que solo ve una lectura)."""
+    pares = [p for r in pares_por_renglon(ra, rb).values() for p in r]
+    ambos = [(x, y) for x, y in pares if x and y]
+    return pares, {m: sum(f(x) == f(y) for x, y in ambos) / len(pares) for m, f in MEDIDAS.items()}
+
+
+def barajar(ra, rng):
+    """Mismas posiciones, códigos repartidos al azar entre todos los signos."""
+    todos = [s for r in sorted(ra) for s in ra[r]]
+    nuevos = iter([{**todos[k], "x": s["x"]} for s, k in zip(todos, rng.permutation(len(todos)))])
+    return {r: [next(nuevos) for _ in ra[r]] for r in sorted(ra)}
+
+
+def leer(ruta, cara, cuerpos=CUERPOS):
+    out = {}
+    with ruta.open(newline="", encoding="utf-8") as h:
+        for f in csv.DictReader(h):
+            if f["cara"] != cara or f["cuerpo"] not in cuerpos or f["cola"] not in COLAS:
+                sys.exit(f"{ruta.name}: fila con códigos fuera del protocolo: {f}")
+            out.setdefault(int(f["renglon"]), []).append(
+                {"x": int(f["x"]), "cuerpo": f["cuerpo"], "cola": f["cola"], "arriba": int(f["arriba"]), "abajo": int(f["abajo"]),
+                 "duda": int(f["duda"])})
+    for r in out:
+        out[r].sort(key=lambda s: s["x"])
+    return out
+
+
+def guardar(ruta, cabecera, filas):
+    with ruta.open("w", newline="", encoding="utf-8") as h:
+        w = csv.writer(h)
+        w.writerow(cabecera)
+        w.writerows(filas)
+
+
+# ---- Textos de comparación, por palabras ----
+def palabras_arabe(raiz):
+    """Palabras de la Rihla de Ibn Battuta, solo letras (sin vocales ni alargamiento)."""
+    t = (raiz / "datos/referencia/openiti_ar_ibnbattuta_rihla.txt").read_text(encoding="utf-8").split("#META#Header#End#")[-1]
+    t = "".join(c for c in t if not unicodedata.combining(c) and c != "\u0640")
+    limpias = ("".join(c if "\u0621" <= c <= "\u064a" else " " for c in p).split() for p in t.split())
+    return [p for trozos in limpias for p in trozos]
+
+
+def palabras_castellano(raiz):
+    t = (raiz / "datos/referencia/pg2000_es_quijote.txt").read_text(encoding="utf-8")
+    t = unicodedata.normalize("NFD", t[t.index("En un lugar de la Mancha"):t.rindex("*** END")].lower())
+    return "".join(c if "a" <= c <= "z" else "" if unicodedata.combining(c) else " " for c in t).split()
+
+
+NO_UNEN = set("اأإآٱدذرزوؤةىء")     # letras que no se unen a la siguiente (ة y ى solo van al final; ء va suelta)
+
+
+def formas_arabes(palabras):
+    """Cada letra con su forma según la posición: a(islada), i(nicial), m(edial), f(inal)."""
+    out = []
+    for p in palabras:
+        for k, c in enumerate(p):
+            antes = k > 0 and p[k - 1] not in NO_UNEN and c != "ء"
+            despues = k < len(p) - 1 and c not in NO_UNEN and p[k + 1] != "ء"
+            out.append(c + ("m" if antes and despues else "f" if antes else "i" if despues else "a"))
+    return out

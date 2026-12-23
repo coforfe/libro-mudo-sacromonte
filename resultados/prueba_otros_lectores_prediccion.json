@@ -1,0 +1,19 @@
+{
+ "prueba": 2,
+ "semilla": 20270002,
+ "medida_principal": "acuerdo en la forma (cuerpo y cola) entre el lector nuevo y cada pasada de Opus, media de las dos pasadas, caras 3b y 8a juntas",
+ "umbral": 0.8,
+ "controles": {
+  "positivo_opus_con_opus": 0.917,
+  "negativo_barajado": 0.058
+ },
+ "predicciones": {
+  "P1": "el acuerdo medio en la forma queda entre 0.60 y 0.80: por debajo del umbral",
+  "P2": "ese acuerdo es menor que el de Opus con Opus en al menos 0.10",
+  "P3": "en los signos en que coinciden las dos pasadas de Opus y ninguna dudó, el lector nuevo coincide en 0.85 o más",
+  "P4": "el lector nuevo se parece a sí mismo en la 8a menos que Opus a sí mismo en la 8a: lee peor, no solo distinto"
+ },
+ "que_la_refutaria": "un acuerdo de 0.80 o más: la lectura no depende de ese modelo concreto",
+ "limite_conocido": "los dos modelos son de la misma familia (Claude); no sustituyen a una persona",
+ "ya_visto": "las cuatro transcripciones de Opus y su acuerdo; ninguna de Sonnet"
+}
