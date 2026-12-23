@@ -71,3 +71,6 @@ prueba	archivo	sha256	fecha	sellado
 24	resultados/prueba_silabas_prediccion.json	6abd591fb96d3faecc2262a68ca3ba85f0aa399646dec0ddd778e7511a1fc61e	2026-12-23T23:59:23+01:00	commit local propio, antes de comprobar
 24	resultados/prueba_silabas_al_registrar.py.txt	d264fe545bb75dcc3688754e3b161eba6bf6a18a7d2bf2f8a5a7c342f5546446	2026-12-23T23:59:23+01:00	commit local propio, antes de comprobar
 24	resultados/prueba_silabas_calibracion.csv	b1a02ef47f3b048a6b29976406644e73b04bf6ddf9da800f666eb70a7cc85626	2026-12-23T23:59:23+01:00	commit local propio, antes de comprobar
+23	resultados/prueba_clave_once_prediccion.json	8d8072bddbd095cb4117fb4de9a6dbd062d97ee8788354f55bb5a446c6c3436f	2026-12-24T00:03:34+01:00	commit local propio, antes de comprobar
+23	resultados/prueba_clave_once_al_registrar.py.txt	986eaf40d49faa0cdeaca57631554d14eb8c519ce9956cb164a1ba1f0d5ddec1	2026-12-24T00:03:34+01:00	commit local propio, antes de comprobar
+23	resultados/prueba_clave_once_calibracion.csv	cbb5b43c584eb812b694b7f424ee511e60654a232e1232f35c944ff42419337d	2026-12-24T00:03:34+01:00	commit local propio, antes de comprobar

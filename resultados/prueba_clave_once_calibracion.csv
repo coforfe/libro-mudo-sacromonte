@@ -1,0 +1,34 @@
+lengua,control,textos,ventaja_mediana,ventaja_maxima,coincidencia_mediana,detectados,bien_leidos
+castellano,negativos,22,-0.18,-0.083,0.372,,
+castellano,un signo por letra,8,0.253,,1.0,1.0,1.0
+castellano,dos signos por letra,8,0.305,,1.0,1.0,0.989
+árabe sin puntos,negativos,22,-0.112,-0.042,0.44,,
+árabe sin puntos,un signo por letra,8,0.125,,1.0,1.0,1.0
+árabe sin puntos,dos signos por letra,8,0.101,,1.0,1.0,0.966
+árabe,negativos,22,-0.186,-0.036,0.33,,
+árabe,un signo por letra,8,0.223,,1.0,1.0,0.998
+árabe,dos signos por letra,8,0.074,,0.889,1.0,0.835
+latín,negativos,22,-0.186,-0.014,0.341,,
+latín,un signo por letra,8,0.144,,1.0,1.0,1.0
+latín,dos signos por letra,8,0.207,,1.0,1.0,0.994
+aljamiado,negativos,22,-0.066,0.017,0.49,,
+aljamiado,un signo por letra,8,0.137,,1.0,1.0,1.0
+aljamiado,dos signos por letra,8,0.127,,1.0,1.0,0.995
+aljamiado sin puntos,negativos,22,-0.075,0.009,0.607,,
+aljamiado sin puntos,un signo por letra,8,0.092,,1.0,1.0,1.0
+aljamiado sin puntos,dos signos por letra,8,0.091,,1.0,1.0,0.998
+italiano,negativos,22,-0.194,0.041,0.388,,
+italiano,un signo por letra,8,0.221,,1.0,1.0,1.0
+italiano,dos signos por letra,8,0.24,,1.0,1.0,0.997
+catalán,negativos,22,-0.223,-0.092,0.428,,
+catalán,un signo por letra,8,0.182,,1.0,1.0,1.0
+catalán,dos signos por letra,8,0.246,,1.0,1.0,0.986
+hebreo,negativos,22,-0.109,-0.053,0.332,,
+hebreo,un signo por letra,8,0.133,,1.0,1.0,1.0
+hebreo,dos signos por letra,8,0.113,,1.0,0.75,0.983
+"aljamiado, otra ortografía",negativos,22,-0.069,0.006,0.373,,
+"aljamiado, otra ortografía",un signo por letra,8,0.136,,1.0,1.0,1.0
+"aljamiado, otra ortografía",dos signos por letra,8,0.124,,1.0,1.0,0.995
+"aljamiado sin puntos, otra ortografía",negativos,22,-0.072,0.01,0.329,,
+"aljamiado sin puntos, otra ortografía",un signo por letra,8,0.092,,1.0,1.0,1.0
+"aljamiado sin puntos, otra ortografía",dos signos por letra,8,0.092,,1.0,1.0,0.995

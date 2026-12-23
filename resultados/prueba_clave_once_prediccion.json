@@ -1,0 +1,13 @@
+{
+ "prueba": 23,
+ "semilla": 20270023,
+ "medida_principal": "ventaja por signo de la mejor clave en 6b, 7a, 7b y 8b, buscada en las otras siete caras, sobre el mejor de dos rivales sin clave",
+ "criterio": "una clave encaja si su ventaja supera a la de todos los controles negativos de esa lengua y tres búsquedas coinciden en el 60 % o más de los signos",
+ "predicciones": {
+  "P1": "ninguna de las 66 combinaciones (11 lenguas o maneras de escribirlas, 2 sentidos, 3 maneras de contar) cumple el criterio",
+  "P2": "la mejor ventaja del libro queda por debajo de cero: predice peor que no tener clave"
+ },
+ "que_la_refutaria": "una combinación que cumpla el criterio; aun así habría que repetirla en caras nuevas antes de proponer nada",
+ "limite_conocido": "el aljamiado se hace con reglas propias en dos ortografías; los manuscritos pueden seguir otras",
+ "ya_visto": "las pruebas 16, 18 y 19, sobre ocho caras; ninguna clave con 7a, 7b ni 8b"
+}
