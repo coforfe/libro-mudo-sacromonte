@@ -82,3 +82,6 @@ prueba	archivo	sha256	fecha	sellado
 28	resultados/prueba_copia_al_registrar.py.txt	e710ea7cc9ea377dbd08e5c5e2f3ae5bbc084bec4bb4197f394f5deb47d58487	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
 28	resultados/prueba_copia_calibracion.csv	26f7b9cfa5457f46f66032445ef893efe0f587101382941fc3b7e20570c07fac	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
 28	resultados/prueba_copia_perfiles.csv	9bdef19d146b8eea7358aea81bdde0774ace1c89138033aa4233f27e91703718	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
+30	resultados/prueba_letras_con_puntos_prediccion.json	e4080e23196e99683fe64d6a2a515bd26a655d6f47e8cd26be1fd26a5e8318a7	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
+30	resultados/prueba_letras_con_puntos_al_registrar.py.txt	0171c07cf96d873c12cec0c980a276a2ad736f8180a31f39282bcaee27a4485a	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar
+30	resultados/prueba_letras_con_puntos_calibracion.csv	1d4262416e301da5e1e267d2947b146610816a0c8ba64e194212fc0d2bd80e1b	2026-12-24T00:54:49+01:00	commit local propio, antes de comprobar

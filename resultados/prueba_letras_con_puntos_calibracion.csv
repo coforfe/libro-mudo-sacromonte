@@ -1,0 +1,4 @@
+control,textos,"z, si hay puntos","z, en qué sitio","z, cuántos","z, sitio y número","detectado, si hay puntos","detectado, en qué sitio","detectado, cuántos","detectado, sitio y número",formas_comprobables,parte_que_distingue_5,parte_que_distingue_mediana,parte_que_distingue_95,formas,formas_y_puntos
+letras árabes,60,5.3,6.7,7.5,9.0,0.95,1.0,1.0,1.0,9.0,0.28,0.56,0.88,54.0,84.5
+letras con los signos del libro,60,16.8,21.0,19.3,22.1,1.0,1.0,1.0,1.0,12.0,0.73,0.92,1.0,47.0,91.0
+puntos de adorno,60,0.3,0.2,0.2,-0.0,0.03,0.0,0.0,0.0,12.0,0.0,0.0,0.08,47.0,91.0

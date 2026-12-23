@@ -1,0 +1,13 @@
+{
+ "prueba": 30,
+ "semilla": 20270030,
+ "medida_principal": "información entre los puntos y los dos signos vecinos a forma igual, y formas en que los puntos cambian los vecinos",
+ "predicciones": {
+  "P1": "el sitio de los puntos (encima o debajo) informa sobre los vecinos: p de 0.01 o menos",
+  "P2": "en tres formas o más, los signos con distintos puntos tienen vecinos distintos (con corrección al 5 %)",
+  "P3": "la parte de formas en que distinguen queda por debajo de la mediana de los controles con letras"
+ },
+ "que_la_refutaria": "que los puntos no digan nada de los vecinos en ninguna forma: serían adorno",
+ "limite_conocido": "solo se pueden comprobar formas frecuentes y con al menos dos maneras de llevar puntos",
+ "ya_visto": "la prueba 25: a forma igual, los puntos dependen de los vecinos, con menos fuerza que en los controles"
+}
