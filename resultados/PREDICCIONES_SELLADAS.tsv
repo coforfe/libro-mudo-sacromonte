@@ -4,3 +4,5 @@ prueba	archivo	sha256	fecha	sellado
 1	resultados/prueba_acuerdo_transcripcion_protocolo_al_registrar.md	8aa3e5230478b8f78ec7c86c27ccd52e41f1945d3b4840a92f334fa60a4e9ec5	2026-12-23T20:32:25+01:00	commit local propio, antes de comprobar
 2	resultados/prueba_otros_lectores_prediccion.json	6c1bb355b78978772db89167d4c9062a34273ff3f2b088f27c0e5f272a399cd4	2026-12-23T20:45:25+01:00	commit local propio, antes de comprobar
 2	resultados/prueba_otros_lectores_al_registrar.py.txt	0639a51ccaceb1104648e388f0727796e4b4a371d1bcb0b58fe81ce7942dc50c	2026-12-23T20:45:25+01:00	commit local propio, antes de comprobar
+3	resultados/prueba_signos_distintos_prediccion.json	51cf01e50d7b5125483a4a7a93b95576671411d79d68f1e19fb9abc944755955	2026-12-23T20:47:24+01:00	commit local propio, antes de comprobar
+3	resultados/prueba_signos_distintos_al_registrar.py.txt	f19a267d71bf65320ed5dc30181fb28c0722ac44b9f459d7e9562e336a8317b3	2026-12-23T20:47:24+01:00	commit local propio, antes de comprobar

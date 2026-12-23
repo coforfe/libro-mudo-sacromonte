@@ -1,0 +1,13 @@
+{
+ "prueba": 3,
+ "semilla": 20270003,
+ "medida_principal": "número de formas distintas (cuerpo y cola) en los signos en que coinciden las dos pasadas, frente a 1000 trozos del mismo tamaño",
+ "predicciones": {
+  "P1": "las 41 formas quedan dentro del 95 % central del árabe por formas según la posición, sin puntos, o por debajo",
+  "P2": "las 41 formas superan el 97,5 % de los trozos de castellano y de árabe por letras sin puntos",
+  "P3": "contando los puntos, los 69 signos distintos quedan dentro del 95 % central del árabe por formas según la posición, o por debajo",
+  "P4": "el número eficaz de signos (que da menos peso a los raros), sin puntos, también cae dentro del 95 % central del árabe por formas o por debajo"
+ },
+ "que_la_refutaria": "P1 y P3 falsas: habría más signos distintos que en el árabe con todas sus formas, y el argumento de los editores contra un alfabeto se reforzaría",
+ "ya_visto": "los recuentos 41 y 69, publicados con la prueba 1; ningún recuento de los textos de comparación ni el número eficaz"
+}
