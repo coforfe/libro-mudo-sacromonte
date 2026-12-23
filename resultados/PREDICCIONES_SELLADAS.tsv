@@ -68,3 +68,6 @@ prueba	archivo	sha256	fecha	sellado
 26	resultados/prueba_caras_iguales_prediccion.json	24d2c6224084a3e6a1fe4d66df1aeeecaafa2a64c65dffb9700c5a47c94d7d85	2026-12-23T23:53:41+01:00	commit local propio, antes de comprobar
 26	resultados/prueba_caras_iguales_al_registrar.py.txt	fbecdb0135d36ed908d57e14cc0b7e0b70ed0ef12dc014220314b30a22e648e6	2026-12-23T23:53:41+01:00	commit local propio, antes de comprobar
 26	resultados/prueba_caras_iguales_calibracion.csv	37571ab8eeb5ede655a9841f34f1dfe82e2d4786ea0545cd8d1352572f7bd868	2026-12-23T23:53:41+01:00	commit local propio, antes de comprobar
+24	resultados/prueba_silabas_prediccion.json	6abd591fb96d3faecc2262a68ca3ba85f0aa399646dec0ddd778e7511a1fc61e	2026-12-23T23:59:23+01:00	commit local propio, antes de comprobar
+24	resultados/prueba_silabas_al_registrar.py.txt	d264fe545bb75dcc3688754e3b161eba6bf6a18a7d2bf2f8a5a7c342f5546446	2026-12-23T23:59:23+01:00	commit local propio, antes de comprobar
+24	resultados/prueba_silabas_calibracion.csv	b1a02ef47f3b048a6b29976406644e73b04bf6ddf9da800f666eb70a7cc85626	2026-12-23T23:59:23+01:00	commit local propio, antes de comprobar

@@ -1,0 +1,287 @@
+"""Prueba 24: ¿puede cada signo valer por una sílaba?
+
+Uso:
+  python3 -I analisis/prueba_silabas.py . calibrar     # solo textos de control
+  python3 -I analisis/prueba_silabas.py . comprobar
+
+Como la prueba 23, pero cada signo vale por una sílaba sencilla (consonante y vocal) en castellano, latín, italiano y catalán, con y sin las
+consonantes sueltas del final, o por una letra árabe con su vocal larga. Busca la clave en siete caras y la mide en las otras cuatro.
+"""
+import csv
+import json
+import sys
+from concurrent.futures import ProcessPoolExecutor
+from pathlib import Path
+
+import numpy as np
+
+SEED = 20270024
+ROOT = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(ROOT / "analisis"))
+import claves_once as co  # noqa: E402
+import prueba_clave as pc  # noqa: E402
+from inventos import FAMILIAS  # noqa: E402
+from silabas import textos_silabas  # noqa: E402
+from transcripcion import guardar  # noqa: E402
+
+RES, BASE = ROOT / "resultados", "prueba_silabas"
+CUENTAS, POSITIVOS, ERROR = ("cuerpo", "forma", "forma y puntos"), 8, 0.10
+_T = {}
+
+
+def lenguas():
+    if not _T:
+        _T.update(co.tablas(textos_silabas(ROOT)))
+    return _T
+
+
+def positivo(t):
+    r1, r2, l, texto, _, i = t
+    T = lenguas()[l]
+    return co.positivo(r1, r2, T, T[2][texto], 1, ERROR, i, np.random.default_rng([SEED, 1, i]))
+
+
+def negativo(t):
+    r1, r2, l, tipo, i = t
+    T = lenguas()
+    otro = next(iter(T[tipo][2].values())) if tipo in T else None
+    return co.negativo(r1, r2, T[l][1], tipo, otro, ERROR, i, np.random.default_rng([SEED, 2, i]))
+
+
+def calibrar():
+    por_cuenta, T = {c: co.caras(c) for c in CUENTAS}, lenguas()
+    r1, r2 = por_cuenta["forma"]
+    pos, neg = [], []
+    for l in T:
+        for texto in T[l][2]:
+            pos += [(r1, r2, l, texto, "", len(pos) + i) for i in range(POSITIVOS)]
+        otras = [q for q in T if q.split(",")[0] != l.split(",")[0]]
+        for c in ("forma", "forma y puntos"):
+            for tipo, n in [(f, 1) for f in FAMILIAS] + [("orden entre vecinos del libro", 3), (otras[len(neg) % len(otras)], 1), (otras[(len(neg) + 3) % len(otras)], 1)]:
+                neg += [(*por_cuenta[c], l, tipo, len(neg) + i) for i in range(n)]
+    with ProcessPoolExecutor(8) as ex:
+        vn, vp = np.array(list(ex.map(negativo, neg, chunksize=2))), np.array(list(ex.map(positivo, pos, chunksize=2)))
+    filas, ln = [], np.array([t[2] for t in neg])
+    for l in T:
+        w = {}
+        for t, v in zip(pos, vp):
+            if t[2] == l:
+                w.setdefault(t[3], []).append(v)
+        filas += co.resumen(l, {k: np.array(v) for k, v in w.items()}, list(w), vn[ln == l])
+    guardar(RES / f"{BASE}_calibracion.csv", co.CAB, filas)
+    for f in filas:
+        print(*f, sep=" | ")
+    pred = {
+        "prueba": 24, "semilla": SEED,
+        "medida_principal": "ventaja por signo de la mejor clave de sílabas en 6b, 7a, 7b y 8b, buscada en las otras siete caras, sobre el mejor de dos rivales sin clave",
+        "criterio": "una clave encaja si su ventaja supera a la de todos los controles negativos de esa lengua y tres búsquedas coinciden en el 60 % o más de los signos",
+        "predicciones": {
+            "P1": "ninguna de las 54 combinaciones (9 maneras de partir en sílabas, 2 sentidos, 3 maneras de contar signos) cumple el criterio",
+            "P2": "la mejor ventaja del libro queda por debajo de cero: predice peor que no tener clave",
+        },
+        "que_la_refutaria": "una combinación que cumpla el criterio; aun así habría que repetirla en caras nuevas antes de proponer nada",
+        "limite_conocido": "sílabas sencillas y reglas propias; en latín, italiano y catalán sin finales los controles se detectan el 38 % de las veces o menos, así que ahí un no vale poco; no cubre silabarios con más de un signo por sílaba, ni el árabe con vocales breves",
+        "ya_visto": "las pruebas 16, 18 y 19, con claves de letras",
+    }
+    (RES / f"{BASE}_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def uno_del_libro(t):
+    r1, r2, l, i = t
+    return co.medir(r1, r2, lenguas()[l][1], i)[:2]
+
+
+def comprobar():
+    with (RES / f"{BASE}_calibracion.csv").open(encoding="utf-8") as h:
+        umbral = {f["lengua"]: float(f["ventaja_maxima"]) for f in csv.DictReader(h) if f["control"] == "negativos"}
+    rs = {c: co.caras(c) for c in CUENTAS}
+    casos = [(c, l, d) for c in CUENTAS for l in umbral for d in ("izquierda a derecha", "derecha a izquierda")]
+    t = [(*(pc.reves(r) if d.startswith("derecha") else r for r in rs[c]), l, i) for i, (c, l, d) in enumerate(casos)]
+    with ProcessPoolExecutor(8) as ex:
+        v = list(ex.map(uno_del_libro, t))
+    filas = [[*q, round(g, 3), round(umbral[q[1]], 3), round(e, 3), "sí" if g > umbral[q[1]] and e >= co.IGUALES else "no"] for q, (g, e) in zip(casos, v)]
+    guardar(RES / f"{BASE}.csv", ["cuenta", "lengua", "sentido", "ventaja_sobre_el_mejor_rival", "umbral", "coincidencia", "encaja"], filas)
+    mejor = max(filas, key=lambda f: f[3] - f[4])
+    ver = {"combinaciones": len(filas), "encajan": sum(f[6] == "sí" for f in filas), "superan_solo_la_ventaja": sum(f[3] > f[4] for f in filas), "mejor": mejor[:6],
+           "P1": all(f[6] == "no" for f in filas), "P2": max(f[3] for f in filas) < 0}
+    (RES / f"{BASE}_veredicto.json").write_text(json.dumps(ver, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for f in sorted(filas, key=lambda f: f[4] - f[3])[:14]:
+        print(*f, sep=" | ")
+    print(ver)
+
+
+if __name__ == "__main__":
+    {"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()
+"""Búsqueda de claves con las once caras, para las pruebas 23 y 24. No se ejecuta solo.
+
+Busca en siete caras y mide en las otras cuatro (6b, 7a, 7b y 8b), con las condiciones de la prueba 18: ganar al mejor de dos rivales sin clave más que
+cualquier control negativo, y que tres búsquedas lleguen a la misma clave en el 60 % o más de los signos."""
+from collections import Counter
+from itertools import combinations
+
+import numpy as np
+
+import prueba_clave as pc
+from claves import buscar, nota
+from inventos import FAMILIAS
+from orden import codificar
+from secuencias import como_el_trazado, con_errores, markov
+
+pc.CARAS.update({c: "prueba_ultimas_caras" for c in ("7a", "7b", "8b")})
+BUSCA, MIDE = ("3b", "8a", "4a", "5a", "4b", "5b", "6a"), ("6b", "7a", "7b", "8b")
+VUELTAS, INTENTOS, PARTIDAS, IGUALES = 200000, 4, 3, 0.6
+MEZCLA = 0.25      # parte de las veces en que el signo o su contexto pueden estar mal leídos
+
+
+def aprender(texto, alfabeto):
+    """Como claves.aprender, pero contando con que también los signos anteriores pueden estar mal leídos."""
+    t, k = {c: i for i, c in enumerate(alfabeto)}, len(alfabeto)
+    x = np.array([t[c] for c in texto])
+    uno = (np.bincount(x, minlength=k) + 0.5) / (len(x) + 0.5 * k)
+    dos, tres, m = np.zeros((k, k)), np.zeros((k, k, k)), MEZCLA
+    np.add.at(dos, (x[:-1], x[1:]), 1)
+    np.add.at(tres, (x[:-2], x[1:-1], x[2:]), 1)
+    p2 = (dos + 5 * uno) / (dos.sum(1, keepdims=True) + 5)
+    p3 = (tres + 5 * p2[None]) / (tres.sum(2, keepdims=True) + 5)
+    return np.log((1 - m) ** 2 * p3 + (1 - m) * m * p2 + m * uno), np.log((1 - m) * p2 + m * uno), np.log(uno)
+
+
+def tablas(textos, minimo=5):
+    """{lengua: (alfabeto, tablas, controles)}, sin las unidades que salen menos de `minimo` veces."""
+    out = {}
+    for l, (x, ctl) in textos.items():
+        n = Counter(x)
+        alf = sorted(c for c in n if n[c] >= minimo)
+        bien = set(alf)
+        out[l] = (alf, aprender([c for c in x if c in bien], alf), {k: [c for c in v if c in bien] for k, v in ctl.items()})
+    return out
+
+
+def caras(cuenta):
+    return pc.renglones(BUSCA, cuenta), pc.renglones(MIDE, cuenta)
+
+
+def medir(r1, r2, tablas, i):
+    """Ventaja mediana, coincidencia entre claves, primera clave, signos y texto reservado."""
+    tipos = sorted({s for r in r1 for s in r if s is not None}, key=str)
+    t = {s: q for q, s in enumerate(tipos)}
+    (xa, ia), (xb, ib) = pc.numeros(r1, t), pc.numeros(r2, t)
+    veces = np.bincount(xa).astype(float)
+    frec = float(np.log((veces + 0.5) / (veces.sum() + 0.5 * len(veces)))[xb].sum())
+    rival = max(frec, pc.sin_clave(xa, ia, xb, ib, veces))
+    claves = [buscar(xa, ia, veces, *tablas, VUELTAS, INTENTOS, 10 * i + q)[1] for q in range(PARTIDAS)]
+    g = [(nota(xb, ib, c, veces, *tablas) - rival) / len(xb) for c in claves]
+    igual = np.mean([(a[xb] == b[xb]).mean() for a, b in combinations(claves, 2)])
+    return float(np.median(g)), float(igual), claves[0], tipos, xb
+
+
+def positivo(r1, r2, tabla_lengua, texto, por_letra, error, i, rng):
+    """Texto de esa lengua escrito con una clave de uno o varios signos por letra. Devuelve ventaja, coincidencia y parte bien leída."""
+    alf, tablas, _ = tabla_lengua
+    n1, n2 = sum(map(len, r1)), sum(map(len, r2))
+    j = int(rng.integers(0, len(texto) - n1 - n2))
+    v = [(c, int(rng.integers(por_letra))) for c in texto[j:j + n1 + n2]]
+    tabla = {c: q for q, c in enumerate(sorted(set(v)))}
+    y = con_errores([tabla[c] for c in v], rng, error)
+    g, igual, clave, tipos, xb = medir(como_el_trazado(y[:n1], r1), como_el_trazado(y[n1:], r2), tablas, i)
+    inv = {q: c[0] for c, q in tabla.items()}
+    return g, igual, float(np.mean([alf[clave[q]] == inv[tipos[q]] for q in xb]))
+
+
+def negativo(r1, r2, tablas, tipo, otro, error, i, rng):
+    """tipo: un invento, el orden entre vecinos del libro o «otra lengua», cuyo texto va en `otro`."""
+    n1, n2 = sum(map(len, r1)), sum(map(len, r2))
+    if tipo == "orden entre vecinos del libro":
+        s = codificar([str(c) for c in markov(r1 if rng.random() < 0.5 else pc.reves(r1), n1 + n2, rng)])[0]
+    elif tipo in FAMILIAS:
+        x, _ = codificar([s for r in r1 for s in r if s is not None])
+        s = FAMILIAS[tipo](np.bincount(x) / len(x), n1 + n2, rng)
+    else:
+        j = int(rng.integers(0, len(otro) - n1 - n2))
+        s = codificar(otro[j:j + n1 + n2])[0]
+    y = con_errores(s, rng, error)
+    return medir(como_el_trazado(y[:n1], r1), como_el_trazado(y[n1:], r2), tablas, i)[:2]
+
+
+def resumen(l, vp, etiquetas, vn):
+    """Filas de la calibración de una lengua. vp: {etiqueta: matriz de positivos}; vn: matriz de negativos."""
+    techo = float(vn[:, 0].max())
+    filas = [[l, "negativos", len(vn), round(float(np.median(vn[:, 0])), 3), round(techo, 3), round(float(np.median(vn[:, 1])), 3), "", ""]]
+    for e in etiquetas:
+        v = vp[e]
+        filas.append([l, e, len(v), round(float(np.median(v[:, 0])), 3), "", round(float(np.median(v[:, 1])), 3),
+                      round(float(((v[:, 0] > techo) & (v[:, 1] >= IGUALES)).mean()), 3), round(float(np.median(v[:, 2])), 3)])
+    return filas
+
+
+CAB = ["lengua", "control", "textos", "ventaja_mediana", "ventaja_maxima", "coincidencia_mediana", "detectados", "bien_leidos"]
+"""Textos partidos en sílabas sencillas, para la prueba 24. No se ejecuta solo.
+
+Un silabario de unos 50 a 90 signos no da para todas las sílabas de una lengua: se escriben consonante y vocal, como en los silabarios antiguos.
+Las consonantes que quedan sueltas se callan («sin finales») o llevan signo propio («con finales»). En árabe, que no escribe las vocales
+breves, cada signo es una letra con la vocal larga que la sigue, si la hay. Las reglas de escritura son propias y simplificadas."""
+import re
+
+from claves import _arabe, _latin
+from mas_lenguas import _romance
+from transcripcion import palabras_castellano
+
+V = "aeiou"
+
+
+def _simple(p, lat=False):
+    """Junta las letras que suenan igual o casi."""
+    if lat:
+        return p.replace("ae", "e").replace("oe", "e").replace("qu", "k").replace("c", "k").replace("h", "").replace("y", "i").replace("x", "ks")
+    p = p.replace("ch", "k").replace("h", "")
+    p = re.sub("qu|k", "k", p)
+    p = re.sub("gu(?=[ei])", "G", p)
+    p = re.sub("g(?=[ei])", "j", p)
+    p = re.sub("c(?=[ei])", "z", p)
+    return p.replace("c", "k").replace("G", "g").replace("v", "b").replace("y", "i").replace("x", "j").replace("w", "b")
+
+
+def silabas(p, finales):
+    p, out, i = re.sub(r"(.)\1", r"\1", p), [], 0
+    while i < len(p):
+        if p[i] in V:
+            out.append(p[i])
+            i += 1
+        elif i + 1 < len(p) and p[i + 1] in V:
+            out.append(p[i:i + 2])
+            i += 2
+        else:
+            if finales:
+                out.append(p[i])
+            i += 1
+    return out
+
+
+def silabas_arabe(p):
+    out = []
+    for c in p:
+        if out and c in "اوي" and len(out[-1]) == 1 and out[-1] not in "اوي":
+            out[-1] += c
+        else:
+            out.append({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ا", "ؤ": "ء", "ئ": "ء"}.get(c, c))
+    return out
+
+
+def textos_silabas(raiz):
+    """{lengua y modo: (unidades para aprender, {control: unidades})}."""
+    es = palabras_castellano(raiz)
+    c = int(.7 * len(es))
+    base = {"castellano": (es[:c], {"castellano, mismo libro": es[c:]}, False),
+            "latín": (_latin(raiz, "pg218_latin_caesar.txt"), {"latín, otro libro": _latin(raiz, "pg23306_latin_descartes.txt")}, True),
+            "italiano": (_romance(raiz, "pg21424_it_boccaccio_comento1.txt"), {"italiano, otro libro": _romance(raiz, "pg1012_it_dante_commedia.txt")}, False),
+            "catalán": (_romance(raiz, "ca_muntaner_texto.txt"), {"catalán, otro libro": _romance(raiz, "ca_curial_texto.txt")}, False)}
+    out = {}
+    for l, (a, ctl, lat) in base.items():
+        for modo, f in (("sin finales", False), ("con finales", True)):
+            u = lambda ps: [s for p in ps for s in silabas(_simple(p, lat), f)]      # noqa: E731
+            out[f"{l}, {modo}"] = (u(a), {k: u(v) for k, v in ctl.items()})
+    r, j = _arabe(raiz, "openiti_ar_ibnbattuta_rihla.txt"), _arabe(raiz, "openiti_ar_ibnbaytar_jami.txt")
+    u = lambda ps: [s for p in ps for s in silabas_arabe(p)]      # noqa: E731
+    c = int(.7 * len(r))
+    out["árabe, con vocal larga"] = (u(r[:c]), {"árabe, mismo libro": u(r[c:]), "árabe, otro libro": u(j)})
+    return out

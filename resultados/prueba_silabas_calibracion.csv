@@ -1,0 +1,20 @@
+lengua,control,textos,ventaja_mediana,ventaja_maxima,coincidencia_mediana,detectados,bien_leidos
+"castellano, sin finales",negativos,22,-0.34,-0.186,0.294,,
+"castellano, sin finales","castellano, mismo libro",8,0.294,,1.0,1.0,0.993
+"castellano, con finales",negativos,22,-0.41,-0.185,0.225,,
+"castellano, con finales","castellano, mismo libro",8,0.514,,0.998,1.0,0.996
+"latín, sin finales",negativos,22,-0.349,-0.161,0.293,,
+"latín, sin finales","latín, otro libro",8,-0.158,,0.489,0.375,0.583
+"latín, con finales",negativos,22,-0.476,-0.276,0.206,,
+"latín, con finales","latín, otro libro",8,0.06,,0.797,0.875,0.873
+"italiano, sin finales",negativos,22,-0.424,-0.189,0.291,,
+"italiano, sin finales","italiano, otro libro",8,-0.204,,0.259,0.125,0.457
+"italiano, con finales",negativos,22,-0.541,-0.238,0.236,,
+"italiano, con finales","italiano, otro libro",8,0.245,,0.972,0.875,0.95
+"catalán, sin finales",negativos,22,-0.311,-0.191,0.215,,
+"catalán, sin finales","catalán, otro libro",8,-0.07,,0.525,0.125,0.534
+"catalán, con finales",negativos,22,-0.433,-0.288,0.234,,
+"catalán, con finales","catalán, otro libro",8,0.227,,0.973,1.0,0.949
+"árabe, con vocal larga",negativos,22,-0.3,-0.199,0.255,,
+"árabe, con vocal larga","árabe, mismo libro",8,0.291,,0.97,1.0,0.962
+"árabe, con vocal larga","árabe, otro libro",8,0.008,,0.859,1.0,0.847

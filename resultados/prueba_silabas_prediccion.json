@@ -1,0 +1,13 @@
+{
+ "prueba": 24,
+ "semilla": 20270024,
+ "medida_principal": "ventaja por signo de la mejor clave de sílabas en 6b, 7a, 7b y 8b, buscada en las otras siete caras, sobre el mejor de dos rivales sin clave",
+ "criterio": "una clave encaja si su ventaja supera a la de todos los controles negativos de esa lengua y tres búsquedas coinciden en el 60 % o más de los signos",
+ "predicciones": {
+  "P1": "ninguna de las 54 combinaciones (9 maneras de partir en sílabas, 2 sentidos, 3 maneras de contar signos) cumple el criterio",
+  "P2": "la mejor ventaja del libro queda por debajo de cero: predice peor que no tener clave"
+ },
+ "que_la_refutaria": "una combinación que cumpla el criterio; aun así habría que repetirla en caras nuevas antes de proponer nada",
+ "limite_conocido": "sílabas sencillas y reglas propias; en latín, italiano y catalán sin finales los controles se detectan el 38 % de las veces o menos, así que ahí un no vale poco; no cubre silabarios con más de un signo por sílaba, ni el árabe con vocales breves",
+ "ya_visto": "las pruebas 16, 18 y 19, con claves de letras"
+}
