@@ -1,0 +1,17 @@
+{
+ "prueba": 84,
+ "semilla": 20270084,
+ "medida_principal": "voto de una regla por el sentido de la escritura, con las cuatro z de la prueba 79, y qué cuerpos y caras dan la diferencia",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar": 0.41,
+  "texto real con frases repetidas": 0.47
+ },
+ "predicciones": {
+  "P1": "la regla no dice el sentido: en los controles acierta menos del 65 % con los dos modelos",
+  "P2": "la diferencia viene de un solo cuerpo: al quitarlo, la z del segundo siguiente baja a menos de 4",
+  "P3": "la diferencia no viene de una sola cara: al quitar cualquiera, la z del segundo siguiente sigue por encima de 4"
+ },
+ "que_la_refutaria": "que los controles acierten el sentido y el libro dé un voto claro",
+ "limite_conocido": "P1 ya se puede leer en la calibración, así que solo P2 y P3 se comprueban a ciegas; en una lengua, la diferencia entre los dos sentidos depende de cómo se repartieron los signos entre las letras",
+ "ya_visto": "las cuatro z del libro (prueba 79); no por cuerpos ni por caras"
+}
