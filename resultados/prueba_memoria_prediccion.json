@@ -1,0 +1,20 @@
+{
+ "prueba": 41,
+ "semilla": 20270041,
+ "medida_principal": "veces que una secuencia de tres signos vuelve a cada distancia, frente a lo que se repite entre caras distintas",
+ "acierto_en_controles": {
+  "receta, memoria de 8 palabras": 0.91,
+  "receta, memoria de 25 palabras": 0.89,
+  "receta, memoria de 80 palabras": 0.57,
+  "receta, memoria de 300 palabras": 0.45,
+  "texto real": 0.95
+ },
+ "predicciones": {
+  "P1": "las secuencias vuelven de 3 a 24 signos más de lo que dan los textos reales (por encima de su 95 %)",
+  "P2": "la regla asigna el libro a una memoria de 8 o de 25 palabras",
+  "P3": "desde 100 signos ya no vuelven más que entre caras distintas: menos de 1.3 veces"
+ },
+ "que_la_refutaria": "que volver sea igual de probable cerca que lejos",
+ "limite_conocido": "un texto real que cambia de asunto también repite más cerca; la memoria se mide con las palabras de la receta",
+ "ya_visto": "las pruebas 28 y 35: se comparten secuencias a uno y dos renglones; no la distancia en signos"
+}
