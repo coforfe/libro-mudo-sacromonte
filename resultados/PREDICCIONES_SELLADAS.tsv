@@ -131,3 +131,5 @@ prueba	archivo	sha256	fecha	sellado
 43	resultados/prueba_medidas_nuevas_al_registrar.py.txt	72f5fc048a73916c2f72c569d7013bee33ddcbff182367cce320e44ccd9b8146	2026-12-24T03:40:23+01:00	commit local propio, antes de comprobar
 48	resultados/prueba_laminas_prediccion.json	5e33dc169d0c2564ee8fafb77fa5e861534487c4afde4b7f391d7e3642344eab	2026-12-24T04:25:12+01:00	commit local propio, antes de comprobar
 48	resultados/prueba_laminas_al_registrar.py.txt	52b2d0d2ed26ce7a658e8d8d5c55bcb349d89bdf977ee686e7539954d1b01a21	2026-12-24T04:25:12+01:00	commit local propio, antes de comprobar
+49	resultados/prueba_cruce_prediccion.json	1056a982ebe0a0a0432e3a6f20b44f4929c4265d99f789f0688b133789c9758f	2026-12-24T04:26:24+01:00	commit local propio, antes de comprobar
+49	resultados/prueba_cruce_al_registrar.py.txt	eed9cb55ece84b6a1b717ab99558ce07a4fdd7bac4abe655f30ebd9dcd038b36	2026-12-24T04:26:24+01:00	commit local propio, antes de comprobar

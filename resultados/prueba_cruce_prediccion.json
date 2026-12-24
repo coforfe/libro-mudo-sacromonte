@@ -1,0 +1,20 @@
+{
+ "prueba": 49,
+ "semilla": 20270049,
+ "medida_principal": "secuencias a caballo de dos renglones que aparecen también dentro de alguno: 0, como al unir renglones al azar; 1, como dentro de un renglón",
+ "acierto_en_controles": {
+  "de izquierda a derecha, texto real": 0.94,
+  "de izquierda a derecha, palabras inventadas": 0.95,
+  "de derecha a izquierda, texto real": 0.79,
+  "de derecha a izquierda, palabras inventadas": 0.74,
+  "renglones que acaban en final de palabra, texto real": 0.54
+ },
+ "predicciones": {
+  "P1": "de derecha a izquierda, los trozos cruzan más que uniendo renglones al azar: p de 0.05 o menos",
+  "P2": "de izquierda a derecha, no: p de más de 0.05",
+  "P3": "cruzan más de derecha a izquierda que de izquierda a derecha"
+ },
+ "que_la_refutaria": "que no crucen en ningún sentido: los renglones acabarían en final de palabra",
+ "limite_conocido": "hay unas 90 uniones; no se cuentan los signos en que no coinciden las dos lecturas",
+ "ya_visto": "la prueba 45. Esta se selló sin conocer el resultado de la 47"
+}
