@@ -1,0 +1,68 @@
+{
+ "prueba": 78,
+ "semilla": 20270078,
+ "signos": 2606,
+ "cuerpos": [
+  "BA",
+  "CH",
+  "CR",
+  "D1",
+  "GR",
+  "LA",
+  "LI",
+  "LK",
+  "NN",
+  "OK",
+  "PC",
+  "PI",
+  "RO",
+  "TE",
+  "TR"
+ ],
+ "medida_principal": "cuánto cambia el dibujo de cada forma, respecto a las demás de su renglón, entre las láminas 3 a 5 y las 6 a 8, con las cuatro medidas juntas",
+ "detectado_en_controles": {
+  "una sola mano": [
+   0.03,
+   0.05,
+   0.04,
+   0.06,
+   0.04
+  ],
+  "otra mano en tres láminas, con un 5 % de diferencia en cada forma": [
+   0.27,
+   0.35,
+   0.32,
+   0.24,
+   0.61
+  ],
+  "otra mano en tres láminas, con un 10 % de diferencia en cada forma": [
+   0.81,
+   0.91,
+   0.89,
+   0.79,
+   1.0
+  ],
+  "otra mano en tres láminas, con un 20 % de diferencia en cada forma": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "parte de la medida que explica la forma del signo": [
+   0.23,
+   0.39,
+   0.02,
+   0.13,
+   ""
+  ]
+ },
+ "predicciones": {
+  "P1": "el dibujo cambia entre las láminas 3 a 5 y las 6 a 8: p de 0.05 o menos con las cuatro medidas juntas",
+  "P2": "de las diez maneras de partir las seis láminas en tres y tres, esa es la que más separa",
+  "P3": "dentro de cada mitad no se ve cambio entre láminas: p de más de 0.05 en las dos"
+ },
+ "que_la_refutaria": "que el dibujo cambie tanto dentro de cada mitad como entre las dos",
+ "limite_conocido": "cada foto tiene su luz, y un trazo puede verse más o menos según por dónde venga: comparar solo dentro del renglón lo reduce, pero no lo quita",
+ "ya_visto": "la prueba 76, con el espacio; ninguna medida del dibujo por láminas"
+}
