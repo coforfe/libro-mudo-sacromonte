@@ -1,0 +1,50 @@
+{
+ "prueba": 57,
+ "semilla": 20270057,
+ "pruebas": [
+  3,
+  4,
+  6,
+  7,
+  9,
+  11,
+  12,
+  13,
+  14,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  23,
+  24,
+  26,
+  27,
+  28,
+  33,
+  35,
+  38,
+  39,
+  41,
+  42,
+  44,
+  45,
+  46
+ ],
+ "predicciones_repetidas": 89,
+ "medida_principal": "predicciones de las pruebas 3 a 46 que pasan de cumplirse a no, o al revés, al quitar los 17 signos ilegibles o sin código",
+ "cambian_al_quitar_otros_tantos_al_azar": [
+  4,
+  4,
+  5
+ ],
+ "predicciones": {
+  "P1": "no cambian más que al quitar otros tantos al azar: como mucho, los del sorteo en que más cambian",
+  "P2": "no cambia ninguna de las pruebas de secuencias que se repiten: 7, 9, 28, 33, 39 y 41",
+  "P3": "si alguna cambia, es de las que miran el sitio en el renglón: 13, 20, 40 o 42"
+ },
+ "que_la_refutaria": "que cambien más conclusiones que al quitar signos cualesquiera",
+ "limite_conocido": "no se rehacen los controles de cada prueba, hechos con los ilegibles contados; las pruebas que ya no los contaban no se repiten",
+ "ya_visto": "las pruebas 44, 45 y 47 a 56 sin ilegibles"
+}
