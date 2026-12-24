@@ -1,0 +1,23 @@
+{
+ "prueba": 69,
+ "semilla": 20270069,
+ "medida_principal": "si los signos separados por 6 a 14 sitios tienen un orden preferido, frente a dar la vuelta a renglones enteros al azar",
+ "detectado_en_controles": {
+  "receta que repite sin cambiar: signos sueltos": 0.1,
+  "receta que repite sin cambiar: parejas de signos": 0.05,
+  "texto real con las palabras en otro orden: signos sueltos": 0.22,
+  "texto real con las palabras en otro orden: parejas de signos": 0.12,
+  "texto real con frases repetidas: signos sueltos": 0.75,
+  "texto real con frases repetidas: parejas de signos": 0.85,
+  "texto real sin frases repetidas: signos sueltos": 0.16,
+  "texto real sin frases repetidas: parejas de signos": 0.15
+ },
+ "predicciones": {
+  "P1": "con signos sueltos no se ve un orden: p de más de 0.05",
+  "P2": "con parejas de signos tampoco: p de más de 0.05",
+  "P3": "la z de las parejas de signos es menor que la de la mitad de los textos reales sin barajar, con frases repetidas y sin ellas"
+ },
+ "que_la_refutaria": "que se vea un orden entre signos que están en palabras distintas",
+ "limite_conocido": "los controles dicen que con este tamaño solo se ven frases que se repiten; el orden normal entre palabras de una lengua se escapa casi siempre, así que no ver nada no va contra una lengua",
+ "ya_visto": "las pruebas 4, 28 y 41, sobre signos vecinos y sobre lo que se repite cerca; nunca el orden a esta distancia"
+}
