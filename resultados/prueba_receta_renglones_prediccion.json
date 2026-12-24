@@ -1,0 +1,18 @@
+{
+ "prueba": 54,
+ "semilla": 20270054,
+ "medida_principal": "voto de una regla entre los tres controles, con las diez medidas de los renglones",
+ "acierto_en_controles": {
+  "receta, renglones enteros": 0.97,
+  "receta, partiendo palabras": 0.95,
+  "texto real, renglones enteros": 0.97
+ },
+ "predicciones": {
+  "P1": "el libro cabe entre los textos de la receta con renglones enteros: no está más lejos del centro que el 95 % de ellos",
+  "P2": "la regla no asigna el libro a la receta que parte palabras",
+  "P3": "un borde mucho más marcado que el otro, como en el libro o más, sale en al menos el 5 % de los textos de la receta con renglones enteros"
+ },
+ "que_la_refutaria": "que la receta no dé nunca un solo borde marcado",
+ "limite_conocido": "las medidas del libro ya se conocían una a una; lo nuevo es la comparación. Los textos reales no están ajustados al libro ni llevan frases repetidas, así que entre ellos y la receta el voto dice poco",
+ "ya_visto": "las pruebas 47, 49, 50 y 53. Un primer control se descartó: usaba ajustes de la receta que cambia lo que repite, y repetía demasiado"
+}
