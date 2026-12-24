@@ -1,0 +1,20 @@
+medida,valor
+"corte en la unión del libro, el menor",0.21 a 0.28 a 0.35
+"pareja de la unión del libro, la mejor",0.38 a 0.43 a 0.47
+desviación del sobrante del libro,0.98
+la misma sin el primer y el último renglón,0.7
+los dos modelos: renglones partidos según la escritura,0.01 a 0.17 a 0.51
+"los dos modelos: lo mismo, con los 40 sorteos del método",0.01 a 0.17 a 0.51
+"los dos modelos: de ellos, con el sobrante del libro o menos",0.05
+"los dos modelos: lo mismo, sin el primer y el último renglón",0.017
+los dos modelos: renglones partidos en los textos con ese sobrante,0.49 a 0.66 a 0.79
+receta que repite sin cambiar: renglones partidos según la escritura,0.03 a 0.19 a 0.52
+"receta que repite sin cambiar: lo mismo, con los 40 sorteos del método",0.03 a 0.18 a 0.52
+"receta que repite sin cambiar: de ellos, con el sobrante del libro o menos",0.083
+"receta que repite sin cambiar: lo mismo, sin el primer y el último renglón",0.033
+receta que repite sin cambiar: renglones partidos en los textos con ese sobrante,0.48 a 0.63 a 0.75
+texto real con frases repetidas: renglones partidos según la escritura,0.00 a 0.13 a 0.45
+"texto real con frases repetidas: lo mismo, con los 40 sorteos del método",0.00 a 0.13 a 0.45
+"texto real con frases repetidas: de ellos, con el sobrante del libro o menos",0.0
+"texto real con frases repetidas: lo mismo, sin el primer y el último renglón",0.0
+texto real con frases repetidas: renglones partidos en los textos con ese sobrante,0.61 a 0.71 a 0.81

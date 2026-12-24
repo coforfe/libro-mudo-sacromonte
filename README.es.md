@@ -40,7 +40,8 @@ descargarlo y abrirlo en el navegador)
   medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
   ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea inventado.
 - **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
-- **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (prueba 61). No se
+- **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (pruebas 61 a 63). En el borde
+  derecho hay signos preferidos (pruebas 50 y 64). No se
   sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
 - **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
@@ -61,6 +62,23 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 62 a 66 · 24 de diciembre de 2026
+
+**En una frase:** los resultados principales no dependen de cómo se juntaron las lecturas, y el borde derecho sigue teniendo signos preferidos al releerlo a ciegas.
+
+- **Los trozos repetidos y el parecido entre láminas seguidas son firmes** (prueba 66): salen igual con cada lectura por separado, y también con la de otro modelo en dos caras.
+- **El borde derecho sigue marcado** (prueba 64). Dos lectores nuevos leyeron los finales de renglón mezclados con otros trozos, sin saber cuáles eran. Los bordes se leen peor, pero los signos preferidos son los mismos.
+  La prueba 50, que quedó en duda en la tanda anterior, recupera fuerza.
+- **No parece una letanía ni una lista con principios iguales** (prueba 65): los trozos repetidos no caen en el mismo lugar del renglón.
+- **Los finales de renglón no se explican copiando palabras enteras sin más** (pruebas 62 y 63). Los cortes dicen que se parte un 17 % de los renglones; el sitio que sobra, un 66 %. Lo que mejor
+  encaja es que se eligiera una palabra que cupiera (53 % del voto) o que se partiera alguna (31 %).
+
+**Predicciones que fallaron.** Dos de 15: que las pruebas 47 y 61 no casaran con ninguna proporción de renglones partidos (falló por muy poco) y que el borde derecho dejara de verse marcado.
+
+**Lo que no se puede afirmar.** Que quien lo grabó inventara el texto porque pudiera elegir palabras: unas palabras más cortas de lo supuesto dejarían también poco sitio.
 
 ---
 
@@ -420,14 +438,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 59 | ¿Van las repeticiones más allá de las parejas de cada cara? | **Sí, con mucha claridad** |
 | 60 | ¿Distinguen los renglones entre receta y textos reales, ajustados al libro? | **Se inclinan por la receta**, sin decidir |
 | 61 | ¿Se apretaban los signos para no partir palabras? | **No se ve**, y sobra menos sitio del esperado |
+| 62 | ¿Qué parte de los renglones parte una palabra? | **No está claro**: los cortes dicen un 17 % y el sitio que sobra, un 66 % |
+| 63 | ¿Elegía palabras que cupieran al final del renglón? | **Es lo que mejor encaja**, sin ser seguro |
+| 64 | ¿Sigue marcado el borde derecho al releerlo? | **Sí**, también a ciegas |
+| 65 | ¿Caen los trozos repetidos en el mismo lugar del renglón? | **No**: no parece una letanía |
+| 66 | ¿Dependen los resultados de haber juntado dos lecturas? | **No** |
 
 ## Lo siguiente
 
-1. Prueba 62: calcular qué parte de los renglones parte una palabra.
-2. Prueba 63: ver si se elegían palabras que cupieran al final del renglón.
-3. Prueba 64: releer los finales de renglón, mezclados con otros trozos.
-4. Prueba 65: ver si los trozos repetidos caen en el mismo lugar del renglón, como en una letanía.
-5. Prueba 66: comprobar los resultados principales con cada lectura por separado.
+1. Prueba 67: estimar cómo de largas serían las palabras.
+2. Prueba 68: ver si el vocabulario se agota, como al inventar, o siguen saliendo palabras nuevas.
+3. Prueba 69: buscar orden más allá de la palabra.
+4. Prueba 70: repetir los resultados principales juntando los signos que los lectores confunden.
+5. Prueba 71: poner juntas todas las medidas que distinguen la receta de los textos reales.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -465,7 +488,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

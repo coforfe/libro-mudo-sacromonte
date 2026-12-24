@@ -1,0 +1,8 @@
+medida,libro,"palabras enteras, sin elegir","palabras enteras, eligiendo la que cabe",partiendo palabras
+"corte en la unión, el menor",0.284,0.18 a 0.46 a 0.75,0.18 a 0.46 a 0.76,-0.03 a 0.24 a 0.57
+"pareja de la unión, la mejor",0.425,-0.55 a 0.57 a 1.90,-0.71 a 0.43 a 2.12,0.31 a 2.58 a 5.10
+desviación del sitio sobrante,0.979,1.20 a 1.39 a 1.56,0.61 a 0.76 a 0.95,0.50 a 1.09 a 1.45
+"trozos de 2 del borde que se repiten, mejor lado",0.006,-0.03 a 0.05 a 0.14,-0.02 a 0.07 a 0.16,-0.05 a 0.03 a 0.12
+"trozos de 2 del borde que se repiten, peor lado",0.003,-0.13 a -0.02 a 0.07,-0.11 a -0.01 a 0.07,-0.15 a -0.05 a 0.05
+"trozos de 3 del borde que se repiten, mejor lado",0.031,-0.01 a 0.10 a 0.20,-0.00 a 0.08 a 0.19,-0.03 a 0.04 a 0.13
+"trozos de 3 del borde que se repiten, peor lado",-0.015,-0.06 a 0.01 a 0.10,-0.09 a -0.00 a 0.09,-0.11 a -0.03 a 0.05

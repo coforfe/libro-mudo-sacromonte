@@ -1,0 +1,7 @@
+caras,medida,parejas,esperadas,z,textos con z igual o mayor: receta,textos con z igual o mayor: real,p de las tres juntas: receta,p de las tres juntas: real
+once caras,mismo sitio desde la izquierda,91,103.4,-1.28,0.775,0.975,0.9421,0.9835
+once caras,mismo sitio desde la derecha,95,101.7,-0.69,0.65,0.883,0.9421,0.9835
+once caras,mismo sitio en renglones seguidos,5,4.5,0.26,0.95,0.883,0.9421,0.9835
+sin 3b,mismo sitio desde la izquierda,68,75.8,-0.94,0.683,0.933,0.9174,0.9835
+sin 3b,mismo sitio desde la derecha,71,74.7,-0.44,0.583,0.867,0.9174,0.9835
+sin 3b,mismo sitio en renglones seguidos,4,3.5,0.25,0.95,0.883,0.9174,0.9835

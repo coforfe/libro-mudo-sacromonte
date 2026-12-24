@@ -40,7 +40,8 @@ and open it in a browser)
   once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
   book and with repeated phrases (test 32). This does not prove that it is made up.
 - **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
-- **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (test 61). The direction of writing
+- **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (tests 61 to 63). Some signs are
+  preferred at the right edge (tests 50 and 64). The direction of writing
   is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
 - **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
@@ -61,6 +62,23 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 62 to 66 · 24 December 2026
+
+**In one sentence:** the main results do not depend on how the readings were combined, and the right edge still has preferred signs when it is reread blind.
+
+- **The repeated pieces and the likeness between consecutive sheets are firm** (test 66): they come out the same with each reading separately, and also with that of another model on two sides.
+- **The right edge is still marked** (test 64). Two new readers read the ends of the lines mixed with other pieces, without knowing which were which. The edges are read worse, but the preferred signs are the same.
+  Test 50, left in doubt in the previous batch, regains strength.
+- **It does not look like a litany or a list with equal beginnings** (test 65): the repeated pieces do not fall at the same place in the line.
+- **The ends of the lines are not explained by simply copying whole words** (tests 62 and 63). The cuts say that 17% of the lines split a word; the room left over, 66%. What fits best is that a word
+  that fitted was chosen (53% of the vote) or that some were split (31%).
+
+**Predictions that failed.** Two of 15: that no share of split lines would reconcile tests 47 and 61 (it failed by very little), and that the right edge would no longer look marked.
+
+**What cannot be claimed.** That whoever engraved it made up the text because they could choose words: words shorter than assumed would also leave little room.
 
 ---
 
@@ -425,14 +443,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 59 | Do the repetitions go beyond the pairs of each side? | **Yes, very clearly** |
 | 60 | Do the lines tell apart the recipe and real texts, both fitted to the book? | **They lean towards the recipe**, without deciding |
 | 61 | Were the signs squeezed to avoid splitting words? | **No sign of it**, and less room is left over than expected |
+| 62 | What share of the lines splits a word? | **Unclear**: the cuts say 17% and the room left over, 66% |
+| 63 | Were words that fitted chosen at the end of the line? | **It is what fits best**, but it is not certain |
+| 64 | Is the right edge still marked when reread? | **Yes**, also blind |
+| 65 | Do the repeated pieces fall at the same place in the line? | **No**: it does not look like a litany |
+| 66 | Do the results depend on having combined two readings? | **No** |
 
 ## What comes next
 
-1. Test 62: work out what share of the lines splits a word.
-2. Test 63: see whether words that fitted were chosen at the end of the line.
-3. Test 64: reread the ends of the lines, mixed with other pieces.
-4. Test 65: see whether the repeated pieces fall at the same place in the line, as in a litany.
-5. Test 66: check the main results with each reading separately.
+1. Test 67: estimate how long the words would be.
+2. Test 68: see whether the vocabulary runs out, as when making things up, or new words keep appearing.
+3. Test 69: look for order beyond the word.
+4. Test 70: repeat the main results merging the signs that the readers confuse.
+5. Test 71: put together all the measures that tell the recipe from real texts.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -473,7 +496,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.
