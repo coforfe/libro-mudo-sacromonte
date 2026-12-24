@@ -1,0 +1,28 @@
+{
+ "prueba": 61,
+ "semilla": 20270061,
+ "renglones": 98,
+ "medida_principal": "si las dos mitades de un renglón están igual de apretadas, frente a mitades de renglones distintos de la misma cara; y cuánto varía el sitio sobrante",
+ "controles": {
+  "renglones con un 0 % de ajuste": 0.07,
+  "renglones con un 3 % de ajuste": 0.41,
+  "renglones con un 6 % de ajuste": 0.99,
+  "renglones con un 10 % de ajuste": 1.0,
+  "palabras enteras, sin ajustar: árabe": "1.48 a 1.69 a 1.92",
+  "palabras enteras, sin ajustar: castellano": "1.88 a 2.18 a 2.54",
+  "palabras enteras, sin ajustar: latín": "2.29 a 2.66 a 3.05",
+  "palabras enteras, sin ajustar: receta": "1.19 a 1.37 a 1.53",
+  "partiendo palabras, sin ajustar: árabe": "0.30 a 0.34 a 0.50",
+  "partiendo palabras, sin ajustar: castellano": "0.29 a 0.34 a 0.46",
+  "partiendo palabras, sin ajustar: latín": "0.30 a 0.35 a 0.56",
+  "partiendo palabras, sin ajustar: receta": "0.29 a 0.34 a 0.56"
+ },
+ "predicciones": {
+  "P1": "las dos mitades de cada renglón van igual de apretadas: p de 0.05 o menos",
+  "P2": "el sitio sobrante varía menos que en el 95 % de los renglones simulados con palabras enteras y sin ajustar, en las cuatro clases de texto",
+  "P3": "varía más que en la mitad de los simulados partiendo palabras"
+ },
+ "que_la_refutaria": "que el espacio no cambie de un renglón a otro, o que el sobrante varíe tanto como sin ajustar",
+ "limite_conocido": "la forma ovalada de la lámina hace que los renglones de arriba y abajo sean más cortos, y podrían ir más apretados por eso; los largos de palabra del libro no se conocen",
+ "ya_visto": "las pruebas 10 y 52: el hueco de cada lado es de un 5 % del renglón, algo más de un signo; no cuánto varía en signos ni el espacio por renglón"
+}
