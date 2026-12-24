@@ -46,8 +46,9 @@ and open it in a browser)
   preferred at the right edge (tests 50 and 64). The direction of writing
   is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
 - **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
-- **Around the middle of the book the room given to the signs changes** (test 76). It may be another hand, or the same one at another time; a single sign weighs a lot.
-- **The tail of the signs is part of the pieces that are repeated**, not an ornament (test 74).
+- **Around the middle of the book the room given to the signs changes** (test 76). But the text does not change suddenly (test 77), and the drawing changes from
+  some sheets to others without a clean break (test 78): two hands, one in each half, now seems less likely.
+- **The tail of the signs is part of the pieces that are repeated**, not an ornament (test 74). The same body with and without a tail behaves like two different signs (test 79).
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
   (test 24), nor with a different key for each side (test 27).
@@ -66,6 +67,22 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 77 to 81 · 24 December 2026
+
+**In one sentence:** the tail makes different signs, and the idea of two hands, one in each half of the book, loses strength.
+
+- **A body with a tail and without it behave like two signs** (test 79). They have different neighbours even when each piece is counted only once.
+- **The text does not change suddenly in the middle of the book** (test 77), and the drawing of the signs changes from some sheets to others, without a clean break (test 78). This lowers what test 76 suggested.
+- **The repeated pieces hold** even when as many errors are added as would remain (test 81). The result on the tail holds in 80% of the trials.
+- **A real text that repeats recent words, like a prayer, does not fit better** (test 80). What most separates the real texts is the edge of the line.
+- **A qualification to tests 44 and 48:** consecutive sheets resemble each other more, but for that it is enough for the signs to change little by little. It does not prove that the words change (test 81).
+
+**Predictions that failed.** Seven of 15: one in test 77, two in test 78, all three of test 80 and one in test 81.
+
+**What cannot be claimed.** What each sign stands for, or that there is a language: made-up writing can have different signs too. Nor that a single person engraved it.
 
 ---
 
@@ -495,14 +512,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 74 | What does the tail carry: part of the words or an ornament? | **Part of the pieces that are repeated** |
 | 75 | Which sheet was engraved first? | **Cannot be known** with these measures |
 | 76 | Is it the same hand on all the sheets? | **Something changes** between sheets 5 and 6; it does not prove two hands |
+| 77 | Does the text change suddenly around the middle of the book? | **No** sudden change is seen |
+| 78 | Does the drawing of the signs change between sheets? | **Yes**, but without a clean break in the middle |
+| 79 | Does the tail tell words apart? | **Yes**: with and without it they are like two different signs |
+| 80 | Does a real text that repeats itself a lot and close by, like a prayer, fit better? | **No** |
+| 81 | Do the results hold with the errors that remain? | **Yes** for the repeated pieces; somewhat less for the tail |
 
 ## What comes next
 
-1. Test 77: see whether the text also changes around the middle of the book, or changes little by little.
-2. Test 78: measure on the photographs whether the drawing of the signs changes.
-3. Test 79: find out whether the tail tells some words from others.
-4. Test 80: try real texts that repeat themselves a lot and close by, such as a prayer.
-5. Test 81: check whether the results hold with the errors that remain.
+1. Test 82: separate what changes from one sheet to another, the signs or the words.
+2. Test 83: count how many different signs there really are.
+3. Test 84: find out why the tail says so much about the second sign to the right.
+4. Test 85: see whether real texts come closer to the book when some words are split at the end of the line.
+5. Test 86: measure how much of the change in the drawing comes from the light in the photograph.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -543,7 +565,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

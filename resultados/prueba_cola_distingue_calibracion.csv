@@ -1,0 +1,4 @@
+control,textos,z: cuerpo anterior,z: cuerpo siguiente,z: segundo cuerpo anterior,z: segundo cuerpo siguiente,asignado a: la cola hace otro signo,asignado a: la cola es costumbre de cada palabra,asignado a: la cola depende de un vecino
+la cola hace otro signo,200,-0.9 a 1.9 a 4.9,-0.8 a 1.7 a 3.8,-0.1 a 1.7 a 4.6,-0.4 a 1.8 a 4.7,0.79,0.14,0.08
+la cola es costumbre de cada palabra,200,-1.5 a 0.0 a 2.0,-1.6 a 0.1 a 1.5,-2.1 a -0.7 a 0.8,-2.0 a -0.6 a 1.1,0.01,0.96,0.03
+la cola depende de un vecino,200,-4.0 a 1.9 a 11.6,-3.7 a 1.5 a 9.5,-1.9 a -0.4 a 1.9,-2.0 a -0.4 a 1.1,0.03,0.09,0.88

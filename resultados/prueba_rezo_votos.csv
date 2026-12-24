@@ -1,0 +1,4 @@
+modelo,voto,textos tan raros como el libro,voto sin repeticiones,voto sin renglones,voto sin vocabulario,voto sin orden lejano
+receta que repite sin cambiar,0.689,0.087,0.9,0.219,0.399,0.571
+texto real con frases repetidas,0.189,0.247,0.045,0.448,0.356,0.341
+"texto real que repite lo reciente, como un rezo",0.122,0.087,0.055,0.333,0.245,0.089

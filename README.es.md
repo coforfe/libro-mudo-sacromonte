@@ -46,8 +46,9 @@ descargarlo y abrirlo en el navegador)
   derecho hay signos preferidos (pruebas 50 y 64). No se
   sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
 - **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
-- **Hacia la mitad del libro cambia el sitio que se da a los signos** (prueba 76). Puede ser otra mano, u otro momento de la misma; pesa mucho un solo signo.
-- **La cola de los signos es parte de los trozos que se repiten**, no un adorno (prueba 74).
+- **Hacia la mitad del libro cambia el sitio que se da a los signos** (prueba 76). Pero el texto no cambia de golpe (prueba 77), y el dibujo cambia de unas láminas a
+  otras sin un corte limpio (prueba 78): dos manos, una en cada mitad, parece ahora menos probable.
+- **La cola de los signos es parte de los trozos que se repiten**, no un adorno (prueba 74). Un mismo cuerpo con cola y sin ella se comportan como dos signos distintos (prueba 79).
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
   una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
@@ -66,6 +67,22 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 77 a 81 · 24 de diciembre de 2026
+
+**En una frase:** la cola hace signos distintos, y la idea de dos manos, una en cada mitad del libro, pierde fuerza.
+
+- **Un cuerpo con cola y sin ella se comportan como dos signos** (prueba 79). Tienen vecinos distintos también cuando cada trozo se cuenta una sola vez.
+- **El texto no cambia de golpe a mitad del libro** (prueba 77), y el dibujo de los signos cambia de unas láminas a otras, sin un corte limpio (prueba 78). Rebaja lo que sugería la prueba 76.
+- **Los trozos repetidos aguantan** aunque se añadan tantos errores como los que quedarían (prueba 81). Lo de la cola aguanta en el 80 % de los ensayos.
+- **Un texto real que repite lo reciente, como un rezo, no encaja mejor** (prueba 80). Lo que más aleja a los textos reales es el borde del renglón.
+- **Matiz a las pruebas 44 y 48:** las láminas seguidas se parecen más, pero para eso basta con que cambien poco a poco los signos. No demuestra que cambien las palabras (prueba 81).
+
+**Predicciones que fallaron.** Siete de 15: una en la 77, dos en la 78, las tres de la 80 y una en la 81.
+
+**Lo que no se puede afirmar.** Qué vale cada signo, ni que haya lengua: una escritura inventada también puede tener signos distintos. Tampoco que lo grabara una sola persona.
 
 ---
 
@@ -490,14 +507,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 74 | ¿Qué lleva la cola: parte de las palabras o un adorno? | **Parte de los trozos que se repiten** |
 | 75 | ¿Por qué lámina se empezó? | **No se puede saber** con estas medidas |
 | 76 | ¿Es la misma mano en todas las láminas? | **Algo cambia** entre las láminas 5 y 6; no prueba que sean dos manos |
+| 77 | ¿Cambia el texto de golpe hacia la mitad del libro? | **No se ve** un cambio de golpe |
+| 78 | ¿Cambia el dibujo de los signos entre las láminas? | **Sí**, pero sin un corte limpio a la mitad |
+| 79 | ¿Distingue palabras la cola? | **Sí**: con cola y sin ella son como dos signos distintos |
+| 80 | ¿Encaja mejor un texto real que se repite mucho y cerca, como un rezo? | **No** |
+| 81 | ¿Aguantan los resultados con los errores que quedan? | **Sí** los trozos repetidos; algo menos lo de la cola |
 
 ## Lo siguiente
 
-1. Prueba 77: ver si el texto también cambia hacia la mitad del libro, o si va cambiando poco a poco.
-2. Prueba 78: medir en las fotos si cambia el dibujo de los signos.
-3. Prueba 79: averiguar si la cola distingue unas palabras de otras.
-4. Prueba 80: probar con textos reales que se repiten mucho y cerca, como un rezo.
-5. Prueba 81: comprobar si los resultados aguantan con los errores que quedan.
+1. Prueba 82: separar qué cambia de una lámina a otra, los signos o las palabras.
+2. Prueba 83: contar cuántos signos distintos hay de verdad.
+3. Prueba 84: averiguar por qué la cola informa tanto sobre el segundo signo de la derecha.
+4. Prueba 85: ver si los textos reales se acercan al libro partiendo algunas palabras al final del renglón.
+5. Prueba 86: medir cuánto del cambio de dibujo viene de la luz de la foto.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -535,7 +557,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.
