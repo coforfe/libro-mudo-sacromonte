@@ -1,0 +1,20 @@
+{
+ "prueba": 52,
+ "semilla": 20270052,
+ "renglones": 61,
+ "medida_principal": "hueco entre el borde de la lámina y el primer signo leído por las dos lecturas, a la izquierda menos a la derecha, en las siete caras que la prueba 10 no miró",
+ "detectado_en_controles": {
+  "0": 0.025,
+  "0.01": 0.635,
+  "0.017": 0.963,
+  "0.03": 1.0
+ },
+ "predicciones": {
+  "P1": "el hueco es mayor a la izquierda: p de 0.05 o menos",
+  "P2": "también es más desigual a la izquierda: p de 0.05 o menos",
+  "P3": "la diferencia va hacia el mismo lado en las caras a y en las caras b"
+ },
+ "que_la_refutaria": "que el hueco no sea mayor a la izquierda en las siete caras nuevas",
+ "limite_conocido": "los controles casi nunca detectan que un lado sea más desigual, así que P2 dice poco si falla; la luz viene siempre del mismo lado y podría ocultar signos de un borde; con renglones que no parten palabras el sobrante debería ser mayor que el visto en la prueba 10",
+ "ya_visto": "la prueba 10, en otras cuatro caras; las fotos de estas siete, durante la transcripción, sin medir los huecos"
+}

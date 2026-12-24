@@ -141,3 +141,5 @@ prueba	archivo	sha256	fecha	sellado
 51	resultados/prueba_comunes_al_registrar.py.txt	edbbcb8c7179549a364c163468a122d1f2015511a3b82b5390aa499d6e586dd1	2026-12-24T04:29:08+01:00	commit local propio, antes de comprobar
 47	resultados/prueba_sentido_union_prediccion.json	ff3de7203465a3d5481392dd96c846c1be3dc4640f3f2a77d8232a3b3df6972a	2026-12-24T04:31:33+01:00	mismo archivo que el sellado en b794a32, con otro nombre
 47	resultados/prueba_sentido_union_al_registrar.py.txt	6de3a7e73d303255d082ea476280a60514daad781a15c850985056b0c2192eb4	2026-12-24T04:31:33+01:00	mismo archivo que el sellado en b794a32, con otro nombre
+52	resultados/prueba_huecos_prediccion.json	be200546e4f239bba92fb2f298e821457a4ac3dd39310b7fb2201da9c5f6e729	2026-12-24T05:05:53+01:00	commit local propio, antes de comprobar
+52	resultados/prueba_huecos_al_registrar.py.txt	2391f390a5eaecf6e982ae6e1cfff5feb413509be626c8055380640b5ed80257	2026-12-24T05:05:53+01:00	commit local propio, antes de comprobar
