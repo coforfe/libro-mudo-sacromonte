@@ -13,7 +13,7 @@ descargarlo y abrirlo en el navegador)
 
 ## Resumen ejecutivo
 
-*Última actualización: 24 de diciembre de 2026, tras la prueba 86. Lo más nuevo está en [Cambios recientes](#cambios-recientes-y-conclusiones); cada punto,
+*Última actualización: 24 de diciembre de 2026, tras la prueba 91. Lo más nuevo está en [Cambios recientes](#cambios-recientes-y-conclusiones); cada punto,
 con más detalle, en el [resumen detallado](#resumen-detallado).*
 
 **Nadie ha leído todavía el Libro Mudo, y nosotros tampoco.** Lo que sí sabemos es que sus signos no están puestos al azar: siguen reglas y forman trozos que
@@ -33,22 +33,25 @@ se cuente con los errores de lectura (prueba 81).
 
 *El mismo trozo de cinco signos en cuatro caras distintas. En todo el libro sale seis veces. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
-**2. Usa unos 38 signos distintos, y la cola cuenta.** Son más que las letras de un alfabeto y menos que las formas que toman las letras árabes (pruebas 3 y 83). El trazo de
+**2. Usa unos 38 signos distintos, y la cola cuenta.** Son más que las letras de un alfabeto y menos que las formas que toman las letras árabes (pruebas 3 y 83). Y no cambian de forma
+según se unan a sus vecinas, como hacen esas letras (prueba 87). El trazo de
 debajo de la línea no es un adorno: con él y sin él son signos distintos (pruebas 74 y 79).
 
 ![Tres cuerpos de signo, cada uno sin cola y con ella](docs/img/resumen/2_cola.jpg)
 
 *Tres cuerpos, cada uno primero sin cola y después con ella. El triángulo azul señala el signo. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
-**3. El texto cambia poco a poco a lo largo del libro.** Las láminas seguidas se parecen más que las lejanas, y cambian también los trozos que se repiten (pruebas 48 y
-82). Encaja con que se grabara más o menos en el orden conocido, o en el contrario.
+**3. El texto cambia poco a poco a lo largo del libro, pero hay trozos que vuelven.** Las láminas seguidas se parecen más que las lejanas, y cambian también los trozos que se repiten
+(pruebas 48 y 82). Encaja con que se grabara más o menos en el orden conocido, o en el contrario.
+Algunos faltan en una o más láminas y vuelven después: quien lo hizo no copiaba solo de lo último que había escrito (prueba 90).
 
 ![Cuadro con las láminas 3 a 8 comparadas dos a dos; las casillas junto a la diagonal son más oscuras](docs/img/resumen/3_laminas.jpg)
 
 *Las láminas 3 a 8, comparadas dos a dos. Más oscuro: comparten más secuencias de tres signos de lo esperado (prueba 48). Las que más, 7 y 8; las que menos, 3 y 8.*
 
 **4. Ninguna clave sencilla lo abre.** Cambiar cada signo por una letra no da un texto en árabe, castellano, latín, italiano, catalán ni hebreo, ni en castellano
-escrito con letras árabes (pruebas 16, 18 y 23). Tampoco con signos de relleno, con sílabas ni con una clave por cara (pruebas 19, 24 y 27).
+escrito con letras árabes (pruebas 16, 18 y 23). Tampoco con signos de relleno, con sílabas ni con una clave por cara (pruebas 19, 24 y 27). La última búsqueda, con los signos bien contados,
+reconoció la clave en los 88 textos de control que la tenían, y en el libro ninguna (prueba 88).
 
 **5. Los renglones parecen acabar en final de palabra** (pruebas 45, 47 y 49). Quien grababa trabajaba con piezas enteras, sean palabras de verdad o inventadas.
 
@@ -65,6 +68,27 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 87 a 91 · 24 de diciembre de 2026
+
+![Cuatro renglones: un trozo de seis signos en las caras 4b y 6b, en azul, y otro en las caras 5a y 8a, en naranja](docs/img/pruebas/087_091_vuelven.jpg)
+
+*Dos trozos de seis signos que desaparecen y vuelven idénticos. El azul está en las láminas 4 y 6, y falta en la 5; el naranja, en la 5 y la 8, y falta en la 6 y la 7 (prueba 90). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
+**En una frase:** cada signo no vale por una letra en ninguna de las lenguas probadas, y quien hizo el libro volvía a palabras que llevaba láminas sin usar.
+
+- **Ninguna clave encaja con los signos bien contados** (prueba 88). El método reconoce la clave en los 88 textos de control que la tienen; en el libro, la mejor de 44 combinaciones predice peor que no tener ninguna. Es
+  el «no» más firme hasta ahora.
+- **Las palabras que se dejan de usar vuelven** (prueba 90). Una receta que solo copia lo reciente se lleva el 2 % del voto; la que recuerda todo, el 62 %, y un texto real, el 36 %.
+- **Los signos no son formas de una misma letra según su lugar, como en árabe** (prueba 87). Se vería con mucha claridad, y no aparece.
+- **Hay orden entre signos separados por otro; más allá, casi nada** (prueba 89). No dice qué clase de texto es.
+- **El trazo se ve más fino hacia abajo en las once caras** (prueba 91), pero la foto también se oscurece hacia abajo. No es una señal de cansancio.
+
+**Predicciones que fallaron.** Cuatro de 15: una en la 89, una en la 90 (por poco) y dos en la 91.
+
+**Lo que no se puede afirmar.** Que no haya mensaje: quedan claves menos sencillas. Tampoco que lo haya: quien inventa palabras también puede recordarlas y volver a ellas.
 
 ---
 
@@ -532,7 +556,7 @@ El detalle, con las páginas de la edición, está en [`informe_viabilidad.md`](
   medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
   ajustados al libro y con frases repetidas (prueba 32), pero con 22 medidas a la vez el libro queda entre los dos y cabe en ambos (prueba 71). No
   demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco, y no solo los signos (pruebas 44 y 82).
+- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco, y no solo los signos (pruebas 44 y 82). Lo que se deja de usar puede volver (prueba 90).
 - **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (pruebas 61 a 63). Si hay palabras,
   serían cortas, de tres o cuatro signos (prueba 67). En el borde
   derecho hay signos preferidos (pruebas 50 y 64). No se
@@ -543,7 +567,7 @@ El detalle, con las páginas de la edición, está en [`informe_viabilidad.md`](
 - **La cola de los signos es parte de los trozos que se repiten**, no un adorno (prueba 74). Un mismo cuerpo con cola y sin ella se comportan como dos signos distintos (prueba 79).
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
-  una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
+  una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27), ni con los signos bien contados (prueba 88).
 - **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
   de que distingan un signo de otro (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38), que usa los mismos signos en otra proporción (prueba 46).
@@ -645,14 +669,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 84 | ¿Por qué la cola informa tanto sobre el segundo signo de la derecha? | **No se sabe**; no dice en qué sentido se escribió |
 | 85 | ¿Se acercan los textos reales al libro partiendo algunas palabras? | **Apenas** |
 | 86 | ¿Cuánto del cambio de dibujo viene de la luz de la foto? | **Una parte**, pero no todo |
+| 87 | ¿Son algunos signos formas de una misma letra según su lugar, como en árabe? | **No** |
+| 88 | ¿Encaja alguna clave sencilla con los signos bien contados? | **No**, y en los controles se detectan todas |
+| 89 | ¿Hay orden entre signos separados por otro? | **Sí** a dos signos; más allá, casi nada |
+| 90 | ¿Vuelven las palabras que se dejaron de usar? | **Sí**: no se copiaba solo lo reciente |
+| 91 | ¿Cambia el dibujo de arriba abajo igual en todas las caras? | **Sí**, pero parece cosa de la foto |
 
 ## Lo siguiente
 
-1. Prueba 87: ver si algunos signos son formas de una misma letra según su lugar, como en árabe.
-2. Prueba 88: volver a buscar una clave sencilla con los signos bien contados.
-3. Prueba 89: medir el orden entre signos separados por otro, hacia los dos lados.
-4. Prueba 90: ver si vuelven las palabras que se dejaron de usar.
-5. Prueba 91: ver si el dibujo cambia de arriba abajo igual en todas las caras.
+1. Prueba 92: ver si los signos se reparten en dos clases que se alternan, como vocales y consonantes.
+2. Prueba 93: calcular cuántas palabras tendría que recordar quien inventara un texto así.
+3. Prueba 94: ver si el dibujo sigue cambiando entre láminas al descontar la luz de cada foto.
+4. Prueba 95: buscar una clave en que unos signos valgan por una letra y otros por dos.
+5. Prueba 96: comprobar lo que dice la cola del segundo signo de la derecha en cada lectura por separado.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -690,7 +719,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada. Las imágenes de esta página salen de

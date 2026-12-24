@@ -5,12 +5,12 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 86.
+- Hecho: estudio de viabilidad y pruebas 0 a 91.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
   vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). **Con 22 medidas a la vez el libro queda entre los dos modelos y cabe en ambos (prueba 71).** Mezclar palabras reales o inventadas con una u otra manera de repetirlas tampoco lo aclara (prueba 72), y un texto real que repite lo reciente, como un rezo, no encaja mejor (prueba 80). No demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44), y no solo los signos (prueba 82).
+- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44), y no solo los signos (prueba 82). Pero lo que se deja de usar vuelve: quien lo hizo no copiaba solo de lo último (prueba 90).
 - **Los renglones parecen acabar en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49), aunque al final sobra menos sitio del esperado (pruebas 61 y 62): quizá
   se elegían palabras que cupieran, o se partía alguna (prueba 63). Si hay palabras, serían cortas: de tres o cuatro signos (prueba 67). El borde derecho tiene signos preferidos (prueba 50); allí se lee peor (58), pero al releerlo sigue igual (64). El sentido de la escritura sigue
   sin saberse: el indicio de la prueba 10 no se confirma en otras siete caras (prueba 52). Nada de esto separa lengua de invento (pruebas 53 y 54).
@@ -20,8 +20,8 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **Hacia la mitad del libro cambia el sitio que se da a los signos**, entre las láminas 5 y 6 (prueba 76). Pero el texto no cambia de golpe (prueba 77), y el dibujo de los signos cambia de unas láminas a otras sin un corte limpio (prueba 78): dos manos, una en cada mitad, parece ahora menos probable. Parte del cambio de dibujo puede venir de la foto, pero no toda (prueba 86).
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
-  ni cambiando la clave en cada cara (prueba 27).
-- **Hay unos 38 signos distintos, y al menos 29 seguros** (prueba 83): más que letras tiene un alfabeto y menos que formas tienen las letras árabes según su lugar.
+  ni cambiando la clave en cada cara (prueba 27), ni con los signos bien contados, donde el método detecta todas las claves de los controles (prueba 88).
+- **Hay unos 38 signos distintos, y al menos 29 seguros** (prueba 83): más que letras tiene un alfabeto y menos que formas tienen las letras árabes según su lugar. No son formas de una misma letra según se una o no a sus vecinas, como en árabe (prueba 87).
 - **Los puntos dependen de la forma del signo**: unas formas los llevan casi siempre y otras casi nunca (prueba 25). Solo en una de nueve formas se nota
   que distingan signos (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). 3b usa los mismos signos en otra proporción (prueba 46). Copiar lo reciente bastaría para explicarlo (prueba 29).
@@ -30,7 +30,7 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 87 a 91, al final de «Pruebas».
+- Siguiente: las pruebas 92 a 96, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -2535,17 +2535,158 @@ caras de una lámina, menos que entre láminas. Sellada en el commit `6522b9c`.
 
 **Límite.** Las dos caras de una lámina también pudieron grabarse en momentos distintos. No dice si el resto viene de otra mano, de otro día o de otra plancha.
 
-### Pruebas preparadas (87 a 91)
+### Prueba 87 · ¿Son algunos signos formas de una misma letra según su lugar, como en árabe? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_formas_letra.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270087
+- **Orden:** `python3 -I analisis/prueba_formas_letra.py . calibrar ; python3 -I analisis/prueba_formas_letra.py . comprobar`
+- **Resultados:** `resultados/prueba_formas_letra.csv` `resultados/prueba_formas_letra_clases.csv` `resultados/prueba_formas_letra_controles.csv` `resultados/prueba_formas_letra_calibracion.csv` `resultados/prueba_formas_letra_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_formas_letra_prediccion.json`
+
+**Antes de mirar.** En árabe, una letra cambia según se una o no a sus vecinas, y tras una forma que se une viene siempre otra unida por ese lado. Eso divide los signos en dos clases que casan, y se puede ver sin saber dónde
+empiezan las palabras. Las clases se aprenden en la mitad de los renglones y se miden en la otra. Predicciones: P1, el libro queda por debajo del 5 % de los textos árabes con formas; P2, también si solo cambia la mitad de las
+letras; P3, no supera al 95 % de los textos de la receta. Sellada en el commit `56d2c20`.
+
+**Resultado.** **No: los signos no cambian de forma como las letras árabes.** Se cumplen las tres.
+
+| Texto | Información entre las clases, en bits (5, 50 y 95 %) | Textos con menos que el libro |
+|---|:---:|:---:|
+| **Libro** | **0,031** | |
+| Árabe, formas según la posición | 0,48 · 0,53 · 0,57 | 0 % |
+| Árabe, solo la mitad de las letras cambian | 0,11 · 0,15 · 0,18 | 0 % |
+| Árabe, letras | 0,01 · 0,05 · 0,21 | 27 % |
+| Castellano, letras | 0,12 · 0,16 · 0,19 | 0 % |
+| Receta | 0,00 · 0,03 · 0,08 | 59 % |
+| Texto real con los signos del libro | 0,03 · 0,11 · 0,19 | 11 % |
+
+- Con 38 signos, la salida más natural para una escritura de tipo árabe era esta, y se cierra.
+- **Visto después, sin haberlo predicho:** en castellano, vocales y consonantes también forman dos clases que casan, y en el libro no se ven. Se medirá en la prueba 92.
+
+**Límite.** Solo ve formas que dependan de unirse por los dos lados. Unas pocas letras con forma final propia, como en hebreo, pasarían sin verse.
+
+### Prueba 88 · ¿Encaja alguna clave sencilla con los signos bien contados? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_clave_contada.py` `analisis/claves_once.py` `analisis/prueba_clave_once.py`
+- **Semilla:** 20270088
+- **Orden:** `python3 -I analisis/prueba_clave_contada.py . calibrar ; python3 -I analisis/prueba_clave_contada.py . comprobar`
+- **Resultados:** `resultados/prueba_clave_contada.csv` `resultados/prueba_clave_contada_calibracion.csv` `resultados/prueba_clave_contada_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_clave_contada_prediccion.json`
+
+**Antes de mirar.** Las búsquedas anteriores usaban las 57 formas vistas, y 22 pueden ser errores (prueba 83). Aquí se cuentan solo las 35 formas propias, o los 29 signos que se distinguen con seguridad. La clave se busca en siete
+caras y se mide en las otras cuatro, con tres repartos. Los controles son textos en cada lengua escritos con ese mismo número de signos y un 10 % de errores: **la clave se detecta en los 88**. Predicciones: P1, ninguna de las 44
+combinaciones encaja; P2, ninguna supera el umbral en los tres repartos; P3, la ventaja mediana es negativa en todas. Sellada en el commit `b3e04b3`.
+
+**Resultado.** **No encaja ninguna.** Se cumplen las tres.
+
+| | Ventaja de la clave por signo |
+|---|:---:|
+| Textos con clave: la lengua con menos ventaja y la que más (medianas) | 0,09 y 0,33 |
+| Libro: la mejor de las 44 combinaciones (mediana de los tres repartos) | −0,04 |
+
+- En el libro, la mejor clave predice los signos peor que no tener ninguna.
+- Trece combinaciones superan el umbral en algún reparto, pero ninguna en los tres.
+- **Es el «no» más firme hasta ahora** a que cada signo valga por una letra en esas lenguas: ya no se puede achacar a contar mal los signos.
+
+**Límite.** Solo claves que cambian cada signo por una letra, en las lenguas y ortografías probadas. Los errores de los controles son al azar; los de los lectores, no. No se cuentan los puntos.
+
+### Prueba 89 · ¿Hay orden entre signos separados por otro, más allá de las parejas? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_a_distancia.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270089
+- **Orden:** `python3 -I analisis/prueba_a_distancia.py . calibrar ; python3 -I analisis/prueba_a_distancia.py . comprobar`
+- **Resultados:** `resultados/prueba_a_distancia.csv` `resultados/prueba_a_distancia_votos.csv` `resultados/prueba_a_distancia_controles.csv` `resultados/prueba_a_distancia_calibracion.csv` `resultados/prueba_a_distancia_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_a_distancia_prediccion.json`
+
+**Antes de mirar.** Se mide cuánto informa un signo sobre el que está dos, tres, cuatro o cinco lugares más allá, y se resta lo que sale al barajar cada cara conservando exactamente sus parejas de vecinos. Una primera versión de
+ese barajado no las conservaba y se cambió antes de sellar. La regla que separa lenguas con vocales, sin ellas, receta y textos ajustados acierta poco: entre el 43 y el 70 %, cuando por azar sería el 25 %. Predicciones: P1, hay
+orden a dos signos; P2, a cinco ya no; P3, una lengua con vocales no es lo más votado. Sellada en el commit `243e91e`.
+
+**Resultado.** **Sí a dos signos; más allá, casi nada.** Se cumplen P1 y P2; falla P3.
+
+| Distancia | Libro, en milésimas de bit | p |
+|:---:|:---:|:---:|
+| 2 signos | 104 | 0,001 |
+| 3 signos | 28 | 0,06 |
+| 4 signos | 9 | 0,33 |
+| 5 signos | −41 | 0,96 |
+
+- **No dice qué clase de texto es.** Votos: lengua con vocales, 41 %; receta, 32 %; lengua sin vocales, 26 %.
+- El orden se acaba antes que en casi todos los controles: encaja con piezas muy cortas (prueba 67).
+- La información entre dos signos enteros es la misma hacia los dos lados. Separando cuerpo y cola, la cola informa más sobre el segundo signo de la derecha (p 0,02). Es lo mismo que ya se vio en las pruebas 79 y 84, no una confirmación.
+
+**Límite.** Las lenguas se miden por letras, con menos signos distintos que el libro. Una palabra que se repite también crea orden a distancia.
+
+### Prueba 90 · ¿Vuelven las palabras que se dejaron de usar? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_vuelven.py` `analisis/prueba_signos_o_palabras.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270090
+- **Orden:** `python3 -I analisis/prueba_vuelven.py . calibrar ; python3 -I analisis/prueba_vuelven.py . comprobar`
+- **Resultados:** `resultados/prueba_vuelven.csv` `resultados/prueba_vuelven_votos.csv` `resultados/prueba_vuelven_controles.csv` `resultados/prueba_vuelven_calibracion.csv` `resultados/prueba_vuelven_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_vuelven_prediccion.json`
+
+**Antes de mirar.** Quien inventa copiando lo reciente olvida lo antiguo, y ya no vuelve. Se cuentan los trozos que están en dos láminas y faltan en todas las de en medio, frente a los que salen solo con las parejas de cada cara. La
+regla reconoce el 84 % de los textos de una receta que solo recuerda las últimas 15 a 150 palabras. Predicciones: P1, los trozos de cuatro signos vuelven más de lo que explican las parejas; P2, la receta que olvida no es lo más
+votado; P3, vuelven menos que en la mitad de los textos de la receta que no olvida. Sellada en el commit `fd4ef82`.
+
+**Resultado.** **Sí, vuelven.** Se cumplen P1 y P2; P3 falla por poco (56 %).
+
+| Trozos | En el libro | Solo con las parejas | p |
+|---|:---:|:---:|:---:|
+| De tres signos, vuelven tras faltar | 142 | 116 | 0,01 |
+| De cuatro signos, vuelven tras faltar | 32 | 16 | 0,003 |
+| De cuatro signos, siguen en la lámina siguiente | 46 | 17 | 0,0005 |
+
+| Caso | Voto | Textos tan raros como el libro |
+|---|:---:|:---:|
+| Receta que olvida | 2 % | 8 % |
+| Receta que no olvida | 62 % | 100 % |
+| Texto real | 36 % | 94 % |
+
+- **Quien lo hizo no copiaba solo de lo último que había escrito.** Había un vocabulario al que volvía, de memoria o en una lista.
+- Dos trozos de seis signos vuelven idénticos: uno está en 4b y en 6b; el otro, en 5a y en 8a.
+- Con la prueba 82, el vocabulario cambia poco a poco, pero lo que se deja no se pierde. Ninguno de los dos extremos, olvidar pronto o no cambiar nada, encaja en las dos pruebas.
+
+**Límite.** Un trozo puede faltar por un error de lectura y parecer que vuelve; los controles llevan errores parecidos. No separa un texto real de alguien que recuerda bien sus palabras inventadas.
+
+### Prueba 91 · ¿Cambia el dibujo de arriba abajo igual en todas las caras? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_cansancio.py` `analisis/prueba_dibujo.py`
+- **Semilla:** 20270091
+- **Orden:** `python3 -I analisis/prueba_cansancio.py . calibrar ; python3 -I analisis/prueba_cansancio.py . comprobar`
+- **Resultados:** `resultados/prueba_cansancio.csv` `resultados/prueba_cansancio_caras.csv` `resultados/prueba_cansancio_calibracion.csv` `resultados/prueba_cansancio_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_cansancio_prediccion.json`
+
+**Antes de mirar.** Se mide en cada cara si el alto, el ancho, el grueso y la inclinación de los signos, y la distancia entre ellos, suben o bajan de arriba abajo. En los controles, un cambio común pequeño se ve el 82 % de las
+veces, y uno distinto en cada cara no se confunde con él. Predicciones: P1, hay un cambio común; P2, los signos se juntan hacia abajo en al menos ocho caras; P3, cada cara tiene además un cambio propio. Sellada en el
+commit `e8c2d0e`.
+
+**Resultado.** **Sí cambia igual, pero parece cosa de la foto, no de la mano.** Se cumple P1; fallan P2 y P3.
+
+| Medida | Caras en que baja, de 11 | p de un cambio común |
+|---|:---:|:---:|
+| Alto | 8 | 0,03 |
+| Ancho | 9 | 0,02 |
+| Grueso | 11 | 0,001 |
+| Inclinación | 6 | 0,76 |
+| Distancia entre signos | 3 | 0,13 |
+
+- **Añadido después** (`analisis/prueba_cansancio_luz.py`, `resultados/prueba_cansancio_luz.csv`): el plomo sin escritura también se ve más oscuro hacia abajo en las once fotos (p 0,001). Al descontarlo, el alto y el ancho dejan de cambiar (p 0,61 y 0,82); el
+  grueso sigue bajando, pero es la medida que peor se toma en las fotos (prueba 78).
+- No hay señal de cansancio: los signos no se juntan hacia abajo.
+
+**Límite.** La luz y el lugar en la cara van tan unidos que no se pueden separar del todo.
+
+### Pruebas preparadas (92 a 96)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 87 | ¿Son algunos signos formas de una misma letra según su lugar en la palabra, como en árabe? | Texto árabe con formas según la posición y por letras; la receta | Que ninguna pareja de signos se reparta los sitios más que en la receta | Once caras y textos guardados |
-| 88 | ¿Encaja alguna clave sencilla con los signos bien contados (prueba 83)? | Textos en seis lenguas con esa misma cuenta de signos y sus errores | Que tampoco funcione en caras no usadas para buscarla | Once caras y textos guardados |
-| 89 | ¿Hay orden entre signos separados por otro, más allá de lo que explican las parejas? ¿Es igual hacia los dos lados? | Lenguas por letras, con y sin vocales; la receta | Que las parejas lo expliquen todo | Once caras |
-| 90 | ¿Vuelven las palabras que se dejaron de usar? | La receta, que las olvida; textos reales, en los que vuelven | Que los controles no se distingan | Once caras |
-| 91 | ¿Cambia el dibujo de arriba abajo de la misma manera en todas las caras, como si la mano se cansara? | Renglones barajados; un cambio fingido igual en todas | Que cada cara cambie a su manera | Fotos guardadas |
+| 92 | ¿Se reparten los signos en dos clases que se alternan, como vocales y consonantes? | Seis lenguas por letras, con uno y con varios signos por letra; la receta | Que en las lenguas con vocales tampoco se vean | Once caras y textos guardados |
+| 93 | ¿Cuántas palabras tendría que recordar quien inventara un texto así? | La receta con memorias de 15 a 3.000 palabras, medida con lo que piden a la vez las pruebas 82 y 90 | Que ninguna memoria encaje en las dos | Once caras |
+| 94 | ¿Queda algo del cambio de dibujo entre láminas al descontar la luz de cada foto? | Cambios fingidos de luz y de mano, por separado | Que al descontar la luz del plomo desaparezca el cambio de la prueba 78 | Fotos guardadas |
+| 95 | ¿Encaja una clave en que unos signos valgan por una letra y otros por dos? | Textos en las mismas lenguas con las parejas de letras más usadas en un solo signo | Que el método no recupere esas claves en los controles | Once caras y textos guardados |
+| 96 | ¿Se mantiene lo que la cola dice del segundo signo de la derecha en cada lectura por separado y en la de otro modelo? | Las colas barajadas entre signos del mismo cuerpo | Que salga solo al juntar las dos lecturas | Lecturas guardadas |
 
 Pendiente de la persona usuaria:
 
@@ -2689,6 +2830,11 @@ python3 -I analisis/prueba_cuantos_signos.py . comprobar          # prueba 83, u
 python3 -I analisis/prueba_cola_sentido.py . comprobar            # prueba 84, unos segundos; «calibrar», medio minuto
 python3 -I analisis/prueba_reales_partidos.py . comprobar         # prueba 85, unos segundos; «calibrar», 4 minutos, después de «calibrar» de la 71
 python3 -I analisis/prueba_luz.py . comprobar                     # prueba 86, unos segundos; necesita las fotos
+python3 -I analisis/prueba_formas_letra.py . comprobar            # prueba 87, unos segundos; «calibrar», otro tanto
+python3 -I analisis/prueba_clave_contada.py . comprobar           # prueba 88, algo más de un minuto; «calibrar», 5 minutos
+python3 -I analisis/prueba_a_distancia.py . comprobar             # prueba 89, unos segundos; «calibrar», 20 s
+python3 -I analisis/prueba_vuelven.py . comprobar                 # prueba 90, medio minuto; «calibrar», otro tanto
+python3 -I analisis/prueba_cansancio.py . comprobar               # prueba 91, unos segundos; necesita las fotos; el añadido, prueba_cansancio_luz.py
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

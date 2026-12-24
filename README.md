@@ -13,7 +13,7 @@ and open it in a browser)
 
 ## Executive summary
 
-*Last updated: 24 December 2026, after test 86. The latest is under [Recent changes](#recent-changes-and-conclusions); each point is covered in more
+*Last updated: 24 December 2026, after test 91. The latest is under [Recent changes](#recent-changes-and-conclusions); each point is covered in more
 depth in the [detailed summary](#detailed-summary).*
 
 **Nobody has read the Mute Book yet, and neither have we.** What we do know is that its signs are not placed at random: they follow rules and form pieces that are
@@ -33,22 +33,25 @@ when reading errors are allowed for (test 81).
 
 *The same piece of five signs on four different sides. It appears six times in the whole book. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
-**2. It uses about 38 different signs, and the tail counts.** That is more than the letters of an alphabet and fewer than the shapes Arabic letters take (tests 3 and 83). The stroke
+**2. It uses about 38 different signs, and the tail counts.** That is more than the letters of an alphabet and fewer than the shapes Arabic letters take (tests 3 and 83). Nor do they change shape
+according to whether they join their neighbours, as those letters do (test 87). The stroke
 below the line is not an ornament: with it and without it, they are different signs (tests 74 and 79).
 
 ![Three sign bodies, each without a tail and with it](docs/img/resumen/2_cola.jpg)
 
 *Three bodies, each first without a tail and then with it. The blue triangle points to the sign. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
-**3. The text changes little by little through the book.** Consecutive sheets resemble each other more than distant ones, and the pieces that are repeated change too (tests 48 and
-82). This fits its having been engraved more or less in the known order, or in the opposite one.
+**3. The text changes little by little through the book, but some pieces come back.** Consecutive sheets resemble each other more than distant ones, and the pieces that are repeated change too
+(tests 48 and 82). This fits its having been engraved more or less in the known order, or in the opposite one.
+Some are missing from one or more sheets and return later: whoever made it was not copying only from what they had just written (test 90).
 
 ![Grid comparing sheets 3 to 8 two by two; the cells next to the diagonal are darker](docs/img/resumen/3_laminas.jpg)
 
 *Sheets 3 to 8, compared two by two. Darker: they share more three-sign sequences than expected (test 48). The most, 7 and 8; the least, 3 and 8.*
 
 **4. No simple key opens it.** Replacing each sign with a letter does not give a text in Arabic, Spanish, Latin, Italian, Catalan or Hebrew, nor in Spanish
-written in Arabic letters (tests 16, 18 and 23). Nor does it work with filler signs, with syllables or with a key for each side (tests 19, 24 and 27).
+written in Arabic letters (tests 16, 18 and 23). Nor does it work with filler signs, with syllables or with a key for each side (tests 19, 24 and 27). The latest search, with the signs properly counted,
+recognised the key in all 88 control texts that had one, and found none in the book (test 88).
 
 **5. The lines seem to end at the end of a word** (tests 45, 47 and 49). Whoever engraved it worked with whole pieces, whether real words or made-up ones.
 
@@ -65,6 +68,27 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 87 to 91 · 24 December 2026
+
+![Four lines: a piece of six signs on sides 4b and 6b, in blue, and another on sides 5a and 8a, in orange](docs/img/pruebas/087_091_vuelven.jpg)
+
+*Two pieces of six signs that disappear and come back unchanged. The blue one is on sheets 4 and 6, and missing from 5; the orange one is on 5 and 8, and missing from 6 and 7 (test 90). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
+**In one sentence:** each sign does not stand for a letter in any of the languages tried, and whoever made the book went back to words they had not used for whole sheets.
+
+- **No key fits with the signs properly counted** (test 88). The method recognises the key in all 88 control texts that have one; in the book, the best of 44 combinations predicts worse than having none. It is
+  the firmest "no" so far.
+- **Words that fall out of use come back** (test 90). A recipe that copies only what is recent gets 2% of the vote; one that remembers everything, 62%, and a real text, 36%.
+- **The signs are not shapes of the same letter according to its place, as in Arabic** (test 87). That would show very clearly, and it does not.
+- **There is order between signs separated by another one; beyond that, hardly any** (test 89). It does not say what kind of text this is.
+- **The stroke looks thinner towards the bottom on all eleven sides** (test 91), but the photographs also get darker towards the bottom. It is not a sign of tiredness.
+
+**Predictions that failed.** Four out of 15: one in test 89, one in test 90 (narrowly) and two in test 91.
+
+**What cannot be claimed.** That there is no message: less simple keys remain. Nor that there is one: someone who makes up words can also remember them and go back to them.
 
 ---
 
@@ -537,7 +561,7 @@ The details, with page references to the edition, are in [`informe_viabilidad.md
   once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
   book and with repeated phrases (test 32), but with 22 measures at once the book falls between the two and fits in both (test 71). This does not
   prove that it is made up.
-- **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little, and not only the signs (tests 44 and 82).
+- **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little, and not only the signs (tests 44 and 82). What falls out of use can come back (test 90).
 - **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (tests 61 to 63). If there are words,
   they would be short, three or four signs (test 67). Some signs are
   preferred at the right edge (tests 50 and 64). The direction of writing
@@ -548,7 +572,7 @@ The details, with page references to the edition, are in [`informe_viabilidad.md
 - **The tail of the signs is part of the pieces that are repeated**, not an ornament (test 74). The same body with and without a tail behaves like two different signs (test 79).
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
-  (test 24), nor with a different key for each side (test 27).
+  (test 24), nor with a different key for each side (test 27), nor with the signs properly counted (test 88).
 - **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
   that they tell one sign from another (test 30).
 - **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38), which uses the same signs in different proportions (test 46).
@@ -650,14 +674,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 84 | Why does the tail say so much about the second sign to the right? | **Not known**; it does not tell the direction of writing |
 | 85 | Do real texts come closer to the book when some words are split? | **Hardly** |
 | 86 | How much of the change in the drawing comes from the light in the photograph? | **Part of it**, but not all |
+| 87 | Are some signs shapes of the same letter according to its place, as in Arabic? | **No** |
+| 88 | Does any simple key fit with the signs properly counted? | **No**, and in the controls every key is detected |
+| 89 | Is there order between signs separated by another one? | **Yes** at two signs; beyond that, hardly any |
+| 90 | Do words that fell out of use come back? | **Yes**: it was not copied only from what was recent |
+| 91 | Does the drawing change from top to bottom in the same way on all the sides? | **Yes**, but it seems to come from the photograph |
 
 ## What comes next
 
-1. Test 87: see whether some signs are shapes of the same letter according to their place, as in Arabic.
-2. Test 88: look again for a simple key with the signs properly counted.
-3. Test 89: measure the order between signs separated by another one, towards both sides.
-4. Test 90: see whether words that fell out of use come back.
-5. Test 91: see whether the drawing changes from top to bottom in the same way on all the sides.
+1. Test 92: see whether the signs fall into two classes that alternate, like vowels and consonants.
+2. Test 93: work out how many words someone making up such a text would have to remember.
+3. Test 94: see whether the drawing still changes between sheets once the light of each photograph is discounted.
+4. Test 95: look for a key in which some signs stand for one letter and others for two.
+5. Test 96: check what the tail says about the second sign to the right in each reading separately.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -698,7 +727,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares. The images on this page come from

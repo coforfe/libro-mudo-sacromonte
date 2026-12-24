@@ -1,0 +1,23 @@
+lengua,cuenta,signos,ventaja máxima sin clave,textos con clave,ventaja mediana con clave,detectados en los tres repartos,signos bien leídos
+castellano,signos propios,35,-0.123,4,0.334,1.0,1.0
+castellano,signos que se distinguen,29,-0.123,4,0.296,1.0,1.0
+árabe sin puntos,signos propios,35,-0.023,4,0.122,1.0,1.0
+árabe sin puntos,signos que se distinguen,29,-0.023,4,0.113,1.0,1.0
+árabe,signos propios,35,-0.109,4,0.179,1.0,1.0
+árabe,signos que se distinguen,29,-0.109,4,0.211,1.0,1.0
+latín,signos propios,35,-0.051,4,0.212,1.0,1.0
+latín,signos que se distinguen,29,-0.051,4,0.202,1.0,1.0
+aljamiado,signos propios,35,-0.007,4,0.152,1.0,1.0
+aljamiado,signos que se distinguen,29,-0.007,4,0.121,1.0,1.0
+aljamiado sin puntos,signos propios,35,0.031,4,0.095,1.0,1.0
+aljamiado sin puntos,signos que se distinguen,29,0.031,4,0.086,1.0,1.0
+italiano,signos propios,35,0.004,4,0.249,1.0,1.0
+italiano,signos que se distinguen,29,0.004,4,0.261,1.0,1.0
+catalán,signos propios,35,-0.084,4,0.287,1.0,1.0
+catalán,signos que se distinguen,29,-0.084,4,0.236,1.0,1.0
+hebreo,signos propios,35,-0.037,4,0.129,1.0,1.0
+hebreo,signos que se distinguen,29,-0.037,4,0.132,1.0,1.0
+"aljamiado, otra ortografía",signos propios,35,0.014,4,0.13,1.0,1.0
+"aljamiado, otra ortografía",signos que se distinguen,29,0.014,4,0.131,1.0,1.0
+"aljamiado sin puntos, otra ortografía",signos propios,35,-0.001,4,0.091,1.0,1.0
+"aljamiado sin puntos, otra ortografía",signos que se distinguen,29,-0.001,4,0.112,1.0,1.0

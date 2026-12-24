@@ -266,6 +266,11 @@ def tandas():
         ims.append(signo(*e[0]))
     guardar("pruebas/082_086_signos", rejilla(ims, 9, 8))
     print(len(ims), "formas")
+    # 87 a 91: dos trozos de seis signos que faltan en una o dos láminas y vuelven
+    ims = []
+    for t, col in (("PI.I GR.0 D1.I PI.0 D1.I D1.0", AZUL), ("LA.P NN.D D1.0 PI.0 LA.P D1.I", NARANJA)):
+        ims += [renglon_con(c, r, i, 6, color=col, ancho=1300) for c, r, i in buscar(F(t))]
+    guardar("pruebas/087_091_vuelven", pila(ims))
 
 
 def resumen():

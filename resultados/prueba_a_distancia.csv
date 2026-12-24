@@ -1,0 +1,6 @@
+medida,"libro, en milésimas de bit",p frente a solo las parejas,textos con un valor igual o menor: lengua con vocales,textos con un valor igual o menor: lengua sin vocales,textos con un valor igual o menor: receta,textos con un valor igual o menor: texto real con los signos del libro,textos con un valor igual o menor: solo las parejas de cada cara
+"a 2 signos, sobre las parejas",103.6,0.001,0.68,0.85,0.62,0.17,1.0
+"a 3 signos, sobre las parejas",27.9,0.0579,0.22,0.38,0.25,0.03,0.93
+"a 4 signos, sobre las parejas",9.2,0.3347,0.2,0.38,0.27,0.02,0.72
+"a 5 signos, sobre las parejas",-41.1,0.961,0.0,0.0,0.05,0.0,0.07
+la cola sobre el segundo cuerpo de la derecha menos el de la izquierda,17.3,0.021,1.0,1.0,0.82,0.8,0.98

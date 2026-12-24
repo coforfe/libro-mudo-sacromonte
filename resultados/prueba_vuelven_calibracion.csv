@@ -1,0 +1,4 @@
+control,textos,de 3 signos: vuelven tras faltar,de 4 signos: vuelven tras faltar,de 3 signos: siguen en la lámina siguiente,de 4 signos: siguen en la lámina siguiente,asignado a: receta que olvida,asignado a: receta que no olvida,asignado a: texto real
+receta que olvida,100,-0.15 a 0.05 a 0.21,-0.74 a -0.07 a 0.28,-0.02 a 0.18 a 0.43,-0.26 a 0.47 a 1.30,0.84,0.02,0.14
+receta que no olvida,100,0.02 a 0.19 a 0.34,0.17 a 0.59 a 1.15,0.25 a 0.38 a 0.55,0.32 a 0.97 a 1.45,0.07,0.71,0.22
+texto real,100,-0.16 a 0.09 a 0.29,0.01 a 0.41 a 0.82,0.15 a 0.33 a 0.54,0.23 a 1.04 a 1.58,0.12,0.35,0.53

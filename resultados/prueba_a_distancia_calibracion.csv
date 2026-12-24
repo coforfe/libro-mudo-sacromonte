@@ -1,0 +1,6 @@
+texto,textos,"a 2 signos, sobre las parejas (milésimas de bit)","a 3 signos, sobre las parejas (milésimas de bit)","a 4 signos, sobre las parejas (milésimas de bit)","a 5 signos, sobre las parejas (milésimas de bit)",la cola sobre el segundo cuerpo de la derecha menos el de la izquierda (milésimas de bit),asignado a: lengua con vocales,asignado a: lengua sin vocales,asignado a: receta,asignado a: texto real con los signos del libro
+lengua con vocales,60,43 a 87 a 146,14 a 45 a 87,1 a 19 a 48,-21 a 2 a 39,0 a 0 a 0,0.43,0.35,0.2,0.02
+lengua sin vocales,60,43 a 65 a 120,3 a 33 a 66,-7 a 17 a 55,-17 a 8 a 31,0 a 0 a 0,0.28,0.58,0.13,0.0
+receta,60,30 a 75 a 225,3 a 62 a 152,-17 a 32 a 92,-40 a 5 a 74,-16 a 1 a 31,0.08,0.37,0.43,0.12
+texto real con los signos del libro,60,74 a 160 a 239,45 a 136 a 253,20 a 100 a 219,9 a 76 a 228,-22 a 1 a 28,0.05,0.12,0.13,0.7
+solo las parejas de cada cara,60,-22 a -2 a 20,-29 a 1 a 29,-38 a -9 a 27,-47 a -3 a 37,-12 a 1 a 12,,,,

@@ -1,0 +1,7 @@
+texto,textos,"información entre las clases, en bits",uniones que casan
+"árabe, formas según la posición",100,0.480 a 0.527 a 0.569,0.883 a 0.899 a 0.911
+"árabe, solo la mitad de las letras cambian de forma",100,0.105 a 0.147 a 0.181,0.685 a 0.717 a 0.744
+"árabe, letras",100,0.013 a 0.047 a 0.208,0.569 a 0.655 a 0.781
+"castellano, letras",100,0.124 a 0.156 a 0.187,0.704 a 0.726 a 0.748
+receta,100,0.003 a 0.025 a 0.079,0.534 a 0.598 a 0.677
+texto real con los signos del libro,100,0.026 a 0.109 a 0.191,0.591 a 0.685 a 0.750
