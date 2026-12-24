@@ -1,0 +1,30 @@
+{
+ "prueba": 48,
+ "semilla": 20270048,
+ "medida_principal": "correlación entre lo que comparten dos láminas y su distancia, en cada orden, frente a los 720 órdenes posibles",
+ "detectado_en_controles": {
+  "cambia poco a poco, en el orden de los editores": [
+   0.71,
+   0.7,
+   0.49
+  ],
+  "cambia poco a poco, en el de los folios": [
+   0.68,
+   0.68,
+   0.46
+  ],
+  "cambia poco a poco, en un orden cualquiera": [
+   0.08,
+   0.09,
+   0.48
+  ]
+ },
+ "predicciones": {
+  "P1": "alguno de los dos órdenes se nota: p de 0.05 o menos",
+  "P2": "en los dos órdenes, las láminas seguidas comparten más que las lejanas: las dos correlaciones son negativas",
+  "P3": "el resultado de P1 no cambia al quitar 3b"
+ },
+ "que_la_refutaria": "que las láminas seguidas no se parezcan más en ninguno de los dos",
+ "limite_conocido": "son seis láminas, y los dos órdenes comparten cuatro de sus cinco parejas seguidas: los controles dicen que no se puede elegir entre ellos",
+ "ya_visto": "la prueba 44: lo que comparten las dos caras de cada lámina; no lo que comparten láminas distintas"
+}
