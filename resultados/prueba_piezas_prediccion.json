@@ -1,0 +1,13 @@
+{
+ "prueba": 39,
+ "semilla": 20270039,
+ "medida_principal": "nota del libro en la regla que separa textos de palabras (negativa) de textos con frases copiadas (positiva)",
+ "predicciones": {
+  "P1": "el libro queda del lado de las palabras: nota negativa",
+  "P2": "su nota queda por debajo del 5 % más bajo de los textos con frases copiadas, en las dos clases",
+  "P3": "a la derecha y a la izquierda de los trozos repetidos hay signos tan variados como en las palabras: dentro de su 90 % central"
+ },
+ "que_la_refutaria": "que los trozos repetidos salgan casi siempre con los mismos vecinos",
+ "limite_conocido": "no separa palabras reales de inventadas: las dos son palabras",
+ "ya_visto": "las pruebas 7, 9, 13, 21, 32 y 33; ninguna de estas medidas en el libro"
+}
