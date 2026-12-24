@@ -1,0 +1,18 @@
+{
+ "prueba": 32,
+ "semilla": 20270032,
+ "medida_principal": "las 25 medidas de la prueba 29 a la vez, frente a 160 textos nuevos cercanos a los trozos reales que más se parecen",
+ "criterio": "el de la prueba 29: los textos reales imitan al libro si al menos el 5 % de los nuevos son tan raros como él",
+ "controles_imitados": {
+  "texto real con fórmulas": 1.0,
+  "receta de la prueba 29": 0.1
+ },
+ "predicciones": {
+  "P1": "los textos reales sin fórmulas, aun ajustados, no imitan al libro",
+  "P2": "los textos reales con fórmulas sí lo imitan",
+  "P3": "con fórmulas, el libro se sale en menos medidas que sin ellas"
+ },
+ "que_la_refutaria": "que ni con fórmulas se acerquen tanto como la receta de la prueba 29 (entre el 3 y el 7 %)",
+ "limite_conocido": "las fórmulas se fabrican con frases de textos reales; no son un texto religioso repetitivo de verdad",
+ "ya_visto": "las medidas del libro y el resultado de la prueba 29 con textos reales sin ajustar"
+}

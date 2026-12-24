@@ -1,0 +1,21 @@
+control,texto,p_del_conjunto,medidas_fuera,cuales
+texto real con fórmulas,1,0.241,1,puntos: forma del signo
+texto real con fórmulas,2,0.265,0,
+texto real con fórmulas,3,0.21,0,
+texto real con fórmulas,4,0.111,2,"secuencias, renglón siguiente; puntos: forma siguiente"
+texto real con fórmulas,5,0.772,0,
+texto real con fórmulas,6,0.383,0,
+texto real con fórmulas,7,0.889,0,
+texto real con fórmulas,8,0.16,1,puntos: puntos en el siguiente
+texto real con fórmulas,9,0.537,1,cola: cuerpo siguiente
+texto real con fórmulas,10,0.241,0,
+receta de la prueba 29,1,0.019,9,"fuerza_a_3; cercania_de_las_repeticiones; signos, renglón siguiente; signos, dos renglones después; secuencias, renglón siguiente; secuencias, dos renglones después; secuencias a 20-60 signos; puntos: forma anterior; puntos: forma siguiente"
+receta de la prueba 29,2,0.037,3,cambio de frecuencias entre caras; puntos: forma anterior; puntos: forma siguiente
+receta de la prueba 29,3,0.012,4,secuencias a menos de 20 signos; cambio de frecuencias entre caras; puntos: forma anterior; puntos: forma siguiente
+receta de la prueba 29,4,0.019,5,cercania_de_las_repeticiones; cambio de frecuencias entre caras; puntos: forma anterior; puntos: forma siguiente; puntos: lugar en el renglón
+receta de la prueba 29,5,0.019,7,"signos, renglón siguiente; secuencias, renglón siguiente; secuencias a menos de 20 signos; secuencias a 20-60 signos; puntos: forma anterior; puntos: forma siguiente; puntos: puntos en el siguiente"
+receta de la prueba 29,6,0.012,6,"signos, renglón siguiente; secuencias, renglón siguiente; secuencias a 20-60 signos; puntos: forma anterior; puntos: forma siguiente; puntos: puntos en el anterior"
+receta de la prueba 29,7,0.179,3,puntos: forma anterior; puntos: forma siguiente; puntos: puntos en el siguiente
+receta de la prueba 29,8,0.031,2,puntos: forma anterior; puntos: forma siguiente
+receta de la prueba 29,9,0.019,4,secuencias a menos de 20 signos; cambio de frecuencias entre caras; puntos: forma anterior; puntos: forma siguiente
+receta de la prueba 29,10,0.019,6,"signos, renglón siguiente; secuencias, renglón siguiente; secuencias a 20-60 signos; cambio de frecuencias entre caras; puntos: forma anterior; cola: cuerpo siguiente"
