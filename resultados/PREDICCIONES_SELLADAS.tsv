@@ -102,3 +102,7 @@ prueba	archivo	sha256	fecha	sellado
 35	resultados/prueba_alternos_prediccion.json	35555f7ce650a535d2d19908d9d894d43aaab369e1d71fc597cb6bad080d1a23	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
 35	resultados/prueba_alternos_al_registrar.py.txt	265df2ea0630a211b99c6d01d9c90926ad572d199070220d204a99e3a0808639	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
 35	resultados/prueba_alternos_calibracion.csv	b17005d89997ab473d5423b0dd56407f64fbe366641e49c250df7249a6a21210	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
+33	resultados/prueba_casi_repeticiones_prediccion.json	34e87cc80bfd66b5ac8777c6c8d7bbeb22e84e64b2b1a91298303c0e9b51e346	2026-12-24T02:07:38+01:00	commit local propio, antes de comprobar
+33	resultados/prueba_casi_repeticiones_al_registrar.py.txt	2142201a9e93ee4452a327f5baa94657ef95f78f637b262c2949503be740ca06	2026-12-24T02:07:38+01:00	commit local propio, antes de comprobar
+33	resultados/prueba_casi_repeticiones_calibracion.csv	5eb92df04044e16fbec9cb09670d957d1c2fcec1a9f98420aff3f6d95f22872b	2026-12-24T02:07:38+01:00	commit local propio, antes de comprobar
+33	resultados/prueba_casi_repeticiones_controles.csv	6cafbde83977fccf0ca5b7b22976cd0a534c13b31c170067a70bd8543f6d5f2a	2026-12-24T02:07:38+01:00	commit local propio, antes de comprobar

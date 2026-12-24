@@ -1,0 +1,13 @@
+{
+ "prueba": 33,
+ "semilla": 20270033,
+ "medida_principal": "nota del libro en la regla que separa la copia exacta (negativa) de la copia con un cambio en el 60 % de las veces (positiva)",
+ "predicciones": {
+  "P1": "el libro queda del lado de los cambios: nota positiva",
+  "P2": "su nota supera el 95 % de los textos con copia exacta y un 10 % de errores de lectura",
+  "P3": "y también el 95 % de los que tienen un 15 % de errores"
+ },
+ "que_la_refutaria": "que la nota sea la de los textos con copia exacta",
+ "limite_conocido": "la regla se aprende con textos de la receta de la prueba 29; una lengua con terminaciones también da casi repeticiones",
+ "ya_visto": "las pruebas 7, 9, 13, 21 y 29: hay secuencias que se repiten; ningún recuento de las casi iguales. Una primera medida se descartó con los controles"
+}

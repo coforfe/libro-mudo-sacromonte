@@ -1,0 +1,8 @@
+control,textos,nota_5,nota_mediana,nota_95,del_lado_de_los_cambios
+copia exacta,150,-4.47,-1.56,1.77,0.23
+"copia exacta, 5 % de errores",150,-5.72,-2.56,0.81,0.15
+"copia exacta, 15 % de errores",150,-3.61,-0.65,2.16,0.41
+un cambio en el 30 % de las copias,150,-1.48,0.24,2.32,0.55
+un cambio en el 60 % de las copias,150,-0.14,1.36,3.12,0.92
+un cambio en el 90 % de las copias,150,0.98,2.2,4.25,0.99
+"texto real, un signo por letra",150,-1.55,-0.21,1.03,0.44
