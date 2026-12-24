@@ -1,0 +1,27 @@
+{
+ "prueba": 55,
+ "semilla": 20270055,
+ "medida_principal": "bits por signo que ganan en renglones apartados las piezas aprendidas en los demás, dando más peso a las de la misma cara",
+ "superan_a_los_textos_sin_palabras": {
+  "texto real, renglones enteros": [
+   1.0,
+   0.98
+  ],
+  "palabras inventadas, renglones enteros": [
+   0.98,
+   0.96
+  ],
+  "sin palabras, cada cara con sus parejas": [
+   0.06,
+   0.06
+  ]
+ },
+ "predicciones": {
+  "P1": "las piezas ayudan más dando más peso a la misma cara que con todo el libro por igual",
+  "P2": "con ese peso ayudan más que en el 95 % de los textos sin palabras",
+  "P3": "y tanto como en las palabras inventadas: dentro de su 90 % central"
+ },
+ "que_la_refutaria": "que las piezas sigan sin ayudar en renglones de la misma cara",
+ "limite_conocido": "el texto sin palabras copia las parejas de cada cara, así que ya repite trozos cortos; las piezas no son lecturas",
+ "ya_visto": "la prueba 45, con el mismo método sin estos dos cambios; ninguna de estas medidas en el libro"
+}
