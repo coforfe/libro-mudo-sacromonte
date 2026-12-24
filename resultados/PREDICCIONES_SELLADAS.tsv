@@ -215,3 +215,5 @@ prueba	archivo	sha256	fecha	sellado
 87	resultados/prueba_formas_letra_al_registrar.py.txt	f58e3820aee7c3a70010349ccba3b7cac6d183f30f14f5f37a9a77c84d04c6d8	2026-12-24T10:11:10+01:00	commit local propio, antes de comprobar
 89	resultados/prueba_a_distancia_prediccion.json	26f0662a7ffd3b7a64063688c3789a9aed47fdff270705c48168bba11fc6a4ae	2026-12-24T10:11:12+01:00	commit local propio, antes de comprobar
 89	resultados/prueba_a_distancia_al_registrar.py.txt	667c1b950892e58130d3a002e987177bc3b911e1444799eee75a1ccf89d4ecdb	2026-12-24T10:11:12+01:00	commit local propio, antes de comprobar
+90	resultados/prueba_vuelven_prediccion.json	38f5375f44b5daab17a2bf4d65b1c91ec085d101da78ecc62bdcc734d863c987	2026-12-24T10:11:16+01:00	commit local propio, antes de comprobar
+90	resultados/prueba_vuelven_al_registrar.py.txt	a8acd1a1c6055dd88e1fceb78beef81b9b93ff25a0a1fc8a45bbc16873958814	2026-12-24T10:11:16+01:00	commit local propio, antes de comprobar

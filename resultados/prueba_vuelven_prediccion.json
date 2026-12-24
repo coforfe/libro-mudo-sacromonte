@@ -1,0 +1,42 @@
+{
+ "prueba": 90,
+ "semilla": 20270090,
+ "medida_principal": "trozos que faltan en una lámina o más y vuelven, frente a los que salen solo con las parejas de cada cara (logaritmo del cociente)",
+ "controles": {
+  "receta que olvida": [
+   "-0.15 a 0.05 a 0.21",
+   "-0.74 a -0.07 a 0.28",
+   "-0.02 a 0.18 a 0.43",
+   "-0.26 a 0.47 a 1.30",
+   0.84,
+   0.02,
+   0.14
+  ],
+  "receta que no olvida": [
+   "0.02 a 0.19 a 0.34",
+   "0.17 a 0.59 a 1.15",
+   "0.25 a 0.38 a 0.55",
+   "0.32 a 0.97 a 1.45",
+   0.07,
+   0.71,
+   0.22
+  ],
+  "texto real": [
+   "-0.16 a 0.09 a 0.29",
+   "0.01 a 0.41 a 0.82",
+   "0.15 a 0.33 a 0.54",
+   "0.23 a 1.04 a 1.58",
+   0.12,
+   0.35,
+   0.53
+  ]
+ },
+ "predicciones": {
+  "P1": "los trozos de cuatro signos vuelven tras faltar más de lo que explican las parejas: p de 0.05 o menos",
+  "P2": "la regla no da el mayor voto a la receta que olvida",
+  "P3": "el libro queda por debajo de la mitad de los textos de la receta que no olvida, en los trozos de tres signos que vuelven"
+ },
+ "que_la_refutaria": "que los trozos que faltan en una lámina no vuelvan más que por azar",
+ "limite_conocido": "un trozo puede faltar por un error de lectura y parecer que vuelve; los controles llevan los mismos errores. Una palabra inventada también puede recordarse",
+ "ya_visto": "lo que comparten las láminas dos a dos (pruebas 48 y 82), que deja entrever parte de esto; no los trozos que faltan y vuelven"
+}
