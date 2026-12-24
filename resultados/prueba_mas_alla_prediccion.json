@@ -1,0 +1,21 @@
+{
+ "prueba": 59,
+ "semilla": 20270059,
+ "medida_principal": "secuencias de tres signos que se repiten, frente a las que dan por sí solas las parejas de cada cara",
+ "detectado_en_controles": {
+  "solo las parejas de cada cara: ternas, más allá de las parejas": 0.0,
+  "solo las parejas de cada cara: cuaternas, más allá de las ternas": 0.01,
+  "receta que repite sin cambiar: ternas, más allá de las parejas": 0.99,
+  "receta que repite sin cambiar: cuaternas, más allá de las ternas": 0.64,
+  "texto real, con los signos del libro: ternas, más allá de las parejas": 0.6,
+  "texto real, con los signos del libro: cuaternas, más allá de las ternas": 0.07
+ },
+ "predicciones": {
+  "P1": "las ternas se repiten más de lo que dan las parejas de cada cara: p de 0.01 o menos",
+  "P2": "también sin 3b: p de 0.01 o menos",
+  "P3": "las cuaternas se repiten más de lo que dan las ternas de cada cara: p de 0.05 o menos"
+ },
+ "que_la_refutaria": "que las parejas de cada cara basten: no habría trozos como palabras, solo costumbres sobre qué signo sigue a cuál",
+ "limite_conocido": "que haya trozos repetidos no dice si son palabras de una lengua o inventadas",
+ "ya_visto": "las pruebas 7, 9, 28, 39 y 55; en ellas las parejas se conservaban en todo el libro, no cara a cara"
+}
