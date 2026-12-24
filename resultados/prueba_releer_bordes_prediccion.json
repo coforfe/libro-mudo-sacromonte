@@ -1,0 +1,14 @@
+{
+ "prueba": 64,
+ "semilla": 20270064,
+ "trozos": 196,
+ "medida_principal": "si los signos del último sitio, leídos de nuevo, siguen siendo los que prefiere ese borde (medida de la prueba 50)",
+ "predicciones": {
+  "P1": "los lectores nuevos también coinciden menos en los dos últimos signos de la derecha que en los trozos del centro: p de 0.05 o menos",
+  "P2": "con los últimos signos releídos, el borde derecho no se ve marcado: p de más de 0.05",
+  "P3": "donde coinciden los dos lectores nuevos, dan lo mismo que las lecturas antiguas en al menos el 85 % de los últimos signos en que estas coincidían"
+ },
+ "que_la_refutaria": "que con la lectura nueva el borde siga marcado: no vendría de leer mal",
+ "limite_conocido": "los lectores son del mismo tipo que los anteriores y pueden repetir sus errores; al ver el trozo se puede adivinar que es un final si aparece el canto de la lámina",
+ "ya_visto": "las pruebas 50, 54 y 58; ninguna lectura de estos trozos"
+}
