@@ -1,0 +1,18 @@
+{
+ "prueba": 37,
+ "semilla": 20270037,
+ "medida_principal": "modelo al que la regla asigna el libro, con 34 medidas",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar": 0.777,
+  "receta que cambia lo que repite": 0.845,
+  "texto real con fórmulas": 1.0
+ },
+ "predicciones": {
+  "P1": "la regla asigna el libro a la receta que repite sin cambiar",
+  "P2": "el libro cabe entre los textos de esa receta: al menos el 5 % son tan raros como él",
+  "P3": "y no cabe entre los de los otros dos modelos"
+ },
+ "que_la_refutaria": "que el libro quede con los textos reales con fórmulas",
+ "limite_conocido": "la regla obliga a elegir uno de los tres modelos, aunque ninguno sea bueno; por eso se mira además si cabe",
+ "ya_visto": "todas las medidas del libro, en las pruebas 29, 32 y 33; no esta comparación"
+}
