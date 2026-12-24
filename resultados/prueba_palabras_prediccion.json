@@ -1,0 +1,13 @@
+{
+ "prueba": 45,
+ "semilla": 20270045,
+ "medida_principal": "bits por signo que ganan en renglones apartados las piezas aprendidas en los demás; y cortes que caen en los finales de renglón",
+ "predicciones": {
+  "P1": "las piezas ayudan más que en los textos sin palabras: por encima de su 95 %",
+  "P2": "ayudan tanto como en las palabras inventadas: dentro de su 90 % central",
+  "P3": "los finales de renglón no coinciden con los cortes: por debajo del 5 % de los textos cuyos renglones no parten palabras, o del 95 % de los cortados en cualquier sitio"
+ },
+ "que_la_refutaria": "que las piezas aprendidas en unos renglones no ayuden en los otros",
+ "limite_conocido": "con tan poco texto el método acierta solo parte de los cortes; las piezas no son lecturas",
+ "ya_visto": "las pruebas 33, 34, 39 y 41; ninguna de estas medidas en el libro"
+}
