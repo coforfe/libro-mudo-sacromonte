@@ -1,0 +1,18 @@
+{
+ "prueba": 80,
+ "semilla": 20270080,
+ "medida_principal": "voto de una regla entre los tres modelos, con las 22 medidas de la prueba 71",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar": 0.97,
+  "texto real con frases repetidas": 0.84,
+  "texto real que repite lo reciente, como un rezo": 0.8
+ },
+ "predicciones": {
+  "P1": "el modelo más votado es el texto real que repite lo reciente",
+  "P2": "el libro cabe en él: al menos el 10 % de sus textos son tan raros como el libro",
+  "P3": "cabe en él mejor que en los otros dos"
+ },
+ "que_la_refutaria": "que el libro quede tan lejos de este modelo como de los otros",
+ "limite_conocido": "es un texto real corriente al que se añaden repeticiones, no un rezo de verdad; que encaje no dice en qué lengua estaría ni que se pueda leer",
+ "ya_visto": "las 22 medidas del libro y el voto de las pruebas 71 y 72; nada con este modelo"
+}
