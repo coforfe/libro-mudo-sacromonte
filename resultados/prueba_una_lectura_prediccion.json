@@ -1,0 +1,23 @@
+{
+ "prueba": 66,
+ "semilla": 20270066,
+ "medida_principal": "si se mantienen, con cada lectura por separado, los trozos repetidos (pruebas 9 y 59) y el parecido entre láminas seguidas (48)",
+ "detectado_en_controles": {
+  "solo las parejas de cada cara": [
+   0.09,
+   0.99
+  ],
+  "receta que repite sin cambiar": [
+   0.99,
+   0.99
+  ]
+ },
+ "predicciones": {
+  "P1": "con cada lectura por separado, las ternas se repiten más de lo que dan las parejas de cada cara: p de 0.01 o menos en las dos",
+  "P2": "también al poner la lectura de otro modelo en 3b y 8a, y también más allá de las parejas de todo el libro",
+  "P3": "con cada lectura por separado, las láminas seguidas se parecen más: p de 0.05 o menos en alguno de los dos órdenes, en las dos lecturas"
+ },
+ "que_la_refutaria": "que alguno de los tres resultados desaparezca con una sola lectura",
+ "limite_conocido": "los dos lectores son el mismo modelo y pueden compartir errores; el otro modelo solo leyó dos caras",
+ "ya_visto": "los tres resultados con las dos lecturas juntas; ninguno con una sola"
+}
