@@ -1,0 +1,228 @@
+"""Prueba 38: ¿mejora la lectura de 3b y 8a con la versión 5 del protocolo, y siguen siendo tan distintas de las demás?
+
+Uso:
+  python3 -I analisis/prueba_relectura.py . calibrar     # solo guarda la predicción
+  python3 -I analisis/prueba_relectura.py . comprobar    # con las cuatro lecturas nuevas hechas
+
+3b y 8a se leyeron con la primera versión del protocolo, y las demás caras con la segunda o la tercera. Aquí se releen con la quinta. Se compara el acuerdo
+entre lectores, la diferencia de cada cara con las otras nueve y las secuencias de tres signos que comparten con ellas.
+"""
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+
+SEED = 20270038
+ROOT = Path(sys.argv[1]).resolve()
+sys.path.insert(0, str(ROOT / "analisis"))
+import prueba_caras_iguales as pi  # noqa: E402
+from secuencias import CARAS, NUEVOS, cadenas  # noqa: E402
+from transcripcion import CUERPOS, FORMA, MEDIDAS, acuerdo, emparejar, guardar, leer  # noqa: E402
+
+RES, BASE, DOS, VECES = ROOT / "resultados", "prueba_relectura", ("3b", "8a"), 2000
+VIEJA = "prueba_acuerdo_transcripcion"
+
+
+def calibrar():
+    viejo = {c: acuerdo(*(leer(RES / f"{VIEJA}_{c}_pasada{p}.csv", c, CUERPOS + NUEVOS) for p in (1, 2)))[1][FORMA] for c in DOS}
+    ref = distintas(cadenas(RES, tuple(CARAS)))
+    comunes = compartidas(cadenas(RES, tuple(CARAS)))
+    print(viejo, ref, comunes)
+    pred = {
+        "prueba": 38, "semilla": SEED,
+        "medida_principal": "acuerdo en la forma entre dos lecturas nuevas, y diferencia de cada cara con las otras nueve frente a cambiar renglones enteros de cara",
+        "con_las_lecturas_anteriores": {"acuerdo": {c: round(a, 3) for c, a in viejo.items()}, "z": {c: round(z, 1) for c, (z, _) in ref.items()}, "compartidas": {c: round(a, 3) for c, a in comunes.items()}},
+        "predicciones": {
+            "P1": "el acuerdo sube en las dos caras",
+            "P2": "las dos siguen siendo distintas de las demás: p de 0.01 o menos en cada una",
+            "P3": "la parte de sus secuencias de tres signos que está en las otras nueve caras sube en las dos",
+        },
+        "que_la_refutaria": "que la diferencia desaparezca al releerlas: vendría del protocolo y no del texto",
+        "limite_conocido": "las otras nueve caras se leyeron con las versiones 2 y 3; el cambio de lector también cuenta",
+        "ya_visto": "las lecturas anteriores y la prueba 26; ninguna lectura con la versión 5",
+    }
+    (RES / f"{BASE}_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def distintas(d):
+    """{cara: (z, p)} de cada una de las dos frente a las otras nueve, cambiando renglones enteros."""
+    tabla = {s: i for i, s in enumerate(sorted({s for rs in d.values() for r in rs for s in r if s is not None}, key=str))}
+
+    def filas(c):
+        F = np.zeros((len(d[c]), len(tabla)))
+        for i, r in enumerate(d[c]):
+            for s in r:
+                if s is not None:
+                    F[i, tabla[s]] += 1
+        return F
+    resto, out = np.vstack([filas(c) for c in d if c not in DOS]), {}
+    for c in DOS:
+        rng, F = np.random.default_rng([SEED, DOS.index(c)]), np.vstack([filas(c), resto])
+        n, total = len(d[c]), F.sum(0)
+
+        def g(o):
+            a = F[o].sum(0)
+            t = 0.0
+            for q in (a, total - a):
+                e = total * q.sum() / total.sum()
+                t += 2 * (q * np.log(np.where(q > 0, q / np.where(e > 0, e, 1), 1))).sum()
+            return t
+        real = g(np.arange(n))
+        nulo = np.array([g(rng.choice(len(F), n, replace=False)) for _ in range(VECES)])
+        out[c] = (float((real - nulo.mean()) / nulo.std()), float((1 + (nulo >= real).sum()) / (VECES + 1)))
+    return out
+
+
+def compartidas(d):
+    """Parte de las secuencias de tres signos de cada cara que también está en las otras nueve."""
+    def ternas(c):
+        return [tuple(r[j:j + 3]) for r in d[c] for j in range(len(r) - 2) if None not in r[j:j + 3]]
+    resto = {g for c in d if c not in DOS for g in ternas(c)}
+    return {c: float(np.mean([g in resto for g in ternas(c)])) for c in DOS}
+
+
+def comprobar():
+    viejas = {(c, p): leer(RES / f"{VIEJA}_{c}_pasada{p}.csv", c, CUERPOS + NUEVOS) for c in DOS for p in (1, 2)}
+    nuevas = {(c, p): leer(RES / f"{BASE}_{c}_pasada{p}.csv", c, CUERPOS + NUEVOS) for c in DOS for p in (1, 2)}
+    a0, a1 = ({c: acuerdo(L[c, 1], L[c, 2])[1] for c in DOS} for L in (viejas, nuevas))
+    d0 = cadenas(RES, tuple(CARAS))
+    CARAS.update({c: BASE for c in DOS})
+    d1 = cadenas(RES, tuple(CARAS))
+    z0, z1, s0, s1 = distintas(d0), distintas(d1), compartidas(d0), compartidas(d1)
+    filas = []
+    for c in DOS:
+        filas += [[c, f"acuerdo: {m}", round(a0[c][m], 3), round(a1[c][m], 3)] for m in MEDIDAS]
+        filas += [[c, "z frente a las otras nueve", round(z0[c][0], 2), round(z1[c][0], 2)], [c, "p", round(z0[c][1], 4), round(z1[c][1], 4)],
+                  [c, "secuencias que están en las otras nueve", round(s0[c], 3), round(s1[c], 3)],
+                  [c, "signos en que coinciden las dos lecturas", *(sum(s is not None for r in d[c] for s in r) for d in (d0, d1))]]
+    # Qué cambia: consenso viejo frente a consenso nuevo, emparejados por posición
+    f, cambios = MEDIDAS[FORMA], {}
+    for c in DOS:
+        for r in nuevas[c, 1]:
+            v, n = viejas[c, 1].get(r, []), nuevas[c, 1][r]
+            for i, j in emparejar(v, n):
+                k = (".".join(f(v[i])) if i is not None else "nada", ".".join(f(n[j])) if j is not None else "nada")
+                if k[0] != k[1]:
+                    cambios[k] = cambios.get(k, 0) + 1
+    guardar(RES / f"{BASE}.csv", ["cara", "medida", "lecturas_anteriores", "lecturas_nuevas"], filas)
+    guardar(RES / f"{BASE}_cambios.csv", ["antes", "ahora", "veces"], [[*k, n] for k, n in sorted(cambios.items(), key=lambda q: (-q[1], q[0]))])
+    ver = {"P1": all(a1[c][FORMA] > a0[c][FORMA] for c in DOS), "P2": all(z1[c][1] <= .01 for c in DOS), "P3": all(s1[c] > s0[c] for c in DOS)}
+    (RES / f"{BASE}_veredicto.json").write_text(json.dumps(ver, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    for q in filas:
+        print(*q, sep=" | ")
+    print(sorted(cambios.items(), key=lambda q: -q[1])[:12], ver)
+
+
+if __name__ == "__main__":
+    {"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()
+# Protocolo de transcripción (versión 5, 2026-12-24)
+
+Es la [versión 4](protocolo_transcripcion_v4.md) con la regla de UN y HI de la [versión 3](protocolo_transcripcion_v3.md): en la prueba 31, la de la 4 creaba
+errores nuevos. Los códigos son los mismos.
+
+Se transcribe lo que se ve, sin suponer qué letra es ni qué lengua. Ejemplos de cada código en
+[`figuras/cartilla_signos_v3.png`](../figuras/cartilla_signos_v3.png).
+
+## Qué es un signo
+
+Cada renglón va sobre una línea horizontal incisa. Un signo es un **cuerpo** (lo que hay sobre la línea), con su **cola** (lo que baja de
+la línea) y sus **puntos**. Se anotan de izquierda a derecha según la foto; no dice nada del sentido de la lectura.
+
+- Trazos que se tocan por encima de la línea y encajan juntos en un código de la tabla son un solo signo.
+- Dos trazos cortos verticales sueltos son dos signos D1.
+- Una cola se asigna al cuerpo cuya vertical continúa. Una oblicua suelta bajo la línea se asigna al cuerpo a cuyo pie llega o del que
+  sale; si no toca ninguno, al más cercano. Un trazo nunca
+  se cuenta en dos signos: si continúa el lado de un cuerpo, es de ese cuerpo.
+- El realce de la foto dibuja los dos bordes de un trazo ancho. Dos líneas paralelas pegadas son un solo trazo.
+- Una barra larga suelta por encima de varios signos no es un signo ni un punto: se apunta «barra encima» en la nota del signo que
+  quede bajo su centro.
+- La línea incisa, las manchas, los brillos del borde y el agujero de la lámina no son signos. El sello pequeño sobre el primer
+  renglón de la 3b tampoco.
+
+## Cuerpos
+
+| Código | Forma |
+|:---:|---|
+| LA | Vertical alta sola |
+| LD | Vertical alta con un trazo que cae a la derecha desde la punta, y nada más |
+| LK | Vertical alta con dos trazos a la derecha: uno desde la punta y otro desde media altura |
+| LI | Vertical alta con un trazo que cae a la izquierda desde la punta (como un 1) |
+| HD | Vertical alta con barra a media altura hacia la derecha, con o sin pata al final |
+| HI | Lo mismo hacia la izquierda: pata, barra y vertical alta a la derecha |
+| DT | Dos verticales altas bajo una barra ancha |
+| DK | DT con un trazo oblicuo a la derecha de la segunda vertical |
+| D1 | Vertical corta sola (diente) |
+| TE | Barra con una sola pata, hacia el centro |
+| GR | Barra con una sola pata, en el extremo derecho |
+| PI | Barra con dos patas |
+| CR | Barra cruzada por una vertical que la rebasa, sin patas; el trazo corto del extremo derecho va incluido |
+| PC | Barra con dos patas, cruzada en medio por una vertical que la rebasa |
+| UN | Dos verticales unidas por una barra a media altura; al menos una rebasa la barra |
+| TR | Triángulo con la barra arriba y la punta en la línea |
+| CH | Ángulo con la punta arriba, sin nada dentro |
+| CG | Ángulo grande con uno o más trazos dentro |
+| OK | Oblicua que sube a la derecha, con un trazo que cae desde la punta y otro desde media altura |
+| RO | Rombo con patas: los trazos de dentro se cruzan o chocan con los lados y cierran un rombo |
+| NN | Oblicua que sube hasta la punta de una vertical (como media N) |
+| BA | Barra corta sobre un ángulo desplazado a su derecha: la barra asoma por la izquierda |
+| SP | Par de marcas cortas sin cuerpo, una sobre la línea y otra debajo; se anota con 0 puntos |
+| OB | Dos marcas cortas sobre la línea y una oblicua debajo, sin cuerpo; se anota con cola 0 y 0 puntos |
+| SL | Oblicua sola sobre la línea, corta o larga, que sube a la derecha y no toca otro trazo |
+| OT | Otra forma: describirla en la nota |
+| XX | Hay un signo, pero no se distingue |
+
+## Fronteras entre códigos parecidos
+
+- **D1 o LA.** LA sobresale claramente por encima de las barras de los signos vecinos; D1, no.
+- **TE o GR.** GR si la pata sale del último cuarto de la barra, a la derecha. En cualquier otro sitio, TE.
+- **PI o TR.** TR si las dos patas se juntan en la línea. Si llegan separadas, PI, aunque alguna esté inclinada.
+- **PI o UN.** UN solo si alguna vertical rebasa la barra al menos un cuarto de su altura. Vale aunque la otra no llegue a la línea.
+- **PC o CR.** PC si hay una pata a la izquierda que toca la barra; si no la hay, CR. La vertical central puede acabar en la barra o
+  llegar a la línea. Si el trazo de la izquierda no toca la barra, es un D1 aparte.
+- **RO, OK o CG.** Mira primero los dos lados grandes. Si solo la oblicua izquierda llega a la línea y los demás trazos caen de ella, OK. Si llegan los
+  dos lados, mira dentro: RO si los trazos de dentro forman una V que toca los dos lados y cierra un rombo con la punta de arriba; CG si dentro
+  hay un trazo suelto o un ángulo más pequeño con la punta arriba, sin rombo.
+- **LI, NN o CH.** LI: vertical con un trazo que no llega a la línea. NN: vertical y oblicua, las dos hasta la línea. CH: dos oblicuas.
+- **HD o HI, o dos signos.** Un solo signo si la barra toca la vertical alta. Si queda cualquier hueco, son dos: LA y, aparte, TE, GR o PI.
+- **UN o HI.** HI si la vertical derecha es alta como un LA; UN si solo rebasa un poco la barra.
+- **Marca corta que toca una barra o una punta.** Es un punto, aunque toque, si mide menos de un tercio de la altura que va de la línea a la barra y
+  no sigue por debajo de la barra. Si mide más, o si sigue por debajo, es parte del cuerpo. Vale para PI y PC, para TE y CR, y para las puntas
+  de LA, LI, LD, NN, CH y D1.
+- **CR o TE.** CR solo si la vertical rebasa la barra al menos un cuarto de la altura que va de la línea a la barra.
+- **Trazos gastados.** Si un trazo se interrumpe, compara con los de su alrededor: un surco borrado suele dejar un rastro en la misma dirección. Si queda
+  rastro, cuenta como trazo, con duda. Si no queda ninguno, no se supone.
+- **Signo cortado o medio borrado.** Se codifica lo que se ve, con duda. XX solo si no se sabe qué cuerpo es.
+- **Barra con una sola pata a la izquierda.** TE.
+
+## Colas
+
+| Código | Forma |
+|:---:|---|
+| 0 | Sin cola |
+| P | La vertical baja y acaba en un pie hacia la derecha |
+| B | La vertical baja y acaba en una barra a los dos lados; la parte izquierda mide al menos la mitad que la derecha. Si no, es P |
+| S | La vertical baja sin pie |
+| I | La vertical baja y una oblicua llega a su pie desde la izquierda |
+| D | La vertical baja y una oblicua sale de su pie hacia la derecha |
+| O | Otra: describirla en la nota |
+
+- **I o D sin tocar.** Valen también si la oblicua se queda cerca del pie sin llegar a tocarlo.
+- **Cola en V.** Dos oblicuas que se juntan bajo la línea, sin vertical que baje: O, con «V» en la nota.
+
+## Puntos
+
+Número de puntos sueltos encima del cuerpo y debajo de la línea (0, 1, 2, 3…). Cuentan las marcas cortas y separadas. En la duda entre
+punto y mancha, no se cuenta. Un punto se asigna al signo que tiene justo encima o debajo; si queda a medio camino, al de su izquierda.
+Si una marca toca el cuerpo, se aplica la regla de «Marca corta». Dos o tres toques juntos, sin hueco, son un solo punto. Si un punto es dudoso, se escribe «punto dudoso» en la nota y no se toca la columna `duda`.
+
+## Archivo
+
+CSV con las columnas `cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota`:
+
+- `x`: posición del centro del cuerpo según la regla roja del recorte (píxeles de la foto original);
+- `duda`: 1 si el cuerpo o la cola no son seguros, 0 si lo son. Los puntos no cuentan aquí;
+- `nota`: breve, sin comas.
+
+Cada cara se transcribe dos veces, sin que una pasada vea la otra. La primera va del primer renglón al último y la segunda, al revés.
+Las dos pasadas no se corrigen después de compararlas.

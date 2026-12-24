@@ -109,3 +109,5 @@ prueba	archivo	sha256	fecha	sellado
 32	resultados/prueba_reales_ajustados_prediccion.json	4a469391c33c992976bbeaa0346111dff3b82ddc5601d35bd0b522d215874726	2026-12-24T02:11:21+01:00	commit local propio, antes de comprobar
 32	resultados/prueba_reales_ajustados_al_registrar.py.txt	36480b1d3e5c55cebe1fad386b2302282c8f5b82ce1078650f2f833e22eecaad	2026-12-24T02:11:21+01:00	commit local propio, antes de comprobar
 32	resultados/prueba_reales_ajustados_calibracion.csv	4d763671b47de764d895e494893ceb924fe2d6ef8aa62e9721d9c53a53e09159	2026-12-24T02:11:21+01:00	commit local propio, antes de comprobar
+38	resultados/prueba_relectura_prediccion.json	f9774165ff0aa331d9ef2c99169ae68dc60093b597001f422ef7ba2f03fb8e6f	2026-12-24T02:48:41+01:00	commit local propio, antes de comprobar
+38	resultados/prueba_relectura_al_registrar.py.txt	90094a20e572785449d9715fc51d70c8d719f1a8d746a604b2345a33b625438a	2026-12-24T02:48:41+01:00	commit local propio, antes de comprobar

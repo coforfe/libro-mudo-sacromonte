@@ -1,0 +1,27 @@
+{
+ "prueba": 38,
+ "semilla": 20270038,
+ "medida_principal": "acuerdo en la forma entre dos lecturas nuevas, y diferencia de cada cara con las otras nueve frente a cambiar renglones enteros de cara",
+ "con_las_lecturas_anteriores": {
+  "acuerdo": {
+   "3b": 0.896,
+   "8a": 0.949
+  },
+  "z": {
+   "3b": 10.2,
+   "8a": 1.3
+  },
+  "compartidas": {
+   "3b": 0.378,
+   "8a": 0.37
+  }
+ },
+ "predicciones": {
+  "P1": "el acuerdo sube en las dos caras",
+  "P2": "las dos siguen siendo distintas de las demás: p de 0.01 o menos en cada una",
+  "P3": "la parte de sus secuencias de tres signos que está en las otras nueve caras sube en las dos"
+ },
+ "que_la_refutaria": "que la diferencia desaparezca al releerlas: vendría del protocolo y no del texto",
+ "limite_conocido": "las otras nueve caras se leyeron con las versiones 2 y 3; el cambio de lector también cuenta",
+ "ya_visto": "las lecturas anteriores y la prueba 26; ninguna lectura con la versión 5"
+}
