@@ -8,57 +8,55 @@
 **[Introduction: what the Mute Book is, who has tried to read it, and where things stand](informes/intro_en.html)** (HTML: download it
 and open it in a browser)
 
-**Jump to:** [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-the-tests-in-order) ·
+**Jump to:** [Recent changes](#recent-changes-and-conclusions) · [Detailed summary](#detailed-summary) · [Tests](#all-the-tests-in-order) ·
 [What comes next](#what-comes-next) · [Limits](#limits) · [How to reproduce it](#how-to-reproduce-it)
 
-## Summary
+## Executive summary
 
-*Last updated: 24 December 2026.*
+*Last updated: 24 December 2026, after test 86. The latest is under [Recent changes](#recent-changes-and-conclusions); each point is covered in more
+depth in the [detailed summary](#detailed-summary).*
+
+**Nobody has read the Mute Book yet, and neither have we.** What we do know is that its signs are not placed at random: they follow rules and form pieces that are
+repeated. That may be a language, but it may also be a text made up out of habit. Today we cannot say which of the two it is.
 
 ![Upper half of side 3b: five lines of geometric signs with dots, engraved on incised lines](figuras/xvii_3b_detalle.jpg)
 
-*Side 3b, upper half. Photo: G. A. Wiegers and P. S. van Koningsveld (Brill, 2023),
-[figshare 24138933](https://doi.org/10.6084/m9.figshare.24138933.v1), CC BY 4.0; cropped, with adjusted contrast.*
+*Side 3b, upper half. It is one of the lead books found in Granada at the end of the 16th century. It has 98 lines and about 3,050 signs like these. Photo: G. A. Wiegers and
+P. S. van Koningsveld (Brill, 2023), [figshare 24138933](https://doi.org/10.6084/m9.figshare.24138933.v1), CC BY 4.0; cropped, with adjusted contrast.*
 
-- **What it is.** One of the Lead Books of the Sacromonte: engraved lead tablets, mostly in Arabic, that came to light in Granada
-  at the end of the 16th century and were condemned by Pope Innocent XI in 1682. This one, number 17, was found at the end of
-  1597. It was called *el Libro Mudo*, the mute book, because almost all of it is in a script nobody has been able to read.
-- **Who made it.** The Lead Books are regarded as a forgery of their time, linked to the Moriscos of Granada. The editors of the
-  2024 edition think their main author was very probably the Morisco translator Miguel de Luna. That is their conclusion, not an
-  established fact.
-- **The starting hypothesis is that there is no message.** The editors lean towards a mock cipher with no meaning, because it has
-  many more distinct signs than the Arabic alphabet has letters. They give no count, so the claim can be checked. If it holds, "there
-  is no message" will be as valid a result as any other.
-- **How much there is.** 98 lines on 11 sides, counted in the 30 published photographs. That is about 3,050 signs, according to the
-  two readings.
-- **It can be transcribed, with caution.** Two readings by the same model agree on 89% of the signs, from 81 to 98% depending on the side; a different
-  model, on 79% (test 2).
-- **Each sign depends on the one before, by the same rules on different sides** (tests 4 and 6). The order is similar to that of Arabic
-  counted by letters.
-- **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
-  stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
-  once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
-  book and with repeated phrases (test 32), but with 22 measures at once the book falls between the two and fits in both (test 71). This does not
-  prove that it is made up.
-- **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little, and not only the signs (tests 44 and 82).
-- **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (tests 61 to 63). If there are words,
-  they would be short, three or four signs (test 67). Some signs are
-  preferred at the right edge (tests 50 and 64). The direction of writing
-  is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
-- **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
-- **Around the middle of the book the room given to the signs changes** (test 76). But the text does not change suddenly (test 77), and the drawing changes from
-  some sheets to others without a clean break (test 78): two hands, one in each half, now seems less likely.
-- **The tail of the signs is part of the pieces that are repeated**, not an ornament (test 74). The same body with and without a tail behaves like two different signs (test 79).
-- **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
-  Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
-  (test 24), nor with a different key for each side (test 27).
-- **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
-  that they tell one sign from another (test 30).
-- **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38), which uses the same signs in different proportions (test 46).
-- **There are about 38 different signs, at least 29 of them certain** (test 83). That is more than the letters of an alphabet, but fewer than the shapes Arabic letters
-  take according to their position (test 3): the number of signs does not rule out a text.
-- **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
-  errors (test 0). **Order does not mean language:** a text made up by hand can have it too.
+### What we have found
+
+**1. Some pieces are repeated, as if they were words.** They are short, nearly always come back unchanged and are usually close by (tests 33, 35, 39 and 59). They hold up even
+when reading errors are allowed for (test 81).
+
+![The same piece of five signs boxed on sides 3b, 4a, 4b and 5a](docs/img/resumen/1_trozo_repetido.jpg)
+
+*The same piece of five signs on four different sides. It appears six times in the whole book. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
+**2. It uses about 38 different signs, and the tail counts.** That is more than the letters of an alphabet and fewer than the shapes Arabic letters take (tests 3 and 83). The stroke
+below the line is not an ornament: with it and without it, they are different signs (tests 74 and 79).
+
+![Three sign bodies, each without a tail and with it](docs/img/resumen/2_cola.jpg)
+
+*Three bodies, each first without a tail and then with it. The blue triangle points to the sign. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
+**3. The text changes little by little through the book.** Consecutive sheets resemble each other more than distant ones, and the pieces that are repeated change too (tests 48 and
+82). This fits its having been engraved more or less in the known order, or in the opposite one.
+
+![Grid comparing sheets 3 to 8 two by two; the cells next to the diagonal are darker](docs/img/resumen/3_laminas.jpg)
+
+*Sheets 3 to 8, compared two by two. Darker: they share more three-sign sequences than expected (test 48). The most, 7 and 8; the least, 3 and 8.*
+
+**4. No simple key opens it.** Replacing each sign with a letter does not give a text in Arabic, Spanish, Latin, Italian, Catalan or Hebrew, nor in Spanish
+written in Arabic letters (tests 16, 18 and 23). Nor does it work with filler signs, with syllables or with a key for each side (tests 19, 24 and 27).
+
+**5. The lines seem to end at the end of a word** (tests 45, 47 and 49). Whoever engraved it worked with whole pieces, whether real words or made-up ones.
+
+### What we do not know
+
+- **Whether there is a message.** With all the measures together, the book fits among real texts and also among made-up ones (test 71). The editors think there is none.
+- **In which direction it was written** (tests 52 and 84), or what each sign stands for.
+- **How often our readings are wrong.** They are all by Claude models. Two of them agree on 89% of the signs; one by a person is still missing.
 
 This is a sister project of the [Voynich manuscript tests](https://github.com/coforfe/voynich-decipherment-tests) and follows the
 same method: positive and negative controls, predictions sealed before they are checked, fixed seeds and a recorded source for every
@@ -71,6 +69,10 @@ external file.
 ---
 
 ### Tests 82 to 86 · 24 December 2026
+
+![Sampler of 35 sign shapes, each pointed out by a blue triangle](docs/img/pruebas/082_086_signos.jpg)
+
+*The 35 shapes that reading errors do not explain (test 83), from the most frequent to the least. The blue triangle points to each sign among its neighbours. They are not letters: nobody knows what they stand for. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
 **In one sentence:** the book uses about 38 different signs, more than an alphabet and fewer than Arabic with all its shapes, and from one sheet to another the words change too, not only the signs.
 
@@ -88,6 +90,10 @@ external file.
 
 ### Tests 77 to 81 · 24 December 2026
 
+![Three signs, one per row, as they appear on sheets 3 to 8](docs/img/pruebas/077_081_dibujo_por_lamina.jpg)
+
+*The same three signs, one per row, on sheets 3 to 8. Test 78 compares how they are drawn. One clear example of each; a single one is not enough to judge the hand. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** the tail makes different signs, and the idea of two hands, one in each half of the book, loses strength.
 
 - **A body with a tail and without it behave like two signs** (test 79). They have different neighbours even when each piece is counted only once.
@@ -104,6 +110,10 @@ external file.
 
 ### Tests 72 to 76 · 24 December 2026
 
+![Four lines from sides 3b, 4a and 4b with the same piece of five signs boxed](docs/img/pruebas/072_076_mismas_colas.jpg)
+
+*The same piece of five signs in four lines from sides 3b, 4a and 4b. The bodies, above the line, are repeated, and so are the tails, below it (test 74). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** the tail of the signs is part of the pieces that are repeated, and around the middle of the book the way of sharing out the room changes.
 
 - **The tail is not an ornament** (test 74). When three signs are repeated, so are their tails, far more than the neighbouring signs explain.
@@ -119,6 +129,10 @@ external file.
 ---
 
 ### Tests 67 to 71 · 24 December 2026
+
+![Three rows of signs that look alike, with four examples of each](docs/img/pruebas/067_071_parecidos.jpg)
+
+*Three pairs of signs that get confused when reading, one per row: four examples of one and four of the other. Test 70 merges them and repeats the main results. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
 **In one sentence:** with all the measures at once, the book falls between a text made up with our recipe and a real text, and it fits in both.
 
@@ -137,6 +151,10 @@ external file.
 
 ### Tests 62 to 66 · 24 December 2026
 
+![Lines from sides 3b, 4a and 4b with the same piece boxed in different places](docs/img/pruebas/062_066_distinto_lugar.jpg)
+
+*The same piece of four signs falls in different places on the line, unlike in a litany (test 65). The last two strips are the same line, where it appears twice. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** the main results do not depend on how the readings were combined, and the right edge still has preferred signs when it is reread blind.
 
 - **The repeated pieces and the likeness between consecutive sheets are firm** (test 66): they come out the same with each reading separately, and also with that of another model on two sides.
@@ -153,6 +171,10 @@ external file.
 ---
 
 ### Tests 57 to 61 · 24 December 2026
+
+![Side 7b, badly worn, with orange boxes on the signs where the two readings disagree](docs/img/pruebas/057_061_no_coinciden.jpg)
+
+*Side 7b, the most worn. In orange, the signs where the two readings disagree. Over the whole book, this happens more at the ends of the lines (test 58). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
 **In one sentence:** the pieces that are repeated do exist and are not an effect of the pairs of signs; the marked right edge, on the other hand, is now in doubt, because it is read worse.
 
@@ -173,6 +195,10 @@ change with a few signs.
 
 ### Tests 52 to 56 · 24 December 2026
 
+![Side 6a with the gap on the left of each line in blue and the one on the right in orange](docs/img/pruebas/052_056_huecos.jpg)
+
+*Side 6a. In blue, the gap left on the left of each line; in orange, the one on the right. The side where writing ends was expected to leave more room, but there is no clear difference (test 52). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** a batch with little progress: the hint of writing from right to left weakens, and the lines, which do not split words, do not tell us either whether those words are real.
 
 - **The direction of writing is still unknown** (test 52). On the seven remaining sides, the gap on the left is not clearly larger than the one on the right.
@@ -192,6 +218,10 @@ corrected one. Repeating tests 44, 45, 47, 48, 49, 55 and 56 without them change
 
 ### Tests 47 to 51 · 24 December 2026
 
+![Side 4b with the last sign on the right of each line boxed in blue](docs/img/pruebas/047_051_borde_derecho.jpg)
+
+*Side 4b. In blue, the last sign on the right of each line. Some signs are preferred at that edge; nothing is seen at the left one (test 50). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** everything suggests that whoever engraved the book did not split words at the end of a line, and consecutive sheets resemble each other more than distant ones; we still do not know the
 direction of writing, or whether the words are real.
 
@@ -209,6 +239,10 @@ direction of writing, or whether the words are real.
 ---
 
 ### Tests 42 to 46 · 24 December 2026
+
+![Side 5a with the last three signs of each line in blue and the first three of the next in orange](docs/img/pruebas/042_046_uniones.jpg)
+
+*Side 5a. Test 45 looks at the join between the end of one line (blue) and the start of the next (orange): if a word ran on from one to the other, its signs would fit together as they do inside the line. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
 **In one sentence:** the lines end just where a method that separates words would cut, which may tell us the direction of writing; the recipe has still not failed, but the
 new measures do not tell it apart from a real text.
@@ -233,6 +267,10 @@ the recipe cannot share.
 
 ### Tests 37 to 41 · 24 December 2026
 
+![Sides 3b and 8a, next to each other](docs/img/pruebas/037_041_3b_y_8a.jpg)
+
+*Sides 3b and 8a, read again by other readers in test 38. Side 3b still stands apart from the rest; 8a does not. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** the book fits among the texts of a recipe that makes up words and repeats them unchanged, and what is repeated behaves like short words, each
 side having its own.
 
@@ -255,6 +293,10 @@ worsened that of 8a, so its advantage on the photos is not clear.
 
 ### Tests 32 to 36 · 24 December 2026
 
+![Side 3b with the same piece of five signs boxed four times on nearby lines](docs/img/pruebas/032_036_igual_y_cerca.jpg)
+
+*Side 3b. The same piece of five signs appears four times within four lines: unchanged (test 33) and close by (test 35). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** what is repeated is nearly always repeated unchanged and close by, and no real text tried comes as close to the book as a made-up recipe.
 
 - **Real texts do not match the recipe** (test 32). This time the comparison is even: they are fitted to the book too, and some carry phrases that are repeated
@@ -275,6 +317,10 @@ Repeating words unchanged is also what a language does.
 ---
 
 ### Tests 27 to 31 · 24 December 2026
+
+![Start of two computer-drawn lines, one slightly worn and one badly worn](docs/img/pruebas/027_031_renglones_dibujados.jpg)
+
+*These are not from the book: they are lines we drew ourselves, with a known solution, one slightly worn and one badly worn. They are used to count the readers' errors (test 31).*
 
 **In one sentence:** someone copying, with changes, what they had just written would produce a text very much like this one, and changing the key on each side
 does not open it either.
@@ -301,6 +347,10 @@ recipe also imitates nearly all the real texts. It has yet to be compared with v
 
 ### Tests 22 to 26 · 24 December 2026
 
+![Four lines of side 3b with the signs that carry dots above boxed](docs/img/pruebas/022_026_puntos.jpg)
+
+*Side 3b, four lines. In blue, the signs with dots above in both readings. Some shapes nearly always carry them and others hardly ever do (test 25). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** the dots follow rules and the text changes from side to side, but no key holds up, with letters or with syllables.
 
 - **The readers get one sign in ten wrong, and nearly always the same ones** (test 22). This was measured with drawn lines whose solution is
@@ -323,6 +373,10 @@ sides: it may be the subject, repeated formulas, another hand or another way of 
 ---
 
 ### Tests 17 to 21 · 23 December 2026
+
+![The eleven sides with text, from 3b to 8b](docs/img/pruebas/017_021_once_caras.jpg)
+
+*The eleven sides with text, now transcribed (test 21): 98 lines and about 3,050 signs. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
 **In one sentence:** the eleven sides with text have been transcribed, and there is still no key, even with more languages or with filler signs.
 
@@ -347,6 +401,10 @@ Arabic letters was tried with one spelling only, and with another the method har
 
 ### Tests 12 to 16 · 23 December 2026
 
+![Three rows of signs: four examples without a tail and four with a tail for each body](docs/img/pruebas/012_016_colas.jpg)
+
+*One body per row: four examples without a tail and four with it. They are used differently (test 14). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** the text still looks like a language when compared with more elaborate made-up texts, but replacing each sign with a letter
 does not work in any of the languages tried.
 
@@ -370,6 +428,10 @@ exists.
 
 ### Tests 7 to 11 · 23 December 2026
 
+![The same sequence of three signs boxed on sides 3b, 4a, 5a and 4b](docs/img/pruebas/007_011_secuencias.jpg)
+
+*The same sequence of three signs on sides 3b, 4a, 5a and 4b. Side 4b was transcribed after the prediction had been sealed (test 9). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** the text repeats sequences as a language does, and unlike the simplest made-up texts, but it cannot yet be told apart
 from made-up words that are repeated.
 
@@ -390,6 +452,10 @@ from made-up words that are repeated.
 ---
 
 ### Tests 2 to 6 · 23 December 2026
+
+![The same pair of signs boxed on sides 3b, 4a, 5a and 5b](docs/img/pruebas/002_006_parejas.jpg)
+
+*A pair of signs that attract each other: on 3b and 8a it appears 11 times, and chance would give about 4 (test 4). Here, on sides 3b, 4a, 5a and 5b. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
 
 **In one sentence:** the signs follow an order, and that order is repeated on sides not looked at before; whether it is that of a language
 is not known.
@@ -434,6 +500,10 @@ check with others. The two sides are also among the clearest.
 
 ### Feasibility study · 23 December 2026
 
+![Three sheets: one with lines of writing, one with a seal of Solomon and one blank](docs/img/pruebas/000_tres_caras.jpg)
+
+*The three kinds of side: with lines of the script (5a), with a seal of Solomon (1a) and blank (0a). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out and the marks added.*
+
 **In one sentence:** there is enough text and the photographs are readable, but it has to be transcribed from scratch.
 
 - **All 30 photographs checked one by one.** 11 sides have lines in this script, 11 have Seals of Solomon and 8 are blank.
@@ -444,6 +514,48 @@ check with others. The two sides are also among the clearest.
 **What cannot be claimed.** Anything about its content: neither that there is a message nor that there is none.
 
 The details, with page references to the edition, are in [`informe_viabilidad.md`](informe_viabilidad.md) (in Spanish).
+
+## Detailed summary
+
+- **What it is.** One of the Lead Books of the Sacromonte: engraved lead tablets, mostly in Arabic, that came to light in Granada
+  at the end of the 16th century and were condemned by Pope Innocent XI in 1682. This one, number 17, was found at the end of
+  1597. It was called *el Libro Mudo*, the mute book, because almost all of it is in a script nobody has been able to read.
+- **Who made it.** The Lead Books are regarded as a forgery of their time, linked to the Moriscos of Granada. The editors of the
+  2024 edition think their main author was very probably the Morisco translator Miguel de Luna. That is their conclusion, not an
+  established fact.
+- **The starting hypothesis is that there is no message.** The editors lean towards a mock cipher with no meaning, because it has
+  many more distinct signs than the Arabic alphabet has letters. They give no count, so the claim can be checked. If it holds, "there
+  is no message" will be as valid a result as any other.
+- **How much there is.** 98 lines on 11 sides, counted in the 30 published photographs. That is about 3,050 signs, according to the
+  two readings.
+- **It can be transcribed, with caution.** Two readings by the same model agree on 89% of the signs, from 81 to 98% depending on the side; a different
+  model, on 79% (test 2).
+- **Each sign depends on the one before, by the same rules on different sides** (tests 4 and 6). The order is similar to that of Arabic
+  counted by letters.
+- **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
+  stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
+  once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
+  book and with repeated phrases (test 32), but with 22 measures at once the book falls between the two and fits in both (test 71). This does not
+  prove that it is made up.
+- **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little, and not only the signs (tests 44 and 82).
+- **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (tests 61 to 63). If there are words,
+  they would be short, three or four signs (test 67). Some signs are
+  preferred at the right edge (tests 50 and 64). The direction of writing
+  is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
+- **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
+- **Around the middle of the book the room given to the signs changes** (test 76). But the text does not change suddenly (test 77), and the drawing changes from
+  some sheets to others without a clean break (test 78): two hands, one in each half, now seems less likely.
+- **The tail of the signs is part of the pieces that are repeated**, not an ornament (test 74). The same body with and without a tail behaves like two different signs (test 79).
+- **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
+  Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
+  (test 24), nor with a different key for each side (test 27).
+- **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
+  that they tell one sign from another (test 30).
+- **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38), which uses the same signs in different proportions (test 46).
+- **There are about 38 different signs, at least 29 of them certain** (test 83). That is more than the letters of an alphabet, but fewer than the shapes Arabic letters
+  take according to their position (test 3): the number of signs does not rule out a text.
+- **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
+  errors (test 0). **Order does not mean language:** a text made up by hand can have it too.
 
 ## All the tests, in order
 
@@ -589,7 +701,8 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86
 ```
 
-`comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.
+`comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares. The images on this page come from
+`python3 -I analisis/imagenes_readme.py .`, which also needs Pillow; the boxes are placed with the positions noted in the two readings.
 
 ## Credits
 

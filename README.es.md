@@ -8,57 +8,55 @@
 **[Introducción: qué es el Libro Mudo, quién ha intentado leerlo y dónde estamos](informes/intro_es.html)** (HTML: hay que
 descargarlo y abrirlo en el navegador)
 
-**Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) ·
+**Ir a:** [Cambios recientes](#cambios-recientes-y-conclusiones) · [Resumen detallado](#resumen-detallado) · [Pruebas](#todas-las-pruebas-en-orden) ·
 [Lo siguiente](#lo-siguiente) · [Límites](#límites) · [Cómo reproducirlo](#cómo-reproducirlo)
 
-## Resumen
+## Resumen ejecutivo
 
-*Última actualización: 24 de diciembre de 2026.*
+*Última actualización: 24 de diciembre de 2026, tras la prueba 86. Lo más nuevo está en [Cambios recientes](#cambios-recientes-y-conclusiones); cada punto,
+con más detalle, en el [resumen detallado](#resumen-detallado).*
+
+**Nadie ha leído todavía el Libro Mudo, y nosotros tampoco.** Lo que sí sabemos es que sus signos no están puestos al azar: siguen reglas y forman trozos que
+se repiten. Eso puede ser una lengua, pero también un texto inventado con costumbre. Hoy no podemos decir cuál de las dos cosas es.
 
 ![Mitad superior de la cara 3b: cinco renglones de signos geométricos con puntos, grabados sobre líneas incisas](figuras/xvii_3b_detalle.jpg)
 
-*Cara 3b, mitad superior. Foto: G. A. Wiegers y P. S. van Koningsveld (Brill, 2023),
-[figshare 24138933](https://doi.org/10.6084/m9.figshare.24138933.v1), CC BY 4.0; recortada y con el contraste ajustado.*
+*Cara 3b, mitad superior. Es uno de los libros de plomo hallados en Granada a finales del siglo XVI. Tiene 98 renglones y unos 3.050 signos como estos. Foto: G. A. Wiegers y
+P. S. van Koningsveld (Brill, 2023), [figshare 24138933](https://doi.org/10.6084/m9.figshare.24138933.v1), CC BY 4.0; recortada y con el contraste ajustado.*
 
-- **Qué es.** Uno de los libros plúmbeos del Sacromonte: láminas de plomo grabadas, casi todas en árabe, que aparecieron en
-  Granada a finales del siglo XVI y que el papa Inocencio XI condenó en 1682. Este, el número 17, se halló a finales de 1597. Lo
-  llamaron «mudo» porque casi todo está en una escritura que nadie ha sabido leer.
-- **Quién lo hizo.** Los plomos se consideran una falsificación de la época, ligada a los moriscos granadinos. Los editores de
-  2024 creen muy probable que su autor principal fuera el traductor morisco Miguel de Luna. Es su conclusión, no un hecho
-  probado.
-- **La hipótesis de partida es que no haya mensaje.** Los editores se inclinan por una falsa escritura cifrada, sin
-  significado, porque tiene muchos más signos distintos que letras el alfabeto árabe. No dan el recuento, así que se puede
-  comprobar. Si se confirma, «no hay mensaje» será un resultado tan válido como otro.
-- **Cuánto hay.** 98 renglones en 11 caras, contados en las 30 fotos publicadas. Son unos 3.050 signos, según las dos
-  lecturas.
-- **Se puede transcribir, con cautela.** Dos lecturas del mismo modelo coinciden en el 89 % de los signos, entre el 81 y el 98 % según la cara; un
-  modelo distinto, en el 79 % (prueba 2).
-- **Cada signo depende del anterior, y con las mismas reglas en caras distintas** (pruebas 4 y 6). Es un orden parecido al del árabe
-  contado por letras.
-- **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9, 13 y 21). Así se comporta una lengua. Un
-  repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
-  medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
-  ajustados al libro y con frases repetidas (prueba 32), pero con 22 medidas a la vez el libro queda entre los dos y cabe en ambos (prueba 71). No
-  demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco, y no solo los signos (pruebas 44 y 82).
-- **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (pruebas 61 a 63). Si hay palabras,
-  serían cortas, de tres o cuatro signos (prueba 67). En el borde
-  derecho hay signos preferidos (pruebas 50 y 64). No se
-  sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
-- **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
-- **Hacia la mitad del libro cambia el sitio que se da a los signos** (prueba 76). Pero el texto no cambia de golpe (prueba 77), y el dibujo cambia de unas láminas a
-  otras sin un corte limpio (prueba 78): dos manos, una en cada mitad, parece ahora menos probable.
-- **La cola de los signos es parte de los trozos que se repiten**, no un adorno (prueba 74). Un mismo cuerpo con cola y sin ella se comportan como dos signos distintos (prueba 79).
-- **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
-  escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
-  una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
-- **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
-  de que distingan un signo de otro (prueba 30).
-- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38), que usa los mismos signos en otra proporción (prueba 46).
-- **Hay unos 38 signos distintos, y al menos 29 seguros** (prueba 83). Son más que las letras de un alfabeto, pero menos que las formas que toman las letras árabes
-  según su posición (prueba 3): el número de signos no descarta que haya un texto.
-- **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
-  transcripción (prueba 0). **Orden no quiere decir lengua:** un texto inventado a mano también puede tenerlo.
+### Lo que hemos descubierto
+
+**1. Hay trozos que se repiten, como si fueran palabras.** Son cortos, vuelven casi siempre iguales y suelen estar cerca (pruebas 33, 35, 39 y 59). Aguantan aunque
+se cuente con los errores de lectura (prueba 81).
+
+![El mismo trozo de cinco signos recuadrado en las caras 3b, 4a, 4b y 5a](docs/img/resumen/1_trozo_repetido.jpg)
+
+*El mismo trozo de cinco signos en cuatro caras distintas. En todo el libro sale seis veces. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
+**2. Usa unos 38 signos distintos, y la cola cuenta.** Son más que las letras de un alfabeto y menos que las formas que toman las letras árabes (pruebas 3 y 83). El trazo de
+debajo de la línea no es un adorno: con él y sin él son signos distintos (pruebas 74 y 79).
+
+![Tres cuerpos de signo, cada uno sin cola y con ella](docs/img/resumen/2_cola.jpg)
+
+*Tres cuerpos, cada uno primero sin cola y después con ella. El triángulo azul señala el signo. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
+**3. El texto cambia poco a poco a lo largo del libro.** Las láminas seguidas se parecen más que las lejanas, y cambian también los trozos que se repiten (pruebas 48 y
+82). Encaja con que se grabara más o menos en el orden conocido, o en el contrario.
+
+![Cuadro con las láminas 3 a 8 comparadas dos a dos; las casillas junto a la diagonal son más oscuras](docs/img/resumen/3_laminas.jpg)
+
+*Las láminas 3 a 8, comparadas dos a dos. Más oscuro: comparten más secuencias de tres signos de lo esperado (prueba 48). Las que más, 7 y 8; las que menos, 3 y 8.*
+
+**4. Ninguna clave sencilla lo abre.** Cambiar cada signo por una letra no da un texto en árabe, castellano, latín, italiano, catalán ni hebreo, ni en castellano
+escrito con letras árabes (pruebas 16, 18 y 23). Tampoco con signos de relleno, con sílabas ni con una clave por cara (pruebas 19, 24 y 27).
+
+**5. Los renglones parecen acabar en final de palabra** (pruebas 45, 47 y 49). Quien grababa trabajaba con piezas enteras, sean palabras de verdad o inventadas.
+
+### Lo que no sabemos
+
+- **Si hay un mensaje.** Con todas las medidas juntas, el libro cabe entre los textos reales y también entre los inventados (prueba 71). Los editores creen que no lo hay.
+- **En qué sentido se escribió** (pruebas 52 y 84), ni qué vale cada signo.
+- **Cuánto fallan nuestras lecturas.** Todas son de modelos de Claude. Dos coinciden en el 89 % de los signos; falta la de una persona.
 
 Es un proyecto hermano de las [pruebas del manuscrito Voynich](https://github.com/coforfe/voynich-decipherment-tests) y sigue el
 mismo método: controles positivos y negativos, predicciones selladas antes de comprobarlas, semillas fijas y procedencia de cada
@@ -71,6 +69,10 @@ archivo externo.
 ---
 
 ### Pruebas 82 a 86 · 24 de diciembre de 2026
+
+![Muestrario de 35 formas de signo, cada una señalada con un triángulo azul](docs/img/pruebas/082_086_signos.jpg)
+
+*Las 35 formas que no se explican por errores de lectura (prueba 83), de la más frecuente a la menos. El triángulo azul señala cada signo entre sus vecinos. No son letras: nadie sabe qué valen. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
 **En una frase:** el libro usa unos 38 signos distintos, más que un alfabeto y menos que el árabe con todas sus formas, y de una lámina a otra cambian también las palabras, no solo los signos.
 
@@ -88,6 +90,10 @@ archivo externo.
 
 ### Pruebas 77 a 81 · 24 de diciembre de 2026
 
+![Tres signos, uno por fila, tal como aparecen en las láminas 3 a 8](docs/img/pruebas/077_081_dibujo_por_lamina.jpg)
+
+*Los mismos tres signos, uno por fila, en las láminas 3 a 8. La prueba 78 compara cómo están dibujados. Un ejemplo claro de cada uno; con uno solo no se puede juzgar la mano. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** la cola hace signos distintos, y la idea de dos manos, una en cada mitad del libro, pierde fuerza.
 
 - **Un cuerpo con cola y sin ella se comportan como dos signos** (prueba 79). Tienen vecinos distintos también cuando cada trozo se cuenta una sola vez.
@@ -104,6 +110,10 @@ archivo externo.
 
 ### Pruebas 72 a 76 · 24 de diciembre de 2026
 
+![Cuatro renglones de las caras 3b, 4a y 4b con el mismo trozo de cinco signos recuadrado](docs/img/pruebas/072_076_mismas_colas.jpg)
+
+*Un mismo trozo de cinco signos en cuatro renglones de las caras 3b, 4a y 4b. Se repiten los cuerpos, sobre la línea, y también las colas, debajo (prueba 74). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** la cola de los signos forma parte de los trozos que se repiten, y hacia la mitad del libro cambia la manera de repartir el sitio.
 
 - **La cola no es un adorno** (prueba 74). Cuando se repiten tres signos, se repiten también sus colas, mucho más de lo que explican los signos de al lado.
@@ -119,6 +129,10 @@ archivo externo.
 ---
 
 ### Pruebas 67 a 71 · 24 de diciembre de 2026
+
+![Tres filas de signos parecidos entre sí, con cuatro ejemplos de cada uno](docs/img/pruebas/067_071_parecidos.jpg)
+
+*Tres parejas de signos que se confunden al leer, una por fila: cuatro ejemplos de uno y cuatro del otro. La prueba 70 los junta y repite los resultados principales. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
 **En una frase:** con todas las medidas a la vez, el libro queda entre un texto inventado con nuestra receta y un texto real, y cabe en los dos.
 
@@ -137,6 +151,10 @@ archivo externo.
 
 ### Pruebas 62 a 66 · 24 de diciembre de 2026
 
+![Renglones de las caras 3b, 4a y 4b con el mismo trozo recuadrado en lugares distintos](docs/img/pruebas/062_066_distinto_lugar.jpg)
+
+*El mismo trozo de cuatro signos cae en lugares distintos del renglón, al contrario que en una letanía (prueba 65). Las dos últimas tiras son el mismo renglón, donde sale dos veces. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** los resultados principales no dependen de cómo se juntaron las lecturas, y el borde derecho sigue teniendo signos preferidos al releerlo a ciegas.
 
 - **Los trozos repetidos y el parecido entre láminas seguidas son firmes** (prueba 66): salen igual con cada lectura por separado, y también con la de otro modelo en dos caras.
@@ -153,6 +171,10 @@ archivo externo.
 ---
 
 ### Pruebas 57 a 61 · 24 de diciembre de 2026
+
+![Cara 7b, muy gastada, con recuadros naranjas en los signos donde no coinciden las dos lecturas](docs/img/pruebas/057_061_no_coinciden.jpg)
+
+*Cara 7b, la más gastada. En naranja, los signos donde las dos lecturas no coinciden. En el conjunto del libro, eso pasa más en los finales de renglón (prueba 58). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
 **En una frase:** los trozos que se repiten existen de verdad y no son un efecto de las parejas de signos; en cambio, el borde derecho marcado queda en duda, porque allí se lee peor.
 
@@ -173,6 +195,10 @@ por unos pocos signos.
 
 ### Pruebas 52 a 56 · 24 de diciembre de 2026
 
+![Cara 6a con el hueco de la izquierda de cada renglón en azul y el de la derecha en naranja](docs/img/pruebas/052_056_huecos.jpg)
+
+*Cara 6a. En azul, el hueco que queda a la izquierda de cada renglón; en naranja, el de la derecha. Se esperaba que el lado donde se acaba dejara más hueco, pero no hay una diferencia clara (prueba 52). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** una tanda de pocos avances: el indicio de escritura de derecha a izquierda se debilita, y los renglones, que no parten palabras, tampoco dicen si esas palabras son reales.
 
 - **El sentido de la escritura sigue sin saberse** (prueba 52). En las siete caras que faltaban, el hueco de la izquierda no es claramente mayor que el de la derecha.
@@ -192,6 +218,10 @@ corregido. Repetidas sin ellos las pruebas 44, 45, 47, 48, 49, 55 y 56, ninguna 
 
 ### Pruebas 47 a 51 · 24 de diciembre de 2026
 
+![Cara 4b con el último signo de la derecha de cada renglón recuadrado en azul](docs/img/pruebas/047_051_borde_derecho.jpg)
+
+*Cara 4b. En azul, el último signo de cada renglón por la derecha. En ese borde hay signos preferidos; en el izquierdo no se ve nada (prueba 50). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** todo indica que quien grabó el libro no partía las palabras al final del renglón, y las láminas seguidas se parecen más que las lejanas; seguimos sin saber en qué sentido se
 escribió ni si las palabras son reales.
 
@@ -209,6 +239,10 @@ escribió ni si las palabras son reales.
 ---
 
 ### Pruebas 42 a 46 · 24 de diciembre de 2026
+
+![Cara 5a con los tres últimos signos de cada renglón en azul y los tres primeros del siguiente en naranja](docs/img/pruebas/042_046_uniones.jpg)
+
+*Cara 5a. La prueba 45 mira la unión entre el final de un renglón (azul) y el principio del siguiente (naranja): si una palabra siguiera de uno a otro, sus signos encajarían como dentro del renglón. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
 **En una frase:** los renglones acaban justo donde un método que separa palabras pondría un corte, y eso puede decirnos en qué sentido se escribió; la receta sigue sin
 fallar, pero las medidas nuevas no la distinguen de un texto real.
@@ -233,6 +267,10 @@ una lengua y la receta no puedan compartir.
 
 ### Pruebas 37 a 41 · 24 de diciembre de 2026
 
+![Las caras 3b y 8a, una al lado de la otra](docs/img/pruebas/037_041_3b_y_8a.jpg)
+
+*Las caras 3b y 8a, releídas por otros lectores en la prueba 38. La 3b sigue apartándose de las demás; la 8a, no. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** el libro cabe entre los textos de una receta que inventa palabras y las repite sin cambiarlas, y lo que se repite se comporta como palabras cortas,
 propias de cada cara.
 
@@ -256,6 +294,10 @@ repiten pueden ser palabras de una lengua o palabras inventadas: ninguna de esta
 
 ### Pruebas 32 a 36 · 24 de diciembre de 2026
 
+![Cara 3b con el mismo trozo de cinco signos recuadrado cuatro veces en renglones cercanos](docs/img/pruebas/032_036_igual_y_cerca.jpg)
+
+*Cara 3b. El mismo trozo de cinco signos sale cuatro veces en cuatro renglones: igual (prueba 33) y cerca (prueba 35). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** lo que se repite se repite casi siempre igual y cerca, y ningún texto real probado se acerca al libro tanto como una receta inventada.
 
 - **Los textos reales no alcanzan a la receta** (prueba 32). Esta vez la comparación es pareja: también se ajustan al libro, y algunos llevan frases que se
@@ -275,6 +317,10 @@ podrían acercarse más. Repetir palabras iguales es también lo que hace una le
 ---
 
 ### Pruebas 27 a 31 · 24 de diciembre de 2026
+
+![Principio de dos renglones dibujados por ordenador, uno poco gastado y otro muy gastado](docs/img/pruebas/027_031_renglones_dibujados.jpg)
+
+*No son del libro: son renglones dibujados por nosotros, de solución conocida, uno poco gastado y otro mucho. Sirven para contar los errores de los lectores (prueba 31).*
 
 **En una frase:** alguien que copiara con cambios lo que acababa de escribir haría un texto muy parecido a este, y cambiar de clave en cada cara tampoco lo
 abre.
@@ -301,6 +347,10 @@ receta también imita casi todos los textos reales. Falta compararlo con textos 
 
 ### Pruebas 22 a 26 · 24 de diciembre de 2026
 
+![Cuatro renglones de la cara 3b con los signos que llevan puntos encima recuadrados](docs/img/pruebas/022_026_puntos.jpg)
+
+*Cara 3b, cuatro renglones. En azul, los signos con puntos encima en las dos lecturas. Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** los puntos siguen reglas y el texto cambia de una cara a otra, pero ninguna clave aguanta, ni con letras ni con sílabas.
 
 - **Los lectores fallan en uno de cada diez signos, y casi siempre en los mismos** (prueba 22). Se midió con renglones dibujados, de solución
@@ -321,6 +371,10 @@ ser el asunto, unas fórmulas repetidas, otra mano u otra manera de inventar. Ta
 ---
 
 ### Pruebas 17 a 21 · 23 de diciembre de 2026
+
+![Las once caras con texto, de la 3b a la 8b](docs/img/pruebas/017_021_once_caras.jpg)
+
+*Las once caras con texto, ya transcritas (prueba 21): 98 renglones y unos 3.050 signos. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
 **En una frase:** las once caras con texto están transcritas, y sigue sin aparecer una clave, tampoco con más lenguas ni con signos de relleno.
 
@@ -345,6 +399,10 @@ un poco del lugar en el renglón, quizá porque el borde no deja verla bien.
 
 ### Pruebas 12 a 16 · 23 de diciembre de 2026
 
+![Tres filas de signos: cuatro ejemplos sin cola y cuatro con cola de cada cuerpo](docs/img/pruebas/012_016_colas.jpg)
+
+*Un cuerpo por fila: cuatro ejemplos sin cola y cuatro con ella. Se usan de manera distinta (prueba 14). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** el texto sigue pareciéndose a una lengua cuando se compara con inventos más elaborados, pero cambiar cada signo por una letra
 no funciona en ninguna de las lenguas probadas.
 
@@ -368,6 +426,10 @@ clave que existe.
 
 ### Pruebas 7 a 11 · 23 de diciembre de 2026
 
+![La misma secuencia de tres signos recuadrada en las caras 3b, 4a, 5a y 4b](docs/img/pruebas/007_011_secuencias.jpg)
+
+*Una misma secuencia de tres signos en las caras 3b, 4a, 5a y 4b. La 4b se transcribió después de sellar la predicción (prueba 9). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** el texto repite secuencias como una lengua y no como los inventos más sencillos, pero todavía no se puede distinguir de
 unas palabras inventadas que se repiten.
 
@@ -387,6 +449,10 @@ unas palabras inventadas que se repiten.
 ---
 
 ### Pruebas 2 a 6 · 23 de diciembre de 2026
+
+![La misma pareja de signos recuadrada en las caras 3b, 4a, 5a y 5b](docs/img/pruebas/002_006_parejas.jpg)
+
+*Una pareja de signos que se buscan: en 3b y 8a sale 11 veces, y por azar saldrían unas 4 (prueba 4). Aquí, en las caras 3b, 4a, 5a y 5b. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
 
 **En una frase:** los signos siguen un orden, y ese orden se repite en caras que no se habían mirado; no se sabe si es el de una lengua.
 
@@ -429,6 +495,10 @@ errores; la prueba 2 lo comprobará con otros. Las dos caras son, además, de la
 
 ### Estudio de viabilidad · 23 de diciembre de 2026
 
+![Tres láminas: una con renglones, otra con un sello de Salomón y otra lisa](docs/img/pruebas/000_tres_caras.jpg)
+
+*Los tres tipos de cara: con renglones de la escritura (5a), con un sello de Salomón (1a) y lisa (0a). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas, con la luz igualada y las marcas añadidas.*
+
 **En una frase:** hay texto suficiente y las fotos se leen bien, pero hay que transcribirlo desde cero.
 
 - **Las 30 fotos, revisadas una a una.** 11 caras tienen renglones de esta escritura, 11 tienen sellos de Salomón y 8 están lisas.
@@ -439,6 +509,48 @@ errores; la prueba 2 lo comprobará con otros. Las dos caras son, además, de la
 **Lo que no se puede afirmar.** Nada sobre su contenido: ni que haya un mensaje ni que no lo haya.
 
 El detalle, con las páginas de la edición, está en [`informe_viabilidad.md`](informe_viabilidad.md).
+
+## Resumen detallado
+
+- **Qué es.** Uno de los libros plúmbeos del Sacromonte: láminas de plomo grabadas, casi todas en árabe, que aparecieron en
+  Granada a finales del siglo XVI y que el papa Inocencio XI condenó en 1682. Este, el número 17, se halló a finales de 1597. Lo
+  llamaron «mudo» porque casi todo está en una escritura que nadie ha sabido leer.
+- **Quién lo hizo.** Los plomos se consideran una falsificación de la época, ligada a los moriscos granadinos. Los editores de
+  2024 creen muy probable que su autor principal fuera el traductor morisco Miguel de Luna. Es su conclusión, no un hecho
+  probado.
+- **La hipótesis de partida es que no haya mensaje.** Los editores se inclinan por una falsa escritura cifrada, sin
+  significado, porque tiene muchos más signos distintos que letras el alfabeto árabe. No dan el recuento, así que se puede
+  comprobar. Si se confirma, «no hay mensaje» será un resultado tan válido como otro.
+- **Cuánto hay.** 98 renglones en 11 caras, contados en las 30 fotos publicadas. Son unos 3.050 signos, según las dos
+  lecturas.
+- **Se puede transcribir, con cautela.** Dos lecturas del mismo modelo coinciden en el 89 % de los signos, entre el 81 y el 98 % según la cara; un
+  modelo distinto, en el 79 % (prueba 2).
+- **Cada signo depende del anterior, y con las mismas reglas en caras distintas** (pruebas 4 y 6). Es un orden parecido al del árabe
+  contado por letras.
+- **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9, 13 y 21). Así se comporta una lengua. Un
+  repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
+  medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
+  ajustados al libro y con frases repetidas (prueba 32), pero con 22 medidas a la vez el libro queda entre los dos y cabe en ambos (prueba 71). No
+  demuestra que sea inventado.
+- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco, y no solo los signos (pruebas 44 y 82).
+- **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (pruebas 61 a 63). Si hay palabras,
+  serían cortas, de tres o cuatro signos (prueba 67). En el borde
+  derecho hay signos preferidos (pruebas 50 y 64). No se
+  sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
+- **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
+- **Hacia la mitad del libro cambia el sitio que se da a los signos** (prueba 76). Pero el texto no cambia de golpe (prueba 77), y el dibujo cambia de unas láminas a
+  otras sin un corte limpio (prueba 78): dos manos, una en cada mitad, parece ahora menos probable.
+- **La cola de los signos es parte de los trozos que se repiten**, no un adorno (prueba 74). Un mismo cuerpo con cola y sin ella se comportan como dos signos distintos (prueba 79).
+- **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
+  escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
+  una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
+- **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
+  de que distingan un signo de otro (prueba 30).
+- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38), que usa los mismos signos en otra proporción (prueba 46).
+- **Hay unos 38 signos distintos, y al menos 29 seguros** (prueba 83). Son más que las letras de un alfabeto, pero menos que las formas que toman las letras árabes
+  según su posición (prueba 3): el número de signos no descarta que haya un texto.
+- **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
+  transcripción (prueba 0). **Orden no quiere decir lengua:** un texto inventado a mano también puede tenerlo.
 
 ## Todas las pruebas, en orden
 
@@ -581,7 +693,8 @@ python3 -I analisis/verificar_resultados.py . comprobar
 python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86
 ```
 
-`repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.
+`repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada. Las imágenes de esta página salen de
+`python3 -I analisis/imagenes_readme.py .`, que también necesita Pillow; los recuadros se colocan con las posiciones anotadas en las dos lecturas.
 
 ## Créditos
 
