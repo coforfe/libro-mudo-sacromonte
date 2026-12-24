@@ -1,0 +1,21 @@
+{
+ "prueba": 77,
+ "semilla": 20270077,
+ "medida_principal": "voto de una regla entre un texto seguido, uno con un salto y dos textos distintos, con cada modelo",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar: texto seguido": 0.66,
+  "receta que repite sin cambiar: un salto entre las láminas 5 y 6": 0.42,
+  "receta que repite sin cambiar: un texto distinto en cada mitad": 0.65,
+  "texto real con frases repetidas: texto seguido": 0.53,
+  "texto real con frases repetidas: un salto entre las láminas 5 y 6": 0.47,
+  "texto real con frases repetidas: un texto distinto en cada mitad": 0.92
+ },
+ "predicciones": {
+  "P1": "en las secuencias de tres signos, el corte entre las láminas 5 y 6 es el que más separa de los cinco",
+  "P2": "también en el reparto de signos",
+  "P3": "con los dos modelos la regla da menos de la mitad del voto a que haya un texto distinto en cada mitad"
+ },
+ "que_la_refutaria": "que otro corte separe más, o que la regla no distinga los controles",
+ "limite_conocido": "un salto en el texto no dice por qué lo hay: puede faltar una lámina, haber pasado tiempo o cambiar de mano; y puede no notarse si el vocabulario cambia despacio",
+ "ya_visto": "las pruebas 48 y 76: las láminas seguidas se parecen más, y LA sale el doble en las láminas 3 a 5; no estos cortes en el texto"
+}
