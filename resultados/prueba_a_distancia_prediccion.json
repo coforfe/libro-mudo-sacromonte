@@ -1,0 +1,76 @@
+{
+ "prueba": 89,
+ "semilla": 20270089,
+ "medida_principal": "información entre signos a dos, tres, cuatro y cinco lugares, menos la de textos hechos con las parejas de cada cara, en milésimas de bit",
+ "controles": {
+  "lengua con vocales": [
+   "43 a 87 a 146",
+   "14 a 45 a 87",
+   "1 a 19 a 48",
+   "-21 a 2 a 39",
+   "0 a 0 a 0"
+  ],
+  "lengua sin vocales": [
+   "43 a 65 a 120",
+   "3 a 33 a 66",
+   "-7 a 17 a 55",
+   "-17 a 8 a 31",
+   "0 a 0 a 0"
+  ],
+  "receta": [
+   "30 a 75 a 225",
+   "3 a 62 a 152",
+   "-17 a 32 a 92",
+   "-40 a 5 a 74",
+   "-16 a 1 a 31"
+  ],
+  "texto real con los signos del libro": [
+   "74 a 160 a 239",
+   "45 a 136 a 253",
+   "20 a 100 a 219",
+   "9 a 76 a 228",
+   "-22 a 1 a 28"
+  ],
+  "solo las parejas de cada cara": [
+   "-22 a -2 a 20",
+   "-29 a 1 a 29",
+   "-38 a -9 a 27",
+   "-47 a -3 a 37",
+   "-12 a 1 a 12"
+  ]
+ },
+ "asignados": {
+  "lengua con vocales": [
+   "0.43",
+   "0.35",
+   "0.2",
+   "0.02"
+  ],
+  "lengua sin vocales": [
+   "0.28",
+   "0.58",
+   "0.13",
+   "0.0"
+  ],
+  "receta": [
+   "0.08",
+   "0.37",
+   "0.43",
+   "0.12"
+  ],
+  "texto real con los signos del libro": [
+   "0.05",
+   "0.12",
+   "0.13",
+   "0.7"
+  ]
+ },
+ "predicciones": {
+  "P1": "a dos signos hay más orden que en el 95 % de los textos hechos solo con las parejas",
+  "P2": "a cinco signos ya no lo hay",
+  "P3": "entre los cuatro casos, la regla no da el mayor voto a una lengua con vocales"
+ },
+ "que_la_refutaria": "que las parejas expliquen todo el orden a dos signos",
+ "limite_conocido": "las lenguas se miden por letras, con menos signos distintos que el libro; una palabra que se repite también crea orden a distancia, y no se puede quitar del todo",
+ "ya_visto": "que se repiten ternas más allá de las parejas (59), de modo que P1 es casi segura; y que la cola informa más sobre el segundo signo de la derecha (79 y 84), de modo que la última medida no se predice"
+}
