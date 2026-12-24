@@ -1,0 +1,17 @@
+{
+ "prueba": 34,
+ "semilla": 20270034,
+ "medida_principal": "diferencia entre los signos del borde y los del resto de su renglón, por lado y por rasgo, frente a tomar un signo cualquiera del renglón",
+ "algun_borde_detectado": {
+  "renglones que no parten palabras": 0.58,
+  "renglones cortados en cualquier sitio": 0.08
+ },
+ "predicciones": {
+  "P1": "algún borde es distinto: p de 0.05/6 o menos en alguno de los seis casos",
+  "P2": "la forma del último signo de la izquierda es distinta, como al final de renglón si se lee de derecha a izquierda",
+  "P3": "los puntos del borde son distintos en algún lado"
+ },
+ "que_la_refutaria": "que ningún borde sea distinto",
+ "limite_conocido": "los bordes de la lámina pueden leerse peor, y eso también los haría distintos",
+ "ya_visto": "las pruebas 10, 20 y 25: colas y puntos dependen algo del lugar en el renglón, sin separar los dos lados"
+}
