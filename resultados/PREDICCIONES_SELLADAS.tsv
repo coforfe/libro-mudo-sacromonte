@@ -145,3 +145,5 @@ prueba	archivo	sha256	fecha	sellado
 52	resultados/prueba_huecos_al_registrar.py.txt	2391f390a5eaecf6e982ae6e1cfff5feb413509be626c8055380640b5ed80257	2026-12-24T05:05:53+01:00	commit local propio, antes de comprobar
 53	resultados/prueba_que_extremo_prediccion.json	ed8e174a2408e3b68ebb6870500f83bf59d6eaab447d67e7388f82216479607a	2026-12-24T05:07:01+01:00	commit local propio, antes de comprobar
 53	resultados/prueba_que_extremo_al_registrar.py.txt	ae7a35e0355544da9d7a434d16eaf2b96df5e2656a33ee82b8ef30f00c468183	2026-12-24T05:07:01+01:00	commit local propio, antes de comprobar
+56	resultados/prueba_dos_caras_prediccion.json	cd5eff69f25b76411361e5ba557b55cec54a9c2e147bfd3f5eb0dabb577f639c	2026-12-24T05:08:26+01:00	commit local propio, antes de comprobar
+56	resultados/prueba_dos_caras_al_registrar.py.txt	75a214b9f6fe8bda91e4fbf412c50b98b16c21cb29182ef2d7257d4139e9d129	2026-12-24T05:08:26+01:00	commit local propio, antes de comprobar

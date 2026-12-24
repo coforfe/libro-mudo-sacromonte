@@ -1,0 +1,30 @@
+{
+ "prueba": 56,
+ "semilla": 20270056,
+ "medida_principal": "correlación entre lo que comparten dos caras y lo lejos que están, en cada orden, frente a las 32 maneras de poner las dos caras de cada lámina",
+ "controles": {
+  "el de los editores": [
+   0.82,
+   0.0,
+   0.98
+  ],
+  "el de los folios": [
+   0.0,
+   0.69,
+   0.02
+  ],
+  "caras de cada lámina al azar": [
+   0.15,
+   0.04,
+   0.51
+  ]
+ },
+ "predicciones": {
+  "P1": "alguno de los dos órdenes está entre los dos mejores de sus 32 maneras",
+  "P2": "el de los folios ordena mejor que el de los editores",
+  "P3": "el orden preferido no cambia al quitar 3b"
+ },
+ "que_la_refutaria": "que ninguno de los dos mejore a la mayoría de las otras maneras de poner las caras",
+ "limite_conocido": "8b tiene solo cuatro renglones; y no se sabe si se empezó por un extremo o por el otro",
+ "ya_visto": "las pruebas 44 y 48: parecido entre láminas y entre las dos caras de cada una; no el de cada cara con las de la lámina vecina"
+}
