@@ -1,0 +1,30 @@
+{
+ "prueba": 43,
+ "semilla": 20270043,
+ "medida_principal": "12 medidas que no se usaron para escribir ni para ajustar la receta, a la vez",
+ "controles": {
+  "receta que repite sin cambiar": [
+   0.95,
+   0.9,
+   0.28
+  ],
+  "receta que cambia lo que repite": [
+   0.92,
+   0.95,
+   0.09
+  ],
+  "texto real con fórmulas": [
+   0.97,
+   0.82,
+   0.98
+  ]
+ },
+ "predicciones": {
+  "P1": "el libro cabe entre los textos de la receta que repite sin cambiar: al menos el 5 % son tan raros como él",
+  "P2": "no cabe entre los de los textos reales con fórmulas",
+  "P3": "se sale del 95 % central de la receta en una medida nueva como mucho"
+ },
+ "que_la_refutaria": "que el libro destaque en las medidas nuevas: la receta solo repetiría lo que ya se sabía",
+ "limite_conocido": "entre los textos de la receta caben también 97 de cada 100 textos reales con fórmulas: que quepa el libro dirá poco, y que no quepa, mucho. Las medidas nuevas dependen en parte de las viejas",
+ "ya_visto": "los valores del libro en casi todas, en las pruebas 38, 39 y 41; no los de estos modelos ajustados. La receta no ha cambiado desde la prueba 37"
+}
