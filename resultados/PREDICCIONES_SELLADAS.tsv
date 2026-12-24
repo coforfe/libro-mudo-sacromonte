@@ -179,3 +179,5 @@ prueba	archivo	sha256	fecha	sellado
 67	resultados/prueba_largos_al_registrar.py.txt	309effab1ec8daedfd82a41e6c032060155172e067cc160c8225e215688cc34b	2026-12-24T08:11:12+01:00	commit local propio, antes de comprobar
 70	resultados/prueba_confundibles_prediccion.json	d4eabe079ccf7565ffdfabf635fb1ac511a3876090b2eca41cb8f2ca3ed9aedb	2026-12-24T08:11:12+01:00	commit local propio, antes de comprobar
 70	resultados/prueba_confundibles_al_registrar.py.txt	dd849d1e6d4ecb59aec6f4264d39abfd91aec951b3cedd18ece7099ae14a40eb	2026-12-24T08:11:12+01:00	commit local propio, antes de comprobar
+71	resultados/prueba_todo_junto_prediccion.json	eda91b8fea1cd3089fcd8cdc49256ca33f5f6c3ed92198059503ac257abffa33	2026-12-24T08:16:15+01:00	commit local propio, antes de comprobar
+71	resultados/prueba_todo_junto_al_registrar.py.txt	79ba318c39b7af08b4914439fecb7db8e0986ba5c27ee6bb32e6b30734a95277	2026-12-24T08:16:15+01:00	commit local propio, antes de comprobar

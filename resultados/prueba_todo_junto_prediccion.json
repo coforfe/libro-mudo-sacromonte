@@ -1,0 +1,51 @@
+{
+ "prueba": 71,
+ "semilla": 20270071,
+ "medida_principal": "voto de una regla entre los dos modelos con las 22 medidas a la vez",
+ "acierto_en_controles": {
+  "todas las medidas": [
+   0.99,
+   0.97
+  ],
+  "sin repeticiones": [
+   0.99,
+   0.97
+  ],
+  "sin renglones": [
+   0.95,
+   0.87
+  ],
+  "sin vocabulario": [
+   0.99,
+   0.97
+  ],
+  "sin orden lejano": [
+   0.98,
+   0.95
+  ],
+  "solo repeticiones": [
+   0.82,
+   0.81
+  ],
+  "solo renglones": [
+   0.99,
+   0.93
+  ],
+  "solo vocabulario": [
+   0.81,
+   0.58
+  ],
+  "solo orden lejano": [
+   0.97,
+   0.79
+  ]
+ },
+ "predicciones": {
+  "P1": "con todas las medidas, la regla da más del 80 % del voto a la receta",
+  "P2": "al quitar cualquiera de los cuatro grupos, la receta sigue ganando",
+  "P3": "el libro cabe en la receta (al menos el 5 % de sus textos está tan lejos de su centro) y no en los textos reales (menos del 5 %)"
+ },
+ "que_la_refutaria": "que la regla no acierte los controles, que ganen los textos reales o que el libro no quepa en ninguno",
+ "limite_conocido": "compara dos modelos concretos: que gane la receta no demuestra que el libro sea inventado, sino que se parece más a ella que a estos ocho libros con frases añadidas; todas las medidas del libro se conocían por separado",
+ "ya_visto": "las pruebas 59, 60, 68 y 69: por separado se inclinan por la receta o no deciden"
+}
