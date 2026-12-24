@@ -1,0 +1,38 @@
+{
+ "prueba": 88,
+ "semilla": 20270088,
+ "medida_principal": "ventaja por signo de la mejor clave, buscada en siete caras y medida en otras cuatro, sobre el mejor de dos rivales sin clave",
+ "criterio": "una clave encaja si, en los tres repartos de caras, su ventaja supera a la de todos los controles sin clave de esa lengua y tres búsquedas coinciden en el 60 % o más de los signos",
+ "detectados_en_controles": {
+  "castellano, signos propios": 1.0,
+  "castellano, signos que se distinguen": 1.0,
+  "árabe sin puntos, signos propios": 1.0,
+  "árabe sin puntos, signos que se distinguen": 1.0,
+  "árabe, signos propios": 1.0,
+  "árabe, signos que se distinguen": 1.0,
+  "latín, signos propios": 1.0,
+  "latín, signos que se distinguen": 1.0,
+  "aljamiado, signos propios": 1.0,
+  "aljamiado, signos que se distinguen": 1.0,
+  "aljamiado sin puntos, signos propios": 1.0,
+  "aljamiado sin puntos, signos que se distinguen": 1.0,
+  "italiano, signos propios": 1.0,
+  "italiano, signos que se distinguen": 1.0,
+  "catalán, signos propios": 1.0,
+  "catalán, signos que se distinguen": 1.0,
+  "hebreo, signos propios": 1.0,
+  "hebreo, signos que se distinguen": 1.0,
+  "aljamiado, otra ortografía, signos propios": 1.0,
+  "aljamiado, otra ortografía, signos que se distinguen": 1.0,
+  "aljamiado sin puntos, otra ortografía, signos propios": 1.0,
+  "aljamiado sin puntos, otra ortografía, signos que se distinguen": 1.0
+ },
+ "predicciones": {
+  "P1": "ninguna de las 44 combinaciones cumple el criterio",
+  "P2": "ninguna supera el umbral en los tres repartos, aunque las búsquedas no coincidan",
+  "P3": "en todas, la ventaja mediana de los tres repartos queda por debajo de cero: la clave predice peor que no tener ninguna"
+ },
+ "que_la_refutaria": "una combinación que cumpla el criterio; aun así habría que comprobarla de otra manera antes de proponer nada",
+ "limite_conocido": "solo claves que cambian cada signo por una letra, en las lenguas probadas; no se cuentan los puntos",
+ "ya_visto": "las pruebas 16, 18, 19, 23 y 27, con todas las formas vistas; ninguna con esta cuenta"
+}
