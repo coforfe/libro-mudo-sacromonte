@@ -1,0 +1,14 @@
+{
+ "error_v3": 0.083,
+ "error_v4": 0.1,
+ "p": 0.8984,
+ "cg_ro_v3": 4,
+ "cg_ro_v4": 0,
+ "puntos_mal_v3": 0.057,
+ "puntos_mal_v4": 0.043,
+ "acuerdo_v3": 0.957,
+ "acuerdo_v4": 0.953,
+ "P1": false,
+ "P2": true,
+ "P3": true
+}

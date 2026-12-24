@@ -1,0 +1,9 @@
+medida,libro,"texto real, 5 %","texto real, 95 %","copia lo anterior, 5 %","copia lo anterior, 95 %","invento sin copia, 5 %","invento sin copia, 95 %"
+"signos, renglón siguiente",0.38,-1.69,1.4,-1.87,3.58,-2.34,1.3
+"signos, dos renglones después",2.82,-1.56,1.55,-1.77,2.68,-2.16,1.05
+"secuencias, renglón siguiente",2.23,-1.03,2.9,-1.0,4.19,-1.51,2.21
+"secuencias, dos renglones después",3.66,-0.8,2.59,-0.97,3.46,-1.12,1.93
+secuencias a menos de 20 signos,0.25,-0.45,0.36,-0.69,0.29,-0.7,0.3
+secuencias a 20-60 signos,0.21,-0.2,0.3,-0.31,0.5,-0.39,0.26
+cambio de frecuencias entre caras,10.57,-1.02,2.62,-0.51,13.66,-1.64,1.79
+repeticiones en la misma cara,8.56,-0.95,3.17,0.27,12.32,-1.39,1.59

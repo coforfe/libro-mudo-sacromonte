@@ -1,0 +1,16 @@
+{
+ "combinaciones": 66,
+ "encajan": 3,
+ "mejor": [
+  "forma y puntos",
+  "árabe",
+  "derecha a izquierda",
+  -0.193,
+  -0.248
+ ],
+ "caras_sueltas_que_pasan": 0,
+ "caras_sueltas_miradas": 726,
+ "sueltas_en_dos_cuentas": [],
+ "P1": false,
+ "P2": true
+}

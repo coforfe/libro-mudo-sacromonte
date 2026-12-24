@@ -1,0 +1,9 @@
+medidas,grupo,voto_del_libro,acierto_en_controles
+las ocho medidas,copia lo anterior,0.759,0.425
+las ocho medidas,invento sin copia,0.0,0.65
+las ocho medidas,texto real,0.069,0.442
+las ocho medidas,varios textos reales,0.172,0.507
+solo dentro de cada cara,copia lo anterior,0.414,0.342
+solo dentro de cada cara,invento sin copia,0.069,0.425
+solo dentro de cada cara,texto real,0.345,0.258
+solo dentro de cada cara,varios textos reales,0.172,0.431

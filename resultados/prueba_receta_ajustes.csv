@@ -1,0 +1,33 @@
+receta,ajuste,5 %,mediana,95 %
+receta completa,costumbre,0.5,1.07,1.72
+receta completa,evita_repetir,0.48,1.22,2.5
+receta completa,nueva,0.1,0.41,0.66
+receta completa,cambio,0.07,0.43,0.89
+receta completa,memoria,2.76,3.7,5.6
+receta completa,deriva,0.02,0.56,1.04
+receta completa,olvido,0.01,0.5,0.95
+receta completa,puntos_nuevos,0.1,0.45,0.8
+sin copiar palabras,costumbre,0.79,1.52,1.8
+sin copiar palabras,evita_repetir,0.11,1.37,2.46
+sin copiar palabras,nueva,1.0,1.0,1.0
+sin copiar palabras,cambio,0.07,0.5,0.88
+sin copiar palabras,memoria,2.0,3.26,5.6
+sin copiar palabras,deriva,0.11,0.61,1.13
+sin copiar palabras,olvido,0.1,0.52,0.92
+sin copiar palabras,puntos_nuevos,0.07,0.56,0.9
+sin cambiar de cara a cara,costumbre,0.37,1.06,1.78
+sin cambiar de cara a cara,evita_repetir,0.16,1.52,2.5
+sin cambiar de cara a cara,nueva,0.12,0.34,0.56
+sin cambiar de cara a cara,cambio,0.11,0.47,0.82
+sin cambiar de cara a cara,memoria,2.52,3.84,5.47
+sin cambiar de cara a cara,deriva,0.0,0.0,0.0
+sin cambiar de cara a cara,olvido,0.0,0.0,0.0
+sin cambiar de cara a cara,puntos_nuevos,0.12,0.51,0.82
+puntos sin copiar,costumbre,0.32,1.03,1.72
+puntos sin copiar,evita_repetir,0.43,1.83,2.5
+puntos sin copiar,nueva,0.05,0.38,0.87
+puntos sin copiar,cambio,0.19,0.4,0.87
+puntos sin copiar,memoria,2.89,3.96,5.53
+puntos sin copiar,deriva,0.01,0.5,1.14
+puntos sin copiar,olvido,0.08,0.54,0.93
+puntos sin copiar,puntos_nuevos,1.0,1.0,1.0

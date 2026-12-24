@@ -1,0 +1,7 @@
+receta,p_del_conjunto,imita_al_libro,medidas_fuera,cuales
+receta completa,0.056,sí,2,puntos: lugar en el renglón; cola: cola en el anterior
+sin copiar palabras,0.012,no,10,"fuerza_a_2; repetidos_entre_esperados; ternas_repetidas_de_mas; signos, dos renglones después; secuencias, dos renglones después; puntos: forma anterior; puntos: forma siguiente; puntos: puntos en el anterior; puntos: lugar en el renglón; cola: cola en el anterior"
+sin cambiar de cara a cara,0.062,sí,2,puntos: lugar en el renglón; cola: cola en el anterior
+puntos sin copiar,0.025,no,5,puntos: forma anterior; puntos: forma siguiente; puntos: puntos en el anterior; puntos: lugar en el renglón; cola: cola en el anterior
+textos reales: un solo texto seguido,0.012,no,14,"fuerza_vecinos; fuerza_a_2; repetidos_entre_esperados; ternas_repetidas_de_mas; cercania_de_las_repeticiones; signos, dos renglones después; secuencias, dos renglones después; cambio de frecuencias entre caras; repeticiones en la misma cara; puntos: lugar en el renglón; cola: cuerpo anterior; cola: cuerpo siguiente; cola: cola en el anterior; cola: cola en el siguiente"
+textos reales: un libro distinto en cada cara,0.012,no,13,"fuerza_vecinos; fuerza_a_2; repetidos_entre_esperados; ternas_repetidas_de_mas; cercania_de_las_repeticiones; signos, dos renglones después; secuencias, dos renglones después; cambio de frecuencias entre caras; repeticiones en la misma cara; puntos: lugar en el renglón; cola: cuerpo anterior; cola: cuerpo siguiente; cola: cola en el siguiente"

@@ -1,0 +1,13 @@
+{
+ "p": {
+  "receta completa": 0.056,
+  "sin copiar palabras": 0.012,
+  "sin cambiar de cara a cara": 0.062,
+  "puntos sin copiar": 0.025,
+  "textos reales: un solo texto seguido": 0.012,
+  "textos reales: un libro distinto en cada cara": 0.012
+ },
+ "P1": true,
+ "P2": false,
+ "P3": true
+}

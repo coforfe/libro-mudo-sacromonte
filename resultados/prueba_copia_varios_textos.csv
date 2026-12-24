@@ -1,0 +1,25 @@
+control,medida,5 %,mediana,95 %,libro
+un libro distinto en cada cara,"signos, renglón siguiente",-1.81,-0.04,2.38,0.38
+un libro distinto en cada cara,"signos, dos renglones después",-2.09,-0.09,1.23,2.82
+un libro distinto en cada cara,"secuencias, renglón siguiente",-0.61,1.25,3.34,2.23
+un libro distinto en cada cara,"secuencias, dos renglones después",-1.29,0.73,2.14,3.66
+un libro distinto en cada cara,secuencias a menos de 20 signos,-0.63,-0.04,0.54,0.25
+un libro distinto en cada cara,secuencias a 20-60 signos,-0.17,0.15,0.36,0.21
+un libro distinto en cada cara,cambio de frecuencias entre caras,1.17,4.01,6.62,10.57
+un libro distinto en cada cara,repeticiones en la misma cara,1.54,3.63,6.61,8.56
+una lengua distinta en cada cara,"signos, renglón siguiente",-1.88,-0.22,1.07,0.38
+una lengua distinta en cada cara,"signos, dos renglones después",-2.08,-0.38,1.28,2.82
+una lengua distinta en cada cara,"secuencias, renglón siguiente",-0.77,0.69,2.72,2.23
+una lengua distinta en cada cara,"secuencias, dos renglones después",-0.78,0.7,2.13,3.66
+una lengua distinta en cada cara,secuencias a menos de 20 signos,-0.52,-0.11,0.22,0.25
+una lengua distinta en cada cara,secuencias a 20-60 signos,-0.15,0.12,0.31,0.21
+una lengua distinta en cada cara,cambio de frecuencias entre caras,16.83,19.02,20.84,10.57
+una lengua distinta en cada cara,repeticiones en la misma cara,6.39,8.11,10.64,8.56
+un trozo distinto cada tres renglones,"signos, renglón siguiente",-1.44,0.42,2.21,0.38
+un trozo distinto cada tres renglones,"signos, dos renglones después",-2.16,-0.57,1.28,2.82
+un trozo distinto cada tres renglones,"secuencias, renglón siguiente",-0.03,1.68,3.52,2.23
+un trozo distinto cada tres renglones,"secuencias, dos renglones después",-0.77,0.92,2.48,3.66
+un trozo distinto cada tres renglones,secuencias a menos de 20 signos,-0.23,0.09,0.45,0.25
+un trozo distinto cada tres renglones,secuencias a 20-60 signos,-0.03,0.23,0.44,0.21
+un trozo distinto cada tres renglones,cambio de frecuencias entre caras,0.05,1.99,3.91,10.57
+un trozo distinto cada tres renglones,repeticiones en la misma cara,-0.66,1.05,3.18,8.56

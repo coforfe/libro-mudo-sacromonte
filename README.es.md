@@ -36,11 +36,13 @@ descargarlo y abrirlo en el navegador)
 - **Cada signo depende del anterior, y con las mismas reglas en caras distintas** (pruebas 4 y 6). Es un orden parecido al del árabe
   contado por letras.
 - **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9, 13 y 21). Así se comporta una lengua. Un
-  repertorio sencillo de palabras inventadas da otra cosa; uno hecho a medida podría pasar (prueba 12).
+  repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
+  medidas a la vez, y los textos reales probados quedan más lejos (prueba 29). No demuestra que sea inventado.
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
-  una sílaba (prueba 24).
-- **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25).
+  una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
+- **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
+  de que distingan un signo de otro (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26).
 - **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
   según su posición (prueba 3).
@@ -54,6 +56,31 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 27 a 31 · 24 de diciembre de 2026
+
+**En una frase:** alguien que copiara con cambios lo que acababa de escribir haría un texto muy parecido a este, y cambiar de clave en cada cara tampoco lo
+abre.
+
+- **Una receta inventada casi imita el libro** (prueba 29). Quien escribe retoma palabras recientes, a veces con un cambio. En 25 medidas a la vez, el libro
+  queda justo en el límite de lo que da la receta y se sale en dos. De los textos reales probados se sale en 13 o 14.
+- **Esa receta explica que el texto cambie de una cara a otra** (prueba 29), sin que cambien la mano ni el asunto.
+- **Tampoco encaja una clave distinta en cada cara** (prueba 27). Tres combinaciones en árabe pasaron el umbral por poco. Con más controles, ninguna se
+  sostuvo.
+- **Los puntos casi no distinguen signos** (prueba 30): solo se nota en una de nueve formas. En árabe se notaría en unas cinco.
+- **No se copia el renglón anterior** (prueba 28). Los que están dos renglones más allá sí se parecen, y no se sabe por qué.
+- **El nuevo protocolo no reduce los errores** (prueba 31). Arregla unas confusiones y crea otras.
+
+**Predicciones que fallaron.** Cinco de 14: una en la 27, por las tres falsas alarmas; una en la 28, porque el libro no queda con los textos reales; una en la
+29, porque no hace falta que la receta cambie de una cara a otra; una en la 30, porque los puntos distinguen menos de lo esperado, y una en la 31, porque el
+error no baja.
+
+**Lo que no se puede afirmar.** Que el libro sea inventado. La receta se hizo conociendo las medidas del libro y se ajusta a él; los textos reales, no. Además, la
+receta también imita casi todos los textos reales. Falta compararlo con textos reales muy repetitivos, con fórmulas o listas.
+
+**Corrección.** El registro de la prueba 26 decía que los renglones seguidos comparten más signos. Era un efecto del largo de los renglones, y ya está anotado allí.
 
 ---
 
@@ -231,14 +258,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 24 | ¿Puede cada signo valer por una sílaba? | **No** en las lenguas en que el método lo detecta |
 | 25 | ¿De qué dependen los puntos? | **De la forma del signo**; no están puestos al azar |
 | 26 | ¿Es igual el texto en todas las caras? | **No**: cambia más que un solo texto seguido |
+| 27 | ¿Encaja una clave distinta en cada cara? | **No**: hubo tres falsas alarmas en árabe, descartadas con más controles |
+| 28 | ¿Se copia lo que se acaba de escribir? | **No está claro**: el renglón anterior no se copia |
+| 29 | ¿Puede una receta inventada imitarlo todo a la vez? | **Casi**, y mejor que los textos reales probados; no demuestra que sea inventado |
+| 30 | ¿Cuántas letras habría si los puntos distinguen signos? | **Unas 47 y no 79**: solo distinguen en una de nueve formas |
+| 31 | ¿Reduce los errores un protocolo más claro? | **No**: arregla unas confusiones y crea otras |
 
 ## Lo siguiente
 
-1. Prueba 27: buscar una clave distinta en cada cara.
-2. Prueba 28: ver si quien grababa copiaba lo que acababa de escribir.
-3. Prueba 29: intentar imitar todas las medidas del libro con una sola receta inventada.
-4. Prueba 30: contar cuántas letras habría si los puntos distinguen signos.
-5. Prueba 31: comprobar si un protocolo más claro reduce los errores.
+1. Prueba 32: buscar textos reales tan repetitivos y cambiantes como el libro.
+2. Prueba 33: ver si las repeticiones son exactas o llevan un signo cambiado.
+3. Prueba 34: mirar qué pasa al principio y al final de los renglones.
+4. Prueba 35: comprobar si se parecen más los renglones alternos.
+5. Prueba 36: volver a probar el protocolo, corregido.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -276,7 +308,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

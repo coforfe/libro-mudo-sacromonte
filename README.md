@@ -36,11 +36,13 @@ and open it in a browser)
 - **Each sign depends on the one before, by the same rules on different sides** (tests 4 and 6). The order is similar to that of Arabic
   counted by letters.
 - **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
-  stock of made-up words gives something else; one made to measure could pass (test 12).
+  stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
+  once, and the real texts tried are further away (test 29). This does not prove that it is made up.
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
-  (test 24).
-- **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25).
+  (test 24), nor with a different key for each side (test 27).
+- **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
+  that they tell one sign from another (test 30).
 - **The text changes from one side to another** more than a single running text does (test 26).
 - **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
   letters take according to their position (test 3).
@@ -54,6 +56,31 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 27 to 31 · 24 December 2026
+
+**In one sentence:** someone copying, with changes, what they had just written would produce a text very much like this one, and changing the key on each side
+does not open it either.
+
+- **A made-up recipe almost imitates the book** (test 29). The writer goes back to recent words, sometimes with a change. On 25 measures at once, the book is
+  right at the limit of what the recipe gives, and falls outside on two. Against the real texts tried, it falls outside on 13 or 14.
+- **That recipe explains why the text changes from side to side** (test 29), with no change of hand or subject.
+- **A different key for each side does not fit either** (test 27). Three combinations in Arabic narrowly passed the threshold. With more controls, none
+  held up.
+- **The dots hardly tell signs apart** (test 30): it shows in only one of nine shapes. In Arabic it would show in about five.
+- **The previous line is not copied** (test 28). Lines two apart do resemble each other, and we do not know why.
+- **The new protocol does not reduce the errors** (test 31). It fixes some confusions and creates others.
+
+**Predictions that failed.** Five of 14: one in test 27, because of the three false alarms; one in test 28, because the book does not fall with the real texts;
+one in test 29, because the recipe does not need to change from side to side; one in test 30, because the dots tell signs apart less than expected; and one in
+test 31, because the error does not go down.
+
+**What cannot be claimed.** That the book is made up. The recipe was written knowing the measures of the book and is fitted to it; the real texts are not. The
+recipe also imitates nearly all the real texts. It has yet to be compared with very repetitive real texts, with formulas or lists.
+
+**Correction.** The record of test 26 said that consecutive lines share more signs. That was an effect of line length, and it is now noted there.
 
 ---
 
@@ -236,14 +263,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 24 | Can each sign stand for a syllable? | **No** in the languages where the method can detect it |
 | 25 | What do the dots depend on? | **On the shape of the sign**; they are not random |
 | 26 | Is the text the same on every side? | **No**: it changes more than a single running text |
+| 27 | Does a different key for each side fit? | **No**: there were three false alarms in Arabic, ruled out with more controls |
+| 28 | Is what has just been written copied? | **Not clear**: the previous line is not copied |
+| 29 | Can a made-up recipe imitate everything at once? | **Almost**, and better than the real texts tried; it does not prove the book is made up |
+| 30 | How many letters would there be if the dots tell signs apart? | **About 47, not 79**: they do so in only one of nine shapes |
+| 31 | Does a clearer protocol reduce the errors? | **No**: it fixes some confusions and creates others |
 
 ## What comes next
 
-1. Test 27: search for a different key on each side.
-2. Test 28: see whether the engraver was copying what had just been written.
-3. Test 29: try to imitate all the book's measurements with a single made-up recipe.
-4. Test 30: count how many letters there would be if the dots tell signs apart.
-5. Test 31: check whether a clearer protocol reduces the mistakes.
+1. Test 32: look for real texts as repetitive and changeable as the book.
+2. Test 33: see whether the repetitions are exact or have one sign changed.
+3. Test 34: look at what happens at the start and end of the lines.
+4. Test 35: check whether alternate lines resemble each other more.
+5. Test 36: try the protocol again, corrected.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -284,7 +316,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

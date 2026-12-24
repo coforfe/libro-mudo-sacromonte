@@ -1,0 +1,151 @@
+receta,medida,libro,2.5 %,mediana,97.5 %
+receta completa,fuerza_vecinos,0.085,0.029,0.071,0.13
+receta completa,fuerza_a_2,0.03,0.004,0.02,0.066
+receta completa,fuerza_a_3,0.008,-0.002,0.009,0.038
+receta completa,fuerza_a_4,0.003,-0.008,0.003,0.021
+receta completa,repetidos_entre_esperados,0.393,0.384,0.586,0.964
+receta completa,ternas_repetidas_de_mas,0.064,0.015,0.042,0.08
+receta completa,cercania_de_las_repeticiones,0.797,0.368,0.634,0.899
+receta completa,"signos, renglón siguiente",-0.604,-1.685,1.134,6.88
+receta completa,"signos, dos renglones después",3.132,-1.88,0.778,3.407
+receta completa,"secuencias, renglón siguiente",1.787,-0.653,2.06,7.526
+receta completa,"secuencias, dos renglones después",3.485,-1.003,1.463,4.45
+receta completa,secuencias a menos de 20 signos,0.183,-0.404,0.158,0.716
+receta completa,secuencias a 20-60 signos,0.182,-0.215,0.114,0.633
+receta completa,cambio de frecuencias entre caras,10.712,3.869,11.596,23.459
+receta completa,repeticiones en la misma cara,7.761,2.551,8.544,15.996
+receta completa,puntos: forma del signo,133.808,117.688,155.312,206.975
+receta completa,puntos: forma anterior,2.95,-1.214,1.986,5.902
+receta completa,puntos: forma siguiente,4.036,-0.416,2.302,5.926
+receta completa,puntos: puntos en el anterior,3.417,-1.052,0.829,3.493
+receta completa,puntos: puntos en el siguiente,0.524,-1.326,0.744,3.701
+receta completa,puntos: lugar en el renglón,3.376,-1.627,0.008,2.322
+receta completa,cola: cuerpo anterior,10.229,4.417,10.572,20.535
+receta completa,cola: cuerpo siguiente,13.386,4.433,10.776,23.613
+receta completa,cola: cola en el anterior,-0.588,0.293,3.886,12.903
+receta completa,cola: cola en el siguiente,10.147,0.411,4.106,11.753
+sin copiar palabras,fuerza_vecinos,0.085,0.018,0.075,0.116
+sin copiar palabras,fuerza_a_2,0.03,-0.004,0.005,0.015
+sin copiar palabras,fuerza_a_3,0.008,-0.009,-0.0,0.011
+sin copiar palabras,fuerza_a_4,0.003,-0.009,-0.0,0.01
+sin copiar palabras,repetidos_entre_esperados,0.393,0.397,0.589,1.044
+sin copiar palabras,ternas_repetidas_de_mas,0.064,-0.008,0.002,0.014
+sin copiar palabras,cercania_de_las_repeticiones,0.797,0.541,0.911,1.067
+sin copiar palabras,"signos, renglón siguiente",-0.604,-2.144,-0.419,1.211
+sin copiar palabras,"signos, dos renglones después",3.132,-2.558,-0.549,1.187
+sin copiar palabras,"secuencias, renglón siguiente",1.787,-1.446,0.297,2.309
+sin copiar palabras,"secuencias, dos renglones después",3.485,-1.16,0.518,2.532
+sin copiar palabras,secuencias a menos de 20 signos,0.183,-0.854,-0.055,0.454
+sin copiar palabras,secuencias a 20-60 signos,0.182,-0.489,-0.007,0.288
+sin copiar palabras,cambio de frecuencias entre caras,10.712,-0.49,11.987,28.118
+sin copiar palabras,repeticiones en la misma cara,7.761,-0.056,3.879,13.15
+sin copiar palabras,puntos: forma del signo,133.808,114.199,143.327,192.087
+sin copiar palabras,puntos: forma anterior,2.95,-1.705,0.092,2.409
+sin copiar palabras,puntos: forma siguiente,4.036,-1.807,-0.034,1.724
+sin copiar palabras,puntos: puntos en el anterior,3.417,-1.674,-0.007,1.637
+sin copiar palabras,puntos: puntos en el siguiente,0.524,-1.542,-0.059,1.971
+sin copiar palabras,puntos: lugar en el renglón,3.376,-1.807,0.009,1.827
+sin copiar palabras,cola: cuerpo anterior,10.229,3.275,10.285,18.738
+sin copiar palabras,cola: cuerpo siguiente,13.386,3.619,10.604,17.913
+sin copiar palabras,cola: cola en el anterior,-0.588,-0.473,3.732,12.27
+sin copiar palabras,cola: cola en el siguiente,10.147,-0.54,3.113,10.821
+sin cambiar de cara a cara,fuerza_vecinos,0.085,0.035,0.076,0.126
+sin cambiar de cara a cara,fuerza_a_2,0.03,0.008,0.022,0.066
+sin cambiar de cara a cara,fuerza_a_3,0.008,-0.002,0.011,0.034
+sin cambiar de cara a cara,fuerza_a_4,0.003,-0.006,0.005,0.024
+sin cambiar de cara a cara,repetidos_entre_esperados,0.393,0.389,0.579,0.984
+sin cambiar de cara a cara,ternas_repetidas_de_mas,0.064,0.015,0.045,0.092
+sin cambiar de cara a cara,cercania_de_las_repeticiones,0.797,0.304,0.629,0.892
+sin cambiar de cara a cara,"signos, renglón siguiente",-0.604,-1.584,1.031,7.018
+sin cambiar de cara a cara,"signos, dos renglones después",3.132,-1.998,0.35,3.52
+sin cambiar de cara a cara,"secuencias, renglón siguiente",1.787,-0.731,1.548,7.617
+sin cambiar de cara a cara,"secuencias, dos renglones después",3.485,-0.851,1.212,3.995
+sin cambiar de cara a cara,secuencias a menos de 20 signos,0.183,-0.41,0.146,1.278
+sin cambiar de cara a cara,secuencias a 20-60 signos,0.182,-0.324,0.084,0.61
+sin cambiar de cara a cara,cambio de frecuencias entre caras,10.712,-0.25,6.755,14.967
+sin cambiar de cara a cara,repeticiones en la misma cara,7.761,1.093,6.89,13.778
+sin cambiar de cara a cara,puntos: forma del signo,133.808,126.152,155.72,201.305
+sin cambiar de cara a cara,puntos: forma anterior,2.95,-0.137,2.092,6.56
+sin cambiar de cara a cara,puntos: forma siguiente,4.036,-0.857,2.36,7.098
+sin cambiar de cara a cara,puntos: puntos en el anterior,3.417,-1.315,0.772,3.995
+sin cambiar de cara a cara,puntos: puntos en el siguiente,0.524,-1.745,0.479,3.347
+sin cambiar de cara a cara,puntos: lugar en el renglón,3.376,-2.066,-0.204,2.384
+sin cambiar de cara a cara,cola: cuerpo anterior,10.229,4.426,11.285,24.009
+sin cambiar de cara a cara,cola: cuerpo siguiente,13.386,4.78,11.721,21.675
+sin cambiar de cara a cara,cola: cola en el anterior,-0.588,0.751,5.19,13.093
+sin cambiar de cara a cara,cola: cola en el siguiente,10.147,0.435,4.412,15.016
+puntos sin copiar,fuerza_vecinos,0.085,0.034,0.075,0.141
+puntos sin copiar,fuerza_a_2,0.03,0.002,0.022,0.085
+puntos sin copiar,fuerza_a_3,0.008,-0.005,0.01,0.052
+puntos sin copiar,fuerza_a_4,0.003,-0.008,0.006,0.031
+puntos sin copiar,repetidos_entre_esperados,0.393,0.372,0.563,0.918
+puntos sin copiar,ternas_repetidas_de_mas,0.064,0.003,0.049,0.101
+puntos sin copiar,cercania_de_las_repeticiones,0.797,0.275,0.607,0.947
+puntos sin copiar,"signos, renglón siguiente",-0.604,-1.621,0.83,8.312
+puntos sin copiar,"signos, dos renglones después",3.132,-1.887,0.421,3.886
+puntos sin copiar,"secuencias, renglón siguiente",1.787,-0.823,1.769,7.181
+puntos sin copiar,"secuencias, dos renglones después",3.485,-1.141,1.067,4.208
+puntos sin copiar,secuencias a menos de 20 signos,0.183,-0.39,0.126,0.601
+puntos sin copiar,secuencias a 20-60 signos,0.182,-0.193,0.124,0.562
+puntos sin copiar,cambio de frecuencias entre caras,10.712,3.24,11.813,24.21
+puntos sin copiar,repeticiones en la misma cara,7.761,2.162,7.958,14.856
+puntos sin copiar,puntos: forma del signo,133.808,119.933,152.307,198.441
+puntos sin copiar,puntos: forma anterior,2.95,-1.924,-0.111,2.017
+puntos sin copiar,puntos: forma siguiente,4.036,-2.003,-0.087,2.123
+puntos sin copiar,puntos: puntos en el anterior,3.417,-1.56,-0.013,2.225
+puntos sin copiar,puntos: puntos en el siguiente,0.524,-2.024,-0.074,2.198
+puntos sin copiar,puntos: lugar en el renglón,3.376,-1.604,-0.116,1.995
+puntos sin copiar,cola: cuerpo anterior,10.229,4.389,11.665,25.546
+puntos sin copiar,cola: cuerpo siguiente,13.386,4.616,11.308,22.617
+puntos sin copiar,cola: cola en el anterior,-0.588,0.142,4.467,14.316
+puntos sin copiar,cola: cola en el siguiente,10.147,0.36,4.529,17.933
+textos reales: un solo texto seguido,fuerza_vecinos,0.085,0.024,0.039,0.054
+textos reales: un solo texto seguido,fuerza_a_2,0.03,0.002,0.012,0.024
+textos reales: un solo texto seguido,fuerza_a_3,0.008,-0.004,0.005,0.016
+textos reales: un solo texto seguido,fuerza_a_4,0.003,-0.009,0.003,0.012
+textos reales: un solo texto seguido,repetidos_entre_esperados,0.393,0.47,0.634,0.846
+textos reales: un solo texto seguido,ternas_repetidas_de_mas,0.064,0.005,0.019,0.037
+textos reales: un solo texto seguido,cercania_de_las_repeticiones,0.797,0.864,0.975,1.054
+textos reales: un solo texto seguido,"signos, renglón siguiente",-0.604,-2.732,-0.297,1.403
+textos reales: un solo texto seguido,"signos, dos renglones después",3.132,-2.464,-0.554,1.572
+textos reales: un solo texto seguido,"secuencias, renglón siguiente",1.787,-1.373,0.356,2.595
+textos reales: un solo texto seguido,"secuencias, dos renglones después",3.485,-1.808,0.108,2.1
+textos reales: un solo texto seguido,secuencias a menos de 20 signos,0.183,-1.061,-0.062,0.533
+textos reales: un solo texto seguido,secuencias a 20-60 signos,0.182,-0.581,0.059,0.456
+textos reales: un solo texto seguido,cambio de frecuencias entre caras,10.712,-1.663,0.546,2.694
+textos reales: un solo texto seguido,repeticiones en la misma cara,7.761,-1.067,0.715,3.35
+textos reales: un solo texto seguido,puntos: forma del signo,133.808,122.394,148.079,182.317
+textos reales: un solo texto seguido,puntos: forma anterior,2.95,2.369,6.047,10.543
+textos reales: un solo texto seguido,puntos: forma siguiente,4.036,2.253,6.397,12.165
+textos reales: un solo texto seguido,puntos: puntos en el anterior,3.417,-0.967,1.167,5.234
+textos reales: un solo texto seguido,puntos: puntos en el siguiente,0.524,-0.742,1.452,5.971
+textos reales: un solo texto seguido,puntos: lugar en el renglón,3.376,-2.004,-0.048,2.789
+textos reales: un solo texto seguido,cola: cuerpo anterior,10.229,1.418,5.106,8.772
+textos reales: un solo texto seguido,cola: cuerpo siguiente,13.386,1.779,5.479,10.011
+textos reales: un solo texto seguido,cola: cola en el anterior,-0.588,-0.52,1.589,5.199
+textos reales: un solo texto seguido,cola: cola en el siguiente,10.147,-0.787,1.65,5.831
+textos reales: un libro distinto en cada cara,fuerza_vecinos,0.085,0.022,0.035,0.053
+textos reales: un libro distinto en cada cara,fuerza_a_2,0.03,0.002,0.011,0.02
+textos reales: un libro distinto en cada cara,fuerza_a_3,0.008,-0.005,0.003,0.012
+textos reales: un libro distinto en cada cara,fuerza_a_4,0.003,-0.007,0.002,0.011
+textos reales: un libro distinto en cada cara,repetidos_entre_esperados,0.393,0.464,0.64,0.842
+textos reales: un libro distinto en cada cara,ternas_repetidas_de_mas,0.064,0.002,0.014,0.028
+textos reales: un libro distinto en cada cara,cercania_de_las_repeticiones,0.797,0.884,0.977,1.067
+textos reales: un libro distinto en cada cara,"signos, renglón siguiente",-0.604,-2.308,-0.263,1.551
+textos reales: un libro distinto en cada cara,"signos, dos renglones después",3.132,-2.586,-0.399,1.575
+textos reales: un libro distinto en cada cara,"secuencias, renglón siguiente",1.787,-1.571,0.381,2.943
+textos reales: un libro distinto en cada cara,"secuencias, dos renglones después",3.485,-1.412,0.451,2.588
+textos reales: un libro distinto en cada cara,secuencias a menos de 20 signos,0.183,-1.221,-0.033,0.629
+textos reales: un libro distinto en cada cara,secuencias a 20-60 signos,0.182,-0.667,0.052,0.459
+textos reales: un libro distinto en cada cara,cambio de frecuencias entre caras,10.712,-1.425,0.745,3.853
+textos reales: un libro distinto en cada cara,repeticiones en la misma cara,7.761,-1.245,1.304,4.602
+textos reales: un libro distinto en cada cara,puntos: forma del signo,133.808,122.064,149.098,184.631
+textos reales: un libro distinto en cada cara,puntos: forma anterior,2.95,2.142,5.747,10.249
+textos reales: un libro distinto en cada cara,puntos: forma siguiente,4.036,1.94,5.693,10.343
+textos reales: un libro distinto en cada cara,puntos: puntos en el anterior,3.417,-1.341,1.134,5.578
+textos reales: un libro distinto en cada cara,puntos: puntos en el siguiente,0.524,-0.73,1.334,5.43
+textos reales: un libro distinto en cada cara,puntos: lugar en el renglón,3.376,-1.821,-0.076,2.06
+textos reales: un libro distinto en cada cara,cola: cuerpo anterior,10.229,1.505,4.56,8.78
+textos reales: un libro distinto en cada cara,cola: cuerpo siguiente,13.386,1.827,4.929,10.428
+textos reales: un libro distinto en cada cara,cola: cola en el anterior,-0.588,-1.059,1.445,5.262
+textos reales: un libro distinto en cada cara,cola: cola en el siguiente,10.147,-1.216,1.569,5.698

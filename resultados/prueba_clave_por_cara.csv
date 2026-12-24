@@ -1,0 +1,67 @@
+cuenta,lengua,sentido,ventaja_sobre_el_mejor_rival,umbral,encaja,caras_sueltas_que_pasan
+cuerpo,castellano,izquierda a derecha,-0.341,-0.176,no,0
+cuerpo,castellano,derecha a izquierda,-0.302,-0.176,no,0
+cuerpo,árabe sin puntos,izquierda a derecha,-0.132,-0.099,no,0
+cuerpo,árabe sin puntos,derecha a izquierda,-0.153,-0.099,no,0
+cuerpo,árabe,izquierda a derecha,-0.378,-0.262,no,0
+cuerpo,árabe,derecha a izquierda,-0.342,-0.262,no,0
+cuerpo,latín,izquierda a derecha,-0.262,-0.095,no,0
+cuerpo,latín,derecha a izquierda,-0.282,-0.095,no,0
+cuerpo,aljamiado,izquierda a derecha,-0.145,-0.054,no,0
+cuerpo,aljamiado,derecha a izquierda,-0.137,-0.054,no,0
+cuerpo,aljamiado sin puntos,izquierda a derecha,-0.088,-0.017,no,0
+cuerpo,aljamiado sin puntos,derecha a izquierda,-0.085,-0.017,no,0
+cuerpo,italiano,izquierda a derecha,-0.331,-0.16,no,0
+cuerpo,italiano,derecha a izquierda,-0.323,-0.16,no,0
+cuerpo,catalán,izquierda a derecha,-0.319,-0.155,no,0
+cuerpo,catalán,derecha a izquierda,-0.309,-0.155,no,0
+cuerpo,hebreo,izquierda a derecha,-0.216,-0.15,no,0
+cuerpo,hebreo,derecha a izquierda,-0.206,-0.15,no,0
+cuerpo,"aljamiado, otra ortografía",izquierda a derecha,-0.142,0.05,no,0
+cuerpo,"aljamiado, otra ortografía",derecha a izquierda,-0.118,0.05,no,0
+cuerpo,"aljamiado sin puntos, otra ortografía",izquierda a derecha,-0.108,-0.046,no,0
+cuerpo,"aljamiado sin puntos, otra ortografía",derecha a izquierda,-0.103,-0.046,no,0
+forma,castellano,izquierda a derecha,-0.257,-0.14,no,0
+forma,castellano,derecha a izquierda,-0.271,-0.14,no,0
+forma,árabe sin puntos,izquierda a derecha,-0.155,-0.073,no,0
+forma,árabe sin puntos,derecha a izquierda,-0.154,-0.073,no,0
+forma,árabe,izquierda a derecha,-0.25,-0.269,sí,0
+forma,árabe,derecha a izquierda,-0.294,-0.269,no,0
+forma,latín,izquierda a derecha,-0.249,-0.162,no,0
+forma,latín,derecha a izquierda,-0.244,-0.162,no,0
+forma,aljamiado,izquierda a derecha,-0.119,-0.041,no,0
+forma,aljamiado,derecha a izquierda,-0.153,-0.041,no,0
+forma,aljamiado sin puntos,izquierda a derecha,-0.114,-0.016,no,0
+forma,aljamiado sin puntos,derecha a izquierda,-0.132,-0.016,no,0
+forma,italiano,izquierda a derecha,-0.254,-0.125,no,0
+forma,italiano,derecha a izquierda,-0.249,-0.125,no,0
+forma,catalán,izquierda a derecha,-0.244,-0.23,no,0
+forma,catalán,derecha a izquierda,-0.261,-0.23,no,0
+forma,hebreo,izquierda a derecha,-0.156,-0.108,no,0
+forma,hebreo,derecha a izquierda,-0.159,-0.108,no,0
+forma,"aljamiado, otra ortografía",izquierda a derecha,-0.118,-0.008,no,0
+forma,"aljamiado, otra ortografía",derecha a izquierda,-0.142,-0.008,no,0
+forma,"aljamiado sin puntos, otra ortografía",izquierda a derecha,-0.114,-0.021,no,0
+forma,"aljamiado sin puntos, otra ortografía",derecha a izquierda,-0.15,-0.021,no,0
+forma y puntos,castellano,izquierda a derecha,-0.239,-0.162,no,0
+forma y puntos,castellano,derecha a izquierda,-0.221,-0.162,no,0
+forma y puntos,árabe sin puntos,izquierda a derecha,-0.136,-0.111,no,0
+forma y puntos,árabe sin puntos,derecha a izquierda,-0.132,-0.111,no,0
+forma y puntos,árabe,izquierda a derecha,-0.22,-0.248,sí,0
+forma y puntos,árabe,derecha a izquierda,-0.193,-0.248,sí,0
+forma y puntos,latín,izquierda a derecha,-0.201,-0.149,no,0
+forma y puntos,latín,derecha a izquierda,-0.194,-0.149,no,0
+forma y puntos,aljamiado,izquierda a derecha,-0.117,-0.019,no,0
+forma y puntos,aljamiado,derecha a izquierda,-0.097,-0.019,no,0
+forma y puntos,aljamiado sin puntos,izquierda a derecha,-0.104,0.023,no,0
+forma y puntos,aljamiado sin puntos,derecha a izquierda,-0.074,0.023,no,0
+forma y puntos,italiano,izquierda a derecha,-0.254,-0.141,no,0
+forma y puntos,italiano,derecha a izquierda,-0.201,-0.141,no,0
+forma y puntos,catalán,izquierda a derecha,-0.23,-0.139,no,0
+forma y puntos,catalán,derecha a izquierda,-0.235,-0.139,no,0
+forma y puntos,hebreo,izquierda a derecha,-0.152,-0.069,no,0
+forma y puntos,hebreo,derecha a izquierda,-0.121,-0.069,no,0
+forma y puntos,"aljamiado, otra ortografía",izquierda a derecha,-0.123,0.017,no,0
+forma y puntos,"aljamiado, otra ortografía",derecha a izquierda,-0.1,0.017,no,0
+forma y puntos,"aljamiado sin puntos, otra ortografía",izquierda a derecha,-0.095,0.016,no,0
+forma y puntos,"aljamiado sin puntos, otra ortografía",derecha a izquierda,-0.098,0.016,no,0
