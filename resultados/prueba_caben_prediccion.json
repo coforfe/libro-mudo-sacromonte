@@ -1,0 +1,23 @@
+{
+ "prueba": 63,
+ "semilla": 20270063,
+ "medida_principal": "voto de una regla entre las tres maneras de acabar el renglón, con siete medidas",
+ "acierto_en_controles": {
+  "palabras enteras, sin elegir": 0.94,
+  "palabras enteras, eligiendo la que cabe": 0.96,
+  "partiendo palabras": 0.71
+ },
+ "acierto_sin_el_sobrante": {
+  "palabras enteras, sin elegir": 0.48,
+  "palabras enteras, eligiendo la que cabe": 0.53,
+  "partiendo palabras": 0.78
+ },
+ "predicciones": {
+  "P1": "la regla da más voto a elegir la que cabe que a las otras dos",
+  "P2": "sin mirar el sobrante, da menos voto a partir palabras que a las palabras enteras sin elegir",
+  "P3": "en alguno de los dos bordes, los trozos de dos signos se repiten más que dentro: la medida del lado mejor es mayor que 0"
+ },
+ "que_la_refutaria": "que los trozos de los bordes sean como los de dentro y gane partir palabras",
+ "limite_conocido": "solo se prueba con la receta; quien copia un texto real no puede elegir la palabra, pero sí abreviarla o apretar los signos",
+ "ya_visto": "del libro, las medidas de las pruebas 47, 50, 61 y 62; no la de los trozos de los bordes"
+}
