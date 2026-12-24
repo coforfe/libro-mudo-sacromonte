@@ -157,3 +157,5 @@ prueba	archivo	sha256	fecha	sellado
 59	resultados/prueba_mas_alla_al_registrar.py.txt	b12ca42fbf696a6431c483b20581489c9aeb9ca909484a6d97eb091201320861	2026-12-24T05:54:25+01:00	commit local propio, antes de comprobar
 61	resultados/prueba_ajuste_espacio_prediccion.json	02f3fbfa4c2976be549229f443b711b997ac6f607792d8c91f4295e983205609	2026-12-24T06:09:13+01:00	commit local propio, antes de comprobar
 61	resultados/prueba_ajuste_espacio_al_registrar.py.txt	39557880f33c623eb5ceafc9ab369bf3f970234dc6e129aa23cfcaf81687cfb1	2026-12-24T06:09:13+01:00	commit local propio, antes de comprobar
+60	resultados/prueba_modelos_renglones_prediccion.json	2c3c3a64330aa4b22150494014e9baa2e1b82ad458945fc2d5e610d59eb59e6f	2026-12-24T06:11:48+01:00	commit local propio, antes de comprobar
+60	resultados/prueba_modelos_renglones_al_registrar.py.txt	6a2b833d9c902ba8fee4f855e12969a91739ee1cd3918c55e409d7115940d1e4	2026-12-24T06:11:48+01:00	commit local propio, antes de comprobar

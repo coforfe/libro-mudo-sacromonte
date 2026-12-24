@@ -1,0 +1,17 @@
+{
+ "prueba": 60,
+ "semilla": 20270060,
+ "medida_principal": "voto de una regla entre los dos modelos, con las diez medidas de los renglones",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar": 0.96,
+  "texto real con frases repetidas": 0.97
+ },
+ "predicciones": {
+  "P1": "la regla asigna el libro a la receta: más del 80 % de los votos",
+  "P2": "el libro cabe en la receta y no en los textos reales: al menos el 5 % de los textos de una, y menos del 5 % de los otros, son tan raros como él",
+  "P3": "sin las cuatro medidas de los bordes, la regla sigue dando más a la receta"
+ },
+ "que_la_refutaria": "que el libro caiga entre los textos reales",
+ "limite_conocido": "el ajuste se hizo en la prueba 37, sin mirar los renglones; un texto real con otra manera de repartir los signos entre las letras podría marcar menos los bordes",
+ "ya_visto": "las medidas del libro, en las pruebas 54 y 58: la suma de los bordes, 3.4, queda por debajo de casi todos los textos reales de una primera calibración, así que P1 y P2 no son a ciegas. Aquella calibración no imitaba que un borde se lee peor"
+}
