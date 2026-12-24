@@ -1,0 +1,17 @@
+{
+ "prueba": 75,
+ "semilla": 20270075,
+ "medida_principal": "voto de una regla por la lámina en que se empezó, con ocho diferencias entre recorrer el texto en un sentido y en el otro",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar": 0.698,
+  "texto real con frases repetidas": 0.487
+ },
+ "predicciones": {
+  "P1": "con la receta, la regla no llega al 80 % del voto para ninguna de las dos láminas",
+  "P2": "con los textos reales tampoco",
+  "P3": "las dos reglas votan más por la misma lámina"
+ },
+ "que_la_refutaria": "que las dos reglas voten con claridad por la misma lámina",
+ "limite_conocido": "si la regla acierta los controles poco más de la mitad de las veces, la huella no se ve con este tamaño y el voto no vale; supone que se grabaron una tras otra",
+ "ya_visto": "las pruebas 48, 56 y 68: el parecido entre láminas y cuánto estrena cada cara en los dos sentidos"
+}
