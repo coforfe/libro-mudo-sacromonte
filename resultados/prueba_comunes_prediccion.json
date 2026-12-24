@@ -1,0 +1,17 @@
+{
+ "prueba": 51,
+ "semilla": 20270051,
+ "medida_principal": "voto de una regla entre receta y texto real con fórmulas, según cómo se reparten por las caras los trozos más frecuentes",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar": 0.82,
+  "texto real con fórmulas": 0.92
+ },
+ "predicciones": {
+  "P1": "la regla asigna el libro a la receta",
+  "P2": "los trozos de tres signos más repartidos lo están menos que en los textos reales: por encima de su mediana",
+  "P3": "los más juntos lo están más que en el 95 % de los textos reales"
+ },
+ "que_la_refutaria": "que haya un grupo claro de trozos repartidos por todas las caras, como en los textos reales",
+ "limite_conocido": "los textos reales se escribieron con varios signos por letra, y eso separa las palabras comunes en varias formas",
+ "ya_visto": "las pruebas 26, 38, 41, 44 y 48: el texto cambia de cara a cara; no el reparto de cada trozo"
+}
