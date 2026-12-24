@@ -1,0 +1,19 @@
+{
+ "prueba": 74,
+ "semilla": 20270074,
+ "medida_principal": "voto de una regla entre las cuatro maneras de poner las colas, con las z de las cuatro maneras de barajarlas",
+ "acierto_en_controles": {
+  "la cola es parte de la palabra": 0.93,
+  "la cola depende del signo siguiente": 0.94,
+  "la cola depende del signo anterior": 0.96,
+  "colas al azar": 0.99
+ },
+ "predicciones": {
+  "P1": "la regla da más voto a que la cola sea parte de la palabra que a las otras tres maneras",
+  "P2": "al barajar entre signos con el mismo cuerpo y el mismo signo siguiente, las colas siguen coincidiendo más de lo esperado: z de 2 o más",
+  "P3": "también con los mismos dos vecinos: z de 2 o más"
+ },
+ "que_la_refutaria": "que baste con saber el signo de al lado para explicar las colas",
+ "limite_conocido": "que la cola sea parte de la palabra no dice si distingue letras; también lo sería en palabras inventadas",
+ "ya_visto": "las pruebas 20, 42 y 70: la cola depende de los vecinos, y sin ella las repeticiones no destacan; no esta cuenta"
+}
