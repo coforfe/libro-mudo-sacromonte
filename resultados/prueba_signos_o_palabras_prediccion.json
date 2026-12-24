@@ -1,0 +1,18 @@
+{
+ "prueba": 82,
+ "semilla": 20270082,
+ "medida_principal": "voto de una regla entre los tres casos, con cinco medidas de lo que comparten las láminas",
+ "acierto_en_controles": {
+  "cambian las palabras": 0.98,
+  "cambian los signos y las palabras son fijas": 0.77,
+  "no cambia nada": 0.48
+ },
+ "predicciones": {
+  "P1": "la regla da más voto a que cambien las palabras",
+  "P2": "lo que comparten dos láminas en secuencias de tres signos, descontadas las parejas de cada cara, baja con la distancia más que en el 90 % de los textos con palabras fijas",
+  "P3": "el libro cabe en el caso más votado: al menos el 5 % de sus textos son tan raros como él"
+ },
+ "que_la_refutaria": "que, descontadas las parejas, las láminas lejanas compartan tanto como las seguidas",
+ "limite_conocido": "las palabras, si existen, pueden ser inventadas; descontar las parejas de cada cara quita también parte de lo que deben a las palabras",
+ "ya_visto": "las pruebas 44, 48, 77 y 81; no esta medida"
+}
