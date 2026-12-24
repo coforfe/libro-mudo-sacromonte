@@ -1,0 +1,21 @@
+{
+ "prueba": 58,
+ "semilla": 20270058,
+ "medida_principal": "parte de los signos en que no coinciden las dos lecturas, en los dos últimos de cada lado frente al resto del renglón",
+ "controles": {
+  "un 0 % más de signos sin coincidir en el borde derecho": 0.04,
+  "un 5 % más de signos sin coincidir en el borde derecho": 0.52,
+  "un 10 % más de signos sin coincidir en el borde derecho": 0.93,
+  "un 15 % más de signos sin coincidir en el borde derecho": 1.0,
+  "renglones dibujados, izquierda: fallos en el borde 0.22, en el resto 0.08": 0.009,
+  "renglones dibujados, derecha: fallos en el borde 0.06, en el resto 0.10": 0.884
+ },
+ "predicciones": {
+  "P1": "en el borde derecho las lecturas coinciden menos que en el resto: p de 0.05 o menos",
+  "P2": "en el izquierdo no: p de más de 0.05",
+  "P3": "sin los signos con alguna duda, el borde derecho sigue teniendo signos preferidos: p de 0.05 o menos con la medida de la prueba 50"
+ },
+ "que_la_refutaria": "que las lecturas coincidan igual en los bordes que en el centro: el borde marcado no vendría de leer peor",
+ "limite_conocido": "los dos lectores pueden fallar juntos (prueba 22), y eso no se ve aquí",
+ "ya_visto": "en la prueba 54, que cinco de los siete signos ilegibles caen en el borde derecho"
+}

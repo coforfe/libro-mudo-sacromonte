@@ -151,3 +151,5 @@ prueba	archivo	sha256	fecha	sellado
 54	resultados/prueba_receta_renglones_al_registrar.py.txt	8e35f2c9f5f3a46d86b392712f2759e005f33f69fbe1f886aa5947d109240fff	2026-12-24T05:12:42+01:00	commit local propio, antes de comprobar
 55	resultados/prueba_piezas_cerca_prediccion.json	8ecbd77d8895266a2c5dfe61b2c5b365265ea41ee909ea6365f6a7802b3e1262	2026-12-24T05:12:44+01:00	commit local propio, antes de comprobar
 55	resultados/prueba_piezas_cerca_al_registrar.py.txt	8caeed44dece5a1aeaef319d6a640125f21e6e9943cc0d0704818534e87eb865	2026-12-24T05:12:44+01:00	commit local propio, antes de comprobar
+58	resultados/prueba_lectura_borde_prediccion.json	33a6e26f67bd9149670742bbf46ee840a7ca6af8ada0936f0c7c2dfe3156d1e3	2026-12-24T05:53:16+01:00	commit local propio, antes de comprobar
+58	resultados/prueba_lectura_borde_al_registrar.py.txt	126e7e5c768fc6a7423ced4f3ad5763bfd0c71a1617f4202687f28ce3203e6ea	2026-12-24T05:53:16+01:00	commit local propio, antes de comprobar
