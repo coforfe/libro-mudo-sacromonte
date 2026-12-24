@@ -5,18 +5,19 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 71.
+- Hecho: estudio de viabilidad y pruebas 0 a 76.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
-  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). **Con 22 medidas a la vez el libro queda entre los dos modelos y cabe en ambos (prueba 71).** No demuestra que sea inventado.
+  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). **Con 22 medidas a la vez el libro queda entre los dos modelos y cabe en ambos (prueba 71).** Mezclar palabras reales o inventadas con una u otra manera de repetirlas tampoco lo aclara (prueba 72). No demuestra que sea inventado.
 - **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
 - **Los renglones parecen acabar en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49), aunque al final sobra menos sitio del esperado (pruebas 61 y 62): quizá
   se elegían palabras que cupieran, o se partía alguna (prueba 63). Si hay palabras, serían cortas: de tres o cuatro signos (prueba 67). El borde derecho tiene signos preferidos (prueba 50); allí se lee peor (58), pero al releerlo sigue igual (64). El sentido de la escritura sigue
   sin saberse: el indicio de la prueba 10 no se confirma en otras siete caras (prueba 52). Nada de esto separa lengua de invento (pruebas 53 y 54).
 - **Los trozos repetidos no caen en el mismo lugar del renglón** (prueba 65): no parece una letanía ni una lista con principios iguales. Tampoco se ven frases que se repitan (prueba 69), y siguen saliendo secuencias nuevas hasta la última cara (68).
-- **Las repeticiones y el parecido entre láminas no dependen de juntar dos lecturas** (prueba 66), ni de los signos que se confunden, mientras se mire la cola (prueba 70).
-- **Las láminas seguidas comparten más secuencias que las lejanas** (prueba 48): encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
+- **Las repeticiones y el parecido entre láminas no dependen de juntar dos lecturas** (prueba 66), ni de los signos que se confunden, mientras se mire la cola (prueba 70). **La cola es parte de los trozos que se repiten**, no un adorno (prueba 74).
+- **Las láminas seguidas comparten más secuencias que las lejanas** (prueba 48): encaja con que se grabaran más o menos en el orden conocido, o en el contrario. No se sabe por qué lámina se empezó (prueba 75).
+- **Hacia la mitad del libro cambia el sitio que se da a los signos**, entre las láminas 5 y 6 (prueba 76). Puede ser otra mano, u otro momento de la misma; pesa mucho un solo signo.
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
   ni cambiando la clave en cada cara (prueba 27).
@@ -24,11 +25,11 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
   que distingan signos (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). 3b usa los mismos signos en otra proporción (prueba 46). Copiar lo reciente bastaría para explicarlo (prueba 29).
 - **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados). La versión 5 del
-  protocolo baja algo el error (prueba 36).
+  protocolo baja algo el error (prueba 36). Donde coinciden las dos lecturas quedaría alrededor de un 7 % de errores en el centro del renglón, y más en los bordes (prueba 73).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 72 a 76, al final de «Pruebas».
+- Siguiente: las pruebas 77 a 81, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -2151,22 +2152,152 @@ en los textos reales. Sellada en el commit `3e3e1e1`.
 
 **Límite.** Solo compara dos modelos. Quedar en medio puede querer decir que el libro es otra cosa: por ejemplo, palabras de una lengua repetidas como en un rezo, o un invento distinto de esta receta.
 
-### Pruebas preparadas (72 a 76)
+### Prueba 72 · ¿Qué acerca el libro a la receta: sus palabras o su manera de repetirlas? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_mezclas.py` `analisis/prueba_todo_junto.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270072
+- **Orden:** `python3 -I analisis/prueba_mezclas.py . calibrar ; python3 -I analisis/prueba_mezclas.py . comprobar`
+- **Resultados:** `resultados/prueba_mezclas.csv` `resultados/prueba_mezclas_votos.csv` `resultados/prueba_mezclas_controles.csv` `resultados/prueba_mezclas_calibracion.csv` `resultados/prueba_mezclas_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_mezclas_prediccion.json`
+
+**Antes de mirar.** En la prueba 71 el libro queda entre la receta y los textos reales. Aquí se cruzan sus ingredientes: palabras inventadas o reales, repetidas como en la receta o puestas en el orden de un texto real. Se usan las 22 medidas
+de la prueba 71. La regla acierta entre el 81 y el 96 % de los controles. Predicciones: P1, gana una de las dos mezclas que repiten como la receta; P2, el libro cabe en la de palabras reales repetidas así; P3, esa mezcla recibe más voto que los
+dos modelos de la prueba 71. Sellada en el commit `80136e7`.
+
+**Resultado.** **Ninguna mezcla explica el libro mejor que los modelos de antes.** P2 se cumple; P1 y P3 fallan.
+
+| Palabras | Manera de repetir | Voto | Textos tan raros como el libro |
+|:---:|:---:|:---:|:---:|
+| Inventadas | La de la receta | 34 % | 9 % |
+| Reales | La de la receta | 12 % | 7 % |
+| Inventadas | La de un texto real | 17 % | 37 % |
+| Reales | La de un texto real | 37 % | 25 % |
+
+- El libro cabe en las cuatro, y el voto cambia de ganador según el grupo de medidas que se quite.
+- No se puede decir cuál de los dos ingredientes pesa más.
+
+**Límite.** Las dos mezclas nuevas usan los ajustes de sus modelos de origen, sin ajustarlas al libro, y eso les resta voto.
+
+### Prueba 73 · ¿Cuántos errores quedan donde coinciden las dos lecturas? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_errores_quedan.py`
+- **Semilla:** 20270073
+- **Orden:** `python3 -I analisis/prueba_errores_quedan.py . calibrar ; python3 -I analisis/prueba_errores_quedan.py . comprobar`
+- **Resultados:** `resultados/prueba_errores_quedan.csv` `resultados/prueba_errores_quedan_contradicciones.csv` `resultados/prueba_errores_quedan_calibracion.csv` `resultados/prueba_errores_quedan_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_errores_quedan_prediccion.json`
+
+**Antes de mirar.** Las pruebas usan los signos en que coinciden dos lecturas, pero los lectores pueden fallar juntos. En los renglones dibujados de las pruebas 31 y 36, con cuatro lectores cada uno, se ve cuántas veces falla una pareja que coincide (4,6 %)
+y cuántas la contradice otra pareja que también coincide (2,1 %): 2,2 errores por contradicción. Con esa relación, las contradicciones entre las lecturas antiguas y las de la prueba 64 dan los errores que quedan. Se usan estos dibujos y no los de la
+prueba 22 porque tienen dos parejas de lectores. Ya vistas las contradicciones de la prueba 64. Predicciones: P1, entre un 2 y un 10 % en el centro del renglón; P2, al menos el doble en los dos últimos signos de la derecha; P3, al menos la mitad de las
+contradicciones, entre formas que ya se sabía que se confunden. Sellada en el commit `3db11da`.
+
+**Resultado.** **Queda alrededor de un 7 % de errores en el centro, y más en los bordes.** Se cumplen P1 y P2; P3 falla por poco (10 de 21).
+
+| Sitio | Signos | Contradicciones | Errores que quedarían | Margen (del 5 al 95 %) |
+|---|:---:|:---:|:---:|:---:|
+| Centro | 205 | 7 | 7,5 % | 3 a 17 % |
+| Dos primeros de la izquierda | 67 | 4 | 13 % | 3 a 32 % |
+| Dos últimos de la derecha | 126 | 10 | 17 % | 8 a 37 % |
+
+- En la derecha, la mitad de las contradicciones son la misma: PC frente a PI.
+
+**Límite.** El margen es ancho. Supone que los lectores fallan juntos en las fotos tanto como en los dibujos, y todos son el mismo modelo. Solo una lectura humana puede comprobarlo.
+
+### Prueba 74 · ¿Qué lleva la cola: parte de las palabras o un adorno? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_que_lleva_cola.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270074
+- **Orden:** `python3 -I analisis/prueba_que_lleva_cola.py . calibrar ; python3 -I analisis/prueba_que_lleva_cola.py . comprobar`
+- **Resultados:** `resultados/prueba_que_lleva_cola.csv` `resultados/prueba_que_lleva_cola_votos.csv` `resultados/prueba_que_lleva_cola_controles.csv` `resultados/prueba_que_lleva_cola_calibracion.csv` `resultados/prueba_que_lleva_cola_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_que_lleva_cola_prediccion.json`
+
+**Antes de mirar.** Sin mirar la cola, los trozos repetidos dejan de destacar (prueba 70). Si la cola es parte de la palabra, cuando se repiten tres cuerpos seguidos se repetirán también sus tres colas. Si es un adorno que depende del signo de al lado,
+bastará con conocer los vecinos. Se cuentan las parejas de tríos iguales con las mismas colas, frente a barajar las colas de cuatro maneras. Los controles son cuatro maneras de poner las colas y la regla acierta entre el 93 y el 99 %.
+Predicciones: P1, gana la cola que es parte de la palabra; P2, las colas coinciden más de lo esperado aunque se conozca el signo siguiente (z de 2 o más); P3, también conociendo los dos vecinos. Sellada en el commit `4ec4c25`.
+
+**Resultado.** **La cola es parte de los trozos que se repiten, no un adorno.** Se cumplen las tres.
+
+| Colas barajadas entre signos con el | Coinciden las tres colas | Esperadas | z | z sin la cara 3b |
+|---|:---:|:---:|:---:|:---:|
+| Mismo cuerpo | 1.247 | 765 | 12,6 | 13,1 |
+| Mismo cuerpo y mismo signo siguiente | 1.247 | 903 | 11,3 | 10,2 |
+| Mismo cuerpo y mismo signo anterior | 1.247 | 899 | 11,3 | 9,9 |
+| Mismo cuerpo y mismos vecinos | 1.247 | 1.099 | 6,5 | 5,6 |
+
+- La regla da todo el voto a esa opción, y el libro es un caso normal entre esos textos (el 94 % son tan raros como él o más). Ninguno de los otros controles se le acerca.
+- Explica la prueba 70: al quitar la cola se quita parte de la palabra.
+
+**Límite.** También sería así en palabras inventadas. No dice si la cola distingue unas letras de otras ni qué vale.
+
+### Prueba 75 · ¿Por qué lámina se empezó? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_empezo.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270075
+- **Orden:** `python3 -I analisis/prueba_empezo.py . calibrar ; python3 -I analisis/prueba_empezo.py . comprobar`
+- **Resultados:** `resultados/prueba_empezo.csv` `resultados/prueba_empezo_medidas.csv` `resultados/prueba_empezo_controles.csv` `resultados/prueba_empezo_calibracion.csv` `resultados/prueba_empezo_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_empezo_prediccion.json`
+
+**Antes de mirar.** Quien repite palabras recientes puede dejar una huella distinta hacia delante y hacia atrás. Se escriben textos de los dos modelos empezando por la lámina 3 o por la 8, y una regla vota con ocho diferencias entre los dos sentidos. En los
+controles acierta el 70 % con la receta y el 49 % con los textos reales: ahí no distingue nada. Predicciones: P1 y P2, ninguna lámina llega al 80 % del voto con la receta ni con los textos reales; P3, los dos modelos votan por la misma lámina.
+Sellada en el commit `9bae175`.
+
+**Resultado.** **No se puede saber.** P2 se cumple; P1 y P3 fallan.
+
+| Modelo | Se empezó por la 3 | Se empezó por la 8 | Aciertos en los controles |
+|---|:---:|:---:|:---:|
+| Receta | 82 % | 18 % | 70 % |
+| Texto real | 44 % | 56 % | 49 % |
+
+- Si el libro fuera como la receta, habría un indicio de que se empezó por la lámina 3. Con textos reales la regla no ve nada, y la prueba 71 no decide entre los dos.
+
+**Límite.** Supone que las láminas se grabaron una tras otra.
+
+### Prueba 76 · ¿Es la misma mano en todas las láminas? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_misma_mano.py` `analisis/prueba_misma_mano_repaso.py`
+- **Semilla:** 20270076
+- **Orden:** `python3 -I analisis/prueba_misma_mano.py . calibrar ; python3 -I analisis/prueba_misma_mano.py . comprobar ; python3 -I analisis/prueba_misma_mano_repaso.py .`
+- **Resultados:** `resultados/prueba_misma_mano.csv` `resultados/prueba_misma_mano_calibracion.csv` `resultados/prueba_misma_mano_veredicto.json` `resultados/prueba_misma_mano_repaso.csv` `resultados/prueba_misma_mano_repaso_formas.csv` `resultados/prueba_misma_mano_repaso_caras.csv` `resultados/prueba_misma_mano_repaso_apretadas.csv`
+- **Predicción sellada:** `resultados/prueba_misma_mano_prediccion.json`
+
+**Antes de mirar.** Cada persona da más o menos sitio a cada forma. Se mide cuánto sitio ocupa cada cuerpo en relación con la media de su renglón, para no depender del tamaño de la foto, y se compara con repartir los renglones al azar entre las caras. Con una
+segunda mano fingida en tres láminas, un cambio del 10 % en el sitio de cada forma se detecta el 98 % de las veces, y uno del 5 %, el 49 %; con una sola mano hay un 7 % de falsas alarmas. Predicciones: P1 y P2, ese reparto no cambia entre caras
+ni entre láminas; P3, lo irregular del espacio sí cambia entre caras. Sellada en el commit `23f1ee5`.
+
+**Resultado.** **La manera de repartir el sitio cambia hacia la mitad del libro.** P1 y P2 fallan; P3 se cumple.
+
+| Se comparan | z | p |
+|---|:---:|:---:|
+| Las once caras | 3,9 | 0,0006 |
+| Las seis láminas | 4,6 | 0,0002 |
+| Láminas 3, 4 y 5 frente a 6, 7 y 8 | 7,5 | 0,0002 |
+
+Añadido después de verlo, sin predicción sellada, para buscar una causa más sencilla que dos manos:
+
+- De las diez maneras de partir las seis láminas en tres y tres, esa es la que más separa: z 7,5; la siguiente, 3,8. Aguanta al quitar cualquiera de las once caras (z de 5,8 o más).
+- Dentro de cada mitad no se ven cambios claros (p 0,07 y 0,33).
+- No parece cosa de las lecturas: 3b y 8a se leyeron en la misma tanda, y cada una se parece a su mitad. Una regla que no ha visto la cara acierta la mitad en 10 de las 11 (falla 4b).
+- Las láminas 6 a 8 tienen los signos más separados. Descontándolo, el cambio baja pero sigue (z 4,9).
+- **Pesa mucho un solo signo, LA**, que además sale más del doble de veces en las láminas 3 a 5 (234 y 103). Sin él queda un indicio débil: z 2,2, p 0,03, y la regla acierta 9 de las 11 caras.
+
+**Límite.** No demuestra que hubiera dos manos: una misma persona cambia con el tiempo, con otra herramienta o con otra plancha. Solo se mide el espacio, no el trazo. El cambio podría explicar parte del parecido entre láminas seguidas (prueba 48).
+
+### Pruebas preparadas (77 a 81)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 72 | ¿Qué acerca el libro a la receta: sus palabras o su manera de repetirlas? | Palabras reales repetidas como en la receta; palabras inventadas en el orden de un texto real | Que los dos cambios alejen o acerquen lo mismo | Once caras y textos ya guardados |
-| 73 | ¿Cuántos errores quedan donde coinciden las dos lecturas? | Los renglones dibujados de la prueba 22, donde se conoce la solución | Que las lecturas nuevas de la prueba 64 los contradigan más de lo que dicen los dibujos | Trozos del centro de la prueba 64 |
-| 74 | ¿Qué lleva la cola: parte de las palabras o un adorno? Sin ella los trozos repetidos no destacan (prueba 70) | Colas barajadas entre signos del mismo cuerpo; colas según el signo siguiente | Que barajar las colas no quite repeticiones | Once caras |
-| 75 | ¿Por qué lámina se empezó? Quien repite lo reciente deja una huella distinta hacia delante y hacia atrás | Textos de la receta en el orden de las láminas y en el contrario | Que los controles no se distingan, o que el libro quede en medio | Once caras |
-| 76 | ¿Es la misma mano en todas las láminas? | Caras partidas en dos mitades: tienen que parecerse más entre sí que a otras | Que el espacio y el tamaño de los signos cambien entre láminas más que dentro de una | Posiciones ya medidas y fotos guardadas |
+| 77 | ¿Cambia también el texto hacia la mitad del libro, o va cambiando poco a poco? | Textos que cambian poco a poco y textos con un corte entre las láminas 5 y 6 | Que los controles no se distingan, o que el corte no sea el mejor sitio para partir el libro | Once caras |
+| 78 | ¿Cambia el dibujo de los signos? Se miden en las fotos su alto, su ancho y el grueso del trazo | Renglones de una misma cara repartidos en dos; el mismo signo con otra luz | Que dentro de cada mitad cambie tanto como entre las dos | Fotos guardadas y posiciones |
+| 79 | ¿Distingue palabras la cola? | Textos en que la cola separa dos letras y textos en que es otra manera de escribir la misma | Que los signos con cola y sin ella tengan los mismos vecinos | Once caras |
+| 80 | ¿Encaja mejor un texto real que se repite mucho y cerca, como un rezo? | Textos reales con frases cortas repetidas, ajustados al libro; la receta | Que el libro quede tan lejos de ellos como de los otros | Textos ya guardados |
+| 81 | ¿Aguantan los resultados con los errores que quedan (prueba 73)? | Textos con orden y sin él, con un 7 y un 17 % de errores añadidos | Que con esos errores aparezcan falsas repeticiones o se pierdan las verdaderas | Once caras |
 
 Pendiente de la persona usuaria:
 
 - permiso para descargar la foto del renglón del libro 16, que según su propio texto tiene 22 letras;
-- una lectura humana de unos renglones, y mejor si incluye finales de renglón, que son los que peor se leen (pruebas 58 y 64).
+- una lectura humana de unos renglones, y mejor si incluye finales de renglón, que son los que peor se leen (pruebas 58, 64 y 73).
 
 ## Decisiones
 
@@ -2289,6 +2420,12 @@ python3 -I analisis/prueba_agota.py . comprobar                   # prueba 68, u
 python3 -I analisis/prueba_otra_palabra.py . comprobar            # prueba 69, unos segundos; «calibrar», 1 minuto
 python3 -I analisis/prueba_confundibles.py . comprobar            # prueba 70, unos segundos
 python3 -I analisis/prueba_todo_junto.py . comprobar              # prueba 71, unos segundos; «calibrar», 4 minutos
+python3 -I analisis/prueba_mezclas.py . comprobar                 # prueba 72, unos segundos; «calibrar», 2 minutos, después de «calibrar» de la 71
+python3 -I analisis/prueba_errores_quedan.py . comprobar          # prueba 73, unos segundos
+python3 -I analisis/prueba_que_lleva_cola.py . comprobar          # prueba 74, unos segundos; «calibrar», medio minuto
+python3 -I analisis/prueba_empezo.py . comprobar                  # prueba 75, unos segundos; «calibrar», medio minuto
+python3 -I analisis/prueba_misma_mano.py . comprobar              # prueba 76, unos segundos; necesita las fotos
+python3 -I analisis/prueba_misma_mano_repaso.py .                 # prueba 76, repaso posterior, unos segundos; necesita las fotos
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

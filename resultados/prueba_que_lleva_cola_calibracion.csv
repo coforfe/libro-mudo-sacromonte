@@ -1,0 +1,5 @@
+control,textos,z al barajar: mismo cuerpo,z al barajar: mismo cuerpo y mismo signo siguiente,z al barajar: mismo cuerpo y mismo signo anterior,z al barajar: mismo cuerpo y mismos vecinos,asignado a: la cola es parte de la palabra,asignado a: la cola depende del signo siguiente,asignado a: la cola depende del signo anterior,asignado a: colas al azar
+la cola es parte de la palabra,100,6.8 a 12.4 a 23.8,5.3 a 9.7 a 17.2,5.6 a 9.7 a 17.4,2.3 a 5.3 a 8.9,0.93,0.01,0.02,0.04
+la cola depende del signo siguiente,100,1.6 a 3.8 a 6.4,-1.4 a -0.2 a 1.6,1.9 a 4.1 a 6.9,-1.3 a -0.0 a 1.6,0.0,0.94,0.0,0.06
+la cola depende del signo anterior,100,2.0 a 4.6 a 8.6,2.6 a 5.1 a 10.0,-1.5 a -0.3 a 1.6,-1.9 a -0.4 a 1.6,0.0,0.0,0.96,0.04
+colas al azar,100,-1.5 a -0.2 a 1.6,-1.6 a -0.1 a 1.8,-1.4 a -0.1 a 1.6,-1.4 a 0.0 a 1.8,0.0,0.01,0.0,0.99

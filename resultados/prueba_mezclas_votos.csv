@@ -1,0 +1,5 @@
+mezcla,voto,textos tan raros como el libro,voto sin repeticiones,voto sin renglones,voto sin vocabulario,voto sin orden lejano
+"palabras inventadas, repetidas como en la receta",0.345,0.087,0.707,0.131,0.238,0.256
+"palabras reales, repetidas como en la receta",0.118,0.067,0.056,0.438,0.1,0.1
+"palabras inventadas, en el orden de un texto real",0.171,0.367,0.1,0.093,0.083,0.12
+"palabras reales, en su orden",0.366,0.247,0.136,0.337,0.58,0.524

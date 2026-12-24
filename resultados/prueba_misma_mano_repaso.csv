@@ -1,0 +1,35 @@
+comparación,z,p
+"láminas 3, 4, 5 frente a las demás",7.53,0.0005
+"láminas 3, 4, 6 frente a las demás",-0.27,0.5727
+"láminas 3, 4, 7 frente a las demás",2.14,0.033
+"láminas 3, 4, 8 frente a las demás",0.49,0.2709
+"láminas 3, 5, 6 frente a las demás",1.61,0.0695
+"láminas 3, 5, 7 frente a las demás",0.74,0.2134
+"láminas 3, 5, 8 frente a las demás",3.25,0.0045
+"láminas 3, 6, 7 frente a las demás",3.78,0.0025
+"láminas 3, 6, 8 frente a las demás",0.31,0.3403
+"láminas 3, 7, 8 frente a las demás",2.1,0.0365
+leídas a la vez: 3b y 8a,0.84,0.1899
+leídas a la vez: 6a y 6b,1.57,0.0675
+leídas a la vez: 4a y 5a,0.84,0.1829
+leídas a la vez: 4b y 5b,2.56,0.015
+leídas a la vez: 7a y 7b,0.6,0.2669
+leídas a la vez: 7a y 8b,-0.17,0.5332
+leídas a la vez: 7b y 8b,1.04,0.1524
+"3 a 5 frente a 6 a 8, sin la cara 3b",6.56,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 4a",6.87,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 4b",8.24,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 5a",5.98,0.001
+"3 a 5 frente a 6 a 8, sin la cara 5b",5.98,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 6a",6.34,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 6b",6.49,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 7a",6.74,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 7b",5.85,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 8a",7.46,0.0005
+"3 a 5 frente a 6 a 8, sin la cara 8b",7.32,0.0005
+"3 a 5 frente a 6 a 8, descontando lo apretada que está cada cara",4.92,0.0005
+"solo láminas 3, 4 y 5, unas frente a otras",1.53,0.0745
+"solo láminas 6, 7 y 8, unas frente a otras",0.39,0.3293
+"3 a 5 frente a 6 a 8, sin LA",2.18,0.0275
+"3 a 5 frente a 6 a 8, sin LA, TR",2.91,0.01
+"3 a 5 frente a 6 a 8, sin LA, TR, GR",2.65,0.015

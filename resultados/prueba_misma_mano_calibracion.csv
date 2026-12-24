@@ -1,0 +1,6 @@
+control,ensayos,se detecta en el reparto del sitio,se detecta en la variación del espacio
+una sola mano,200,0.07,0.03
+"otra mano en tres láminas, con un 5 % de diferencia en el sitio de cada forma",200,0.49,0.05
+"otra mano en tres láminas, con un 10 % de diferencia en el sitio de cada forma",200,0.98,0.05
+"otra mano en tres láminas, con un 15 % de diferencia en el sitio de cada forma",200,1.0,0.04
+"otra mano en tres láminas, con un 20 % de diferencia en el sitio de cada forma",200,1.0,0.1

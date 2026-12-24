@@ -46,6 +46,8 @@ descargarlo y abrirlo en el navegador)
   derecho hay signos preferidos (pruebas 50 y 64). No se
   sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
 - **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
+- **Hacia la mitad del libro cambia el sitio que se da a los signos** (prueba 76). Puede ser otra mano, u otro momento de la misma; pesa mucho un solo signo.
+- **La cola de los signos es parte de los trozos que se repiten**, no un adorno (prueba 74).
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
   una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
@@ -64,6 +66,22 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 72 a 76 · 24 de diciembre de 2026
+
+**En una frase:** la cola de los signos forma parte de los trozos que se repiten, y hacia la mitad del libro cambia la manera de repartir el sitio.
+
+- **La cola no es un adorno** (prueba 74). Cuando se repiten tres signos, se repiten también sus colas, mucho más de lo que explican los signos de al lado.
+- **Algo cambia entre las láminas 5 y 6** (prueba 76). El sitio que ocupa cada forma es distinto en las láminas 3 a 5 y en las 6 a 8. No parece cosa de las lecturas, pero pesa mucho un solo signo: sin él queda un indicio débil.
+- **Quedan errores donde coinciden las dos lecturas** (prueba 73): alrededor del 7 % en el centro del renglón y del 17 % en el borde derecho, con un margen ancho.
+- **Mezclar los dos modelos no aclara nada** (prueba 72): el libro cabe igual con palabras reales o inventadas, y con las dos maneras de repetirlas.
+- **No se sabe por qué lámina se empezó** (prueba 75).
+
+**Predicciones que fallaron.** Siete de 15: dos en la 72, una en la 73, dos en la 75 y dos en la 76.
+
+**Lo que no se puede afirmar.** Que lo grabaran dos personas: la misma mano cambia con el tiempo, con otra herramienta o con otra plancha. Tampoco qué vale la cola: en palabras inventadas pasaría lo mismo.
 
 ---
 
@@ -467,14 +485,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 69 | ¿Hay orden más allá de la palabra? | **No se ve con claridad**; tampoco frases que se repitan |
 | 70 | ¿Se mantienen los resultados si se juntan los signos que se confunden? | **Sí**, mientras se mire la cola |
 | 71 | ¿Qué dice todo junto, receta o texto real? | **No decide**: el libro queda entre los dos |
+| 72 | ¿Qué acerca el libro a la receta, sus palabras o su manera de repetirlas? | **No se sabe**: cabe en las cuatro mezclas |
+| 73 | ¿Cuántos errores quedan donde coinciden las dos lecturas? | **Alrededor del 7 %** en el centro del renglón; más en los bordes |
+| 74 | ¿Qué lleva la cola: parte de las palabras o un adorno? | **Parte de los trozos que se repiten** |
+| 75 | ¿Por qué lámina se empezó? | **No se puede saber** con estas medidas |
+| 76 | ¿Es la misma mano en todas las láminas? | **Algo cambia** entre las láminas 5 y 6; no prueba que sean dos manos |
 
 ## Lo siguiente
 
-1. Prueba 72: ver qué acerca el libro a la receta, sus palabras o su manera de repetirlas.
-2. Prueba 73: calcular cuántos errores quedan donde coinciden las dos lecturas.
-3. Prueba 74: averiguar qué lleva la cola de los signos.
-4. Prueba 75: buscar por qué lámina se empezó.
-5. Prueba 76: ver si es la misma mano en todas las láminas.
+1. Prueba 77: ver si el texto también cambia hacia la mitad del libro, o si va cambiando poco a poco.
+2. Prueba 78: medir en las fotos si cambia el dibujo de los signos.
+3. Prueba 79: averiguar si la cola distingue unas palabras de otras.
+4. Prueba 80: probar con textos reales que se repiten mucho y cerca, como un rezo.
+5. Prueba 81: comprobar si los resultados aguantan con los errores que quedan.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -512,7 +535,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

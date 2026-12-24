@@ -46,6 +46,8 @@ and open it in a browser)
   preferred at the right edge (tests 50 and 64). The direction of writing
   is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
 - **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
+- **Around the middle of the book the room given to the signs changes** (test 76). It may be another hand, or the same one at another time; a single sign weighs a lot.
+- **The tail of the signs is part of the pieces that are repeated**, not an ornament (test 74).
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
   (test 24), nor with a different key for each side (test 27).
@@ -64,6 +66,22 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 72 to 76 · 24 December 2026
+
+**In one sentence:** the tail of the signs is part of the pieces that are repeated, and around the middle of the book the way of sharing out the room changes.
+
+- **The tail is not an ornament** (test 74). When three signs are repeated, so are their tails, far more than the neighbouring signs explain.
+- **Something changes between sheets 5 and 6** (test 76). The room each shape takes differs between sheets 3 to 5 and sheets 6 to 8. It does not seem to come from the readings, but a single sign weighs a lot: without it only a weak hint remains.
+- **Errors remain where the two readings agree** (test 73): around 7% in the middle of the line and 17% at the right edge, with a wide margin.
+- **Mixing the two models clarifies nothing** (test 72): the book fits equally with real or made-up words, and with both ways of repeating them.
+- **We do not know which sheet was engraved first** (test 75).
+
+**Predictions that failed.** Seven of 15: two in test 72, one in test 73, two in test 75 and two in test 76.
+
+**What cannot be claimed.** That two people engraved it: the same hand changes with time, with another tool or with another plate. Nor what the tail stands for: the same would happen in made-up words.
 
 ---
 
@@ -472,14 +490,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 69 | Is there order beyond the word? | **Not clearly**; no repeated phrases either |
 | 70 | Do the results hold if the signs that get confused are merged? | **Yes**, as long as the tail is taken into account |
 | 71 | What does everything together say, recipe or real text? | **It does not decide**: the book falls between the two |
+| 72 | What brings the book close to the recipe, its words or its way of repeating them? | **Not known**: it fits in all four mixtures |
+| 73 | How many errors remain where the two readings agree? | **Around 7%** in the middle of the line; more at the edges |
+| 74 | What does the tail carry: part of the words or an ornament? | **Part of the pieces that are repeated** |
+| 75 | Which sheet was engraved first? | **Cannot be known** with these measures |
+| 76 | Is it the same hand on all the sheets? | **Something changes** between sheets 5 and 6; it does not prove two hands |
 
 ## What comes next
 
-1. Test 72: see what brings the book close to the recipe, its words or its way of repeating them.
-2. Test 73: work out how many errors remain where the two readings agree.
-3. Test 74: find out what the tail of the signs carries.
-4. Test 75: look for which sheet was engraved first.
-5. Test 76: see whether the same hand made all the sheets.
+1. Test 77: see whether the text also changes around the middle of the book, or changes little by little.
+2. Test 78: measure on the photographs whether the drawing of the signs changes.
+3. Test 79: find out whether the tail tells some words from others.
+4. Test 80: try real texts that repeat themselves a lot and close by, such as a prayer.
+5. Test 81: check whether the results hold with the errors that remain.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -520,7 +543,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

@@ -1,0 +1,5 @@
+control,textos,"asignado a: palabras inventadas, repetidas como en la receta","asignado a: palabras reales, repetidas como en la receta","asignado a: palabras inventadas, en el orden de un texto real","asignado a: palabras reales, en su orden"
+"palabras inventadas, repetidas como en la receta",150,0.96,0.03,0.01,0.0
+"palabras reales, repetidas como en la receta",150,0.03,0.91,0.0,0.06
+"palabras inventadas, en el orden de un texto real",150,0.14,0.04,0.81,0.01
+"palabras reales, en su orden",150,0.01,0.14,0.03,0.81

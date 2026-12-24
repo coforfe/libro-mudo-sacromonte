@@ -1,0 +1,9 @@
+caras,colas barajadas entre signos con el,parejas de tríos con las mismas colas,esperadas,z,textos con z igual o mayor: la cola es parte de la palabra,textos con z igual o mayor: la cola depende del signo siguiente,textos con z igual o mayor: la cola depende del signo anterior,textos con z igual o mayor: colas al azar
+once caras,mismo cuerpo,1247,764.6,12.64,0.47,0.0,0.0,0.0
+once caras,mismo cuerpo y mismo signo siguiente,1247,902.5,11.25,0.42,0.0,0.0,0.0
+once caras,mismo cuerpo y mismo signo anterior,1247,899.3,11.28,0.4,0.0,0.0,0.0
+once caras,mismo cuerpo y mismos vecinos,1247,1098.8,6.47,0.28,0.0,0.0,0.0
+sin 3b,mismo cuerpo,900,542.2,13.12,0.46,0.0,0.0,0.0
+sin 3b,mismo cuerpo y mismo signo siguiente,900,644.9,10.18,0.47,0.0,0.05,0.0
+sin 3b,mismo cuerpo y mismo signo anterior,900,646.5,9.89,0.47,0.01,0.0,0.0
+sin 3b,mismo cuerpo y mismos vecinos,900,804.2,5.57,0.46,0.0,0.0,0.0
