@@ -1,0 +1,18 @@
+{
+ "prueba": 53,
+ "semilla": 20270053,
+ "medida_principal": "si los signos del borde de unos renglones predicen los de otros, al principio y al final; y a cuál de los dos extremos se parece el borde derecho del libro",
+ "acierto_en_controles": {
+  "árabe": 0.41,
+  "castellano": 0.72,
+  "latín": 0.92
+ },
+ "predicciones": {
+  "P1": "en italiano, catalán y hebreo también se marca más el final que el principio: en más de la mitad de los textos de cada una",
+  "P2": "con las seis lenguas, es al menos 3 veces más probable que el borde derecho del libro sea el final de las palabras que el principio",
+  "P3": "en las palabras inventadas ningún extremo se marca más: el final gana en entre el 40 y el 60 % de los textos"
+ },
+ "que_la_refutaria": "que en unas lenguas se marque más el final y en otras el principio",
+ "limite_conocido": "si las palabras son inventadas, esto no dice nada del sentido de la escritura",
+ "ya_visto": "en la prueba 50, los dos bordes del libro, y que en árabe, castellano y latín juntos se marca algo más el final. No las otras tres lenguas"
+}
