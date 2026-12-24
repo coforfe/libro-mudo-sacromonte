@@ -1,0 +1,14 @@
+{
+ "prueba": 62,
+ "semilla": 20270062,
+ "medida_principal": "parte de los renglones que parte una palabra, estimada con los 60 textos más parecidos al libro en las dos medidas de la escritura",
+ "error_al_recuperarla": 0.141,
+ "predicciones": {
+  "P1": "según la escritura, menos de la mitad de los renglones parte una palabra: mediana menor de 0.5, juntando los dos modelos",
+  "P2": "de esos 60 textos, menos del 5 % tiene un sitio sobrante que varíe tan poco como el del libro: las dos pruebas no casan con una sola q",
+  "P3": "en la receta es mayor que en los textos reales la parte de textos que casan las dos cosas"
+ },
+ "que_la_refutaria": "que ninguna proporción dé a la vez los cortes de la 47 y el sobrante de la 61, o que la escritura diga que se parten casi todos",
+ "limite_conocido": "el sobrante del libro incluye lo que varía por colocar los renglones a ojo, así que es un máximo; los largos de palabra son los de los modelos, y si las palabras del libro son más cortas sobraría menos sin partir ninguna",
+ "ya_visto": "las medidas del libro en las pruebas 47, 57 y 61; no con estos textos de comparación"
+}

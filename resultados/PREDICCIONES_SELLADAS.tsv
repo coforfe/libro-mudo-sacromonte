@@ -163,3 +163,5 @@ prueba	archivo	sha256	fecha	sellado
 57	resultados/prueba_antiguas_al_registrar.py.txt	cda9d022e2610a8f59773920d93e15b36f1ffa85b343706a25a109289dbe8d3f	2026-12-24T06:23:11+01:00	commit local propio, antes de comprobar
 64	resultados/prueba_releer_bordes_prediccion.json	25676449a3cfc355bc43d3915d798e6313d91d97196446cd3a57e994dc0da890	2026-12-24T07:30:20+01:00	commit local propio, antes de comprobar
 64	resultados/prueba_releer_bordes_al_registrar.py.txt	db11eb464acc7aa24a95552bef7391591c2de12939aac65efb6e7dd963a4061d	2026-12-24T07:30:20+01:00	commit local propio, antes de comprobar
+62	resultados/prueba_partidas_prediccion.json	1293ed029699b5f8f6d7035f3bd3e236b832adc1f8da31f8a4182b86bdda9e39	2026-12-24T07:35:13+01:00	commit local propio, antes de comprobar
+62	resultados/prueba_partidas_al_registrar.py.txt	c42c7fca9db78bd107175d148216aabd98553e618b47f975ee2821d02512c66d	2026-12-24T07:35:13+01:00	commit local propio, antes de comprobar
