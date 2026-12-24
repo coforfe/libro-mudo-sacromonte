@@ -92,3 +92,7 @@ prueba	archivo	sha256	fecha	sellado
 29	resultados/prueba_receta_prediccion.json	11a6ecbc7e0522d2a7924e50e44f3a6ee02549d804d58ad5258806a37834e994	2026-12-24T01:12:05+01:00	commit local propio, antes de comprobar
 29	resultados/prueba_receta_al_registrar.py.txt	4ccb369367098a2c91dfedd774be0ba155a92054912c6f78df0f441f810cbfea	2026-12-24T01:12:05+01:00	commit local propio, antes de comprobar
 29	resultados/prueba_receta_calibracion.csv	adc959106236c329e942070b3a396fcfdbbf85e620572ad6e55a84ebc05ae548	2026-12-24T01:12:05+01:00	commit local propio, antes de comprobar
+36	resultados/prueba_protocolo5_prediccion.json	c4cd6067273141caf850c7d78c2b2e7c44640c72754cc10a090950401dbd4841	2026-12-24T02:02:28+01:00	commit local propio, antes de comprobar
+36	resultados/prueba_protocolo5_al_registrar.py.txt	be0cf375380aab42defba7fa7c1b1f275342ae67ce3e341bc5a3408b9328f922	2026-12-24T02:02:28+01:00	commit local propio, antes de comprobar
+36	resultados/prueba_protocolo5_solucion.csv	dfbd0229b1c7a108a94612cd7ad749fe963471d58fb14a3f5adf871604c0439d	2026-12-24T02:02:28+01:00	commit local propio, antes de comprobar
+36	resultados/prueba_protocolo5_renglones.csv	f1756eb6e40681249cfd90d20d2c3e0f71af67156d8f3f287c1f2bd9e06da649	2026-12-24T02:02:28+01:00	commit local propio, antes de comprobar

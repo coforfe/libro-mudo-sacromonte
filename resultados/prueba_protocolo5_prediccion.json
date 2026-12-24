@@ -1,0 +1,13 @@
+{
+ "prueba": 36,
+ "semilla": 20270036,
+ "medida_principal": "parte de los signos con la forma (cuerpo y cola) mal leída, no vista o de más; media de los dos lectores de cada versión, renglón a renglón",
+ "predicciones": {
+  "P1": "el error medio con la versión 5 es menor que con la versión 3, con p de 0.05 o menos al cambiar de signo las diferencias de los doce renglones",
+  "P2": "las confusiones entre UN y HI no pasan de cinco con la versión 5",
+  "P3": "los puntos mal contados bajan, como en la prueba 31"
+ },
+ "que_la_refutaria": "que el error no baje",
+ "limite_conocido": "los dibujos siguen el protocolo; que baje el error en ellos no asegura que baje igual en las fotos. La mitad de los signos son de los difíciles",
+ "ya_visto": "los errores de las pruebas 22 y 31, de los que salen las reglas; ninguna lectura de estos renglones"
+}
