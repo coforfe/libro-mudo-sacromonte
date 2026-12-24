@@ -1,0 +1,17 @@
+{
+ "prueba": 68,
+ "semilla": 20270068,
+ "medida_principal": "voto de una regla entre los dos modelos con las secuencias distintas y las que se estrenan en las últimas caras",
+ "acierto_en_controles": {
+  "receta que repite sin cambiar": 0.79,
+  "texto real con frases repetidas": 0.63
+ },
+ "predicciones": {
+  "P1": "el libro cabe entre los textos de la receta: al menos el 5 % están tan lejos de su centro como él",
+  "P2": "la regla no decide: ningún modelo pasa del 80 % del voto",
+  "P3": "en las tres últimas caras estrena menos secuencias de tres signos que la mitad de los textos reales"
+ },
+ "que_la_refutaria": "que el libro no quepa en la receta, o que la regla decida con claridad",
+ "limite_conocido": "los dos modelos se ajustaron a medidas de repetición del libro, así que las secuencias distintas no son del todo nuevas; lo nuevo es cómo se reparten por las caras",
+ "ya_visto": "las pruebas 26, 37, 44 y 51: el vocabulario cambia de una cara a otra; no cuántas secuencias estrena cada una. En los controles, la receta estrena más que los textos reales, al revés de lo que se suponía al preparar la prueba"
+}
