@@ -1,0 +1,18 @@
+{
+ "prueba": 50,
+ "semilla": 20270050,
+ "medida_principal": "si los signos del borde de cada renglón son los que prefieren los bordes de los demás renglones, o los extremos de los trozos repetidos",
+ "alguna_detectada_en_controles": {
+  "texto real, renglones que no parten palabras": 0.95,
+  "palabras inventadas, sin partirlas": 0.52,
+  "texto real, renglones cortados en cualquier sitio": 0.08
+ },
+ "predicciones": {
+  "P1": "hay signos que prefieren algún extremo: p de 0.05/4 o menos en alguna de las cuatro medidas",
+  "P2": "en el borde derecho, los demás renglones aciertan qué signos salen: p de 0.05 o menos",
+  "P3": "los trozos repetidos también aciertan en algún borde: p de 0.05 o menos"
+ },
+ "que_la_refutaria": "que los signos de los bordes de unos renglones no sean los de los otros",
+ "limite_conocido": "no separa lengua de invento: las palabras inventadas también pueden tenerlos. Y un signo puede evitar el borde por falta de sitio",
+ "ya_visto": "las pruebas 34 y 42: en el borde derecho los signos son algo distintos y falta LA; no si se repite de unos renglones a otros. Un primer diseño se descartó con los controles"
+}
