@@ -1,0 +1,13 @@
+control,medida,textos,z_5,z_mediana,z_95,detectado
+un solo texto seguido,"signos, a 4 y 6 frente a 3 y 5",60,-1.47,0.13,1.56,0.03
+un solo texto seguido,"secuencias, a 4 y 6 frente a 3 y 5",60,-1.91,-0.33,0.74,0.0
+un solo texto seguido,secuencias al revés entre pares e impares,60,-1.52,0.23,1.64,0.05
+dos lenguas en renglones alternos,"signos, a 4 y 6 frente a 3 y 5",60,0.34,2.55,4.79,0.75
+dos lenguas en renglones alternos,"secuencias, a 4 y 6 frente a 3 y 5",60,0.27,1.67,3.6,0.5
+dos lenguas en renglones alternos,secuencias al revés entre pares e impares,60,-2.06,-0.46,0.85,0.02
+dos libros en renglones alternos,"signos, a 4 y 6 frente a 3 y 5",60,-0.64,0.87,2.8,0.38
+dos libros en renglones alternos,"secuencias, a 4 y 6 frente a 3 y 5",60,-0.81,0.69,2.63,0.15
+dos libros en renglones alternos,secuencias al revés entre pares e impares,60,-2.07,0.15,1.5,0.03
+sentido que cambia en cada renglón,"signos, a 4 y 6 frente a 3 y 5",60,-1.08,0.28,1.8,0.08
+sentido que cambia en cada renglón,"secuencias, a 4 y 6 frente a 3 y 5",60,0.94,2.4,3.82,0.73
+sentido que cambia en cada renglón,secuencias al revés entre pares e impares,60,2.9,4.2,5.75,1.0

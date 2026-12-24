@@ -99,3 +99,6 @@ prueba	archivo	sha256	fecha	sellado
 34	resultados/prueba_bordes_prediccion.json	73bbffb5cb508dce541d811cf1672ac6a1ad26bde646fd7adb45f42ad2b19d75	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
 34	resultados/prueba_bordes_al_registrar.py.txt	88d72c9d83c1b684236931e82f102a4260dd4356a443484e4dc527cc1a2a5590	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
 34	resultados/prueba_bordes_calibracion.csv	2d05f593cf9bc586707043147f07eef32e1d8bafe1154c21eaf840c0d6059bb0	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
+35	resultados/prueba_alternos_prediccion.json	35555f7ce650a535d2d19908d9d894d43aaab369e1d71fc597cb6bad080d1a23	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
+35	resultados/prueba_alternos_al_registrar.py.txt	265df2ea0630a211b99c6d01d9c90926ad572d199070220d204a99e3a0808639	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar
+35	resultados/prueba_alternos_calibracion.csv	b17005d89997ab473d5423b0dd56407f64fbe366641e49c250df7249a6a21210	2026-12-24T02:06:26+01:00	commit local propio, antes de comprobar

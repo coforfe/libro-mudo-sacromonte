@@ -1,0 +1,13 @@
+{
+ "prueba": 35,
+ "semilla": 20270035,
+ "medida_principal": "parecido entre renglones a cuatro y a seis de distancia, menos el de los que están a tres y a cinco, frente a desordenar los renglones de cada cara",
+ "predicciones": {
+  "P1": "no hay alternancia en los signos: p por encima de 0.05",
+  "P2": "ni en las secuencias: p por encima de 0.05",
+  "P3": "el sentido no cambia de un renglón a otro: p por encima de 0.05"
+ },
+ "que_la_refutaria": "que los renglones a cuatro y a seis se parezcan claramente más que los que están a tres y a cinco",
+ "limite_conocido": "cada cara tiene entre 7 y 10 renglones: hay pocas parejas a seis de distancia",
+ "ya_visto": "la prueba 28: el parecido a uno y a dos renglones; no el de tres en adelante"
+}
