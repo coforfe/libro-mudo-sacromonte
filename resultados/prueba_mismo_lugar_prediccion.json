@@ -1,0 +1,21 @@
+{
+ "prueba": 65,
+ "semilla": 20270065,
+ "medida_principal": "parejas de secuencias iguales de tres signos que caen en el mismo sitio del renglón, frente a textos de los dos modelos sin fórmulas",
+ "detectado_en_controles": {
+  "receta, sin lugar fijo": 0.042,
+  "texto real, sin lugar fijo": 0.042,
+  "receta, uno de cada seis renglones empieza con una fórmula": 0.392,
+  "receta, uno de cada tres": 0.9,
+  "texto real, uno de cada seis": 0.133,
+  "texto real, uno de cada tres": 0.692
+ },
+ "predicciones": {
+  "P1": "no caen en el mismo sitio más que en los textos sin fórmulas de ninguno de los dos modelos: p de más de 0.05 en los dos",
+  "P2": "tampoco sin 3b: p de más de 0.05 en los dos",
+  "P3": "en renglones seguidos no coinciden más que en la mitad de los textos sin fórmulas de la receta"
+ },
+ "que_la_refutaria": "que los trozos repetidos caigan en el mismo sitio más que al azar",
+ "limite_conocido": "una fórmula en uno de cada seis renglones se escaparía casi siempre, y en uno de cada tres, a veces; no se sabe por qué lado empieza el renglón, y por eso se miran los dos",
+ "ya_visto": "las pruebas 13, 50 y 59, sobre los signos de los bordes y los trozos repetidos; nunca el sitio de los trozos"
+}
