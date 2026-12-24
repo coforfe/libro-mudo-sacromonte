@@ -221,3 +221,5 @@ prueba	archivo	sha256	fecha	sellado
 91	resultados/prueba_cansancio_al_registrar.py.txt	d589c3b7770f7c5cffab975ed3e083d4966b66f925e82f08b9f155835b0854c9	2026-12-24T10:11:58+01:00	commit local propio, antes de comprobar
 88	resultados/prueba_clave_contada_prediccion.json	5fe705289de1f1a2c474a1ba4d51f22674a4b9dfcbe55cdf58572099b92e77f6	2026-12-24T10:16:12+01:00	commit local propio, antes de comprobar
 88	resultados/prueba_clave_contada_al_registrar.py.txt	ca3ea3cb0fd1c2f8d3a787da5ac022f2b7296bf3869b360c6fc906028e2d758f	2026-12-24T10:16:12+01:00	commit local propio, antes de comprobar
+92	resultados/prueba_letra_legible_prediccion.json	cde05f977ec309cbbc076f43433c2fea341fc1cc56b75f01557bbcfa3cf5eab9	2026-12-24T12:30:41+01:00	commit local propio, antes de comprobar
+92	resultados/prueba_letra_legible_al_registrar.py.txt	cb0a384b92aa11aac3bdb9915b1eea8e7d9cbd673f15b5960d098a08cb0cb9cb	2026-12-24T12:30:41+01:00	commit local propio, antes de comprobar

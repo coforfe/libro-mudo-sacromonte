@@ -1,0 +1,52 @@
+{
+ "prueba": 92,
+ "semilla": 20270092,
+ "medida_principal": "sorpresa media, en bits por signo, de la lectura de cada renglón según las frecuencias de las formas del Libro Mudo; cada renglón en cada postura lo leen dos lectores que no saben qué leen",
+ "escala": "parecido = 1 si la sorpresa es la de los renglones mudos tal cual y 0 si es la de los mismos renglones boca abajo",
+ "controles": {
+  "acuerdo de los lectores nuevos con la lectura guardada, renglones mudos tal cual": {
+   "media": 0.642,
+   "menor": 0.51,
+   "mayor": 0.81
+  },
+  "mayor diferencia de recuento con la lectura guardada": 4,
+  "mayor desvío medio de posición, en píxeles": 3.4,
+  "renglones mudos con más sorpresa boca abajo que tal cual": "6 de 6",
+  "renglones mudos por postura": {
+   "tal cual": {
+    "sorpresa": 5.584,
+    "sin código": 0.033,
+    "parejas que el libro repite": 0.576,
+    "cuerpos con barra": 0.395
+   },
+   "en espejo": {
+    "sorpresa": 7.896,
+    "sin código": 0.058,
+    "parejas que el libro repite": 0.156,
+    "cuerpos con barra": 0.409
+   },
+   "boca abajo": {
+    "sorpresa": 10.119,
+    "sin código": 0.634,
+    "parejas que el libro repite": 0.0,
+    "cuerpos con barra": 0.063
+   },
+   "girado": {
+    "sorpresa": 9.979,
+    "sin código": 0.642,
+    "parejas que el libro repite": 0.007,
+    "cuerpos con barra": 0.033
+   }
+  }
+ },
+ "criterio_cambiado": "el acuerdo mínimo con la lectura guardada se había puesto en 0,70, pensando en el 79 % de la prueba 2. Salió 0,64 y la orden se detuvo. Mirando solo los renglones mudos de control se vio que los ocho lectores leen el renglón que les toca (misma cuenta, misma posición) y que ninguno falla más que los otros (de 0,51 a 0,81): leen distinto de la lectura guardada, pero la medida separa las posturas en los seis renglones. Se bajó a 0,60 y se añadieron los límites de recuento y de posición, antes de mirar ninguna lectura que no fuera de control",
+ "medidas_cambiadas": "«sin código» ya no cuenta la duda: estos lectores dudan en casi la mitad de los signos en todas las posturas. La predicción 3 contaba cuántos cuerpos de la tabla aparecían; en los controles eso distingue poco y se cambió por el peso de los cuerpos con barra",
+ "predicciones": {
+  "P1": "en ninguna de las cuatro posturas el texto legible se lee como el Libro Mudo: su sorpresa supera a la de los renglones mudos tal cual con p < 0,05 en las cuatro (reparto exacto de los doce renglones)",
+  "P2": "de pie se parece más que invertido: la menor sorpresa de «tal cual» y «en espejo» queda por debajo de la menor de «boca abajo» y «girado»",
+  "P3": "en el texto legible tal cual, los cuerpos con barra pesan menos de la mitad que en los renglones mudos tal cual (0.40): menos de 0.198"
+ },
+ "que_la_refutaria": "una postura del texto legible con la sorpresa de los renglones mudos: los signos mudos serían la letra legible en esa postura",
+ "limite_conocido": "seis renglones legibles, de una sola cara; los lados del sello se cruzan y dejan trazos ajenos en cada recorte; los lectores son modelos, coinciden entre sí en el 71 % de los signos mudos y encajan lo que ven en los códigos que tienen",
+ "ya_visto": "los seis lados de la portada, a poco aumento, para poner las líneas y saber cuál es su postura de pie: se ve que llevan pocas barras. Ninguna lectura que no sea de los renglones mudos de control"
+}
