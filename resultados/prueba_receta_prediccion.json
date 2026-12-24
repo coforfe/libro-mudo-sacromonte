@@ -1,0 +1,19 @@
+{
+ "prueba": 29,
+ "semilla": 20270029,
+ "medida_principal": "25 medidas del texto a la vez, frente a 160 textos nuevos hechos con los ajustes de la receta que más se parecen",
+ "criterio": "la receta imita un texto si al menos el 5 % de los textos nuevos son tan raros como él en el conjunto de las medidas",
+ "controles_imitados": {
+  "hecho con la receta": 1.0,
+  "un solo texto seguido": 1.0,
+  "un libro distinto en cada cara": 0.9
+ },
+ "predicciones": {
+  "P1": "la receta completa imita al libro",
+  "P2": "sin cambiar de cara a cara, no lo imita",
+  "P3": "sin copiar palabras, no lo imita"
+ },
+ "que_la_refutaria": "que el libro destaque entre los textos de la receta completa: haría falta otro tipo de invento, o una lengua",
+ "limite_conocido": "la receta también imita casi todos los textos reales de control: que imite al libro no diría que sea inventado, solo que estas medidas no lo descartan",
+ "ya_visto": "los valores del libro en casi todas las medidas, en las pruebas 12, 20, 25, 26 y 28; la receta se escribió sabiéndolos"
+}
