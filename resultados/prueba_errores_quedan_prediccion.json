@@ -1,0 +1,14 @@
+{
+ "prueba": 73,
+ "semilla": 20270073,
+ "medida_principal": "errores que quedan en los signos del centro del renglón en que coinciden las dos lecturas",
+ "errores_por_contradiccion_en_los_dibujos": 2.18,
+ "predicciones": {
+  "P1": "en el centro de los renglones quedan entre un 2 y un 10 % de errores (valor central)",
+  "P2": "en los dos últimos signos de la derecha quedan al menos el doble que en el centro",
+  "P3": "al menos la mitad de las contradicciones son entre formas que ya se sabía que se confunden (los grupos de la prueba 70)"
+ },
+ "que_la_refutaria": "que las lecturas nuevas contradigan a las antiguas mucho más de lo que dicen los dibujos",
+ "limite_conocido": "todos los lectores son el mismo modelo, y supone que se equivocan juntos en las fotos tanto como en los dibujos; una persona podría ver errores que aquí no se notan",
+ "ya_visto": "la prueba 64: las lecturas nuevas contradicen a las antiguas en el 3 % de los signos del centro en que coinciden las dos parejas y en el 8 % de los del borde derecho"
+}
