@@ -1,0 +1,23 @@
+{
+ "prueba": 67,
+ "semilla": 20270067,
+ "medida_principal": "largo medio de las palabras en los 30 textos de cada modelo más parecidos al libro en cinco medidas, con renglones que nunca parten una palabra",
+ "error_medio_y_cobertura": {
+  "receta que repite sin cambiar": [
+   0.56,
+   0.93
+  ],
+  "texto real con frases repetidas": [
+   0.66,
+   0.93
+  ]
+ },
+ "predicciones": {
+  "P1": "en la receta, el largo medio estimado (mediana) está entre 2 y 4 signos",
+  "P2": "en los textos reales también es menor de 4",
+  "P3": "con ese largo el libro cabe entre los textos de la receta: al menos el 5 % de los 60 textos de largo más cercano está tan lejos de su centro como el libro"
+ },
+ "que_la_refutaria": "que ningún largo dé a la vez los cortes, el sobrante y las repeticiones",
+ "limite_conocido": "supone que ninguna palabra se parte ni se elige para que quepa; si se hacía, las palabras podrían ser más largas. En los textos reales la unidad corta es un trozo de palabra",
+ "ya_visto": "las cinco medidas del libro (pruebas 59, 61 y 62); no estos textos"
+}
