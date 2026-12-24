@@ -1,0 +1,19 @@
+{
+ "prueba": 79,
+ "semilla": 20270079,
+ "medida_principal": "voto de una regla entre las tres maneras, con cuatro z de la información entre la cola y sus vecinos, contando cada trozo una vez",
+ "acierto_en_controles": {
+  "la cola hace otro signo": 0.79,
+  "la cola es costumbre de cada palabra": 0.96,
+  "la cola depende de un vecino": 0.88
+ },
+ "predicciones": {
+  "P1": "la regla da más voto a que la cola haga otro signo",
+  "P2": "la suma de las cuatro z supera la del 95 % de los textos en que la cola es costumbre de cada palabra",
+  "P3": "sin la cara 3b, la regla también da más voto a que la cola haga otro signo"
+ },
+ "que_la_refutaria": "que, contando cada trozo una vez, la cola no diga nada de sus vecinos",
+ "cambio_antes_de_sellar": "las predicciones P2 y P3 pedían z de 3 y de 2; los controles mostraron que ni los textos en que la cola hace otro signo suelen llegar",
+ "limite_conocido": "que la cola haga otro signo no dice qué valor tiene; en una escritura inventada también puede haber signos distintos",
+ "ya_visto": "las pruebas 20, 42 y 74, que cuentan también los trozos repetidos"
+}
