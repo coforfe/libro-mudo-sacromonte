@@ -2,8 +2,8 @@
 
 **English** · [Español](README.es.md)
 
-> **Status: all eleven sides with text transcribed. It looks more like a language than like the made-up texts we have tried, but no simple
-> key fits it.** Nothing has been read or deciphered.
+> **Status: all eleven sides with text transcribed. It follows rules and repeats pieces like words, but no simple key fits it, and it is not
+> known whether it is a language or made up.** Nothing has been read or deciphered.
 
 **[Introduction: what the Mute Book is, who has tried to read it, and where things stand](informes/intro_en.html)** (HTML: download it
 and open it in a browser)

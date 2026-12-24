@@ -2,8 +2,8 @@
 
 [English](README.md) · **Español**
 
-> **Estado: transcritas las once caras con texto. Se parece a una lengua más que a los inventos que hemos probado, pero no encaja en él
-> ninguna clave sencilla.** Nada está leído ni descifrado.
+> **Estado: transcritas las once caras con texto. Sigue reglas y repite trozos como palabras, pero no encaja en él
+> ninguna clave sencilla y no se sabe si es una lengua o un invento.** Nada está leído ni descifrado.
 
 **[Introducción: qué es el Libro Mudo, quién ha intentado leerlo y dónde estamos](informes/intro_es.html)** (HTML: hay que
 descargarlo y abrirlo en el navegador)
