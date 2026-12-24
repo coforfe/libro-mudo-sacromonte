@@ -1,13 +1,20 @@
 {
- "prueba": 10,
- "semilla": 20270010,
- "medida_principal": "distancia entre signos en el quinto derecho menos en el quinto izquierdo de cada renglón, descontando lo que ocupa cada forma",
- "predicciones": {
-  "P1": "no se ven signos más apretados en ningún lado: p mayor que 0.01",
-  "P2": "el hueco entre el borde y el primer signo es mayor a la izquierda que a la derecha: p de 0.01 o menos",
-  "P3": "ese hueco es también más desigual a la izquierda"
+ "prueba": 47,
+ "semilla": 20270047,
+ "medida_principal": "voto de una regla con cuatro medidas de la unión de los renglones, dos por cada sentido",
+ "acierto_en_controles": {
+  "de izquierda a derecha, texto real": 0.97,
+  "de izquierda a derecha, palabras inventadas": 1.0,
+  "de derecha a izquierda, texto real": 1.0,
+  "de derecha a izquierda, palabras inventadas": 1.0,
+  "renglones que acaban en final de palabra, texto real": 1.0
  },
- "lectura_fijada_de_antemano": "apretados a la izquierda, o hueco mayor y más desigual a la izquierda, apoya que se grabó de derecha a izquierda; lo contrario, de izquierda a derecha",
- "que_la_refutaria": "ninguna diferencia entre lados, o señales que se contradigan: el sentido seguiría sin saberse",
- "ya_visto": "las fotos, incluidos los huecos a la izquierda de varios renglones de 4a y 5a; ninguna medida"
+ "predicciones": {
+  "P1": "la regla asigna el libro a la escritura de derecha a izquierda",
+  "P2": "la pareja de la unión es mejor que al azar de derecha a izquierda: p de 0.05 o menos",
+  "P3": "de derecha a izquierda, el corte en la unión es menor que de izquierda a derecha"
+ },
+ "que_la_refutaria": "que el corte sea igual en los dos sentidos: los renglones acabarían en final de palabra",
+ "limite_conocido": "supone que cada renglón sigue en el de debajo y que el texto no se interrumpe",
+ "ya_visto": "la prueba 45: el corte de izquierda a derecha es de 0.27. Nada de derecha a izquierda"
 }
