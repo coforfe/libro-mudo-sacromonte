@@ -39,8 +39,8 @@ and open it in a browser)
   stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
   once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
   book and with repeated phrases (test 32). This does not prove that it is made up.
-- **Short pieces are repeated, like words** (test 39), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
-- **The lines end at the end of a word**, whether real or made up (tests 45, 47 and 49). Some signs are preferred at the right edge (test 50). The direction of writing
+- **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
+- **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (test 61). The direction of writing
   is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
 - **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
@@ -61,6 +61,25 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 57 to 61 · 24 December 2026
+
+**In one sentence:** the pieces that are repeated do exist and are not an effect of the pairs of signs; the marked right edge, on the other hand, is now in doubt, because it is read worse.
+
+- **Whole pieces are repeated** (test 59), beyond the favourite pairs of signs of each side, also without 3b. This is the clearest result of the batch. It does not tell whether they are words of a language or made up.
+- **The ends of lines are read worse** (test 58). The two readings disagree on 22% of the signs, against 11% elsewhere. The preferred signs of the right edge (test 50) could come from that.
+- **The lines lean towards the recipe, without deciding** (test 60): 74% against 26% for the real texts fitted to the book.
+- **Less room is left at the end of the lines than whole words would leave** (test 61), and there is no sign that the signs were squeezed. Either the words are very short, or some are split, or one that fitted was chosen.
+- **The earlier tests hold without the illegible signs** (test 57). Six of 89 predictions change, nearly as many as when signs are removed at random (4 or 5), and no conclusion does.
+
+**Corrections.** In the previous batch we said that test 45 lost strength without the illegible signs. That was a single draw: over 40, it gains it. And tests 12, 18, 21 and 45 had very close predictions, which
+change with a few signs.
+
+**Predictions that failed.** Six of 15: two in test 57, one in test 58, two in test 60 and one in test 61.
+
+**What cannot be claimed.** That the book is made up because its lines look more like those of the recipe: the real texts also give lines as unusual as these 15% of the time.
 
 ---
 
@@ -401,14 +420,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 54 | Does the recipe imitate the lines as well? | **Yes, and so do the real texts**, once the illegible signs are removed |
 | 55 | Can the words be separated better using what is known about the lines? | **No** |
 | 56 | In what order are the two sides of each sheet? | **Unknown**: the two orders are tied |
+| 57 | Do the earlier tests change without the illegible signs? | **Not their conclusions**; four tests had very close predictions |
+| 58 | Are the edges of the lines read worse? | **Yes, especially the right one**: this casts doubt on test 50 |
+| 59 | Do the repetitions go beyond the pairs of each side? | **Yes, very clearly** |
+| 60 | Do the lines tell apart the recipe and real texts, both fitted to the book? | **They lean towards the recipe**, without deciding |
+| 61 | Were the signs squeezed to avoid splitting words? | **No sign of it**, and less room is left over than expected |
 
 ## What comes next
 
-1. Test 57: repeat the earlier tests without the illegible signs.
-2. Test 58: see whether the edges are read worse than the centre.
-3. Test 59: see whether what is repeated goes beyond the pairs of signs of each side.
-4. Test 60: compare the lines again, with the recipe and the real texts fitted to the book.
-5. Test 61: see whether the signs were squeezed or spread out to avoid splitting words.
+1. Test 62: work out what share of the lines splits a word.
+2. Test 63: see whether words that fitted were chosen at the end of the line.
+3. Test 64: reread the ends of the lines, mixed with other pieces.
+4. Test 65: see whether the repeated pieces fall at the same place in the line, as in a litany.
+5. Test 66: check the main results with each reading separately.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -449,7 +473,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

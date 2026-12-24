@@ -5,13 +5,14 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 56.
+- Hecho: estudio de viabilidad y pruebas 0 a 61.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
   vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). No demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
-- **Los renglones acaban en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49). En el borde derecho hay signos preferidos (prueba 50). El sentido de la escritura sigue
+- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
+- **Los renglones parecen acabar en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49), aunque al final sobra menos sitio del esperado (prueba 61). El borde derecho
+  marcado (prueba 50) queda en duda, porque allí se lee peor (prueba 58). El sentido de la escritura sigue
   sin saberse: el indicio de la prueba 10 no se confirma en otras siete caras (prueba 52). Nada de esto separa lengua de invento (pruebas 53 y 54).
 - **Las láminas seguidas comparten más secuencias que las lejanas** (prueba 48): encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
@@ -25,7 +26,7 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 57 a 61, al final de «Pruebas».
+- Siguiente: las pruebas 62 a 66, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -1451,6 +1452,7 @@ inventadas; P3, los finales de renglón no coinciden con los cortes. Sellada en 
 - **Añadido (2026-12-24, prueba 47):** vale la primera. Los renglones acaban en final de palabra.
 - **Añadido (2026-12-24, prueba 54):** sin los signos ilegibles, que aquí se contaron, los cortes en los finales de renglón bajan de 0,27 a 0,21. Llegan a eso 4 de esos 144 controles, y 45 de los 48
   que no parten palabras.
+- **Corrección (2026-12-24, prueba 57):** ese 0,21 era un solo sorteo. En 40, los cortes suben al quitar los ilegibles, de 0,18 a 0,28 de mediana: el resultado gana fuerza.
 
 **Límite.** Con tan poco texto, las piezas no son palabras identificadas ni lecturas. En los textos reales de control hay menos signos distintos que en el libro.
 
@@ -1590,7 +1592,8 @@ algún extremo; P2, en el borde derecho; P3, los trozos repetidos también lo di
 - **Añadido después de verlo:** no depende de un solo signo. Sin ninguna forma de LA, que casi falta en ese borde, la z es de 2,7 (p de 0,004). Con la mitad de los renglones ya no se
   detecta: hacen falta todos.
 
-**Límite.** No separa lengua de invento. La falta de sitio podría influir en más signos que LA. Que un lado esté más marcado no dice si es el principio o el final.
+**Límite.** No separa lengua de invento. La falta de sitio podría influir en más signos que LA. Que un lado esté más marcado no dice si es el principio o el final. **Añadido (prueba 58):** ese borde se lee
+peor que el resto, y sin los signos dudosos no se ve marcado.
 
 ### Prueba 51 · ¿Hay trozos comunes a todas las caras y otros propios de unas pocas? (2026-12-24)
 
@@ -1693,7 +1696,7 @@ textos de la receta; P2, no va con la receta que parte palabras; P3, un solo bor
 | Voto a los textos reales, sin partir palabras | 98 % | 65 % |
 
 - Corregido, el libro cabe en los dos: **los renglones no distinguen entre lengua e invento**. Lo que sí se mantiene es que no se parten las palabras.
-- Se repitieron sin ilegibles las pruebas 44, 45, 47, 48, 49, 55 y 56. Ninguna conclusión cambia; la 45 pierde algo de fuerza.
+- Se repitieron sin ilegibles las pruebas 44, 45, 47, 48, 49, 55 y 56. Ninguna conclusión cambia; la 45 pierde algo de fuerza. **Corrección (prueba 57):** no la pierde, la gana.
 
 **Límite.** La corrección se hizo después de ver el resultado. Los textos reales no están ajustados al libro ni llevan frases repetidas.
 
@@ -1746,22 +1749,158 @@ no depende de 3b. Sellada en el commit `c8558f5`.
 
 **Límite.** Son cinco láminas, y 8b solo tiene cuatro renglones. Los controles cambian con más regularidad que un libro de verdad.
 
-### Pruebas preparadas (57 a 61)
+### Prueba 57 · ¿Cambian las pruebas antiguas sin los signos ilegibles? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_antiguas.py` `analisis/prueba_antiguas_45.py`
+- **Semilla:** 20270057
+- **Orden:** `python3 -I analisis/prueba_antiguas.py . calibrar ; python3 -I analisis/prueba_antiguas.py . comprobar ; python3 -I analisis/prueba_antiguas_45.py .`
+- **Resultados:** `resultados/prueba_antiguas.csv` `resultados/prueba_antiguas_calibracion.csv` `resultados/prueba_antiguas_veredicto.json` `resultados/prueba_antiguas_45.csv`
+- **Predicción sellada:** `resultados/prueba_antiguas_prediccion.json`
+
+**Antes de mirar.** En la prueba 54 se vio que 17 signos ilegibles o sin código contaban como signos. Se repiten sin ellos, en una copia, las 29 pruebas de la 3 a la 46 que los contaban, y se compara cada una de sus
+89 predicciones. Sin quitar nada, la copia da lo publicado. Quitando otros tantos signos al azar cambian 4, 4 y 5. Predicciones: P1, no cambian más que al azar; P2, no cambia
+ninguna de las de secuencias repetidas (7, 9, 28, 33, 39 y 41); P3, si alguna cambia, es de las que miran el sitio en el renglón. Sellada en el commit `41918b2`.
+
+**Resultado.** **Las conclusiones se mantienen, pero cuatro pruebas estaban muy justas.** Cambian 6 predicciones, una más que en el peor sorteo. Se cumple P2; fallan P1 y P3.
+
+| Prueba | Predicción | Con ilegibles | Sin ilegibles | También cambia al azar | Qué supone |
+|:---:|---|:---:|:---:|:---:|---|
+| 12 | Ningún repertorio inventado llega al 1 % de textos tan parecidos | 0,7 % | 1,7 % | 3 de 3 | El veredicto no cambia: el libro sigue del lado de la lengua |
+| 18 | La mejor clave es de aljamiado | aljamiado | hebreo | 2 de 3 | Ninguna de las dos encaja |
+| 21 | Las ternas reaparecen en las tres caras nuevas, con p de 0,01 | 0,008 | 0,011 | 1 de 3 | Pasa rozando a no cumplirse |
+| 45 | Las tres | fallan | se cumplen | 2 de 3 (solo la tercera) | Depende del sorteo del método |
+
+- **Añadido después de verlo.** El método de la 45 sortea los cortes. Repetido 40 veces, los finales de renglón coinciden con ellos **mejor** sin ilegibles (0,28 de mediana) que con ellos (0,18), y superan al 95 % de los
+  controles que no cuidan el renglón en al menos el 95 % de los sorteos. Las piezas siguen ayudando poco: solo en un tercio de los sorteos más que en un texto sin palabras.
+- Corrige lo anotado en la prueba 54, que con un solo sorteo decía que la 45 perdía fuerza.
+
+**Límite.** No se rehicieron los controles de cada prueba. Una predicción que cambia por 17 signos no debe tomarse como firme en ningún sentido.
+
+### Prueba 58 · ¿Se leen peor los bordes de los renglones? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_lectura_borde.py` `analisis/prueba_lectura_borde_azar.py`
+- **Semilla:** 20270058
+- **Orden:** `python3 -I analisis/prueba_lectura_borde.py . calibrar ; python3 -I analisis/prueba_lectura_borde.py . comprobar ; python3 -I analisis/prueba_lectura_borde_azar.py .`
+- **Resultados:** `resultados/prueba_lectura_borde.csv` `resultados/prueba_lectura_borde_marca.csv` `resultados/prueba_lectura_borde_calibracion.csv` `resultados/prueba_lectura_borde_veredicto.json` `resultados/prueba_lectura_borde_azar.csv`
+- **Predicción sellada:** `resultados/prueba_lectura_borde_prediccion.json`
+
+**Antes de mirar.** El borde derecho tiene signos preferidos (prueba 50). Si allí se lee peor y los errores van siempre a los mismos signos, no haría falta nada más. Se compara cuánto coinciden las dos
+lecturas en los dos últimos signos de cada lado y en el resto. Un 10 % más de desacuerdo se detectaría el 93 % de las veces. Predicciones: P1, en el borde derecho coinciden menos; P2, en el izquierdo
+no; P3, sin los signos dudosos el borde derecho sigue marcado. Sellada en el commit `3e64a82`.
+
+**Resultado.** **Sí, sobre todo el derecho.** Se cumplen P1 y P2; falla P3.
+
+| Borde | No coinciden: borde | No coinciden: resto | p | Alguna duda: borde | Alguna duda: resto |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Izquierdo | 15 % | 11 % | 0,06 | 46 % | 27 % |
+| Derecho | 22 % | 11 % | 0,0002 | 54 % | 27 % |
+
+- Sin los signos dudosos, el borde derecho deja de verse marcado: la z baja de 2,7 a 0,55.
+- **Añadido después de verlo:** eso solo no lo explica todo. De los 67 signos leídos en el último sitio, 39 llevan duda. Quitando otros tantos al azar, la z baja igual o más el 39 % de las veces: con tan pocos
+  signos no se puede saber.
+- La prueba 50 queda **en duda**: el borde derecho marcado puede venir de que se lee peor.
+
+**Límite.** Los dos lectores pueden fallar juntos, y eso no se ve aquí. En los renglones dibujados de la prueba 22 el borde que se leía peor era el izquierdo.
+
+### Prueba 59 · ¿Van las repeticiones más allá de las parejas de cada cara? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_mas_alla.py`
+- **Semilla:** 20270059
+- **Orden:** `python3 -I analisis/prueba_mas_alla.py . calibrar ; python3 -I analisis/prueba_mas_alla.py . comprobar`
+- **Resultados:** `resultados/prueba_mas_alla.csv` `resultados/prueba_mas_alla_calibracion.csv` `resultados/prueba_mas_alla_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_mas_alla_prediccion.json`
+
+**Antes de mirar.** Las pruebas 7, 9 y 39 ven trozos que se repiten; en la 55 las piezas no ayudan más que las parejas de signos. Podría bastar con que cada cara tuviera sus parejas favoritas. Se
+comparan las secuencias repetidas con las que salen conservando exactamente las parejas de cada cara. En los controles, un texto hecho solo con esas parejas no da ninguna falsa alarma en 200; la receta se
+detecta el 99 % de las veces y los textos reales, el 60 %. Predicciones: P1, las ternas se repiten más de lo que dan las parejas; P2, también sin 3b; P3, las cuaternas, más de lo que dan las ternas.
+Sellada en el commit `a6cb46c`.
+
+**Resultado.** **Sí, con mucha claridad.** Se cumplen las tres.
+
+| Caras | Secuencias | Repetidas | Esperadas | Veces más | z |
+|---|---|:---:|:---:|:---:|:---:|
+| Las once | de tres signos | 619 | 503 | 1,23 | 11,1 |
+| Las once | de cuatro signos | 165 | 137 | 1,20 | 5,3 |
+| Sin 3b | de tres signos | 498 | 397 | 1,25 | 10,0 |
+| Sin 3b | de cuatro signos | 131 | 100 | 1,31 | 6,7 |
+
+- Hay trozos que se repiten como tales. No es solo que cada cara prefiera unas parejas de signos.
+- El exceso es el de la receta (z de 3,6 a 12,8) y mayor que el de los textos reales sin frases repetidas (0,5 a 4,8).
+- Que en la 55 las piezas no ayudaran se debe entonces a ese método, no a que falten trozos.
+
+**Límite.** No dice si los trozos son palabras de una lengua o inventadas. Los textos reales de aquí no llevan frases repetidas; con ellas el exceso sería mayor.
+
+### Prueba 60 · ¿Distinguen los renglones entre receta y textos reales, los dos ajustados al libro? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_modelos_renglones.py` `analisis/receta_enteras.py` `analisis/ajustados.py`
+- **Semilla:** 20270060
+- **Orden:** `python3 -I analisis/prueba_modelos_renglones.py . calibrar ; python3 -I analisis/prueba_modelos_renglones.py . comprobar`
+- **Resultados:** `resultados/prueba_modelos_renglones.csv` `resultados/prueba_modelos_renglones_votos.csv` `resultados/prueba_modelos_renglones_sin_bordes.csv` `resultados/prueba_modelos_renglones_controles.csv` `resultados/prueba_modelos_renglones_calibracion.csv` `resultados/prueba_modelos_renglones_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_modelos_renglones_prediccion.json`
+
+**Antes de mirar.** Repite la 54 sin signos ilegibles y con los textos reales de la prueba 37, ajustados al libro y con frases repetidas. Después de la prueba 58, a los dos modelos se les lee peor un borde. La
+regla acierta el 96 y el 97 % de los controles. Las medidas del libro ya se conocían, y se vieron junto a una primera calibración, así que P1 y P2 no son a ciegas. Predicciones: P1, más del 80 % para la
+receta; P2, el libro cabe en ella y no en los textos reales; P3, sin los bordes, sigue ganando la receta. Sellada en el commit `40532ac`.
+
+**Resultado.** **Se inclinan por la receta, sin decidir.** Se cumple P3; fallan P1 y P2.
+
+| | Receta que repite sin cambiar | Texto real con frases repetidas |
+|---|:---:|:---:|
+| Voto de la regla | 74 % | 26 % |
+| Voto sin las medidas de los bordes | 86 % | 14 % |
+| Textos tan raros como el libro | 22 % | 15 % |
+
+- Los textos reales marcan los bordes de los renglones mucho más que el libro: solo el 0,5 % los marca tan poco. En la receta, el 84 %.
+- Sin los bordes la regla acierta menos (82 y 69 %), así que ese 86 % vale poco.
+
+**Límite.** Con otra manera de repartir los signos entre las letras, un texto real podría marcar menos los bordes.
+
+### Prueba 61 · ¿Se apretaban los signos para no partir palabras? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_ajuste_espacio.py`
+- **Semilla:** 20270061
+- **Orden:** `python3 -I analisis/prueba_ajuste_espacio.py . calibrar ; python3 -I analisis/prueba_ajuste_espacio.py . comprobar`
+- **Resultados:** `resultados/prueba_ajuste_espacio.csv` `resultados/prueba_ajuste_espacio_simulado.csv` `resultados/prueba_ajuste_espacio_calibracion.csv` `resultados/prueba_ajuste_espacio_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_ajuste_espacio_prediccion.json`
+
+**Antes de mirar.** Quien no parte palabras deja al final del renglón un sobrante muy desigual, salvo que ajuste el espacio. Se mira si unos renglones van más apretados que otros y cuánto varía el sitio que sobra. Un
+cambio de espacio del 6 % se detectaría el 99 % de las veces; del 3 %, el 41 %. Predicciones: P1, unos renglones van más apretados; P2, el sobrante varía menos que con palabras enteras sin ajustar; P3, y más
+que partiéndolas. Sellada en el commit `6ed89f5`.
+
+**Resultado.** **No se ve que ajustaran, y sobra menos de lo esperado.** Se cumplen P2 y P3; falla P1.
+
+| Cuánto varía el sitio que sobra (desviación, en signos) | Valor |
+|---|:---:|
+| El libro | 0,98 |
+| El libro, sin el primer y el último renglón de cada cara | 0,70 |
+| Palabras enteras de la receta | 1,2 a 1,5 |
+| Palabras enteras en árabe | 1,5 a 1,9 |
+| Palabras enteras en castellano | 1,9 a 2,5 |
+| Palabras enteras en latín | 2,3 a 3,1 |
+| Partiendo palabras | 0,3 a 0,6 |
+
+- El espacio cambia de un renglón a otro un 2 %, y no se distingue del azar (p de 0,23).
+- **Matiza la prueba 47.** Si los renglones acabaran siempre en final de palabra, sobraría más. Puede que las palabras sean muy cortas, que alguna se parta, que hubiera ajustes demasiado pequeños para verlos, o que quien
+  grababa eligiera una que cupiera, cosa fácil si las inventaba. La prueba 62 lo mirará.
+
+**Límite.** Colocar los renglones a ojo también hace variar el sobrante, así que lo debido a las palabras es aún menos. No se conocen los largos de palabra del libro.
+
+### Pruebas preparadas (62 a 66)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 57 | ¿Cambian las pruebas antiguas sin los signos ilegibles? La 54 mostró que 17 signos mal contados pueden pesar | Quitar otros 17 signos al azar, muchas veces | Que alguna conclusión cambie | Las medidas de las pruebas que usan los renglones con ilegibles |
-| 58 | ¿Se leen peor los bordes? Si es así, el borde derecho marcado (prueba 50) podría venir de la lectura | Renglones dibujados de la prueba 22; barajar el sitio de los desacuerdos | Que las lecturas coincidan igual en los bordes que en el centro | Las dos lecturas de las once caras |
-| 59 | ¿Van las repeticiones más allá de las parejas de cada cara? Las pruebas 39 y 55 parecen contradecirse | Texto hecho con las parejas de cada cara; receta; textos reales | Que las parejas de cada cara basten para dar las mismas repeticiones | Once caras |
-| 60 | ¿Distinguen los renglones entre receta y textos reales si los dos están ajustados al libro y llevan frases repetidas? | Los dos modelos de la prueba 37, sin partir palabras | Que el libro caiga claramente en uno | Once caras, sin ilegibles |
-| 61 | ¿Aprieta o ensancha los signos para no partir palabras? Con palabras enteras debería sobrar más sitio del que sobra | Renglones simulados con y sin ajustar el espacio | Que el espacio entre signos no cambie de un renglón a otro más de lo normal | Posición de los signos |
+| 62 | ¿Qué parte de los renglones parte una palabra? Las pruebas 47 y 61 no casan del todo | Textos con el 0, 25, 50, 75 y 100 % de los renglones partidos, medidos de las dos maneras | Que ninguna proporción dé a la vez los cortes de la 47 y el sobrante de la 61 | Once caras, sin ilegibles |
+| 63 | ¿Elegía palabras que cupieran? Quien inventa puede acabar el renglón con una palabra corta | La receta eligiendo entre las recientes la que cabe, y sin elegir | Que los trozos del final de renglón sean como los de dentro | Once caras |
+| 64 | ¿Sigue marcado el borde derecho al releerlo? | Bordes izquierdos y trozos del centro, mezclados y sin decir cuáles son | Que las lecturas nuevas del borde coincidan entre sí tanto como las del centro y la marca desaparezca | Recortes nuevos de las fotos ya guardadas |
+| 65 | ¿Caen los trozos repetidos en el mismo lugar del renglón, como en una lista o una letanía? | Texto real con frases al principio de cada renglón; receta | Que su lugar no se parezca más que al azar | Once caras |
+| 66 | ¿Dependen los resultados de haber juntado dos lecturas? | Cada lectura por separado y la del otro modelo en 3b y 8a (prueba 2) | Que las pruebas 9, 48 o 59 cambien con una sola lectura | Lecturas ya hechas |
 
 Pendiente de la persona usuaria:
 
 - permiso para descargar la foto del renglón del libro 16, que según su propio texto tiene 22 letras;
-- una lectura humana de unos renglones. Después de la prueba 22 importa más: los lectores fallan juntos.
+- una lectura humana de unos renglones, y mejor si incluye finales de renglón, que son los que peor se leen (prueba 58).
 
 ## Decisiones
 
@@ -1869,6 +2008,11 @@ python3 -I analisis/prueba_que_extremo.py . comprobar             # prueba 53, u
 python3 -I analisis/prueba_receta_renglones.py . comprobar        # prueba 54, unos segundos; «calibrar», 1,5 minutos (necesita los ajustes de la 37, como la 51); el añadido, sin_ilegibles.py
 python3 -I analisis/prueba_piezas_cerca.py . comprobar            # prueba 55, unos segundos; el añadido, prueba_piezas_cerca_errores.py, 1 minuto
 python3 -I analisis/prueba_dos_caras.py . comprobar               # prueba 56, unos segundos; «calibrar», después de «calibrar» de la 29
+python3 -I analisis/prueba_antiguas.py . comprobar                # prueba 57, 4 minutos; «calibrar», 22 minutos; el añadido, prueba_antiguas_45.py
+python3 -I analisis/prueba_lectura_borde.py . comprobar           # prueba 58, unos segundos; el añadido, prueba_lectura_borde_azar.py
+python3 -I analisis/prueba_mas_alla.py . comprobar                # prueba 59, unos segundos
+python3 -I analisis/prueba_modelos_renglones.py . comprobar       # prueba 60, unos segundos; «calibrar», 4 minutos (necesita los ajustes de la 37)
+python3 -I analisis/prueba_ajuste_espacio.py . comprobar          # prueba 61, unos segundos; necesita las fotos
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

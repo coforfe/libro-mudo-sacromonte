@@ -1,0 +1,17 @@
+medida,valor
+espacios entre signos vecinos,2818
+correlación entre las dos mitades de un renglón,0.085
+p,0.2298
+cambio de espacio de un renglón a otro (desviación),0.021
+"desviación del sitio sobrante, en signos",0.98
+simulados con palabras enteras que varían menos: árabe,0.0
+simulados con palabras enteras que varían menos: castellano,0.0
+simulados con palabras enteras que varían menos: latín,0.0
+simulados con palabras enteras que varían menos: receta,0.0
+simulados con palabras partidas que varían menos: árabe,1.0
+simulados con palabras partidas que varían menos: castellano,1.0
+simulados con palabras partidas que varían menos: latín,1.0
+simulados con palabras partidas que varían menos: receta,1.0
+sin el primer y el último renglón: correlación,-0.024
+sin el primer y el último renglón: p,0.5689
+sin el primer y el último renglón: desviación del sobrante,0.7

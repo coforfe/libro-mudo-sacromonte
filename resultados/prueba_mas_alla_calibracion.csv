@@ -1,0 +1,7 @@
+control,medida,textos,veces más de lo esperado,z,p de 0.01 o menos
+solo las parejas de cada cara,"ternas, más allá de las parejas",200,0.98 a 1.00 a 1.02,-1.61 a -0.13 a 1.49,0.0
+solo las parejas de cada cara,"cuaternas, más allá de las ternas",200,0.91 a 1.00 a 1.09,-1.72 a -0.10 a 1.80,0.01
+receta que repite sin cambiar,"ternas, más allá de las parejas",200,1.08 a 1.20 a 1.32,3.63 a 8.00 a 12.82,0.99
+receta que repite sin cambiar,"cuaternas, más allá de las ternas",200,1.04 a 1.10 a 1.20,0.95 a 3.09 a 5.82,0.64
+"texto real, con los signos del libro","ternas, más allá de las parejas",200,1.02 a 1.11 a 1.19,0.46 a 2.85 a 4.80,0.6
+"texto real, con los signos del libro","cuaternas, más allá de las ternas",200,0.90 a 1.09 a 1.30,-0.84 a 0.89 a 2.74,0.07

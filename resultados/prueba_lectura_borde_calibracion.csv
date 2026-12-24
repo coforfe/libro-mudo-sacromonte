@@ -1,0 +1,7 @@
+control,casos,se detecta (o p)
+un 0 % más de signos sin coincidir en el borde derecho,400,0.04
+un 5 % más de signos sin coincidir en el borde derecho,400,0.52
+un 10 % más de signos sin coincidir en el borde derecho,400,0.93
+un 15 % más de signos sin coincidir en el borde derecho,400,1.0
+"renglones dibujados, izquierda: fallos en el borde 0.22, en el resto 0.08",18,0.009
+"renglones dibujados, derecha: fallos en el borde 0.06, en el resto 0.10",18,0.884

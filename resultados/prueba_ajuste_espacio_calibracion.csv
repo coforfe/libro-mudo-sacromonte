@@ -1,0 +1,13 @@
+control,casos,valor,que es
+renglones con un 0 % de ajuste,200,0.07,se detecta
+renglones con un 3 % de ajuste,200,0.41,se detecta
+renglones con un 6 % de ajuste,200,0.99,se detecta
+renglones con un 10 % de ajuste,200,1.0,se detecta
+"palabras enteras, sin ajustar: árabe",100,1.48 a 1.69 a 1.92,"desviación del sobrante, en signos"
+"palabras enteras, sin ajustar: castellano",100,1.88 a 2.18 a 2.54,"desviación del sobrante, en signos"
+"palabras enteras, sin ajustar: latín",100,2.29 a 2.66 a 3.05,"desviación del sobrante, en signos"
+"palabras enteras, sin ajustar: receta",100,1.19 a 1.37 a 1.53,"desviación del sobrante, en signos"
+"partiendo palabras, sin ajustar: árabe",100,0.30 a 0.34 a 0.50,"desviación del sobrante, en signos"
+"partiendo palabras, sin ajustar: castellano",100,0.29 a 0.34 a 0.46,"desviación del sobrante, en signos"
+"partiendo palabras, sin ajustar: latín",100,0.30 a 0.35 a 0.56,"desviación del sobrante, en signos"
+"partiendo palabras, sin ajustar: receta",100,0.29 a 0.34 a 0.56,"desviación del sobrante, en signos"

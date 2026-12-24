@@ -39,8 +39,8 @@ descargarlo y abrirlo en el navegador)
   repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
   medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
   ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
-- **Los renglones acaban en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49). En el borde derecho hay signos preferidos (prueba 50). No se
+- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
+- **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (prueba 61). No se
   sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
 - **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
@@ -61,6 +61,25 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 57 a 61 · 24 de diciembre de 2026
+
+**En una frase:** los trozos que se repiten existen de verdad y no son un efecto de las parejas de signos; en cambio, el borde derecho marcado queda en duda, porque allí se lee peor.
+
+- **Se repiten trozos enteros** (prueba 59), más allá de las parejas de signos favoritas de cada cara, también sin 3b. Es el resultado más claro de la tanda. No dice si son palabras de una lengua o inventadas.
+- **Los finales de renglón se leen peor** (prueba 58). Las dos lecturas no coinciden en el 22 % de los signos, frente al 11 % en el resto. Los signos preferidos del borde derecho (prueba 50) podrían venir de ahí.
+- **Los renglones se inclinan por la receta, sin decidir** (prueba 60): 74 % frente a 26 % para los textos reales ajustados al libro.
+- **Al final de los renglones sobra menos sitio del que dejarían palabras enteras** (prueba 61), y no se ve que apretaran los signos. O las palabras son muy cortas, o alguna se parte, o se elegía la que cabía.
+- **Las pruebas antiguas aguantan sin los signos ilegibles** (prueba 57). Cambian 6 de 89 predicciones, casi las mismas que al quitar signos al azar (4 o 5), y ninguna conclusión.
+
+**Correcciones.** En la tanda anterior se dijo que la prueba 45 perdía fuerza sin los ilegibles. Era un solo sorteo: en 40, la gana. Y la 12, la 18, la 21 y la 45 tenían predicciones muy justas, que cambian
+por unos pocos signos.
+
+**Predicciones que fallaron.** Seis de 15: dos en la 57, una en la 58, dos en la 60 y una en la 61.
+
+**Lo que no se puede afirmar.** Que el libro esté inventado porque los renglones se parezcan más a los de la receta: los textos reales también dan renglones así de raros el 15 % de las veces.
 
 ---
 
@@ -396,14 +415,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 54 | ¿Imita la receta también los renglones? | **Sí, y los textos reales también**, una vez quitados los signos ilegibles |
 | 55 | ¿Se separan mejor las palabras con lo que se sabe de los renglones? | **No** |
 | 56 | ¿En qué orden van las dos caras de cada lámina? | **No se sabe**: los dos órdenes empatan |
+| 57 | ¿Cambian las pruebas antiguas sin los signos ilegibles? | **Las conclusiones, no**; cuatro pruebas tenían predicciones muy justas |
+| 58 | ¿Se leen peor los bordes de los renglones? | **Sí, sobre todo el derecho**: pone en duda la prueba 50 |
+| 59 | ¿Van las repeticiones más allá de las parejas de cada cara? | **Sí, con mucha claridad** |
+| 60 | ¿Distinguen los renglones entre receta y textos reales, ajustados al libro? | **Se inclinan por la receta**, sin decidir |
+| 61 | ¿Se apretaban los signos para no partir palabras? | **No se ve**, y sobra menos sitio del esperado |
 
 ## Lo siguiente
 
-1. Prueba 57: repetir las pruebas antiguas sin los signos ilegibles.
-2. Prueba 58: ver si los bordes se leen peor que el centro.
-3. Prueba 59: ver si lo que se repite va más allá de las parejas de signos de cada cara.
-4. Prueba 60: volver a comparar los renglones, con la receta y los textos reales ajustados al libro.
-5. Prueba 61: ver si se apretaban o ensanchaban los signos para no partir palabras.
+1. Prueba 62: calcular qué parte de los renglones parte una palabra.
+2. Prueba 63: ver si se elegían palabras que cupieran al final del renglón.
+3. Prueba 64: releer los finales de renglón, mezclados con otros trozos.
+4. Prueba 65: ver si los trozos repetidos caen en el mismo lugar del renglón, como en una letanía.
+5. Prueba 66: comprobar los resultados principales con cada lectura por separado.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -441,7 +465,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

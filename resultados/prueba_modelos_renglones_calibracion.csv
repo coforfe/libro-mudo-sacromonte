@@ -1,0 +1,13 @@
+medida,receta que repite sin cambiar,texto real con frases repetidas
+pareja de la unión: suma,-1.94 a 0.10 a 2.04,-0.66 a 1.46 a 4.30
+pareja de la unión: diferencia,0.14 a 1.06 a 3.09,0.23 a 1.99 a 4.61
+corte en la unión: suma,0.42 a 1.04 a 1.59,0.56 a 0.99 a 1.38
+corte en la unión: diferencia,0.01 a 0.09 a 0.24,0.03 a 0.16 a 0.40
+trozos que cruzan: suma,-0.58 a 0.02 a 0.85,-0.32 a 0.46 a 1.12
+trozos que cruzan: diferencia,0.03 a 0.38 a 1.19,0.09 a 0.52 a 1.30
+borde según los demás renglones: suma,-3.33 a 1.03 a 5.12,4.96 a 8.34 a 12.25
+borde según los demás renglones: diferencia,0.12 a 1.51 a 4.17,0.15 a 1.54 a 5.13
+borde según los trozos repetidos: suma,-1.83 a 0.70 a 3.28,-1.77 a 0.72 a 3.15
+borde según los trozos repetidos: diferencia,0.13 a 0.97 a 2.92,0.23 a 2.00 a 5.13
+la regla acierta,0.96,0.97
+la regla acierta sin las medidas de los bordes,0.82,0.69

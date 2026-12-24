@@ -10,7 +10,7 @@ Adaptado del proyecto del manuscrito Voynich (mismo autor, MIT).
 `huellas` se ejecuta al cerrar cada tanda publicada; el archivo sigue el formato de `shasum -a 256`, así que también
 se comprueba sin Python con `cd resultados && shasum -a 256 -c SHA256SUMS`.
 
-`repetir` copia analisis/, resultados/ y figuras/ a una carpeta temporal, enlaza datos/raw y datos/referencia (solo se
+`repetir` copia analisis/, resultados/, figuras/ y docs/ a una carpeta temporal, enlaza datos/raw y datos/referencia (solo se
 leen), copia lo demás de datos/, ejecuta allí las órdenes de docs/pruebas.csv y compara las huellas de los archivos de
 resultados de cada prueba con SHA256SUMS. No escribe nada en la carpeta del proyecto. Los registros `*_log.txt` pueden
 llevar tiempos de ejecución y se informan aparte, sin contar como fallo. Con la variable LIBROMUDO_CONSERVAR_COPIA=<carpeta>
@@ -104,7 +104,7 @@ def comprobar():
 
 
 def preparar_copia(dest):
-    for d in ("analisis", "resultados", "figuras"):
+    for d in ("analisis", "resultados", "figuras", "docs"):
         if (ROOT / d).exists():
             shutil.copytree(ROOT / d, dest / d, ignore=shutil.ignore_patterns("__pycache__"))
     (dest / "datos").mkdir()

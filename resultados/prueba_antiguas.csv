@@ -1,0 +1,30 @@
+prueba,predicciones,cambian,cuales
+3,4,0,
+4,4,0,
+6,4,0,
+7,3,0,
+9,3,0,
+11,3,0,
+12,3,1,"P3: antes True, ahora False"
+13,3,0,
+14,3,0,
+16,3,0,
+17,4,0,
+18,3,1,"P3: antes True, ahora False"
+19,2,0,
+20,3,0,
+21,5,1,"P5: antes True, ahora False"
+23,2,0,
+24,2,0,
+26,3,0,
+27,2,0,
+28,3,0,
+33,3,0,
+35,3,0,
+38,3,0,
+39,3,0,
+41,3,0,
+42,3,0,
+44,3,0,
+45,3,3,"P1: antes False, ahora True P2: antes False, ahora True P3: antes False, ahora True"
+46,3,0,
