@@ -1,0 +1,19 @@
+{
+ "prueba": 44,
+ "semilla": 20270044,
+ "medida_principal": "lo que comparten las dos mitades de una cara y las dos caras de una lámina, frente a caras de láminas distintas",
+ "acierto_en_controles": {
+  "palabras propias de cada cara": 0.7,
+  "cambio poco a poco": 0.79,
+  "un texto real seguido": 0.83,
+  "un libro real en cada cara": 0.59
+ },
+ "predicciones": {
+  "P1": "las dos mitades de una cara comparten más que caras de láminas distintas: por encima del 95 % de un texto real seguido",
+  "P2": "la regla asigna el libro a palabras propias de cada cara, y no al cambio poco a poco",
+  "P3": "las dos caras de una lámina no comparten más que las de láminas distintas: menos de 1.2 veces"
+ },
+ "que_la_refutaria": "que las dos mitades de una cara se parezcan tan poco como dos caras de láminas distintas",
+ "limite_conocido": "las dos caras de una lámina pudieron escribirse en días distintos; solo hay cinco láminas con las dos caras",
+ "ya_visto": "la prueba 41: las secuencias vuelven más dentro de su cara; no por mitades ni por láminas"
+}
