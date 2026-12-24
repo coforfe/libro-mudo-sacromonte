@@ -37,7 +37,9 @@ descargarlo y abrirlo en el navegador)
   contado por letras.
 - **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9, 13 y 21). Así se comporta una lengua. Un
   repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
-  medidas a la vez, y los textos reales probados quedan más lejos (prueba 29). No demuestra que sea inventado.
+  medidas a la vez (prueba 29). Los textos reales quedan más lejos, también ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea
+  inventado.
+- **Las repeticiones son sobre todo exactas** (prueba 33) y vuelven a uno o dos renglones de distancia (prueba 35).
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
   una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
@@ -56,6 +58,26 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 32 a 36 · 24 de diciembre de 2026
+
+**En una frase:** lo que se repite se repite casi siempre igual y cerca, y ningún texto real probado se acerca al libro tanto como una receta inventada.
+
+- **Los textos reales no alcanzan a la receta** (prueba 32). Esta vez la comparación es pareja: también se ajustan al libro, y algunos llevan frases que se
+  repiten mucho. De 25 medidas, el libro se sale en 7 u 8 con ellos y en 2 o 3 con la receta.
+- **Las repeticiones son sobre todo exactas** (prueba 33). Las diferencias entre trozos parecidos son las que dejan los errores de lectura. Quien escribía no
+  cambiaba a menudo lo que repetía.
+- **Se repite lo que está cerca** (prueba 35), a uno o dos renglones. No hay dos textos alternados, y el sentido de la escritura no cambia de un renglón a otro.
+- **El borde derecho es algo distinto** (prueba 34). Falta casi siempre un pie que va hacia la derecha; puede ser solo falta de sitio.
+- **El protocolo corregido reduce los errores** (prueba 36), del 7,2 al 5,7 %, y los lectores coinciden más. Se usará en las lecturas nuevas.
+
+**Predicciones que fallaron.** Seis de 15: una en la 32, porque se esperaba que las frases repetidas bastaran; las tres de la 33, porque se esperaban copias con
+cambios, y dos en la 34, sobre el borde izquierdo y los puntos.
+
+**Lo que no se puede afirmar.** Que el libro sea inventado. Las frases repetidas de la prueba 32 se fabricaron con textos corrientes: un rezo o una lista de verdad
+podrían acercarse más. Repetir palabras iguales es también lo que hace una lengua.
 
 ---
 
@@ -263,14 +285,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 29 | ¿Puede una receta inventada imitarlo todo a la vez? | **Casi**, y mejor que los textos reales probados; no demuestra que sea inventado |
 | 30 | ¿Cuántas letras habría si los puntos distinguen signos? | **Unas 47 y no 79**: solo distinguen en una de nueve formas |
 | 31 | ¿Reduce los errores un protocolo más claro? | **No**: arregla unas confusiones y crea otras |
+| 32 | ¿Hay textos reales tan repetitivos y cambiantes como el libro? | **No entre los probados**; con frases repetidas se acercan, pero menos que la receta |
+| 33 | ¿Son exactas las repeticiones, o llevan un signo cambiado? | **Sobre todo exactas**: las diferencias son errores de lectura |
+| 34 | ¿Qué pasa en los bordes del renglón? | **El derecho es algo distinto**; puede ser falta de sitio |
+| 35 | ¿Se parecen más los renglones alternos? | **No**: se parecen los cercanos, y el sentido no cambia |
+| 36 | ¿Reduce los errores el protocolo corregido? | **Sí, un poco**: del 7,2 al 5,7 % |
 
 ## Lo siguiente
 
-1. Prueba 32: buscar textos reales tan repetitivos y cambiantes como el libro.
-2. Prueba 33: ver si las repeticiones son exactas o llevan un signo cambiado.
-3. Prueba 34: mirar qué pasa al principio y al final de los renglones.
-4. Prueba 35: comprobar si se parecen más los renglones alternos.
-5. Prueba 36: volver a probar el protocolo, corregido.
+1. Prueba 37: ver si una receta que repite sin cambiar imita mejor el libro.
+2. Prueba 38: volver a leer 3b y 8a con el protocolo corregido.
+3. Prueba 39: ver si los trozos repetidos se comportan como palabras.
+4. Prueba 40: comprobar si lo del borde derecho es falta de sitio.
+5. Prueba 41: medir hasta dónde llega la memoria de quien escribe.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -308,7 +335,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

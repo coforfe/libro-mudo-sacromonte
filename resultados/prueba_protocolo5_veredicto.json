@@ -1,0 +1,16 @@
+{
+ "error_v3": 0.072,
+ "error_v5": 0.057,
+ "p": 0.0283,
+ "cg_ro_v3": 1,
+ "cg_ro_v5": 0,
+ "un_hi_v3": 2,
+ "un_hi_v5": 4,
+ "puntos_mal_v3": 0.053,
+ "puntos_mal_v5": 0.045,
+ "acuerdo_v3": 0.924,
+ "acuerdo_v5": 0.973,
+ "P1": true,
+ "P2": true,
+ "P3": true
+}

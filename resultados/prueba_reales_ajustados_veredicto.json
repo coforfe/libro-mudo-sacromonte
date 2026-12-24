@@ -1,0 +1,13 @@
+{
+ "p_mediana_de_cuatro": {
+  "sin fórmulas": 0.012,
+  "con fórmulas": 0.022
+ },
+ "medidas_fuera": {
+  "sin fórmulas": 13.0,
+  "con fórmulas": 8.0
+ },
+ "P1": true,
+ "P2": false,
+ "P3": true
+}

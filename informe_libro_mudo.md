@@ -5,22 +5,24 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 31.
+- Hecho: estudio de viabilidad y pruebas 0 a 36.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
-  vez, y mejor que los textos reales probados (prueba 29). No demuestra que sea inventado: la comparación aún no es pareja.
+  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). No demuestra que sea inventado.
+- **Las repeticiones son sobre todo exactas** (prueba 33) y vuelven cerca, a uno o dos renglones (prueba 35).
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
   ni cambiando la clave en cada cara (prueba 27).
 - **Los puntos dependen de la forma del signo**: unas formas los llevan casi siempre y otras casi nunca (prueba 25). Solo en una de nueve formas se nota
   que distingan signos (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Copiar lo reciente bastaría para explicarlo (prueba 29).
-- **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados).
+- **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados). La versión 5 del
+  protocolo baja algo el error (prueba 36).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 32 a 36, al final de «Pruebas».
+- Siguiente: las pruebas 37 a 41, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -1073,17 +1075,143 @@ Predicciones: P1, el error baja; P2, las confusiones entre CG y RO bajan a la mi
 **Límite.** Son dibujos hechos según el protocolo; en las fotos reales la altura de esa vertical puede ser otra. La diferencia total entre versiones no es
 fiable; lo que está claro es que no hay mejora (p de 0,90). La versión 4 no se usará tal como está.
 
-### Pruebas preparadas (32 a 36)
+### Prueba 32 · ¿Hay textos reales tan repetitivos y cambiantes como el libro? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_reales_ajustados.py`
+- **Semilla:** 20270032
+- **Orden:** `python3 -I analisis/prueba_reales_ajustados.py . calibrar ; python3 -I analisis/prueba_reales_ajustados.py . comprobar`
+- **Resultados:** `resultados/prueba_reales_ajustados.csv` `resultados/prueba_reales_ajustados_medidas.csv` `resultados/prueba_reales_ajustados_ajustes.csv` `resultados/prueba_reales_ajustados_calibracion.csv` `resultados/prueba_reales_ajustados_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_reales_ajustados_prediccion.json`
+
+**Antes de mirar.** Hace pareja la comparación de la prueba 29. Se toman trozos de ocho libros en cinco lenguas (el script dice diez por error), escritos de
+1.600 maneras, se eligen los 40 que más se parecen al libro y se hacen 160 textos nuevos cerca de ellos. Hay dos versiones: el texto tal cual, y con fórmulas, es
+decir, con frases que se repiten muchas veces. En los controles, los textos con fórmulas imitan a 10 de 10 de su clase y a 1 de 10 de los hechos con la
+receta: la prueba distingue las dos cosas. Predicciones: P1, sin fórmulas no imitan al libro; P2, con fórmulas sí; P3, con fórmulas el libro se sale en menos
+medidas. Sellada en el commit `58ea8b8`.
+
+**Resultado.** **No, aunque con fórmulas se acercan.** Se cumplen P1 y P3; falla P2.
+
+| Textos | Parte tan rara como el libro (cuatro veces) | Medidas en que el libro se sale (de 25) |
+|---|:---:|:---:|
+| Receta de la prueba 29, repetida | 3 a 7 % | 2 o 3 |
+| Reales con fórmulas | 1 a 2,5 % | 7 u 8 |
+| Reales sin fórmulas | 1,2 % (el mínimo) | 12 o 13 |
+
+- Los ajustes que más se acercan llevan un 70 % de fórmulas y cambian de lugar en casi todas las caras.
+- Aun así fallan en el parecido entre renglones cercanos, en lo poco que se repite un mismo signo seguido y en cómo van los puntos con los signos vecinos.
+
+**Límite.** Las fórmulas se fabrican con frases de prosa y verso corrientes; no son un rezo ni una lista de verdad. La manera de repartir varios signos por letra
+también es inventada, y con otra podrían acercarse más. Ni la receta ni los textos reales quedan holgadamente dentro.
+
+### Prueba 33 · ¿Son exactas las repeticiones, o llevan un signo cambiado? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_casi_repeticiones.py`
+- **Semilla:** 20270033
+- **Orden:** `python3 -I analisis/prueba_casi_repeticiones.py . calibrar ; python3 -I analisis/prueba_casi_repeticiones.py . comprobar`
+- **Resultados:** `resultados/prueba_casi_repeticiones.csv` `resultados/prueba_casi_repeticiones_controles.csv` `resultados/prueba_casi_repeticiones_calibracion.csv` `resultados/prueba_casi_repeticiones_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_casi_repeticiones_prediccion.json`
+
+**Antes de mirar.** Quien copia de memoria cambia cosas. Se cuentan los trozos iguales, los que difieren en un signo de en medio y los que tienen ahí uno de más.
+Una regla aprendida con textos de la receta da nota negativa a la copia exacta y positiva a la copia con cambios. Acierta el 77 % de los textos con copia exacta y el
+92 % de los que cambian algo en el 60 % de las copias. Una primera medida se descartó antes de sellar, porque no los separaba. Predicciones: P1, la nota
+del libro es positiva; P2, supera el 95 % de los textos con copia exacta; P3, también el de los que tienen más errores de lectura. Sellada en el commit
+`0670b87`.
+
+**Resultado.** **Son sobre todo exactas.** Fallan las tres predicciones.
+
+| Texto | Nota (mediana y 90 % central) |
+|---|:---:|
+| **Libro Mudo** | **−1,22** |
+| Copia exacta, con errores de lectura | −1,56 (−4,47 a 1,77) |
+| Texto real, un signo por letra | −0,21 (−1,55 a 1,03) |
+| Un cambio en el 30 % de las copias | 0,24 (−1,48 a 2,32) |
+| Un cambio en el 60 % de las copias | 1,36 (−0,14 a 3,12) |
+
+- Las diferencias entre trozos parecidos son las que dejan los errores de lectura. No hace falta suponer que quien escribía cambiaba lo que copiaba.
+- Eso descarta la receta con muchos cambios, no la que copia tal cual.
+
+**Límite.** No descarta un cambio en el 30 % de las copias. Tampoco distingue entre alguien que repite palabras inventadas y una lengua: en las dos las palabras se
+repiten iguales.
+
+### Prueba 34 · ¿Qué pasa en los bordes del renglón? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_bordes.py`
+- **Semilla:** 20270034
+- **Orden:** `python3 -I analisis/prueba_bordes.py . calibrar ; python3 -I analisis/prueba_bordes.py . comprobar`
+- **Resultados:** `resultados/prueba_bordes.csv` `resultados/prueba_bordes_signos.csv` `resultados/prueba_bordes_calibracion.csv` `resultados/prueba_bordes_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_bordes_prediccion.json`
+
+**Antes de mirar.** Si los renglones acaban donde acaba una palabra, los signos de los bordes serán distintos. Se comparan forma, cola y puntos del primer y del
+último signo con los del resto de su renglón. En textos reales que no parten palabras se nota en algún borde el 58 % de las veces; si se cortan en
+cualquier sitio, el 8 %. Predicciones: P1, algún borde es distinto; P2, lo es la forma en el de la izquierda; P3, lo son los puntos en alguno. Sellada en el commit
+`f69cba9`.
+
+**Resultado.** **El borde derecho es algo distinto.** Se cumple P1; fallan P2 y P3.
+
+- Cambia la forma del último signo de la derecha (z de 3,7; p de 0,003). En la izquierda solo hay un indicio (p de 0,03).
+- La diferencia mayor es la cola P, un pie hacia la derecha: en ese borde sale una vez y se esperaban ocho.
+- Los puntos no cambian en ningún borde.
+
+**Límite.** Puede ser solo falta de sitio: ese pie necesita espacio a la derecha. También puede leerse peor el borde de la lámina. No basta para decir que los
+renglones acaben en final de palabra.
+
+### Prueba 35 · ¿Se parecen más los renglones alternos? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_alternos.py`
+- **Semilla:** 20270035
+- **Orden:** `python3 -I analisis/prueba_alternos.py . calibrar ; python3 -I analisis/prueba_alternos.py . comprobar`
+- **Resultados:** `resultados/prueba_alternos.csv` `resultados/prueba_alternos_distancias.csv` `resultados/prueba_alternos_calibracion.csv` `resultados/prueba_alternos_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_alternos_prediccion.json`
+
+**Antes de mirar.** En la prueba 28 se parecían, sin buscarlo, los renglones separados por uno. Si hay alternancia, también se parecerán los que están a cuatro y a
+seis, y menos los que están a tres y a cinco, que no se habían mirado. Se mira además si el sentido de la escritura cambia en cada renglón. En los controles, dos
+lenguas alternas se detectan el 75 % de las veces; dos libros de la misma lengua, el 38 %; y el cambio de sentido, siempre. Predicciones: P1 y P2, no hay
+alternancia en los signos ni en las secuencias; P3, el sentido no cambia. Sellada en el commit `4f78223`.
+
+**Resultado.** **No.** Se cumplen las tres.
+
+- Ni los signos (p de 0,29) ni las secuencias (p de 0,70) alternan, y **el sentido es el mismo en todos los renglones** (p de 0,61).
+- El parecido está solo cerca: las secuencias se comparten a uno y a dos renglones (z de 2,2 y 3,7), y desde el tercero ya no.
+
+**Límite.** Dos textos de la misma lengua alternados podrían escaparse. Que el sentido no cambie no dice cuál es.
+
+### Prueba 36 · ¿Reduce los errores el protocolo corregido? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_protocolo5.py` `analisis/renglones_dibujados.py`
+- **Semilla:** 20270036
+- **Orden:** `python3 -I analisis/prueba_protocolo5.py . calibrar ; python3 -I analisis/prueba_protocolo5.py . comprobar`
+- **Resultados:** `resultados/prueba_protocolo5.csv` `resultados/prueba_protocolo5_por_renglon.csv` `resultados/prueba_protocolo5_confusiones.csv` `resultados/prueba_protocolo5_veredicto.json` `resultados/prueba_protocolo5_solucion.csv` `resultados/prueba_protocolo5_renglones.csv` `resultados/prueba_protocolo5_v3_lector1.csv` `resultados/prueba_protocolo5_v3_lector2.csv` `resultados/prueba_protocolo5_v5_lector1.csv` `resultados/prueba_protocolo5_v5_lector2.csv`
+- **Predicción sellada:** `resultados/prueba_protocolo5_prediccion.json`
+
+**Antes de mirar.** La [versión 5](analisis/protocolo_transcripcion_v5.md) es la 4 con la regla antigua para UN y HI. Doce renglones dibujados nuevos, de 28 signos, la mitad
+de ellos difíciles. Dos lectores usan la versión 3 y otros dos la 5, sin ver la solución. Predicciones: P1, el error baja; P2, no hay más de cinco confusiones entre
+UN y HI; P3, los puntos mal contados bajan. Sellada en el commit `3ad667c`.
+
+**Resultado.** **Sí, un poco.** Se cumplen las tres.
+
+| Medida | Versión 3 | Versión 5 |
+|---|:---:|:---:|
+| Signos con la forma mal leída | 7,2 % | 5,7 % |
+| Acuerdo entre los dos lectores | 92 % | 97 % |
+| Confusiones entre UN y HI | 2 | 4 |
+| Puntos mal contados | 5,3 % | 4,5 % |
+
+- La diferencia de error es pequeña pero fiable (p de 0,03). Casi toda viene de uno de los lectores de la versión 3.
+- Se revisó lo que abrió cada lector: ninguno vio la solución ni la otra versión.
+
+**Límite.** Son dibujos, no fotos. En los renglones muy gastados no mejora: 17,7 % con la versión 3 y 18,4 % con la 5.
+
+### Pruebas preparadas (37 a 41)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 32 | ¿Hay algún texto real tan repetitivo y cambiante como el libro? Hace pareja la comparación de la 29 | Se buscan los trozos más parecidos en todos los textos guardados, igual que se eligió la receta. Positivo: trozos con fórmulas o listas. Negativo: prosa corriente | Que ningún trozo real se acerque tanto como la receta | Once caras y los textos ya guardados |
-| 33 | ¿Cómo son las repeticiones: exactas o con un signo cambiado? | Textos reales con un 10 % de errores de lectura, y la receta con y sin cambios | Que haya las mismas casi repeticiones que explican los errores de lectura | Once caras |
-| 34 | ¿Qué pasa en los bordes del renglón? Es lo que la receta no imita | Positivo: textos con signos propios de principio o final. Negativo: renglones cortados al azar | Que los signos, colas y puntos de los bordes sean como los del centro | Once caras |
-| 35 | ¿Se parecen más los renglones alternos? | Positivo: textos que alternan dos fuentes o dos sentidos. Negativo: un solo texto seguido | Que el parecido no suba y baje con la distancia al mirarla entera | Once caras |
-| 36 | ¿Reduce los errores la versión 4 con la regla antigua para UN y HI? | Renglones dibujados nuevos, leídos con la versión 3 y con la 5 | Que el error no baje | Dibujos nuevos |
+| 37 | ¿Imita mejor el libro una receta que repite sin cambiar? Con las medidas de las pruebas 29 y 33 juntas | La receta con cambios y los textos reales con fórmulas, ajustados igual. Cada uno debe reconocer a los suyos | Que la receta sin cambios no quede más cerca que las otras dos | Once caras |
+| 38 | ¿Mejora la lectura de 3b y 8a con la versión 5, y siguen siendo tan distintas de las demás? | Las lecturas anteriores de las dos caras; recuento de la prueba 26 | Que el acuerdo no suba, o que la diferencia desaparezca al releerlas | Dos caras, cuatro lecturas nuevas |
+| 39 | ¿Se comportan los trozos repetidos como palabras? Largo, frecuencia y si salen entre vecinos distintos | Positivo: palabras de textos reales. Negativo: frases enteras copiadas | Que salgan casi siempre con los mismos vecinos | Once caras |
+| 40 | ¿Es falta de sitio lo que pasa en el borde derecho? | Los mismos signos junto a huecos y grietas dentro del renglón, y renglones dibujados con borde | Que el pie falte también donde hay sitio | Once caras y las fotos ya guardadas |
+| 41 | ¿Hasta dónde llega la memoria de quien escribe? Cuánto tarda en volver cada trozo | Receta con memorias de distinto largo, y textos reales | Que la vuelta sea igual de probable cerca que lejos | Once caras |
 
 Pendiente de la persona usuaria:
 
@@ -1110,6 +1238,7 @@ Pendiente de la persona usuaria:
 | 2026-12-24 | Una clave candidata debe salir igual con varios repartos de caras | En la prueba 23, tres combinaciones pasaron el umbral con un solo reparto y ninguna aguantó otros |
 | 2026-12-24 | No usar la versión 4 del protocolo tal como está | En la prueba 31, su regla para UN y HI añade más errores de los que quitan las demás |
 | 2026-12-24 | Descontar el largo del renglón al comparar renglones | En la calibración de la prueba 28, los textos al azar también daban parecido entre renglones seguidos |
+| 2026-12-24 | Usar la versión 5 del protocolo en las lecturas nuevas | En la prueba 36 reduce el error del 7,2 al 5,7 % y sube el acuerdo entre lectores |
 | 2026-12-23 | Introducción en HTML; el resto, sin informes HTML por ahora | Con pocas pruebas bastan este registro y los README |
 
 ## Reproducir
@@ -1167,6 +1296,11 @@ python3 -I analisis/anadido_receta_repetida.py .                  # añadido a l
 python3 -I analisis/anadido_arabe_por_cara.py .                   # añadido a la prueba 27, minuto y medio; necesita «calibrar» de la 29
 python3 -I analisis/prueba_letras_con_puntos.py . comprobar       # prueba 30, unos segundos; «calibrar», un minuto
 python3 -I analisis/prueba_protocolo.py . comprobar               # prueba 31, unos segundos; «calibrar» dibuja los renglones
+python3 -I analisis/prueba_reales_ajustados.py . comprobar        # prueba 32, 45 s; «calibrar», casi 3 minutos, después de «calibrar» de la 29
+python3 -I analisis/prueba_casi_repeticiones.py . comprobar       # prueba 33, unos segundos; «calibrar», 12 s, después de «calibrar» de la 29
+python3 -I analisis/prueba_bordes.py . comprobar                  # prueba 34, unos segundos
+python3 -I analisis/prueba_alternos.py . comprobar                # prueba 35, unos segundos; «calibrar», 25 s
+python3 -I analisis/prueba_protocolo5.py . comprobar              # prueba 36, unos segundos; «calibrar» dibuja los renglones
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

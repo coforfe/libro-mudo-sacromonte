@@ -1,0 +1,25 @@
+textos_reales,ajuste,5 %,mediana,95 %
+sin fórmulas,lugar,0.08,0.54,1.0
+sin fórmulas,fijeza,0.3,0.66,1.0
+sin fórmulas,salto,0.14,0.62,0.98
+sin fórmulas,formulas,0.0,0.0,0.0
+sin fórmulas,cuantas,0.0,0.0,0.0
+sin fórmulas,parte de catalán 1,,0.02,
+sin fórmulas,parte de catalán 2,,0.05,
+sin fórmulas,parte de italiano 1,,0.09,
+sin fórmulas,parte de latín 1,,0.03,
+sin fórmulas,parte de árabe 1,,0.38,
+sin fórmulas,parte de árabe 2,,0.43,
+con fórmulas,lugar,0.12,0.51,1.0
+con fórmulas,fijeza,0.01,0.41,0.89
+con fórmulas,salto,0.29,0.68,1.0
+con fórmulas,formulas,0.25,0.7,1.0
+con fórmulas,cuantas,0.0,0.21,0.63
+con fórmulas,parte de castellano 1,,0.19,
+con fórmulas,parte de catalán 1,,0.04,
+con fórmulas,parte de catalán 2,,0.1,
+con fórmulas,parte de italiano 1,,0.03,
+con fórmulas,parte de italiano 2,,0.12,
+con fórmulas,parte de latín 1,,0.11,
+con fórmulas,parte de árabe 1,,0.16,
+con fórmulas,parte de árabe 2,,0.25,

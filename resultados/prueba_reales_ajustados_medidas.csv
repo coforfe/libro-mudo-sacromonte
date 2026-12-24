@@ -1,0 +1,51 @@
+textos_reales,medida,libro,2.5 %,mediana,97.5 %
+sin fórmulas,fuerza_vecinos,0.085,0.03,0.052,0.089
+sin fórmulas,fuerza_a_2,0.03,0.004,0.013,0.027
+sin fórmulas,fuerza_a_3,0.008,-0.004,0.006,0.016
+sin fórmulas,fuerza_a_4,0.003,-0.008,0.002,0.014
+sin fórmulas,repetidos_entre_esperados,0.393,0.414,0.584,0.825
+sin fórmulas,ternas_repetidas_de_mas,0.064,0.008,0.027,0.054
+sin fórmulas,cercania_de_las_repeticiones,0.797,0.831,0.952,1.046
+sin fórmulas,"signos, renglón siguiente",-0.604,-2.093,-0.015,1.973
+sin fórmulas,"signos, dos renglones después",3.132,-2.248,-0.419,1.513
+sin fórmulas,"secuencias, renglón siguiente",1.787,-1.138,0.806,3.31
+sin fórmulas,"secuencias, dos renglones después",3.485,-1.413,0.447,2.721
+sin fórmulas,secuencias a menos de 20 signos,0.183,-0.901,-0.033,0.593
+sin fórmulas,secuencias a 20-60 signos,0.182,-0.415,0.119,0.482
+sin fórmulas,cambio de frecuencias entre caras,10.712,-0.655,1.527,4.188
+sin fórmulas,repeticiones en la misma cara,7.761,-0.444,2.188,5.462
+sin fórmulas,puntos: forma del signo,133.808,122.836,155.324,200.727
+sin fórmulas,puntos: forma anterior,2.95,4.274,9.905,18.248
+sin fórmulas,puntos: forma siguiente,4.036,3.606,8.43,15.613
+sin fórmulas,puntos: puntos en el anterior,3.417,-0.205,3.224,9.338
+sin fórmulas,puntos: puntos en el siguiente,0.524,-0.714,2.105,6.472
+sin fórmulas,puntos: lugar en el renglón,3.376,-1.72,-0.067,2.455
+sin fórmulas,cola: cuerpo anterior,10.229,3.176,8.016,17.396
+sin fórmulas,cola: cuerpo siguiente,13.386,2.355,7.021,13.435
+sin fórmulas,cola: cola en el anterior,-0.588,-0.216,3.603,10.844
+sin fórmulas,cola: cola en el siguiente,10.147,-0.619,2.345,7.511
+con fórmulas,fuerza_vecinos,0.085,0.034,0.058,0.101
+con fórmulas,fuerza_a_2,0.03,0.007,0.024,0.062
+con fórmulas,fuerza_a_3,0.008,0.001,0.015,0.05
+con fórmulas,fuerza_a_4,0.003,-0.002,0.012,0.044
+con fórmulas,repetidos_entre_esperados,0.393,0.419,0.62,0.872
+con fórmulas,ternas_repetidas_de_mas,0.064,0.017,0.047,0.093
+con fórmulas,cercania_de_las_repeticiones,0.797,0.527,0.8,1.008
+con fórmulas,"signos, renglón siguiente",-0.604,-2.469,-0.566,1.525
+con fórmulas,"signos, dos renglones después",3.132,-2.28,-0.406,1.834
+con fórmulas,"secuencias, renglón siguiente",1.787,-1.557,0.309,2.652
+con fórmulas,"secuencias, dos renglones después",3.485,-1.533,0.445,2.606
+con fórmulas,secuencias a menos de 20 signos,0.183,-1.041,-0.284,0.309
+con fórmulas,secuencias a 20-60 signos,0.182,-0.387,0.056,0.373
+con fórmulas,cambio de frecuencias entre caras,10.712,0.009,4.002,11.867
+con fórmulas,repeticiones en la misma cara,7.761,0.57,5.769,14.097
+con fórmulas,puntos: forma del signo,133.808,124.538,153.898,190.939
+con fórmulas,puntos: forma anterior,2.95,4.864,10.29,19.3
+con fórmulas,puntos: forma siguiente,4.036,4.378,9.844,17.712
+con fórmulas,puntos: puntos en el anterior,3.417,-0.325,2.993,10.044
+con fórmulas,puntos: puntos en el siguiente,0.524,-0.417,2.61,8.557
+con fórmulas,puntos: lugar en el renglón,3.376,-1.826,-0.047,2.395
+con fórmulas,cola: cuerpo anterior,10.229,3.613,8.742,17.955
+con fórmulas,cola: cuerpo siguiente,13.386,3.272,8.364,16.786
+con fórmulas,cola: cola en el anterior,-0.588,-0.315,3.275,11.098
+con fórmulas,cola: cola en el siguiente,10.147,-0.423,2.688,9.734

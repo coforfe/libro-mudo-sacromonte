@@ -37,7 +37,8 @@ and open it in a browser)
   counted by letters.
 - **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
   stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
-  once, and the real texts tried are further away (test 29). This does not prove that it is made up.
+  once (test 29). Real texts are further away, even when fitted to the book and with repeated phrases (test 32). This does not prove that it is made up.
+- **The repetitions are mostly exact** (test 33), and they come back one or two lines away (test 35).
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
   (test 24), nor with a different key for each side (test 27).
@@ -56,6 +57,27 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 32 to 36 · 24 December 2026
+
+**In one sentence:** what is repeated is nearly always repeated unchanged and close by, and no real text tried comes as close to the book as a made-up recipe.
+
+- **Real texts do not match the recipe** (test 32). This time the comparison is even: they are fitted to the book too, and some carry phrases that are repeated
+  many times. Of 25 measures, the book falls outside on 7 or 8 against them, and on 2 or 3 against the recipe.
+- **The repetitions are mostly exact** (test 33). The differences between similar pieces are those left by reading errors. The writer did not often change what was
+  being repeated.
+- **What is repeated is close by** (test 35), one or two lines away. There are no two alternating texts, and the direction of writing does not change from line to
+  line.
+- **The right edge is somewhat different** (test 34). A foot that points to the right is nearly always missing there; it may just be lack of room.
+- **The corrected protocol reduces the errors** (test 36), from 7.2 to 5.7%, and the readers agree more. It will be used for new readings.
+
+**Predictions that failed.** Six of 15: one in test 32, because repeated phrases were expected to be enough; all three in test 33, because copies with changes were
+expected; and two in test 34, about the left edge and the dots.
+
+**What cannot be claimed.** That the book is made up. The repeated phrases in test 32 were built from ordinary texts: a real prayer or list might come closer.
+Repeating words unchanged is also what a language does.
 
 ---
 
@@ -268,14 +290,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 29 | Can a made-up recipe imitate everything at once? | **Almost**, and better than the real texts tried; it does not prove the book is made up |
 | 30 | How many letters would there be if the dots tell signs apart? | **About 47, not 79**: they do so in only one of nine shapes |
 | 31 | Does a clearer protocol reduce the errors? | **No**: it fixes some confusions and creates others |
+| 32 | Are there real texts as repetitive and changeable as the book? | **Not among those tried**; repeated phrases bring them closer, but less than the recipe |
+| 33 | Are the repetitions exact, or is one sign changed? | **Mostly exact**: the differences are reading errors |
+| 34 | What happens at the edges of the line? | **The right one is somewhat different**; it may be lack of room |
+| 35 | Do alternate lines resemble each other more? | **No**: nearby lines do, and the direction does not change |
+| 36 | Does the corrected protocol reduce the errors? | **Yes, a little**: from 7.2 to 5.7% |
 
 ## What comes next
 
-1. Test 32: look for real texts as repetitive and changeable as the book.
-2. Test 33: see whether the repetitions are exact or have one sign changed.
-3. Test 34: look at what happens at the start and end of the lines.
-4. Test 35: check whether alternate lines resemble each other more.
-5. Test 36: try the protocol again, corrected.
+1. Test 37: see whether a recipe that repeats without changes imitates the book better.
+2. Test 38: read 3b and 8a again with the corrected protocol.
+3. Test 39: see whether the repeated pieces behave like words.
+4. Test 40: check whether the right edge is just lack of room.
+5. Test 41: measure how far back the writer's memory reaches.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -316,7 +343,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.
