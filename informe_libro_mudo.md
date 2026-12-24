@@ -5,24 +5,25 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 41.
+- Hecho: estudio de viabilidad y pruebas 0 a 46.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
-  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37). No demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33), y sobre todo dentro de la misma cara (prueba 41).
+  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). No demuestra que sea inventado.
+- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
+- **Los renglones acaban donde cortaría un método que separa palabras** (prueba 45). Puede ser final de palabra, o que se escribiera de derecha a izquierda.
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
   ni cambiando la clave en cada cara (prueba 27).
 - **Los puntos dependen de la forma del signo**: unas formas los llevan casi siempre y otras casi nunca (prueba 25). Solo en una de nueve formas se nota
   que distingan signos (prueba 30).
-- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). Copiar lo reciente bastaría para explicarlo (prueba 29).
+- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). 3b usa los mismos signos en otra proporción (prueba 46). Copiar lo reciente bastaría para explicarlo (prueba 29).
 - **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados). La versión 5 del
   protocolo baja algo el error (prueba 36).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 42 a 46, al final de «Pruebas».
+- Siguiente: las pruebas 47 a 51, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -1156,6 +1157,8 @@ cualquier sitio, el 8 %. Predicciones: P1, algún borde es distinto; P2, lo es l
 **Límite.** Puede ser solo falta de sitio: ese pie necesita espacio a la derecha. También puede leerse peor el borde de la lámina. No basta para decir que los
 renglones acaben en final de palabra.
 
+**Precisión (2026-12-24, prueba 42).** Lo que falta en el borde derecho es el signo LA entero, no su pie, que es parte del signo.
+
 ### Prueba 35 · ¿Se parecen más los renglones alternos? (2026-12-24)
 
 - **Scripts:** `analisis/prueba_alternos.py`
@@ -1307,6 +1310,7 @@ encima las colas del borde. Sellada en el commit `4acbbc1`.
 
 - Las colas D y B, que también van hacia la derecha, salen más de lo esperado: 14 y 13, frente a unas 9.
 - Queda una explicación por probar: que el pie de P sirva para enlazar con el signo de su derecha. Si no hay signo, no hay pie.
+- **Corrección (2026-12-24, prueba 42):** el pie no enlaza; es parte del signo LA. Lo que falta en el borde es ese signo.
 
 **Límite.** Son muy pocos casos. El sitio sí podría influir algo en las colas en general (p de 0,07 y 0,13). Quien escribe puede quitar el pie por costumbre
 cerca del borde, aunque quepa.
@@ -1341,17 +1345,149 @@ palabras; P3, desde 100 signos ya no hay diferencia con otras caras. Sellada en 
 **Límite.** Los textos reales son trozos seguidos; uno que cambie de asunto en cada cara daría algo parecido. No distingue recordar lo escrito de tener un
 vocabulario para cada cara.
 
-### Pruebas preparadas (42 a 46)
+### Prueba 42 · ¿Sirve la cola P para enlazar con el signo de su derecha? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_enlace.py` `analisis/prueba_enlace_borde.py`
+- **Semilla:** 20270042
+- **Orden:** `python3 -I analisis/prueba_enlace.py . calibrar ; python3 -I analisis/prueba_enlace.py . comprobar ; python3 -I analisis/prueba_enlace_borde.py .`
+- **Resultados:** `resultados/prueba_enlace.csv` `resultados/prueba_enlace_siguiente.csv` `resultados/prueba_enlace_calibracion.csv` `resultados/prueba_enlace_veredicto.json` `resultados/prueba_enlace_borde.csv`
+- **Predicción sellada:** `resultados/prueba_enlace_prediccion.json`
+
+**Antes de mirar.** Si el pie enlaza, saldrá dentro de las palabras, donde las parejas de signos son más habituales, y no donde acaban. Se mide si los signos con
+cola P forman con su vecino parejas más habituales que los del mismo cuerpo sin ella. Con letras árabes que se unen a la siguiente se detecta el 97 % de las
+veces; con una cola al azar, el 5 %; con una cola que es parte de la letra, el 31 %. Predicciones: P1, sí con el signo de la derecha; P2, no con el de la
+izquierda; P3, tanto como en árabe. Sellada en el commit `ec609df`.
+
+**Resultado.** **No.** Se cumple P2; fallan P1 y P3. A la derecha, z de 1,1 y p de 0,15.
+
+- Casi todas las colas P van con el mismo cuerpo, la vertical alta LA, que la lleva el 92 % de las veces delante de cualquier signo. El pie parece parte del
+  signo.
+- **Añadido después de verlo:** en el borde derecho falta LA entero, no su pie. Sale 3 veces y se esperaban 8,7 (p de 0,015, pero se miraron 24 casos, así que es
+  solo un indicio). En el izquierdo sale 14 veces, por 9,4 esperadas.
+
+**Límite.** La cola I da señal a la derecha (p de 0,002) y la S a la izquierda (p de 0,001). No estaba previsto, y una cola que es parte de la letra también lo hace a menudo.
+
+### Prueba 43 · ¿Acierta la receta en medidas que no se usaron para hacerla? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_medidas_nuevas.py`
+- **Semilla:** 20270043
+- **Orden:** `python3 -I analisis/prueba_medidas_nuevas.py . calibrar ; python3 -I analisis/prueba_medidas_nuevas.py . comprobar`
+- **Resultados:** `resultados/prueba_medidas_nuevas.csv` `resultados/prueba_medidas_nuevas_medidas.csv` `resultados/prueba_medidas_nuevas_calibracion.csv` `resultados/prueba_medidas_nuevas_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_medidas_nuevas_prediccion.json`
+
+**Antes de mirar.** Se rehacen los textos de la prueba 37, sin cambiar nada, y se comparan con el libro en 12 medidas que no se usaron para escribir ni ajustar la
+receta: hasta dónde se alargan los trozos repetidos, sus vecinos, la distancia a la que vuelven y lo distintas que son las caras. La calibración avisa de que la
+receta es muy flexible: entre sus textos caben 97 de cada 100 textos reales con fórmulas. Al revés, solo caben 28. Predicciones: P1, el libro cabe en la receta que
+repite sin cambiar; P2, no cabe en los textos reales con fórmulas; P3, se sale de la receta en una medida como mucho. Sellada en el commit `b67139d`.
+
+**Resultado.** **Sí acierta, pero los textos reales también.** Se cumplen P1 y P3; falla P2.
+
+| Modelo | Parte tan rara como el libro | Medidas en que se sale (de 12) |
+|---|:---:|:---:|
+| Receta que repite sin cambiar | 88 % | 0 |
+| Receta que cambia lo que repite | 43 % | 1 |
+| Texto real con fórmulas | 11 % | 1 |
+
+- La receta no falla en nada nuevo. Eso la mantiene, pero no la confirma: casi cualquier texto pasaría esta prueba.
+- Los textos reales con fórmulas solo fallan en lo distinta que es una cara, la 3b.
+
+**Límite.** Estas medidas no deciden entre invento y lengua. Hacen falta otras que la receta no pueda imitar por construcción. Los valores del libro ya se conocían.
+
+### Prueba 44 · ¿Tiene cada cara su propio vocabulario, o cambia poco a poco? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_vocabulario.py` `analisis/prueba_vocabulario_parejas.py`
+- **Semilla:** 20270044
+- **Orden:** `python3 -I analisis/prueba_vocabulario.py . calibrar ; python3 -I analisis/prueba_vocabulario.py . comprobar ; python3 -I analisis/prueba_vocabulario_parejas.py .`
+- **Resultados:** `resultados/prueba_vocabulario.csv` `resultados/prueba_vocabulario_votos.csv` `resultados/prueba_vocabulario_controles.csv` `resultados/prueba_vocabulario_calibracion.csv` `resultados/prueba_vocabulario_veredicto.json` `resultados/prueba_vocabulario_parejas.csv`
+- **Predicción sellada:** `resultados/prueba_vocabulario_prediccion.json`
+
+**Antes de mirar.** Se mira qué secuencias de tres signos comparten dos trozos, según estén en la misma mitad de una cara, en las dos mitades o en las dos caras de una
+lámina, frente a caras de láminas distintas. En los controles la regla acierta el 70 % de los textos con palabras propias de cada cara y el 79 % de los que cambian poco
+a poco, y casi nunca confunde unos con otros (1 y 4 %). El primer control se rehízo antes de sellar, porque era demasiado extremo. Predicciones: P1, las dos mitades
+de una cara comparten más que en un texto real; P2, cada cara tiene palabras propias; P3, las dos caras de una lámina no comparten más que las demás. Sellada en el
+commit `30adb28`.
+
+**Resultado.** **Parece cambiar poco a poco.** Se cumple P1; fallan P2 y P3.
+
+| Trozos que se comparan | Libro | Libro sin 3b | Palabras de cada cara | Cambio poco a poco | Texto real (y su 95 %) |
+|---|:---:|:---:|:---:|:---:|:---:|
+| La misma mitad de una cara | 3,1 | 3,1 | 2,7 | 4,8 | 1,2 (1,9) |
+| Las dos mitades de una cara | 2,4 | 1,8 | 2,1 | 3,5 | 1,1 (1,5) |
+| Las dos caras de una lámina | 1,5 | 1,6 | 0,8 | 2,0 | 1,1 (1,4) |
+
+- La regla da un 59 % al cambio poco a poco y un 5 % a las palabras propias de cada cara. El resto se reparte entre los textos reales.
+- **Añadido después de verlo:** que compartan más las dos caras de una lámina es solo un indicio. Al emparejar las diez caras de todas las maneras posibles, pasa lo mismo
+  por azar el 7 % de las veces.
+
+**Límite.** Son cinco láminas con dos caras. Un tema que va cambiando daría lo mismo que una memoria que olvida.
+
+### Prueba 45 · ¿Se pueden separar las palabras? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_palabras.py`
+- **Semilla:** 20270045
+- **Orden:** `python3 -I analisis/prueba_palabras.py . calibrar ; python3 -I analisis/prueba_palabras.py . comprobar`
+- **Resultados:** `resultados/prueba_palabras.csv` `resultados/prueba_palabras_largos.csv` `resultados/prueba_palabras_controles.csv` `resultados/prueba_palabras_calibracion.csv` `resultados/prueba_palabras_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_palabras_prediccion.json`
+
+**Antes de mirar.** Un método conocido corta el texto en las piezas que mejor explican lo que se repite. No se le dice dónde acaban los renglones. Se mide si las piezas de dos
+tercios del texto ayudan a predecir el resto, y si los finales de renglón caen donde él cortaría. En textos reales acierta poco los cortes (correlación de 0,21 con los
+verdaderos), pero distingue bien los renglones que no parten palabras. Predicciones: P1, las piezas ayudan más que en textos sin palabras; P2, tanto como en palabras
+inventadas; P3, los finales de renglón no coinciden con los cortes. Sellada en el commit `4cc9658`.
+
+**Resultado.** **Las piezas no sirven, pero los renglones acaban donde cortaría el método.** Fallan las tres.
+
+| Medida (90 % central en los controles) | Libro | Renglones que no parten palabras | Cortados en cualquier sitio | Palabras inventadas | Sin palabras |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Ayuda de las piezas (bits por signo) | −0,12 | −0,05 a 0,08 | −0,05 a 0,08 | −0,11 a 0,15 | −0,18 a −0,11 |
+| Cortes en los finales de renglón | **0,27** | 0,21 a 0,68 | −0,14 a 0,12 | −0,18 a 0,17 | −0,21 a 0,17 |
+
+- Lo aprendido en unos renglones no ayuda en los otros: en eso el libro es como un texto sin palabras. Lo que se repite está cerca y no en todo el libro.
+- De los 144 controles que no cuidan el final del renglón, solo uno llega al valor del libro.
+- **Esto último tiene dos explicaciones.** Una, que los renglones acaben en final de palabra. Otra, que se escribiera de derecha a izquierda: aquí los renglones se unieron
+  de izquierda a derecha, y unirlos por el lado equivocado también crea un corte. La prueba 47 las separará. No se ha mirado aún.
+
+**Límite.** Con tan poco texto, las piezas no son palabras identificadas ni lecturas. En los textos reales de control hay menos signos distintos que en el libro.
+
+### Prueba 46 · ¿En qué se distingue 3b? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_cara_3b.py`
+- **Semilla:** 20270046
+- **Orden:** `python3 -I analisis/prueba_cara_3b.py . calibrar ; python3 -I analisis/prueba_cara_3b.py . comprobar`
+- **Resultados:** `resultados/prueba_cara_3b.csv` `resultados/prueba_cara_3b_desvios.csv` `resultados/prueba_cara_3b_controles.csv` `resultados/prueba_cara_3b_calibracion.csv` `resultados/prueba_cara_3b_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_cara_3b_prediccion.json`
+
+**Antes de mirar.** Se comparan tres cosas de cada cara con las otras diez: qué signos usa, si sigue las mismas costumbres sobre qué signo va tras cuál, y si comparte más o menos
+secuencias de las que darían esos signos y costumbres. Usa la lectura nueva de 3b. La medida de costumbres se rehízo antes de sellar y aun así distingue mal los
+controles: solo vale un valor extremo. Predicciones: P1, 3b es la que más se aparta en los signos; P2, sigue las costumbres de las demás; P3, es la que menos secuencias
+comparte. Sellada en el commit `454767a`.
+
+**Resultado.** **En los signos que usa, y no se ve nada más.** Se cumplen P1 y P2; falla P3.
+
+| Medida | 3b | Las otras caras, sin 8b |
+|---|:---:|:---:|
+| Diferencia en los signos que usa | 3,3 | 1,1 a 2,1 |
+| Costumbres en común (1, las mismas) | 0,43 | 0,38 a 0,89 |
+| Secuencias en común, frente a las esperadas | 0,96 | 0,95 a 1,22 |
+
+- Usa los mismos signos en otra proporción. Descontado eso, no se aparta de las demás.
+- En los signos se desvía 6,6 veces lo normal. Eso es más que otro libro de la misma lengua (hasta 4,8) y cabe en otra lengua (0,9 a 13,4) y en la receta con otros signos
+  preferidos (desde 4,4).
+
+**Límite.** No ver diferencia en las costumbres no prueba que sean las mismas, porque la medida es débil.
+
+### Pruebas preparadas (47 a 51)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 42 | ¿Sirve la cola P para enlazar con el signo de su derecha? | Positivo: formas árabes, que cambian si la letra se une a la siguiente. Negativo: las colas barajadas dentro de cada forma | Que la cola P salga igual ante cualquier signo y ante los huecos | Once caras |
-| 43 | ¿Acierta la receta en medidas que no se usaron para hacerla? Largo de los trozos repetidos, distancia a la que vuelven y vecinos | Textos hechos con ella, que debe acertar, y textos reales con fórmulas | Que falle en ellas: la receta solo repetiría lo que ya se sabía | Once caras y los ajustes de la prueba 37 |
-| 44 | ¿Tiene cada cara su propio vocabulario, o cambia poco a poco? Primera y segunda mitad de una cara, frente a otras caras | Receta con cambios solo entre caras, y receta con memoria que se va perdiendo | Que las dos mitades se parezcan tan poco como dos caras distintas | Once caras |
-| 45 | ¿Se pueden separar las palabras? Cortar el texto en piezas aprendidas en unas caras y probarlas en otras | Textos reales sin espacios, donde se sabe dónde van, y texto sin palabras | Que las piezas aprendidas no sirvan en las caras apartadas | Once caras |
-| 46 | ¿En qué se distingue 3b: en los signos que usa, en las palabras o en las dos cosas? | Dos libros de la misma lengua, dos lenguas, y la receta con otros signos preferidos | Que la diferencia desaparezca al igualar las frecuencias de los signos: serían las mismas costumbres con otras preferencias | Once caras, con la lectura nueva de 3b |
+| 47 | ¿Se escribió de derecha a izquierda? Unir los renglones por un lado y por el otro, y ver dónde aparece un corte falso | Textos reales y receta, unidos bien y al revés, con renglones que parten palabras y que no | Que el corte sea igual en los dos sentidos: los renglones acabarían en final de palabra | Once caras |
+| 48 | ¿Apoya el texto alguno de los dos órdenes de láminas? Los nombres de las fotos llevan dos numeraciones distintas | Receta que cambia poco a poco, con el orden conocido y barajado | Que las láminas seguidas no se parezcan más que las otras en ninguno | Diez caras, sin 3b, y once con ella |
+| 49 | ¿Cruzan los trozos repetidos de un renglón a otro? Comprueba la 45 con otra medida | Textos reales con renglones que parten palabras y que no; receta | Que crucen tanto como dentro del renglón, en el sentido que indique la 47 | Once caras |
+| 50 | ¿Hay signos que empiezan o acaban las palabras? En una lengua los hay; la receta no los tiene | Árabe, castellano y latín sin espacios; receta y texto sin palabras | Que los signos que empiezan los trozos repetidos en unas caras no lo hagan en otras | Once caras |
+| 51 | ¿Hay palabras comunes a todas las caras y otras propias de unas pocas, como en una lengua? | Textos reales, con palabras como «y» o «de»; receta, donde todas se agrupan igual | Que los trozos frecuentes se agrupen todos por igual | Once caras |
+
+Las pruebas 50 y 51 buscan lo que falta: medidas en las que una lengua y la receta tengan que dar cosas distintas.
 
 Pendiente de la persona usuaria:
 
@@ -1448,6 +1584,12 @@ python3 -I analisis/prueba_relectura.py . comprobar               # prueba 38, u
 python3 -I analisis/prueba_piezas.py . comprobar                  # prueba 39, unos segundos; «calibrar», después de «calibrar» de la 29
 python3 -I analisis/prueba_sitio.py . comprobar                   # prueba 40, unos segundos; lee las fotos
 python3 -I analisis/prueba_memoria.py . comprobar                 # prueba 41, 20 s; «calibrar», después de «calibrar» de la 29; el añadido, prueba_memoria_sin_una.py
+python3 -I analisis/prueba_enlace.py . comprobar                  # prueba 42, unos segundos; el añadido, prueba_enlace_borde.py
+python3 -I analisis/prueba_medidas_nuevas.py . calibrar           # prueba 43, 3 minutos; hay que ejecutarla antes de «comprobar»
+python3 -I analisis/prueba_medidas_nuevas.py . comprobar          # prueba 43, unos segundos
+python3 -I analisis/prueba_vocabulario.py . comprobar             # prueba 44, unos segundos; «calibrar», después de «calibrar» de la 29; el añadido, prueba_vocabulario_parejas.py
+python3 -I analisis/prueba_palabras.py . comprobar                # prueba 45, unos segundos; «calibrar», 1 minuto, después de «calibrar» de la 29
+python3 -I analisis/prueba_cara_3b.py . comprobar                 # prueba 46, unos segundos; «calibrar», después de «calibrar» de la 29
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

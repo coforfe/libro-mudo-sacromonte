@@ -1,0 +1,7 @@
+control,lado,textos,z_5,z_mediana,z_95,parejas_mas_habituales
+letra que se une a la siguiente,derecha,150,1.82,3.36,5.5,0.97
+letra que se une a la siguiente,izquierda,150,-2.14,0.44,2.57,0.17
+cola que es parte de la letra,derecha,150,-4.67,0.14,5.29,0.31
+cola que es parte de la letra,izquierda,150,-5.37,0.23,4.68,0.31
+cola al azar,derecha,150,-1.71,0.02,1.58,0.05
+cola al azar,izquierda,150,-1.6,0.01,1.62,0.05

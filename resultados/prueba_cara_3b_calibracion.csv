@@ -1,0 +1,25 @@
+como_es_3b,medida,5 %,mediana,95 %
+el mismo texto real,signos distintos,0.81,1.26,2.0
+el mismo texto real,costumbres en común,0.3,0.6,0.91
+el mismo texto real,secuencias en común,0.86,1.05,1.16
+el mismo texto real,desvío: signos distintos,-1.32,-0.09,2.51
+el mismo texto real,desvío: costumbres en común,-1.95,-0.33,1.08
+el mismo texto real,desvío: secuencias en común,-2.2,-0.19,1.6
+otro libro de la misma lengua,signos distintos,0.92,1.58,2.6
+otro libro de la misma lengua,costumbres en común,0.21,0.56,0.91
+otro libro de la misma lengua,secuencias en común,0.72,0.94,1.08
+otro libro de la misma lengua,desvío: signos distintos,-1.25,1.18,4.76
+otro libro de la misma lengua,desvío: costumbres en común,-2.84,-0.79,0.82
+otro libro de la misma lengua,desvío: secuencias en común,-3.95,-1.24,0.84
+otra lengua,signos distintos,1.74,3.24,5.1
+otra lengua,costumbres en común,0.17,0.47,0.76
+otra lengua,secuencias en común,0.76,0.87,0.98
+otra lengua,desvío: signos distintos,0.92,6.04,13.38
+otra lengua,desvío: costumbres en común,-3.55,-1.64,0.4
+otra lengua,desvío: secuencias en común,-6.07,-2.58,-0.87
+receta con otros signos preferidos y palabras nuevas,signos distintos,4.22,7.6,24.77
+receta con otros signos preferidos y palabras nuevas,costumbres en común,-0.07,0.15,0.36
+receta con otros signos preferidos y palabras nuevas,secuencias en común,0.26,0.68,0.95
+receta con otros signos preferidos y palabras nuevas,desvío: signos distintos,4.41,12.8,39.74
+receta con otros signos preferidos y palabras nuevas,desvío: costumbres en común,-4.5,-1.55,0.41
+receta con otros signos preferidos y palabras nuevas,desvío: secuencias en común,-10.86,-2.22,0.47

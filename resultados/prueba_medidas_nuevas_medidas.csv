@@ -1,0 +1,37 @@
+modelo,medida,libro,2.5 %,mediana,97.5 %
+receta que repite sin cambiar,parejas de 6 por cada una de 5,-1.439,-3.138,-1.548,-0.823
+receta que repite sin cambiar,parejas de 7 por cada una de 6,-1.526,-2.708,-1.224,0.0
+receta que repite sin cambiar,parejas de 8 por cada una de 7,-1.609,-1.946,-0.588,0.0
+receta que repite sin cambiar,vecinos distintos a la izquierda,0.73,0.582,0.733,0.888
+receta que repite sin cambiar,vecinos distintos a la derecha,0.705,0.586,0.73,0.878
+receta que repite sin cambiar,vuelven a distancia de 3 a 24 signos,1.172,0.216,1.726,3.061
+receta que repite sin cambiar,vuelven a distancia de 25 a 49 signos,1.091,0.288,1.678,2.946
+receta que repite sin cambiar,vuelven a distancia de 50 a 99 signos,1.182,0.281,1.63,2.622
+receta que repite sin cambiar,vuelven a distancia de 100 a 199 signos,0.829,0.311,1.287,2.197
+receta que repite sin cambiar,vuelven a distancia 200 signos o más,0.748,-0.53,0.908,2.158
+receta que repite sin cambiar,caras distintas: la mediana,1.402,1.097,2.097,4.324
+receta que repite sin cambiar,caras distintas: la que más,3.313,1.718,3.575,7.974
+receta que cambia lo que repite,parejas de 6 por cada una de 5,-1.439,-3.045,-1.468,-0.83
+receta que cambia lo que repite,parejas de 7 por cada una de 6,-1.526,-2.565,-1.099,0.0
+receta que cambia lo que repite,parejas de 8 por cada una de 7,-1.609,-1.946,-0.588,0.0
+receta que cambia lo que repite,vecinos distintos a la izquierda,0.73,0.66,0.782,0.895
+receta que cambia lo que repite,vecinos distintos a la derecha,0.705,0.649,0.781,0.89
+receta que cambia lo que repite,vuelven a distancia de 3 a 24 signos,1.172,0.743,1.768,3.139
+receta que cambia lo que repite,vuelven a distancia de 25 a 49 signos,1.091,0.763,1.747,3.024
+receta que cambia lo que repite,vuelven a distancia de 50 a 99 signos,1.182,0.705,1.66,2.781
+receta que cambia lo que repite,vuelven a distancia de 100 a 199 signos,0.829,0.209,1.329,2.188
+receta que cambia lo que repite,vuelven a distancia 200 signos o más,0.748,-0.857,0.856,1.993
+receta que cambia lo que repite,caras distintas: la mediana,1.402,1.51,2.533,4.907
+receta que cambia lo que repite,caras distintas: la que más,3.313,2.191,4.643,10.281
+texto real con fórmulas,parejas de 6 por cada una de 5,-1.439,-2.197,-1.075,-0.579
+texto real con fórmulas,parejas de 7 por cada una de 6,-1.526,-2.398,-0.956,0.0
+texto real con fórmulas,parejas de 8 por cada una de 7,-1.609,-1.946,-0.788,0.0
+texto real con fórmulas,vecinos distintos a la izquierda,0.73,0.552,0.763,0.886
+texto real con fórmulas,vecinos distintos a la derecha,0.705,0.537,0.761,0.886
+texto real con fórmulas,vuelven a distancia de 3 a 24 signos,1.172,-0.092,0.87,1.762
+texto real con fórmulas,vuelven a distancia de 25 a 49 signos,1.091,-0.08,1.037,1.942
+texto real con fórmulas,vuelven a distancia de 50 a 99 signos,1.182,0.144,1.04,1.946
+texto real con fórmulas,vuelven a distancia de 100 a 199 signos,0.829,0.115,1.072,1.949
+texto real con fórmulas,vuelven a distancia 200 signos o más,0.748,-0.271,0.988,1.908
+texto real con fórmulas,caras distintas: la mediana,1.402,0.951,1.266,1.848
+texto real con fórmulas,caras distintas: la que más,3.313,1.273,1.891,3.097

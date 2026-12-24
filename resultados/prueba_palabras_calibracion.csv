@@ -1,0 +1,15 @@
+control,medida,5 %,mediana,95 %
+"texto real, renglones que no parten palabras",ayuda de las piezas,-0.051,0.013,0.083
+"texto real, renglones que no parten palabras",cortes en los finales de renglón,0.21,0.458,0.679
+"texto real, renglones que no parten palabras",largo medio de las piezas,1.486,1.633,1.736
+"texto real, renglones que no parten palabras",acierto de los cortes (correlación),0.134,0.21,0.293
+"texto real, renglones cortados en cualquier sitio",ayuda de las piezas,-0.047,0.012,0.075
+"texto real, renglones cortados en cualquier sitio",cortes en los finales de renglón,-0.144,-0.025,0.121
+"texto real, renglones cortados en cualquier sitio",largo medio de las piezas,1.483,1.618,1.712
+"texto real, renglones cortados en cualquier sitio",acierto de los cortes (correlación),0.119,0.217,0.28
+palabras inventadas,ayuda de las piezas,-0.107,0.003,0.154
+palabras inventadas,cortes en los finales de renglón,-0.182,0.023,0.171
+palabras inventadas,largo medio de las piezas,1.587,1.792,2.017
+sin palabras,ayuda de las piezas,-0.181,-0.141,-0.107
+sin palabras,cortes en los finales de renglón,-0.206,0.001,0.168
+sin palabras,largo medio de las piezas,1.615,1.721,1.85

@@ -39,13 +39,15 @@ descargarlo y abrirlo en el navegador)
   repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
   medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
   ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33) y sobre todo dentro de la misma cara (prueba 41).
+- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
+- **Los renglones acaban donde cortaría un método que separa palabras** (prueba 45). Puede ser final de palabra, o que se escribiera de derecha a izquierda; está
+  por comprobar.
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
   una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
 - **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
   de que distingan un signo de otro (prueba 30).
-- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38).
+- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38), que usa los mismos signos en otra proporción (prueba 46).
 - **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
   según su posición (prueba 3).
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
@@ -58,6 +60,29 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 42 a 46 · 24 de diciembre de 2026
+
+**En una frase:** los renglones acaban justo donde un método que separa palabras pondría un corte, y eso puede decirnos en qué sentido se escribió; la receta sigue sin
+fallar, pero las medidas nuevas no la distinguen de un texto real.
+
+- **Los finales de renglón no caen en cualquier sitio** (prueba 45). O acaban en final de palabra, o el libro se escribió de derecha a izquierda y unimos los renglones por
+  el lado equivocado. La próxima prueba lo mirará.
+- **Las palabras no se dejan separar** (prueba 45). Las piezas aprendidas en unos renglones no ayudan en los demás.
+- **La receta acierta también en medidas nuevas** (prueba 43). Pero los textos reales con frases repetidas también pasan, así que no decide nada.
+- **El vocabulario parece cambiar poco a poco** (prueba 44). Las dos mitades de una cara comparten más que dos láminas distintas. Que las dos caras de una lámina también
+  compartan más es solo un indicio.
+- **3b usa los mismos signos en otra proporción** (prueba 46). Descontado eso, no se le ve otra diferencia.
+
+**Corrección.** En las pruebas 34 y 40 se dijo que en el borde derecho falta un pie. Lo que falta es el signo entero que lo lleva: el pie es parte de él y no sirve para
+enlazar (prueba 42).
+
+**Predicciones que fallaron.** Nueve de 15: dos en la 42, una en la 43, dos en la 44, las tres de la 45 y una en la 46.
+
+**Lo que no se puede afirmar.** Que los renglones acaben en final de palabra, ni en qué sentido se escribió. Tampoco que el libro sea inventado: hacen falta medidas que
+una lengua y la receta no puedan compartir.
 
 ---
 
@@ -318,14 +343,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 39 | ¿Se comportan los trozos repetidos como palabras? | **Sí**, cortas y entre vecinos distintos; reales o inventadas |
 | 40 | ¿Es falta de sitio lo que pasa en el borde derecho? | **No solo**: el pie falta también donde cabe |
 | 41 | ¿Hasta dónde llega la memoria de quien escribe? | **Lejos**: casi toda la cara |
+| 42 | ¿Sirve la cola P para enlazar con el signo de su derecha? | **No**: es parte del signo que la lleva |
+| 43 | ¿Acierta la receta en medidas que no se usaron para hacerla? | **Sí, pero no decide**: los textos reales con frases repetidas también |
+| 44 | ¿Tiene cada cara su propio vocabulario, o cambia poco a poco? | **Parece cambiar poco a poco** |
+| 45 | ¿Se pueden separar las palabras? | **No**, pero los renglones acaban donde cortaría el método |
+| 46 | ¿En qué se distingue 3b? | **En la proporción de cada signo**; no se ve nada más |
 
 ## Lo siguiente
 
-1. Prueba 42: ver si el pie que falta en el borde sirve para enlazar signos.
-2. Prueba 43: poner a prueba la receta con medidas que no se usaron para hacerla.
-3. Prueba 44: ver si cada cara tiene su vocabulario o si cambia poco a poco.
-4. Prueba 45: intentar separar las palabras y comprobarlo en caras apartadas.
-5. Prueba 46: averiguar en qué se distingue 3b.
+1. Prueba 47: averiguar si se escribió de derecha a izquierda.
+2. Prueba 48: ver si el texto apoya alguno de los dos órdenes de láminas.
+3. Prueba 49: comprobar de otra manera si los renglones acaban en final de palabra.
+4. Prueba 50: buscar signos que empiecen o acaben las palabras, como en una lengua.
+5. Prueba 51: buscar palabras comunes a todas las caras, como «y» o «de».
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -363,7 +393,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

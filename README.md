@@ -39,13 +39,15 @@ and open it in a browser)
   stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
   once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
   book and with repeated phrases (test 32). This does not prove that it is made up.
-- **Short pieces are repeated, like words** (test 39), nearly always unchanged (test 33) and mostly within the same side (test 41).
+- **Short pieces are repeated, like words** (test 39), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
+- **The lines end where a method that separates words would cut** (test 45). They may end at the end of a word, or the writing may run from right to left; this has yet
+  to be checked.
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
   (test 24), nor with a different key for each side (test 27).
 - **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
   that they tell one sign from another (test 30).
-- **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38).
+- **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38), which uses the same signs in different proportions (test 46).
 - **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
   letters take according to their position (test 3).
 - **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
@@ -58,6 +60,29 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 42 to 46 · 24 December 2026
+
+**In one sentence:** the lines end just where a method that separates words would cut, which may tell us the direction of writing; the recipe has still not failed, but the
+new measures do not tell it apart from a real text.
+
+- **Line ends do not fall just anywhere** (test 45). Either they fall at the end of a word, or the book was written from right to left and we joined the lines on the wrong side.
+  The next test will look into it.
+- **The words cannot be separated** (test 45). The pieces learned on some lines do not help on the others.
+- **The recipe is also right on new measures** (test 43). But real texts with repeated phrases pass too, so it settles nothing.
+- **The vocabulary seems to change little by little** (test 44). The two halves of a side share more than two different sheets. That the two sides of a sheet also share more is
+  only a hint.
+- **3b uses the same signs in different proportions** (test 46). Once this is allowed for, no other difference can be seen.
+
+**Correction.** Tests 34 and 40 said that a foot is missing at the right edge. What is missing is the whole sign that carries it: the foot is part of the sign and does not serve to
+link (test 42).
+
+**Predictions that failed.** Nine of 15: two in test 42, one in test 43, two in test 44, all three in test 45 and one in test 46.
+
+**What cannot be claimed.** That lines end at the end of a word, or in which direction the book was written. Nor that it is made up: measures are needed that a language and
+the recipe cannot share.
 
 ---
 
@@ -323,14 +348,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 39 | Do the repeated pieces behave like words? | **Yes**, short and between different neighbours; real or made up |
 | 40 | Is the right edge just lack of room? | **Not only**: the foot is also missing where it would fit |
 | 41 | How far back does the writer's memory reach? | **Far**: almost a whole side |
+| 42 | Does the P tail serve to link with the sign on its right? | **No**: it is part of the sign that carries it |
+| 43 | Is the recipe right on measures that were not used to write it? | **Yes, but it settles nothing**: so are real texts with repeated phrases |
+| 44 | Does each side have its own vocabulary, or does it change little by little? | **It seems to change little by little** |
+| 45 | Can the words be separated? | **No**, but the lines end where the method would cut |
+| 46 | What makes 3b different? | **The proportion of each sign**; nothing else can be seen |
 
 ## What comes next
 
-1. Test 42: see whether the foot missing at the edge serves to link signs.
-2. Test 43: try the recipe on measures that were not used to write it.
-3. Test 44: see whether each side has its own vocabulary or it changes little by little.
-4. Test 45: try to separate the words and check it on sides kept apart.
-5. Test 46: find out what makes 3b different.
+1. Test 47: find out whether it was written from right to left.
+2. Test 48: see whether the text supports either of the two orders of the sheets.
+3. Test 49: check in another way whether the lines end at the end of a word.
+4. Test 50: look for signs that begin or end words, as in a language.
+5. Test 51: look for words common to all sides, such as “and” or “of”.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -371,7 +401,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

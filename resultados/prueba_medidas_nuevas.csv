@@ -1,0 +1,4 @@
+modelo,p_del_conjunto,medidas_fuera,cuales
+receta que repite sin cambiar,0.878,0,
+receta que cambia lo que repite,0.425,1,caras distintas: la mediana
+texto real con fórmulas,0.112,1,caras distintas: la que más

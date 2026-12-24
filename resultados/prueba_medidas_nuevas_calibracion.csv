@@ -1,0 +1,4 @@
+texto_de,textos,cabe entre los de: receta que repite sin cambiar,cabe entre los de: receta que cambia lo que repite,cabe entre los de: texto real con fórmulas
+receta que repite sin cambiar,100,0.95,0.9,0.28
+receta que cambia lo que repite,100,0.92,0.95,0.09
+texto real con fórmulas,100,0.97,0.82,0.98
