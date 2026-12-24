@@ -1,0 +1,31 @@
+{
+ "prueba": 81,
+ "semilla": 20270081,
+ "medida_principal": "los tres resultados en el libro después de añadirle tantos errores como los que quedarían (prueba 73)",
+ "tope_en_controles": {
+  "sin errores añadidos": [
+   1.85,
+   5.04
+  ],
+  "los que quedarían": [
+   2.19,
+   4.12
+  ],
+  "el doble": [
+   1.5,
+   3.95
+  ],
+  "un tercio de los signos": [
+   1.66,
+   2.5
+  ]
+ },
+ "predicciones": {
+  "P1": "con los errores que quedarían, las ternas repetidas se mantienen en al menos el 95 % de los ensayos: z mayor que la del 95 % de los controles",
+  "P2": "la cola sigue siendo parte de los trozos repetidos en al menos el 95 % de los ensayos: z mayor que la del 95 % de los controles",
+  "P3": "el parecido entre láminas seguidas se mantiene en al menos el 80 % de los ensayos: p de 0.05 o menos"
+ },
+ "que_la_refutaria": "que los errores hagan aparecer repeticiones en los controles o las borren en el libro",
+ "limite_conocido": "los errores se añaden al azar; si los lectores se equivocaran según los signos de al lado, podrían crear un orden que aquí no se ve. El parecido entre láminas ya sale en el 85 % de los controles, que conservan las parejas de signos de cada cara: para ese resultado no sirven de control, y solo se mira si los errores lo borran",
+ "ya_visto": "los tres resultados sin errores añadidos, y la prueba 73"
+}
