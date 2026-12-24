@@ -1,0 +1,11 @@
+lectura,que,renglones,hay,esperadas,p
+1,cola P en renglones amplios,61,1,7.7,0.0028
+1,cola P en los demás,37,0,4.7,
+1,colas D y B en todos,98,14,8.8,
+1,"colas hacia la derecha, renglones con menos sitio",47,4,,
+1,"colas hacia la derecha, renglones con más sitio",51,11,,0.0656
+2,cola P en renglones amplios,65,2,8.1,0.0092
+2,cola P en los demás,33,0,4.1,
+2,colas D y B en todos,98,13,9.2,
+2,"colas hacia la derecha, renglones con menos sitio",49,5,,
+2,"colas hacia la derecha, renglones con más sitio",49,10,,0.1327

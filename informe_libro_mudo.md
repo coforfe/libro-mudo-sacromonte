@@ -5,24 +5,24 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 36.
+- Hecho: estudio de viabilidad y pruebas 0 a 41.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
-  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). No demuestra que sea inventado.
-- **Las repeticiones son sobre todo exactas** (prueba 33) y vuelven cerca, a uno o dos renglones (prueba 35).
+  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37). No demuestra que sea inventado.
+- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33), y sobre todo dentro de la misma cara (prueba 41).
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
   ni cambiando la clave en cada cara (prueba 27).
 - **Los puntos dependen de la forma del signo**: unas formas los llevan casi siempre y otras casi nunca (prueba 25). Solo en una de nueve formas se nota
   que distingan signos (prueba 30).
-- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Copiar lo reciente bastaría para explicarlo (prueba 29).
+- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). Copiar lo reciente bastaría para explicarlo (prueba 29).
 - **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados). La versión 5 del
   protocolo baja algo el error (prueba 36).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 37 a 41, al final de «Pruebas».
+- Siguiente: las pruebas 42 a 46, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -930,6 +930,7 @@ commit `cd4fd0b`.
   distintas (45 %).
 - **Corrección (2026-12-24, prueba 28):** esa última comparación no vale. Los renglones seguidos miden casi lo mismo, porque la lámina es redonda, y eso solo ya
   sube los signos en común. Descontando el largo, los renglones seguidos no se parecen más.
+- **Precisión (2026-12-24, prueba 38):** de 3b y 8a, la que se aparta de las demás caras es 3b. 8a se parece a las otras nueve.
 
 **Límite.** Puede deberse a que cambia el asunto, a fórmulas que se repiten, a otra mano o a otra manera de inventar. La prueba no distingue entre
 estas causas. Cada cara la leyeron lectores distintos, y eso puede sumar algo.
@@ -1201,17 +1202,156 @@ UN y HI; P3, los puntos mal contados bajan. Sellada en el commit `3ad667c`.
 
 **Límite.** Son dibujos, no fotos. En los renglones muy gastados no mejora: 17,7 % con la versión 3 y 18,4 % con la 5.
 
-### Pruebas preparadas (37 a 41)
+### Prueba 37 · ¿Imita mejor el libro una receta que repite sin cambiar? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_tres_modelos.py`
+- **Semilla:** 20270037
+- **Orden:** `python3 -I analisis/prueba_tres_modelos.py . calibrar ; python3 -I analisis/prueba_tres_modelos.py . comprobar`
+- **Resultados:** `resultados/prueba_tres_modelos.csv` `resultados/prueba_tres_modelos_medidas.csv` `resultados/prueba_tres_modelos_calibracion.csv` `resultados/prueba_tres_modelos_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_tres_modelos_prediccion.json`
+
+**Antes de mirar.** Se juntan las 25 medidas de la prueba 29 y los nueve recuentos de la 33. Tres modelos se ajustan al libro de la misma manera: la receta que
+repite sin cambiar, la que cambia al menos el 40 % de lo que repite y los textos reales con fórmulas. Una regla aprende a distinguirlos con 400 textos de cada uno.
+En los controles reconoce siempre los textos reales, y acierta con las dos recetas el 78 y el 85 % de las veces. Predicciones: P1, el libro va con la que
+repite sin cambiar; P2, cabe entre sus textos; P3, no cabe entre los de las otras dos. Sellada en el commit `c42e9b8`.
+
+**Resultado.** **Sí.** Se cumplen las tres.
+
+| Modelo | Voto de la regla | Parte tan rara como el libro | Medidas en que se sale (de 34) |
+|---|:---:|:---:|:---:|
+| **Receta que repite sin cambiar** | **99 %** | **12 %** | **2** |
+| Receta que cambia lo que repite | 1 % | 3,5 % | 2 |
+| Texto real con fórmulas | 0 % | 1,2 % | 7 |
+
+- Es la primera vez que un modelo contiene al libro sin quedar en el límite.
+- Las dos medidas en que se sale son las mismas en las dos recetas: los puntos según el lugar en el renglón, y la cola según la cola anterior. La receta no
+  tiene en cuenta ninguna de las dos cosas.
+
+**Límite.** La receta se escribió conociendo casi todas estas medidas. Que el libro quepa no prueba que se hiciera así. La regla obliga a elegir uno de los tres, y
+los textos reales con fórmulas son fabricados.
+
+### Prueba 38 · ¿Siguen siendo distintas 3b y 8a al releerlas? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_relectura.py` `analisis/prueba_relectura_todas.py`
+- **Semilla:** 20270038
+- **Orden:** `python3 -I analisis/prueba_relectura.py . calibrar ; python3 -I analisis/prueba_relectura.py . comprobar ; python3 -I analisis/prueba_relectura_todas.py .`
+- **Resultados:** `resultados/prueba_relectura.csv` `resultados/prueba_relectura_cambios.csv` `resultados/prueba_relectura_veredicto.json` `resultados/prueba_relectura_todas.csv` `resultados/prueba_relectura_3b_pasada1.csv` `resultados/prueba_relectura_3b_pasada2.csv` `resultados/prueba_relectura_8a_pasada1.csv` `resultados/prueba_relectura_8a_pasada2.csv`
+- **Predicción sellada:** `resultados/prueba_relectura_prediccion.json`
+
+**Antes de mirar.** Las dos caras se leyeron con la primera versión del protocolo. Cuatro lectores nuevos, dos por cara, las releen con la quinta sin ver nada de lo
+anterior. Predicciones: P1, el acuerdo sube en las dos caras; P2, las dos siguen siendo distintas de las otras nueve; P3, comparten con ellas más
+secuencias. P2 estaba mal planteada para 8a: con las lecturas anteriores ya no era distinta (p de 0,10), y ese dato quedó en la propia predicción. Sellada en el
+commit `c397162`.
+
+**Resultado.** **3b sí es distinta; 8a no.** Fallan las tres, porque ninguna se cumple en las dos caras.
+
+| Medida | 3b, antes | 3b, ahora | 8a, antes | 8a, ahora |
+|---|:---:|:---:|:---:|:---:|
+| Acuerdo en la forma | 89,6 % | 94,3 % | 94,9 % | 89,8 % |
+| Diferencia con las otras nueve (z) | 10,2 | 11,1 | 1,3 | 0,7 |
+| p de esa diferencia | 0,0005 | 0,0005 | 0,10 | 0,23 |
+| Secuencias que están en las otras nueve | 37,8 % | 34,7 % | 37,0 % | 38,7 % |
+
+- La diferencia de 3b no venía del protocolo ni de los lectores.
+- El protocolo nuevo mejora una cara y empeora la otra. No hay mejora general en las fotos.
+- **Añadido después de verlo:** cada cara frente a las otras diez. Se apartan 3b (z de 11,7), 6a (5,0), 7b (3,5) y 8b (3,1; solo tiene cuatro renglones). Las otras siete no se
+  distinguen entre sí (p de 0,08 o más).
+- Se revisó lo que abrió cada lector: solo el protocolo, la cartilla y las imágenes de su cara.
+
+**Límite.** Son dos caras y dos lectores por cara, del mismo modelo. Que 3b sea distinta no dice por qué: puede ser otro asunto, otra mano u otra manera de inventar.
+
+### Prueba 39 · ¿Se comportan los trozos repetidos como palabras? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_piezas.py`
+- **Semilla:** 20270039
+- **Orden:** `python3 -I analisis/prueba_piezas.py . calibrar ; python3 -I analisis/prueba_piezas.py . comprobar`
+- **Resultados:** `resultados/prueba_piezas.csv` `resultados/prueba_piezas_largos.csv` `resultados/prueba_piezas_controles.csv` `resultados/prueba_piezas_calibracion.csv` `resultados/prueba_piezas_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_piezas_prediccion.json`
+
+**Antes de mirar.** Una palabra es corta y sale entre vecinos distintos. Una frase copiada sigue igual muchos signos y sale entre los mismos vecinos. Se cuentan las
+parejas de trozos iguales de 2 a 8 signos y la variedad de vecinos. Una regla separa textos de palabras, reales o inventadas (nota negativa), de textos con
+frases copiadas (positiva). Acierta el 81 y el 97 % de los primeros y el 97 y el 91 % de los segundos. Predicciones: P1, la nota del libro es negativa; P2, queda por
+debajo de casi todos los textos con frases; P3, los vecinos son tan variados como en las palabras. Sellada en el commit `32300fc`.
+
+**Resultado.** **Sí, como palabras cortas.** Se cumplen las tres. La nota es de −1,82.
+
+| Signos seguidos | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Parejas de trozos iguales | 12.855 | 1.247 | 234 | 69 | 18 | 4 | 2 |
+
+- Los trozos iguales casi se acaban a los seis signos. Con frases copiadas habría bastantes de siete y ocho.
+- Dos apariciones del mismo trozo llevan vecinos distintos el 77 % de las veces a la izquierda y el 74 % a la derecha. En las palabras es entre el 70 y el 77 %; en
+  las frases copiadas, entre el 60 y el 64 %.
+
+**Límite.** No separa palabras de una lengua de palabras inventadas. Tampoco dice dónde empieza y acaba cada una.
+
+### Prueba 40 · ¿Es falta de sitio lo que pasa en el borde derecho? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_sitio.py`
+- **Semilla:** 20270040
+- **Orden:** `python3 -I analisis/prueba_sitio.py . calibrar ; python3 -I analisis/prueba_sitio.py . comprobar`
+- **Resultados:** `resultados/prueba_sitio.csv` `resultados/prueba_sitio_renglones.csv` `resultados/prueba_sitio_calibracion.csv` `resultados/prueba_sitio_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_sitio_prediccion.json`
+
+**Antes de mirar.** Se mide en las fotos cuánto queda desde el último signo hasta el borde de la lámina. Un renglón es amplio si queda más sitio que el que hay tras tres
+de cada cuatro colas P de dentro. Son unos 60 de 98, y en ellos se esperan unas ocho colas P. Predicciones: P1, también faltan ahí; P2, las otras colas hacia la
+derecha, D y B, no faltan; P3, tener menos sitio no cambia lo que hay en el borde. P1 y P2 no son del todo a ciegas: al preparar la prueba se vieron por
+encima las colas del borde. Sellada en el commit `4acbbc1`.
+
+**Resultado.** **No es solo falta de sitio.** Se cumplen las tres en las dos lecturas.
+
+| Lectura | Renglones amplios | Colas P esperadas | Colas P que hay | p |
+|:---:|:---:|:---:|:---:|:---:|
+| 1 | 61 | 7,7 | 1 | 0,003 |
+| 2 | 65 | 8,1 | 2 | 0,009 |
+
+- Las colas D y B, que también van hacia la derecha, salen más de lo esperado: 14 y 13, frente a unas 9.
+- Queda una explicación por probar: que el pie de P sirva para enlazar con el signo de su derecha. Si no hay signo, no hay pie.
+
+**Límite.** Son muy pocos casos. El sitio sí podría influir algo en las colas en general (p de 0,07 y 0,13). Quien escribe puede quitar el pie por costumbre
+cerca del borde, aunque quepa.
+
+### Prueba 41 · ¿Hasta dónde llega la memoria de quien escribe? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_memoria.py` `analisis/prueba_memoria_sin_una.py`
+- **Semilla:** 20270041
+- **Orden:** `python3 -I analisis/prueba_memoria.py . calibrar ; python3 -I analisis/prueba_memoria.py . comprobar ; python3 -I analisis/prueba_memoria_sin_una.py .`
+- **Resultados:** `resultados/prueba_memoria.csv` `resultados/prueba_memoria_votos.csv` `resultados/prueba_memoria_controles.csv` `resultados/prueba_memoria_calibracion.csv` `resultados/prueba_memoria_veredicto.json` `resultados/prueba_memoria_sin_una.csv`
+- **Predicción sellada:** `resultados/prueba_memoria_prediccion.json`
+
+**Antes de mirar.** Se mide a qué distancia vuelve cada secuencia de tres signos dentro de su cara, frente a lo que se repite entre caras distintas. Los controles
+son la receta sin cambios, con memorias de 8, 25, 80 y 300 palabras, y textos reales. La regla reconoce el 91 % de las memorias de 8, el 89 % de las de 25 y el 95 %
+de los textos reales; las de 80 y 300 se confunden entre sí. Predicciones: P1, cerca se repite más que en los textos reales; P2, la memoria es de 8 o 25
+palabras; P3, desde 100 signos ya no hay diferencia con otras caras. Sellada en el commit `a1b74a6`.
+
+**Resultado.** **Llega lejos: casi toda la cara.** Se cumple P1; fallan P2 y P3.
+
+| Distancia en signos | Libro: veces más que entre caras | Texto real (mediana y 95 %) | Libro sin la cara 3b |
+|:---:|:---:|:---:|:---:|
+| 3 a 24 | 3,6 | 1,1 (2,0) | 3,4 |
+| 25 a 49 | 2,9 | 1,2 (2,1) | 2,6 |
+| 50 a 99 | 3,1 | 1,2 (1,8) | 2,8 |
+| 100 a 199 | 2,1 | 1,2 (1,5) | 1,6 |
+| 200 o más | 1,9 | 1,0 (1,6) | 1,1 |
+
+- La regla da un 81 % a las memorias de 80 o 300 palabras, que abarcan una cara entera, y un 7 % a los textos reales.
+- Lo que se repite es, sobre todo, propio de cada cara. Dentro de ella, la cercanía cuenta poco (p de 0,06 en el tramo más corto).
+- **Añadido después de verlo:** se quitó una cara cada vez. Hasta los 100 signos el resultado se mantiene siempre. A partir de 200 viene solo de 3b.
+
+**Límite.** Los textos reales son trozos seguidos; uno que cambie de asunto en cada cara daría algo parecido. No distingue recordar lo escrito de tener un
+vocabulario para cada cara.
+
+### Pruebas preparadas (42 a 46)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 37 | ¿Imita mejor el libro una receta que repite sin cambiar? Con las medidas de las pruebas 29 y 33 juntas | La receta con cambios y los textos reales con fórmulas, ajustados igual. Cada uno debe reconocer a los suyos | Que la receta sin cambios no quede más cerca que las otras dos | Once caras |
-| 38 | ¿Mejora la lectura de 3b y 8a con la versión 5, y siguen siendo tan distintas de las demás? | Las lecturas anteriores de las dos caras; recuento de la prueba 26 | Que el acuerdo no suba, o que la diferencia desaparezca al releerlas | Dos caras, cuatro lecturas nuevas |
-| 39 | ¿Se comportan los trozos repetidos como palabras? Largo, frecuencia y si salen entre vecinos distintos | Positivo: palabras de textos reales. Negativo: frases enteras copiadas | Que salgan casi siempre con los mismos vecinos | Once caras |
-| 40 | ¿Es falta de sitio lo que pasa en el borde derecho? | Los mismos signos junto a huecos y grietas dentro del renglón, y renglones dibujados con borde | Que el pie falte también donde hay sitio | Once caras y las fotos ya guardadas |
-| 41 | ¿Hasta dónde llega la memoria de quien escribe? Cuánto tarda en volver cada trozo | Receta con memorias de distinto largo, y textos reales | Que la vuelta sea igual de probable cerca que lejos | Once caras |
+| 42 | ¿Sirve la cola P para enlazar con el signo de su derecha? | Positivo: formas árabes, que cambian si la letra se une a la siguiente. Negativo: las colas barajadas dentro de cada forma | Que la cola P salga igual ante cualquier signo y ante los huecos | Once caras |
+| 43 | ¿Acierta la receta en medidas que no se usaron para hacerla? Largo de los trozos repetidos, distancia a la que vuelven y vecinos | Textos hechos con ella, que debe acertar, y textos reales con fórmulas | Que falle en ellas: la receta solo repetiría lo que ya se sabía | Once caras y los ajustes de la prueba 37 |
+| 44 | ¿Tiene cada cara su propio vocabulario, o cambia poco a poco? Primera y segunda mitad de una cara, frente a otras caras | Receta con cambios solo entre caras, y receta con memoria que se va perdiendo | Que las dos mitades se parezcan tan poco como dos caras distintas | Once caras |
+| 45 | ¿Se pueden separar las palabras? Cortar el texto en piezas aprendidas en unas caras y probarlas en otras | Textos reales sin espacios, donde se sabe dónde van, y texto sin palabras | Que las piezas aprendidas no sirvan en las caras apartadas | Once caras |
+| 46 | ¿En qué se distingue 3b: en los signos que usa, en las palabras o en las dos cosas? | Dos libros de la misma lengua, dos lenguas, y la receta con otros signos preferidos | Que la diferencia desaparezca al igualar las frecuencias de los signos: serían las mismas costumbres con otras preferencias | Once caras, con la lectura nueva de 3b |
 
 Pendiente de la persona usuaria:
 
@@ -1238,6 +1378,7 @@ Pendiente de la persona usuaria:
 | 2026-12-24 | Una clave candidata debe salir igual con varios repartos de caras | En la prueba 23, tres combinaciones pasaron el umbral con un solo reparto y ninguna aguantó otros |
 | 2026-12-24 | No usar la versión 4 del protocolo tal como está | En la prueba 31, su regla para UN y HI añade más errores de los que quitan las demás |
 | 2026-12-24 | Descontar el largo del renglón al comparar renglones | En la calibración de la prueba 28, los textos al azar también daban parecido entre renglones seguidos |
+| 2026-12-24 | Seguir usando las primeras lecturas de 3b y 8a en las pruebas que ya las usaban | Las nuevas suben el acuerdo en 3b y lo bajan en 8a (prueba 38); cambiar solo una sería elegir a la vista del resultado |
 | 2026-12-24 | Usar la versión 5 del protocolo en las lecturas nuevas | En la prueba 36 reduce el error del 7,2 al 5,7 % y sube el acuerdo entre lectores |
 | 2026-12-23 | Introducción en HTML; el resto, sin informes HTML por ahora | Con pocas pruebas bastan este registro y los README |
 
@@ -1301,6 +1442,12 @@ python3 -I analisis/prueba_casi_repeticiones.py . comprobar       # prueba 33, u
 python3 -I analisis/prueba_bordes.py . comprobar                  # prueba 34, unos segundos
 python3 -I analisis/prueba_alternos.py . comprobar                # prueba 35, unos segundos; «calibrar», 25 s
 python3 -I analisis/prueba_protocolo5.py . comprobar              # prueba 36, unos segundos; «calibrar» dibuja los renglones
+python3 -I analisis/prueba_tres_modelos.py . calibrar             # prueba 37, 3 minutos; hay que ejecutarla antes de «comprobar»
+python3 -I analisis/prueba_tres_modelos.py . comprobar            # prueba 37, unos segundos
+python3 -I analisis/prueba_relectura.py . comprobar               # prueba 38, unos segundos; el añadido, prueba_relectura_todas.py
+python3 -I analisis/prueba_piezas.py . comprobar                  # prueba 39, unos segundos; «calibrar», después de «calibrar» de la 29
+python3 -I analisis/prueba_sitio.py . comprobar                   # prueba 40, unos segundos; lee las fotos
+python3 -I analisis/prueba_memoria.py . comprobar                 # prueba 41, 20 s; «calibrar», después de «calibrar» de la 29; el añadido, prueba_memoria_sin_una.py
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

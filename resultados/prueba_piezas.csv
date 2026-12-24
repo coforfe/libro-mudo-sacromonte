@@ -1,0 +1,9 @@
+medida,libro,palabras de textos reales,palabras inventadas,frases copiadas sobre texto sin palabras,frases copiadas sobre texto real
+parejas de 3 por cada una de 2,-2.333,-2.236,-2.089,-2.289,-2.08
+parejas de 4 por cada una de 3,-1.671,-1.821,-1.508,-1.267,-1.366
+parejas de 5 por cada una de 4,-1.216,-1.418,-1.358,-0.694,-0.886
+parejas de 6 por cada una de 5,-1.324,-1.146,-1.325,-0.593,-0.7
+parejas de 7 por cada una de 6,-1.414,-1.071,-1.182,-0.566,-0.608
+parejas de 8 por cada una de 7,-0.588,-0.956,-0.847,-0.561,-0.589
+vecinos distintos a la izquierda,0.772,0.77,0.704,0.604,0.642
+vecinos distintos a la derecha,0.743,0.77,0.702,0.6,0.631

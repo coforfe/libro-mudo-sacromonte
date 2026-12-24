@@ -37,15 +37,15 @@ descargarlo y abrirlo en el navegador)
   contado por letras.
 - **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9, 13 y 21). Así se comporta una lengua. Un
   repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
-  medidas a la vez (prueba 29). Los textos reales quedan más lejos, también ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea
-  inventado.
-- **Las repeticiones son sobre todo exactas** (prueba 33) y vuelven a uno o dos renglones de distancia (prueba 35).
+  medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
+  ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea inventado.
+- **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33) y sobre todo dentro de la misma cara (prueba 41).
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
   una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
 - **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
   de que distingan un signo de otro (prueba 30).
-- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26).
+- **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38).
 - **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
   según su posición (prueba 3).
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
@@ -58,6 +58,29 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 37 a 41 · 24 de diciembre de 2026
+
+**En una frase:** el libro cabe entre los textos de una receta que inventa palabras y las repite sin cambiarlas, y lo que se repite se comporta como palabras cortas,
+propias de cada cara.
+
+- **La receta que repite sin cambiar es la que más se parece** (prueba 37). Es el primer modelo entre cuyos textos el libro no destaca: el 12 % son tan raros como él.
+  Los textos reales con frases repetidas quedan fuera.
+- **Se repiten palabras, no frases** (prueba 39). Los trozos iguales casi se acaban a los seis signos y salen entre vecinos distintos.
+- **La memoria de quien escribe llega a casi toda la cara** (prueba 41). Dentro de su cara, las secuencias vuelven entre dos y cuatro veces más que entre caras
+  distintas. Más allá de 200 signos, eso solo pasa en 3b.
+- **La cara 3b es distinta de verdad** (prueba 38). Releída por otros con otro protocolo, sigue apartándose de las demás. 8a, en cambio, se parece a ellas.
+- **Lo del borde derecho no es solo falta de sitio** (prueba 40). El pie que falta también falta donde cabe. Quizá sirva para enlazar con el signo siguiente; está por
+  probar.
+
+**Predicciones que fallaron.** Cinco de 15: las tres de la 38, porque se esperaba lo mismo de las dos caras, y dos en la 41, porque se esperaba una memoria más
+corta.
+
+**Lo que no se puede afirmar.** Que el libro sea inventado. La receta se escribió conociendo casi todas las medidas, y falta ver si acierta en otras. Los trozos que se
+repiten pueden ser palabras de una lengua o palabras inventadas: ninguna de estas pruebas las distingue. El protocolo corregido mejoró la lectura de
+3b y empeoró la de 8a, así que su ventaja en las fotos no está clara.
 
 ---
 
@@ -290,14 +313,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 34 | ¿Qué pasa en los bordes del renglón? | **El derecho es algo distinto**; puede ser falta de sitio |
 | 35 | ¿Se parecen más los renglones alternos? | **No**: se parecen los cercanos, y el sentido no cambia |
 | 36 | ¿Reduce los errores el protocolo corregido? | **Sí, un poco**: del 7,2 al 5,7 % |
+| 37 | ¿Imita mejor el libro una receta que repite sin cambiar? | **Sí**: es el primer modelo entre cuyos textos el libro no destaca |
+| 38 | ¿Siguen siendo distintas 3b y 8a al releerlas? | **3b sí; 8a no** |
+| 39 | ¿Se comportan los trozos repetidos como palabras? | **Sí**, cortas y entre vecinos distintos; reales o inventadas |
+| 40 | ¿Es falta de sitio lo que pasa en el borde derecho? | **No solo**: el pie falta también donde cabe |
+| 41 | ¿Hasta dónde llega la memoria de quien escribe? | **Lejos**: casi toda la cara |
 
 ## Lo siguiente
 
-1. Prueba 37: ver si una receta que repite sin cambiar imita mejor el libro.
-2. Prueba 38: volver a leer 3b y 8a con el protocolo corregido.
-3. Prueba 39: ver si los trozos repetidos se comportan como palabras.
-4. Prueba 40: comprobar si lo del borde derecho es falta de sitio.
-5. Prueba 41: medir hasta dónde llega la memoria de quien escribe.
+1. Prueba 42: ver si el pie que falta en el borde sirve para enlazar signos.
+2. Prueba 43: poner a prueba la receta con medidas que no se usaron para hacerla.
+3. Prueba 44: ver si cada cara tiene su vocabulario o si cambia poco a poco.
+4. Prueba 45: intentar separar las palabras y comprobarlo en caras apartadas.
+5. Prueba 46: averiguar en qué se distingue 3b.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -335,7 +363,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

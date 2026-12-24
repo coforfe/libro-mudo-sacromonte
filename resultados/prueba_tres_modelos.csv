@@ -1,0 +1,4 @@
+modelo,voto,p_del_conjunto,medidas_fuera,cuales
+receta que repite sin cambiar,0.99,0.119,2,puntos: lugar en el renglón; cola: cola en el anterior
+receta que cambia lo que repite,0.01,0.035,2,puntos: lugar en el renglón; cola: cola en el anterior
+texto real con fórmulas,0.0,0.012,7,"repetidos_entre_esperados; signos, dos renglones después; secuencias, dos renglones después; puntos: forma anterior; puntos: forma siguiente; puntos: lugar en el renglón; cola: cola en el anterior"

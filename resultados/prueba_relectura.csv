@@ -1,0 +1,17 @@
+cara,medida,lecturas_anteriores,lecturas_nuevas
+3b,acuerdo: cuerpo,0.913,0.957
+3b,acuerdo: forma (cuerpo y cola),0.896,0.943
+3b,acuerdo: puntos,0.921,0.926
+3b,acuerdo: todo (forma y puntos),0.851,0.894
+3b,z frente a las otras nueve,10.21,11.09
+3b,p,0.0005,0.0005
+3b,secuencias que están en las otras nueve,0.378,0.347
+3b,signos en que coinciden las dos lecturas,319,321
+8a,acuerdo: cuerpo,0.958,0.914
+8a,acuerdo: forma (cuerpo y cola),0.949,0.898
+8a,acuerdo: puntos,0.907,0.926
+8a,acuerdo: todo (forma y puntos),0.882,0.869
+8a,z frente a las otras nueve,1.25,0.73
+8a,p,0.1039,0.2329
+8a,secuencias que están en las otras nueve,0.37,0.387
+8a,signos en que coinciden las dos lecturas,225,213

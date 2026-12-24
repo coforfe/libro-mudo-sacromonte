@@ -37,14 +37,15 @@ and open it in a browser)
   counted by letters.
 - **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
   stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
-  once (test 29). Real texts are further away, even when fitted to the book and with repeated phrases (test 32). This does not prove that it is made up.
-- **The repetitions are mostly exact** (test 33), and they come back one or two lines away (test 35).
+  once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
+  book and with repeated phrases (test 32). This does not prove that it is made up.
+- **Short pieces are repeated, like words** (test 39), nearly always unchanged (test 33) and mostly within the same side (test 41).
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
   (test 24), nor with a different key for each side (test 27).
 - **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
   that they tell one sign from another (test 30).
-- **The text changes from one side to another** more than a single running text does (test 26).
+- **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38).
 - **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
   letters take according to their position (test 3).
 - **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
@@ -57,6 +58,28 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 37 to 41 · 24 December 2026
+
+**In one sentence:** the book fits among the texts of a recipe that makes up words and repeats them unchanged, and what is repeated behaves like short words, each
+side having its own.
+
+- **The recipe that repeats without changes is the closest** (test 37). It is the first model among whose texts the book does not stand out: 12% are as unusual as it is.
+  Real texts with repeated phrases are left out.
+- **Words are repeated, not phrases** (test 39). Equal pieces nearly run out at six signs, and they appear between different neighbours.
+- **The writer's memory reaches across almost a whole side** (test 41). Within their side, sequences come back two to four times more often than between
+  different sides. Beyond 200 signs, this only happens on 3b.
+- **Side 3b really is different** (test 38). Read again by others with another protocol, it still stands apart from the rest. 8a, on the other hand, resembles them.
+- **The right edge is not just lack of room** (test 40). The missing foot is also missing where it would fit. It may serve to link with the next sign; this has yet to be
+  tested.
+
+**Predictions that failed.** Five of 15: all three in test 38, because the same was expected of both sides, and two in test 41, because a shorter memory was expected.
+
+**What cannot be claimed.** That the book is made up. The recipe was written knowing almost all the measures, and it remains to be seen whether it is right on others. The
+repeated pieces may be words of a language or made-up words: none of these tests tells them apart. The corrected protocol improved the reading of 3b and
+worsened that of 8a, so its advantage on the photos is not clear.
 
 ---
 
@@ -295,14 +318,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 34 | What happens at the edges of the line? | **The right one is somewhat different**; it may be lack of room |
 | 35 | Do alternate lines resemble each other more? | **No**: nearby lines do, and the direction does not change |
 | 36 | Does the corrected protocol reduce the errors? | **Yes, a little**: from 7.2 to 5.7% |
+| 37 | Does a recipe that repeats without changes imitate the book better? | **Yes**: it is the first model among whose texts the book does not stand out |
+| 38 | Are 3b and 8a still different when read again? | **3b yes; 8a no** |
+| 39 | Do the repeated pieces behave like words? | **Yes**, short and between different neighbours; real or made up |
+| 40 | Is the right edge just lack of room? | **Not only**: the foot is also missing where it would fit |
+| 41 | How far back does the writer's memory reach? | **Far**: almost a whole side |
 
 ## What comes next
 
-1. Test 37: see whether a recipe that repeats without changes imitates the book better.
-2. Test 38: read 3b and 8a again with the corrected protocol.
-3. Test 39: see whether the repeated pieces behave like words.
-4. Test 40: check whether the right edge is just lack of room.
-5. Test 41: measure how far back the writer's memory reaches.
+1. Test 42: see whether the foot missing at the edge serves to link signs.
+2. Test 43: try the recipe on measures that were not used to write it.
+3. Test 44: see whether each side has its own vocabulary or it changes little by little.
+4. Test 45: try to separate the words and check it on sides kept apart.
+5. Test 46: find out what makes 3b different.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -343,7 +371,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.
