@@ -5,13 +5,15 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 46.
+- Hecho: estudio de viabilidad y pruebas 0 a 51.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
   vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). No demuestra que sea inventado.
 - **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
-- **Los renglones acaban donde cortaría un método que separa palabras** (prueba 45). Puede ser final de palabra, o que se escribiera de derecha a izquierda.
+- **Los renglones acaban en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49). En el borde derecho hay signos preferidos (prueba 50). El sentido de la escritura sigue
+  sin saberse.
+- **Las láminas seguidas comparten más secuencias que las lejanas** (prueba 48): encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
   ni cambiando la clave en cada cara (prueba 27).
@@ -23,7 +25,7 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 47 a 51, al final de «Pruebas».
+- Siguiente: las pruebas 52 a 56, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -1445,6 +1447,7 @@ inventadas; P3, los finales de renglón no coinciden con los cortes. Sellada en 
 - De los 144 controles que no cuidan el final del renglón, solo uno llega al valor del libro.
 - **Esto último tiene dos explicaciones.** Una, que los renglones acaben en final de palabra. Otra, que se escribiera de derecha a izquierda: aquí los renglones se unieron
   de izquierda a derecha, y unirlos por el lado equivocado también crea un corte. La prueba 47 las separará. No se ha mirado aún.
+- **Añadido (2026-12-24, prueba 47):** vale la primera. Los renglones acaban en final de palabra.
 
 **Límite.** Con tan poco texto, las piezas no son palabras identificadas ni lecturas. En los textos reales de control hay menos signos distintos que en el libro.
 
@@ -1475,19 +1478,147 @@ comparte. Sellada en el commit `454767a`.
 
 **Límite.** No ver diferencia en las costumbres no prueba que sean las mismas, porque la medida es débil.
 
-### Pruebas preparadas (47 a 51)
+### Prueba 47 · ¿Se escribió de derecha a izquierda? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_sentido_union.py`
+- **Semilla:** 20270047
+- **Orden:** `python3 -I analisis/prueba_sentido_union.py . calibrar ; python3 -I analisis/prueba_sentido_union.py . comprobar`
+- **Resultados:** `resultados/prueba_sentido_union.csv` `resultados/prueba_sentido_union_votos.csv` `resultados/prueba_sentido_union_controles.csv` `resultados/prueba_sentido_union_calibracion.csv` `resultados/prueba_sentido_union_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_sentido_union_prediccion.json`
+
+**Antes de mirar.** Si el texto sigue de un renglón a otro partiendo palabras, los dos signos de la unión formarán una pareja normal en el sentido correcto y una cualquiera en
+el otro. Se unen los renglones de las dos maneras y se mide lo habitual que es esa pareja, y si el método de la prueba 45 pone ahí un corte. En los controles la
+regla acierta del 97 al 100 % en los tres casos. Predicciones: P1, se escribió de derecha a izquierda; P2, en ese sentido la pareja de la unión es mejor que al azar; P3, y el
+corte es menor que en el otro. Sellada en el commit `b794a32`.
+
+**Resultado.** **No se puede saber: los renglones acaban en final de palabra.** Se cumple P3, por muy poco; fallan P1 y P2.
+
+| Medida | Libro | De izquierda a derecha | De derecha a izquierda | Final de palabra |
+|---|:---:|:---:|:---:|:---:|
+| Pareja de la unión, hacia la derecha (z) | −1,55 | 2,7 a 8,8 | −2,0 a 1,0 | −1,4 a 2,0 |
+| Pareja de la unión, hacia la izquierda (z) | 0,54 | −2,3 a 1,2 | 2,8 a 8,0 | −1,4 a 1,9 |
+| Corte en la unión, hacia la derecha | 0,24 | −0,25 a 0,20 | 0,22 a 0,78 | 0,31 a 0,76 |
+| Corte en la unión, hacia la izquierda | 0,21 | 0,20 a 0,73 | −0,20 a 0,16 | 0,29 a 0,72 |
+
+- La regla da un 98 % a los renglones que acaban en final de palabra y un 2 % a la escritura de derecha a izquierda.
+- El corte de la prueba 45 no venía, por tanto, de unir los renglones por el lado equivocado.
+- Los dos cortes son algo menores que en los textos con renglones enteros. Puede que alguna palabra sí se parta.
+
+- **Cambio de nombre después de sellar.** Se selló y se comprobó con el nombre `prueba_sentido`, que ya era de la prueba 10, y sobrescribió sus archivos en local. Los de la 10 se recuperaron de lo
+  publicado, idénticos. Los de esta pasaron a `prueba_sentido_union`: la predicción es la misma, byte a byte, y en el script solo cambia el nombre. Por eso los archivos de la 10 aparecen cambiados en el commit `b794a32`.
+
+**Límite.** Supone que cada renglón sigue en el de debajo. Si los renglones fueran piezas sueltas, sin relación entre sí, saldría lo mismo.
+
+### Prueba 48 · ¿Apoya el texto alguno de los dos órdenes de láminas? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_laminas.py`
+- **Semilla:** 20270048
+- **Orden:** `python3 -I analisis/prueba_laminas.py . calibrar ; python3 -I analisis/prueba_laminas.py . comprobar`
+- **Resultados:** `resultados/prueba_laminas.csv` `resultados/prueba_laminas_parejas.csv` `resultados/prueba_laminas_calibracion.csv` `resultados/prueba_laminas_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_laminas_prediccion.json`
+
+**Antes de mirar.** Si el vocabulario cambia poco a poco (prueba 44), las láminas grabadas seguidas compartirán más secuencias. Los nombres de las fotos dan dos órdenes: 3, 4, 5, 6, 7, 8,
+el de los editores, y 7, 8, 6, 5, 4, 3, por folios. En los controles un orden verdadero se detecta el 70 % de las veces y uno cualquiera, el 8 o 9 %. Entre los dos no se
+puede elegir, porque tienen cuatro de cinco parejas iguales. El control negativo y una predicción se cambiaron antes de sellar. Predicciones: P1, alguno se nota; P2, los dos van en la misma
+dirección; P3, no depende de 3b. Sellada en el commit `98d1c15`.
+
+**Resultado.** **Sí: las láminas seguidas comparten más.** Se cumplen las tres.
+
+| Orden | Correlación con la distancia | p | Sin 3b: correlación | Sin 3b: p |
+|---|:---:|:---:|:---:|:---:|
+| El de los editores | −0,70 | 0,003 | −0,64 | 0,03 |
+| El de los folios | −0,65 | 0,006 | −0,65 | 0,02 |
+
+- Las láminas 7 y 8 comparten 2,2 veces lo esperado; las 3 y 8, las más lejanas para los editores, 0,3 veces.
+- El texto apoya, sin saber leerlo, que las láminas se grabaron más o menos en el orden conocido, o en el contrario.
+
+**Límite.** Son seis láminas. No dice por qué extremo se empezó, ni cuál de los dos órdenes es el bueno.
+
+### Prueba 49 · ¿Cruzan los trozos repetidos de un renglón a otro? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_cruce.py`
+- **Semilla:** 20270049
+- **Orden:** `python3 -I analisis/prueba_cruce.py . calibrar ; python3 -I analisis/prueba_cruce.py . comprobar`
+- **Resultados:** `resultados/prueba_cruce.csv` `resultados/prueba_cruce_votos.csv` `resultados/prueba_cruce_controles.csv` `resultados/prueba_cruce_calibracion.csv` `resultados/prueba_cruce_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_cruce_prediccion.json`
+
+**Antes de mirar.** Otra manera de comprobar la prueba 45. Se toman las secuencias de tres signos a caballo de dos renglones y se mira cuántas salen también dentro de alguno: 0 es
+lo mismo que al unir renglones al azar, y 1, lo mismo que dentro de un renglón. En los textos que siguen de un renglón a otro da cerca de 1 en el sentido correcto y −0,1 en el
+contrario. Predicciones: P1, cruzan de derecha a izquierda; P2, no de izquierda a derecha; P3, más en el primer sentido que en el segundo. Sellada en el commit `819bc60`, antes de conocer el
+resultado de la 47.
+
+**Resultado.** **No cruzan con claridad en ningún sentido.** Se cumplen P2 y P3; falla P1.
+
+| Sentido | Libro | p | Texto que sigue, en ese sentido | Renglones que acaban en final de palabra |
+|---|:---:|:---:|:---:|:---:|
+| De izquierda a derecha | −0,06 | 0,65 | 0,5 a 1,6 | −0,7 a 1,0 |
+| De derecha a izquierda | 0,18 | 0,15 | 0,5 a 1,6 | −0,8 a 1,2 |
+
+- Coincide con la prueba 47: descarta que el texto siga de izquierda a derecha partiendo palabras.
+- Aquí la regla no elige entre lo contrario (48 %) y los renglones enteros (47 %). La 47, más precisa, sí.
+
+- Después de sellar, en el script solo cambió el nombre del módulo de la prueba 47 que utiliza.
+
+**Límite.** Las dos pruebas usan los mismos renglones, así que no son del todo independientes.
+
+### Prueba 50 · ¿Hay signos que empiezan o acaban las palabras? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_extremos.py` `analisis/prueba_extremos_signos.py`
+- **Semilla:** 20270050
+- **Orden:** `python3 -I analisis/prueba_extremos.py . calibrar ; python3 -I analisis/prueba_extremos.py . comprobar ; python3 -I analisis/prueba_extremos_signos.py .`
+- **Resultados:** `resultados/prueba_extremos.csv` `resultados/prueba_extremos_calibracion.csv` `resultados/prueba_extremos_veredicto.json` `resultados/prueba_extremos_signos.csv`
+- **Predicción sellada:** `resultados/prueba_extremos_prediccion.json`
+
+**Antes de mirar.** Si los renglones acaban en final de palabra, sus bordes son principios y finales de palabra. Se aprende qué signos prefieren un borde en unos renglones, y también en los
+extremos de los trozos repetidos, y se comprueba en otros renglones. Un primer diseño se descartó antes de sellar porque solo acertaba el 64 % de sus controles. Con este, alguna medida se detecta en
+el 95 % de los textos reales con renglones enteros, en el 52 % de las palabras inventadas y en el 8 % de los textos cortados en cualquier sitio. Predicciones: P1, hay signos que prefieren
+algún extremo; P2, en el borde derecho; P3, los trozos repetidos también lo dicen. Sellada en el commit `15714a7`.
+
+**Resultado.** **Sí, en el borde derecho.** Se cumplen P1 y P2; falla P3.
+
+| Borde | Aprendido en | z | p |
+|---|---|:---:|:---:|
+| Derecho | los demás renglones | 2,95 | 0,0005 |
+| Derecho | los trozos repetidos | −0,62 | 0,74 |
+| Izquierdo | los demás renglones | −0,03 | 0,51 |
+| Izquierdo | los trozos repetidos | −2,27 | 0,98 |
+
+- El borde derecho tiene signos preferidos: lo aprendido en unos renglones se cumple en otros; en el izquierdo no se ve nada.
+- **Añadido después de verlo:** no depende de un solo signo. Sin ninguna forma de LA, que casi falta en ese borde, la z es de 2,7 (p de 0,004). Con la mitad de los renglones ya no se
+  detecta: hacen falta todos.
+
+**Límite.** No separa lengua de invento. La falta de sitio podría influir en más signos que LA. Que un lado esté más marcado no dice si es el principio o el final.
+
+### Prueba 51 · ¿Hay trozos comunes a todas las caras y otros propios de unas pocas? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_comunes.py` `analisis/ajustados.py`
+- **Semilla:** 20270051
+- **Orden:** `python3 -I analisis/prueba_comunes.py . calibrar ; python3 -I analisis/prueba_comunes.py . comprobar`
+- **Resultados:** `resultados/prueba_comunes.csv` `resultados/prueba_comunes_votos.csv` `resultados/prueba_comunes_controles.csv` `resultados/prueba_comunes_calibracion.csv` `resultados/prueba_comunes_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_comunes_prediccion.json`
+
+**Antes de mirar.** En una lengua, palabras como «y» o «de» salen por todas partes y otras se juntan donde se habla de algo. En la receta todas se copian de lo reciente. Se mide cómo se
+reparten por las caras los signos, parejas y ternas más frecuentes. La regla acierta el 82 % de los textos de la receta y el 92 % de los reales con fórmulas. Predicciones: P1, el
+libro va con la receta; P2, sus ternas más repartidas lo están menos que en los textos reales; P3, las más juntas lo están más. Sellada en el commit `0049167`.
+
+**Resultado.** **No decide.** Se cumple P1; fallan P2 y P3.
+
+- Con las once caras, la regla da un 86 % a la receta. Sin 3b, que usa los signos en otra proporción, da un 68 % a los textos reales.
+- El libro sí tiene ternas muy repartidas: más que la mediana de los dos modelos.
+
+**Límite.** Un resultado que cambia al quitar una cara no sirve para elegir. Los textos reales llevan varios signos por letra, y eso divide las palabras comunes.
+
+### Pruebas preparadas (52 a 56)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 47 | ¿Se escribió de derecha a izquierda? Unir los renglones por un lado y por el otro, y ver dónde aparece un corte falso | Textos reales y receta, unidos bien y al revés, con renglones que parten palabras y que no | Que el corte sea igual en los dos sentidos: los renglones acabarían en final de palabra | Once caras |
-| 48 | ¿Apoya el texto alguno de los dos órdenes de láminas? Los nombres de las fotos llevan dos numeraciones distintas | Receta que cambia poco a poco, con el orden conocido y barajado | Que las láminas seguidas no se parezcan más que las otras en ninguno | Diez caras, sin 3b, y once con ella |
-| 49 | ¿Cruzan los trozos repetidos de un renglón a otro? Comprueba la 45 con otra medida | Textos reales con renglones que parten palabras y que no; receta | Que crucen tanto como dentro del renglón, en el sentido que indique la 47 | Once caras |
-| 50 | ¿Hay signos que empiezan o acaban las palabras? En una lengua los hay; la receta no los tiene | Árabe, castellano y latín sin espacios; receta y texto sin palabras | Que los signos que empiezan los trozos repetidos en unas caras no lo hagan en otras | Once caras |
-| 51 | ¿Hay palabras comunes a todas las caras y otras propias de unas pocas, como en una lengua? | Textos reales, con palabras como «y» o «de»; receta, donde todas se agrupan igual | Que los trozos frecuentes se agrupen todos por igual | Once caras |
-
-Las pruebas 50 y 51 buscan lo que falta: medidas en las que una lengua y la receta tengan que dar cosas distintas.
+| 52 | ¿Se confirma en las otras siete caras el indicio de la prueba 10? Allí, en cuatro caras, el hueco hasta el borde era mayor a la izquierda, como al escribir de derecha a izquierda. Con palabras enteras (prueba 47), el final debería además ser más irregular | Huecos barajados; renglones simulados con palabras enteras, en los dos sentidos | Que en las siete caras nuevas el hueco no sea mayor a la izquierda | Posición de los signos y fotos ya guardadas |
+| 53 | ¿Se marca más el principio o el final de las palabras? El libro solo marca el borde derecho | Árabe, castellano, latín, italiano, catalán y palabras inventadas, con renglones enteros | Que en las lenguas se marquen los dos por igual | Once caras |
+| 54 | ¿Imita la receta los renglones? Con palabras enteras, las medidas de las pruebas 47, 49 y 50 | La receta partiendo palabras y los textos reales con renglones enteros | Que la receta no dé un solo borde marcado, o que lo dé siempre | Once caras |
+| 55 | ¿Se separan mejor las palabras sabiendo que los renglones acaban con ellas y que lo cercano se parece? | Textos reales con espacios conocidos; texto sin palabras | Que las piezas sigan sin ayudar en renglones vecinos | Once caras |
+| 56 | ¿En qué orden van las dos caras de cada lámina? | Receta que cambia poco a poco, con el orden conocido y barajado | Que ninguna manera de ponerlas mejore a las demás | Once caras |
 
 Pendiente de la persona usuaria:
 
@@ -1590,6 +1721,11 @@ python3 -I analisis/prueba_medidas_nuevas.py . comprobar          # prueba 43, u
 python3 -I analisis/prueba_vocabulario.py . comprobar             # prueba 44, unos segundos; «calibrar», después de «calibrar» de la 29; el añadido, prueba_vocabulario_parejas.py
 python3 -I analisis/prueba_palabras.py . comprobar                # prueba 45, unos segundos; «calibrar», 1 minuto, después de «calibrar» de la 29
 python3 -I analisis/prueba_cara_3b.py . comprobar                 # prueba 46, unos segundos; «calibrar», después de «calibrar» de la 29
+python3 -I analisis/prueba_sentido_union.py . comprobar           # prueba 47, unos segundos; «calibrar», 2 minutos, después de «calibrar» de la 29
+python3 -I analisis/prueba_laminas.py . comprobar                 # prueba 48, unos segundos; «calibrar», después de «calibrar» de la 29
+python3 -I analisis/prueba_cruce.py . comprobar                   # prueba 49, unos segundos; «calibrar», después de «calibrar» de la 29
+python3 -I analisis/prueba_extremos.py . comprobar                # prueba 50, unos segundos; «calibrar», después de «calibrar» de la 29; el añadido, prueba_extremos_signos.py
+python3 -I analisis/prueba_comunes.py . comprobar                 # prueba 51, unos segundos; «calibrar» rehace los ajustes de la 37 si no están (3 minutos)
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

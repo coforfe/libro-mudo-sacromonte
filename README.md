@@ -40,8 +40,9 @@ and open it in a browser)
   once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
   book and with repeated phrases (test 32). This does not prove that it is made up.
 - **Short pieces are repeated, like words** (test 39), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
-- **The lines end where a method that separates words would cut** (test 45). They may end at the end of a word, or the writing may run from right to left; this has yet
-  to be checked.
+- **The lines end at the end of a word**, whether real or made up (tests 45, 47 and 49). Some signs are preferred at the right edge (test 50). The direction of writing
+  is not yet known: there is only a weak hint of right to left (test 10).
+- **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
   (test 24), nor with a different key for each side (test 27).
@@ -60,6 +61,24 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 47 to 51 · 24 December 2026
+
+**In one sentence:** everything suggests that whoever engraved the book did not split words at the end of a line, and consecutive sheets resemble each other more than distant ones; we still do not know the
+direction of writing, or whether the words are real.
+
+- **The lines end at the end of a word** (tests 47 and 49). The text does not run from one line to the next splitting words, either to the right or to the left. The engraver
+  worked with whole pieces.
+- **The sheets seem to follow the known order** (test 48). Consecutive ones share more sequences than distant ones, also without 3b. This holds equally for the editors' order and for the order by
+  folios, which are almost the same one read backwards.
+- **The right edge has preferred signs** (test 50): what is learned on some lines holds on others. Nothing can be seen at the left edge.
+- **The most frequent pieces do not decide between language and invention** (test 51). The result changes when a single side is removed.
+
+**Predictions that failed.** Six of 15: two in test 47 and one in test 49, because writing from right to left was expected to show; one in test 50, and two in test 51.
+
+**What cannot be claimed.** The direction of writing. Nor that there is a language: someone who makes up words can also avoid splitting them and prefer certain signs to end them.
 
 ---
 
@@ -353,14 +372,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 44 | Does each side have its own vocabulary, or does it change little by little? | **It seems to change little by little** |
 | 45 | Can the words be separated? | **No**, but the lines end where the method would cut |
 | 46 | What makes 3b different? | **The proportion of each sign**; nothing else can be seen |
+| 47 | Was it written from right to left? | **Unknown**: the lines end at the end of a word, which hides it |
+| 48 | Does the text support either of the two orders of the sheets? | **Yes, both equally**: consecutive sheets share more |
+| 49 | Do the repeated pieces cross from one line to the next? | **No**, not clearly, in either direction |
+| 50 | Are there signs that begin or end words? | **Yes, at the right edge** |
+| 51 | Are there pieces common to all sides and others found on only a few? | **It does not decide**: it changes when 3b is removed |
 
 ## What comes next
 
-1. Test 47: find out whether it was written from right to left.
-2. Test 48: see whether the text supports either of the two orders of the sheets.
-3. Test 49: check in another way whether the lines end at the end of a word.
-4. Test 50: look for signs that begin or end words, as in a language.
-5. Test 51: look for words common to all sides, such as “and” or “of”.
+1. Test 52: see whether the other seven sides confirm the hint of right to left found in test 10.
+2. Test 53: see whether languages mark the beginning or the end of words more.
+3. Test 54: check whether the recipe imitates the lines as well.
+4. Test 55: try to separate the words again, using what is now known about the lines.
+5. Test 56: look for the order of the two sides of each sheet.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -401,7 +425,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

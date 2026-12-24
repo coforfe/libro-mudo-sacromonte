@@ -1,186 +1,144 @@
-"""Prueba 47: ¿se escribió de derecha a izquierda?
+"""Prueba 10: ¿en qué sentido se grabó cada renglón?
 
 Uso:
-  python3 -I analisis/prueba_sentido.py . calibrar     # solo textos de control
+  python3 -I analisis/prueba_sentido.py . calibrar
   python3 -I analisis/prueba_sentido.py . comprobar
 
-Si un texto sigue de un renglón al siguiente sin cuidar dónde acaba la palabra, los dos signos de la unión formarán una pareja normal en el sentido correcto, y una cualquiera
-en el otro. Se unen los renglones de cada cara de las dos maneras y se mide: lo habitual que es la pareja de la unión, frente a unir renglones al azar de la misma
-cara, y si el método de la prueba 45 pone ahí un corte. Si los renglones acaban en final de palabra, los dos sentidos darán lo mismo.
+Dos huellas físicas del final de un renglón, en 3b, 8a, 4a y 5a: (1) quien graba se queda sin sitio y aprieta los signos; (2) el principio
+queda alineado cerca del borde y el final deja un hueco desigual. Se comparan los dos lados de cada renglón.
 """
 import csv
 import json
 import sys
-from collections import Counter
-from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
+from PIL import Image
 
-SEED = 20270047
+SEED = 20270010
 ROOT = Path(sys.argv[1]).resolve()
 sys.path.insert(0, str(ROOT / "analisis"))
-import prueba_palabras as pal  # noqa: E402
-from prueba_memoria import regla  # noqa: E402
-from secuencias import CARAS, cadenas, con_errores  # noqa: E402
-from transcripcion import guardar  # noqa: E402
+from secuencias import CARAS, NUEVOS  # noqa: E402
+from transcripcion import CUERPOS, guardar, leer, pares_por_renglon  # noqa: E402
 
-pr, receta = pal.pr, pal.receta
-RES, BASE, TEXTOS, VECES, REPES = ROOT / "resultados", "prueba_sentido", 80, 2000, 3
-CASOS = ("de izquierda a derecha", "de derecha a izquierda", "renglones que acaban en final de palabra")
-FUENTES = ("texto real", "palabras inventadas")
-MEDIDAS = ("pareja de la unión, de izquierda a derecha", "pareja de la unión, de derecha a izquierda", "corte en la unión, de izquierda a derecha", "corte en la unión, de derecha a izquierda")
+RES = ROOT / "resultados"
+LAS4 = ("3b", "8a", "4a", "5a")
+FOTOS = {"3b": "XVII 3b = 7b.jpg", "8a": "XVII 8a = 3r.jpg", "4a": "XVII 4a =III 6a.jpg", "5a": "XVII 5a = 5r.jpg"}
+VECES, ALFA, ENSAYOS = 5000, 0.01, 200
 
 
-def parejas(caras, rng):
-    """[(z, p)] en cada sentido. Lo habitual de cada pareja se aprende solo dentro de los renglones."""
-    J, a, b = Counter(), Counter(), Counter()
-    for rs in caras:
-        for r in rs:
-            for x, y in zip(r, r[1:]):
-                if x is not None and y is not None:
-                    J[x, y] += 1
-                    a[x] += 1
-                    b[y] += 1
-    n, k = sum(J.values()), len(set(a) | set(b))
-
-    def h(x, y):      # x a la izquierda, y a la derecha
-        e = a[x] * b[y] / n
-        return np.log((J[x, y] + 2 * e + 0.1 / k) / (3 * e + 0.1 / k)) if x is not None and y is not None else 0.0
+def renglones():
+    """Por renglón: posiciones medias, códigos y bordes de la lámina, en píxeles del recorte."""
+    lineas = {(r["cara"], int(r["renglon"])): [float(r[k]) for k in ("x_izq", "y_izq", "x_der", "y_der")]
+              for r in csv.DictReader((ROOT / "analisis/renglones.csv").open())}
     out = []
-    for sentido in (1, -1):
-        real, nulo = 0.0, np.zeros(VECES)
-        for rs in caras:
-            m = len(rs)
-            # Siguiendo de izquierda a derecha: final derecho de un renglón y principio izquierdo del siguiente. Al revés: izquierdo de uno y derecho del siguiente
-            M = np.array([[h(rs[i][-1], rs[j][0]) if sentido == 1 else h(rs[j][-1], rs[i][0]) for j in range(m)] for i in range(m)])
-            real += sum(M[i, i + 1] for i in range(m - 1))
-            o = np.argsort(rng.random((VECES, m)), axis=1)
-            nulo += M[o[:, :-1], o[:, 1:]].sum(1)
-        out.append((float((real - nulo.mean()) / (nulo.std() + 1e-9)), float((1 + (nulo >= real - 1e-12).sum()) / (VECES + 1))))
+    for c in LAS4:
+        im = Image.open(ROOT / "datos/raw/figshare/XVII" / FOTOS[c]).convert("L")
+        k, foto = im.width / 1500, np.asarray(im)
+        a, b = (leer(RES / f"{CARAS[c]}_{c}_pasada{p}.csv", c, CUERPOS + NUEVOS) for p in (1, 2))
+        for r, ps in pares_por_renglon(a, b).items():
+            x0, y0, x1, y1 = (v * k for v in lineas[c, r])
+            pend = (y1 - y0) / (x1 - x0)
+            xs = np.arange(im.width)
+            ys = np.clip((y0 + pend * (xs - x0)).astype(int), 0, im.height - 1)
+            dentro = np.where(foto[ys, xs] > 60)[0]                # la lámina sobre el fondo negro
+            pos = [(x["x"] + y["x"]) / 2 + x0 for x, y in ps if x and y]
+            out.append({"cara": c, "renglon": r, "x": np.array(pos), "cod": [x["cuerpo"] for x, y in ps if x and y],
+                        "izq": float(dentro[0]), "der": float(dentro[-1])})
     return out
 
 
-def corte(rs, rng):
-    """Cuánto más corta el método en los finales de renglón que dentro; media de varias repeticiones."""
-    tabla = {s: i for i, s in enumerate(sorted({s for r in rs for s in r if s is not None}, key=str))}
-    tramos, marcas, act, mar = [], [], [], []
-    for r in [*rs, [None]]:
-        for i, s in enumerate(r):
-            if s is None:
-                if len(act) > 1:
-                    tramos.append(act), marcas.append(mar)
-                act, mar = [], []
-            else:
-                mar.append(i == 0 and len(act) > 0)
-                act.append(tabla[s])
-    base, m = pal.Base(tramos, len(tabla)), np.concatenate([np.array(x[1:], bool) for x in marcas])
-    c = np.mean([np.concatenate([x[1:-1] for x in pal.muestrear(tramos, base, rng)[0]]) for _ in range(REPES)], axis=0)
-    return float((c[m].mean() - c[~m].mean()) / c.std())
+def huecos(rs):
+    """Logaritmo de la distancia entre signos vecinos, descontando lo que suele ocupar cada forma. Devuelve por renglón (u, resto)."""
+    cods = sorted({c for r in rs for c in r["cod"]})
+    n, filas, y, u, l = len(cods), [], [], [], []
+    for i, r in enumerate(rs):
+        g, medio = np.diff(r["x"]), (r["x"][1:] + r["x"][:-1]) / 2
+        for j in range(len(g)):
+            v = np.zeros(2 * n)
+            v[cods.index(r["cod"][j])], v[n + cods.index(r["cod"][j + 1])] = 1, 1
+            filas.append(v)
+            y.append(np.log(np.clip(g[j], 15, 250)))
+            u.append(2 * (medio[j] - r["izq"]) / (r["der"] - r["izq"]) - 1)
+            l.append(i)
+    A, y = np.array(filas), np.array(y)
+    w = np.linalg.solve(A.T @ A + np.eye(2 * n), A.T @ (y - y.mean()))
+    return np.array(u), y - y.mean() - A @ w, np.array(l)
 
 
-def medir(caras, rng):
-    rs = [r for c in caras for r in c]
-    z = parejas(caras, rng)
-    return [z[0][0], z[1][0], corte(rs, rng), corte([r[::-1] for r in rs], rng)], [z[0][1], z[1][1]]
+def lados(u, e, l):
+    """Por renglón: hueco medio en el quinto derecho menos el izquierdo (negativo = más apretado a la derecha)."""
+    out = []
+    for i in np.unique(l):
+        d, z = e[(l == i) & (u > 0.6)], e[(l == i) & (u < -0.6)]
+        if len(d) and len(z):
+            out.append(d.mean() - z.mean())
+    return np.array(out)
 
 
-def control(t):
-    caras_rs, L, ajustes, caso, i = t
-    rng, F = np.random.default_rng([SEED, caso, i]), [len(r) for rs in caras_rs for r in rs]
-    if not pal._T:
-        pal._T.update({"árabe": pal._arabe(ROOT, "openiti_ar_ibnbattuta_rihla.txt"), "castellano": pal.palabras_castellano(ROOT), "latín": pal._latin(ROOT, "pg218_latin_caesar.txt")})
-    real = i % 2 == 0 or caso == 2
-    if real:
-        T = pal._T
-        P = T[sorted(T)[i // 2 % 3]]
-        j = int(rng.integers(0, len(P) - 4000))
-        P = P[j:j + 4000]
-        x = [c for w in P for c in w]
-    else:
-        par = [{"cambio": 0.0}.get(k, v) for k, v in zip(receta.NOMBRES, ajustes[int(rng.integers(len(ajustes)))])]
-        formas, p, puntos = pr.datos(L)
-        x = [formas[f] for c in receta.escribir(par, [sum(F)], p, puntos, rng) for f, _ in c]
-    filas, k, w = [], 0, iter(P) if caso == 2 else None
-    for largo in F:
-        if caso == 2:
-            f = []
-            while len(f) < largo - 2:
-                f += next(w)
-        else:
-            f = x[k:k + largo]
-            k += largo
-        filas.append(f)
-    plano = np.empty(sum(map(len, filas)), dtype=object)
-    plano[:] = [s for f in filas for s in f]
-    y, k, hueco, out = con_errores(plano, rng, 0.10), 0, np.mean([s is None for rs in caras_rs for r in rs for s in r]), []
-    for f in filas:
-        g = [None if rng.random() < hueco else y[k + a] for a in range(len(f))]
-        k += len(f)
-        out.append(g[::-1] if caso == 1 or (caso == 2 and i % 2) else g)      # tal como se ve en la lámina
-    caras, k = [], 0
-    for rs in caras_rs:
-        caras.append(out[k:k + len(rs)])
-        k += len(rs)
-    return medir(caras, rng)[0]
-
-
-def libro():
-    return list(cadenas(RES, tuple(CARAS)).values())
+def signos(v, rng, veces=VECES):
+    """Prueba de dos colas: cambiar el signo al azar equivale a dar la vuelta al renglón."""
+    nulo = (rng.choice([-1, 1], (veces, len(v))) * v).mean(1)
+    return float(v.mean()), float((1 + (np.abs(nulo) >= abs(v.mean()) - 1e-12).sum()) / (veces + 1))
 
 
 def calibrar():
-    caras_rs, L = libro(), pr.libro()
-    Z = np.load(pr.BANCO_NPZ)
-    v = np.array(pr.medir(L, np.random.default_rng(pr.SEED)))
-    o = np.argsort((np.clip((Z["X"] - v) / pr.escala(Z["X"])[1], -6, 6) ** 2).sum(1))[:pr.ELEGIDOS]
-    ajustes = [list(map(float, Z["P"][q])) for q in o]
-    with ProcessPoolExecutor(8) as ex:
-        X = np.array(list(ex.map(control, [(caras_rs, L, ajustes, c, i) for c in range(3) for i in range(TEXTOS)], chunksize=2)))
-    g, voto = np.repeat(range(3), TEXTOS), np.zeros(len(X), int)
-    for k in range(5):
-        dentro = np.tile(np.arange(TEXTOS) // 2 % 5 != k, 3)
-        voto[~dentro] = regla(X[dentro], g[dentro])(X[~dentro]).argmax(1)
-    fuente = np.tile(np.arange(TEXTOS) % 2, 3)
-    guardar(RES / f"{BASE}_controles.csv", ["control", "fuente", *MEDIDAS], [[CASOS[j], FUENTES[0 if j == 2 else f], *(round(float(q), 4) for q in x)] for j, f, x in zip(g, fuente, X)])
+    rng = np.random.default_rng(SEED)
+    u, e, l = huecos(renglones())
     filas = []
-    for j, c in enumerate(CASOS):
-        for f in ((0, 1) if j < 2 else (0,)):
-            w = (g == j) & ((fuente == f) | (j == 2))
-            filas.append([c, FUENTES[f], int(w.sum()), *(" a ".join(f"{u:.2f}" for u in np.percentile(X[w][:, q], [5, 50, 95])) for q in range(4)), *(round(float((voto[w] == h).mean()), 2) for h in range(3))])
-            print(*filas[-1], sep=" | ")
-    guardar(RES / f"{BASE}_calibracion.csv", ["control", "fuente", "textos", *MEDIDAS, *(f"asignado a: {c}" for c in CASOS)], filas)
+    for apretar in (0, 0.1, 0.2, 0.3):
+        ps = []
+        for _ in range(ENSAYOS):
+            b = e.copy()
+            for i in np.unique(l):
+                b[l == i] = rng.permutation(b[l == i])
+            b += np.log(1 - apretar) * (u > 0.6)
+            ps.append(signos(lados(u, b, l), rng, 500)[1])
+        filas.append([apretar, ENSAYOS, round(float(np.mean(np.array(ps) <= ALFA)), 3)])
+        print(*filas[-1], sep=" | ")
+    guardar(RES / "prueba_sentido_calibracion.csv", ["signos_mas_apretados_al_final", "ensayos", "detectado_p01"], filas)
     pred = {
-        "prueba": 47, "semilla": SEED,
-        "medida_principal": "voto de una regla con cuatro medidas de la unión de los renglones, dos por cada sentido",
-        "acierto_en_controles": {f"{f[0]}, {f[1]}": f[7 + CASOS.index(f[0])] for f in filas},
+        "prueba": 10, "semilla": SEED,
+        "medida_principal": "distancia entre signos en el quinto derecho menos en el quinto izquierdo de cada renglón, descontando lo que ocupa cada forma",
         "predicciones": {
-            "P1": "la regla asigna el libro a la escritura de derecha a izquierda",
-            "P2": "la pareja de la unión es mejor que al azar de derecha a izquierda: p de 0.05 o menos",
-            "P3": "de derecha a izquierda, el corte en la unión es menor que de izquierda a derecha",
+            "P1": "no se ven signos más apretados en ningún lado: p mayor que 0.01",
+            "P2": "el hueco entre el borde y el primer signo es mayor a la izquierda que a la derecha: p de 0.01 o menos",
+            "P3": "ese hueco es también más desigual a la izquierda",
         },
-        "que_la_refutaria": "que el corte sea igual en los dos sentidos: los renglones acabarían en final de palabra",
-        "limite_conocido": "supone que cada renglón sigue en el de debajo y que el texto no se interrumpe",
-        "ya_visto": "la prueba 45: el corte de izquierda a derecha es de 0.27. Nada de derecha a izquierda",
+        "lectura_fijada_de_antemano": "apretados a la izquierda, o hueco mayor y más desigual a la izquierda, apoya que se grabó de derecha a izquierda; lo contrario, de izquierda a derecha",
+        "que_la_refutaria": "ninguna diferencia entre lados, o señales que se contradigan: el sentido seguiría sin saberse",
+        "ya_visto": "las fotos, incluidos los huecos a la izquierda de varios renglones de 4a y 5a; ninguna medida",
     }
-    (RES / f"{BASE}_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (RES / "prueba_sentido_prediccion.json").write_text(json.dumps(pred, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
 def comprobar():
-    with (RES / f"{BASE}_controles.csv").open(encoding="utf-8") as h:
-        F = list(csv.DictReader(h))
-    X, g = np.array([[float(f[m]) for m in MEDIDAS] for f in F]), np.array([CASOS.index(f["control"]) for f in F])
-    x, p = medir(libro(), np.random.default_rng(SEED))
-    voto = regla(X, g)(x)[0]
-    filas = [[m, round(x[q], 2), round(p[q], 4) if q < 2 else "", *(" a ".join(f"{u:.2f}" for u in np.percentile(X[g == j][:, q], [5, 95])) for j in range(3))] for q, m in enumerate(MEDIDAS)]
-    guardar(RES / f"{BASE}.csv", ["medida", "libro", "p", *CASOS], filas)
-    guardar(RES / f"{BASE}_votos.csv", ["caso", "voto"], [[c, round(float(q), 3)] for c, q in zip(CASOS, voto)])
-    ver = {"P1": int(voto.argmax()) == 1, "P2": p[1] <= .05, "P3": x[3] < x[2]}
-    (RES / f"{BASE}_veredicto.json").write_text(json.dumps(ver, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    rng = np.random.default_rng(SEED)
+    rs = renglones()
+    v = lados(*huecos(rs))
+    ap = signos(v, rng)
+    izq = np.array([(r["x"][0] - r["izq"]) / (r["der"] - r["izq"]) for r in rs])
+    der = np.array([(r["der"] - r["x"][-1]) / (r["der"] - r["izq"]) for r in rs])
+    mg = signos(izq - der, rng)
+    cambio = rng.random((VECES, len(rs))) < 0.5
+    a, b = np.where(cambio, izq, der), np.where(cambio, der, izq)
+    dv = izq.std() - der.std()
+    pv = float((1 + (np.abs(a.std(1) - b.std(1)) >= abs(dv) - 1e-12).sum()) / (VECES + 1))
+    filas = [["apretamiento, derecha menos izquierda (logaritmo)", len(v), round(ap[0], 3), round(ap[1], 4)],
+             ["hueco al borde, izquierda menos derecha (fracción del renglón)", len(rs), round(mg[0], 4), round(mg[1], 4)],
+             ["desigualdad del hueco, izquierda menos derecha", len(rs), round(float(dv), 4), round(pv, 4)]]
+    for c in LAS4:
+        s = [i for i, r in enumerate(rs) if r["cara"] == c]
+        filas.append([f"hueco al borde en {c}", len(s), *(round(q, 4) for q in signos((izq - der)[s], rng))])
+    guardar(RES / "prueba_sentido.csv", ["medida", "renglones", "valor", "p"], filas)
+    guardar(RES / "prueba_sentido_huecos.csv", ["cara", "renglon", "hueco_izquierda", "hueco_derecha"],
+            [[r["cara"], r["renglon"], round(float(i), 4), round(float(d), 4)] for r, i, d in zip(rs, izq, der)])
+    ver = {"P1": ap[1] > ALFA, "P2": mg[0] > 0 and mg[1] <= ALFA, "P3": bool(dv > 0)}
+    (RES / "prueba_sentido_veredicto.json").write_text(json.dumps(ver, indent=1) + "\n", encoding="utf-8")
+    print("hueco medio izquierda", izq.mean().round(3), "derecha", der.mean().round(3), "| desviación", izq.std().round(3), der.std().round(3))
     for f in filas:
         print(*f, sep=" | ")
-    print(dict(zip(CASOS, voto.round(3).tolist())), ver)
+    print(ver)
 
 
-if __name__ == "__main__":
-    {"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()
+{"calibrar": calibrar, "comprobar": comprobar}[sys.argv[2]]()

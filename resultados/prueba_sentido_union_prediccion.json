@@ -1,0 +1,20 @@
+{
+ "prueba": 47,
+ "semilla": 20270047,
+ "medida_principal": "voto de una regla con cuatro medidas de la unión de los renglones, dos por cada sentido",
+ "acierto_en_controles": {
+  "de izquierda a derecha, texto real": 0.97,
+  "de izquierda a derecha, palabras inventadas": 1.0,
+  "de derecha a izquierda, texto real": 1.0,
+  "de derecha a izquierda, palabras inventadas": 1.0,
+  "renglones que acaban en final de palabra, texto real": 1.0
+ },
+ "predicciones": {
+  "P1": "la regla asigna el libro a la escritura de derecha a izquierda",
+  "P2": "la pareja de la unión es mejor que al azar de derecha a izquierda: p de 0.05 o menos",
+  "P3": "de derecha a izquierda, el corte en la unión es menor que de izquierda a derecha"
+ },
+ "que_la_refutaria": "que el corte sea igual en los dos sentidos: los renglones acabarían en final de palabra",
+ "limite_conocido": "supone que cada renglón sigue en el de debajo y que el texto no se interrumpe",
+ "ya_visto": "la prueba 45: el corte de izquierda a derecha es de 0.27. Nada de derecha a izquierda"
+}

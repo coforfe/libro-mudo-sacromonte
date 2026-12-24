@@ -52,6 +52,8 @@ for a in ARCHIVOS:
         sys.exit(f"Solo se sellan archivos de resultados/: {rel}")
     if git("ls-files", "--error-unmatch", rel).returncode == 0 and not git("diff", "--quiet", "HEAD", "--", rel).returncode:
         sys.exit(f"Ya está en git sin cambios, no hay nada que sellar: {rel}")
+    if REGISTRO.exists() and any(f.split("\t")[1] == rel and f.split("\t")[0] != str(PRUEBA) for f in REGISTRO.read_text(encoding="utf-8").splitlines()[1:]):
+        sys.exit(f"Ese nombre ya es de otra prueba: {rel}")
     rutas.append(rel)
 
 ahora = datetime.datetime.now().astimezone().isoformat(timespec="seconds")

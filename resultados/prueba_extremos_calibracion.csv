@@ -1,0 +1,13 @@
+control,medida,textos,z_5,z_mediana,z_95,detectado
+"texto real, renglones que no parten palabras","izquierda, según los demás renglones",150,0.25,2.83,5.62,0.77
+"texto real, renglones que no parten palabras","izquierda, según los trozos repetidos",150,-2.81,-0.79,1.2,0.02
+"texto real, renglones que no parten palabras","derecha, según los demás renglones",150,1.44,3.73,6.25,0.94
+"texto real, renglones que no parten palabras","derecha, según los trozos repetidos",150,-2.23,0.69,2.8,0.24
+"palabras inventadas, sin partirlas","izquierda, según los demás renglones",150,-1.0,1.24,7.52,0.43
+"palabras inventadas, sin partirlas","izquierda, según los trozos repetidos",150,-1.57,0.69,3.0,0.25
+"palabras inventadas, sin partirlas","derecha, según los demás renglones",150,-1.6,1.16,6.56,0.43
+"palabras inventadas, sin partirlas","derecha, según los trozos repetidos",150,-1.24,1.05,4.03,0.38
+"texto real, renglones cortados en cualquier sitio","izquierda, según los demás renglones",150,-2.55,0.19,2.11,0.1
+"texto real, renglones cortados en cualquier sitio","izquierda, según los trozos repetidos",150,-1.7,-0.24,1.52,0.04
+"texto real, renglones cortados en cualquier sitio","derecha, según los demás renglones",150,-2.79,-0.23,1.68,0.07
+"texto real, renglones cortados en cualquier sitio","derecha, según los trozos repetidos",150,-1.85,-0.13,1.52,0.03

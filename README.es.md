@@ -40,8 +40,9 @@ descargarlo y abrirlo en el navegador)
   medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
   ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea inventado.
 - **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
-- **Los renglones acaban donde cortaría un método que separa palabras** (prueba 45). Puede ser final de palabra, o que se escribiera de derecha a izquierda; está
-  por comprobar.
+- **Los renglones acaban en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49). En el borde derecho hay signos preferidos (prueba 50). No se
+  sabe aún en qué sentido se escribió: solo hay un indicio débil de derecha a izquierda (prueba 10).
+- **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
   una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27).
@@ -60,6 +61,24 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 47 a 51 · 24 de diciembre de 2026
+
+**En una frase:** todo indica que quien grabó el libro no partía las palabras al final del renglón, y las láminas seguidas se parecen más que las lejanas; seguimos sin saber en qué sentido se
+escribió ni si las palabras son reales.
+
+- **Los renglones acaban en final de palabra** (pruebas 47 y 49). El texto no sigue de un renglón a otro partiendo palabras, ni hacia la derecha ni hacia la izquierda. Quien
+  grababa trabajaba con piezas enteras.
+- **Las láminas parecen seguir el orden conocido** (prueba 48). Las seguidas comparten más secuencias que las lejanas, también sin 3b. Vale igual para el orden de los editores y para el de los folios,
+  que son casi el mismo leído al revés.
+- **El borde derecho tiene signos preferidos** (prueba 50): lo aprendido en unos renglones se cumple en otros. En el izquierdo no se ve nada.
+- **Los trozos más frecuentes no deciden entre lengua e invento** (prueba 51). El resultado cambia al quitar una sola cara.
+
+**Predicciones que fallaron.** Seis de 15: dos en la 47 y una en la 49, porque se esperaba ver escritura de derecha a izquierda; una en la 50, y dos en la 51.
+
+**Lo que no se puede afirmar.** En qué sentido se escribió. Tampoco que haya una lengua: alguien que inventa palabras también puede evitar partirlas y preferir unos signos para acabarlas.
 
 ---
 
@@ -348,14 +367,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 44 | ¿Tiene cada cara su propio vocabulario, o cambia poco a poco? | **Parece cambiar poco a poco** |
 | 45 | ¿Se pueden separar las palabras? | **No**, pero los renglones acaban donde cortaría el método |
 | 46 | ¿En qué se distingue 3b? | **En la proporción de cada signo**; no se ve nada más |
+| 47 | ¿Se escribió de derecha a izquierda? | **No se sabe**: los renglones acaban en final de palabra, y así no se nota |
+| 48 | ¿Apoya el texto alguno de los dos órdenes de láminas? | **Sí, los dos por igual**: las láminas seguidas comparten más |
+| 49 | ¿Cruzan los trozos repetidos de un renglón a otro? | **No** con claridad, en ningún sentido |
+| 50 | ¿Hay signos que empiezan o acaban las palabras? | **Sí, en el borde derecho** |
+| 51 | ¿Hay trozos comunes a todas las caras y otros propios de unas pocas? | **No decide**: cambia al quitar 3b |
 
 ## Lo siguiente
 
-1. Prueba 47: averiguar si se escribió de derecha a izquierda.
-2. Prueba 48: ver si el texto apoya alguno de los dos órdenes de láminas.
-3. Prueba 49: comprobar de otra manera si los renglones acaban en final de palabra.
-4. Prueba 50: buscar signos que empiecen o acaben las palabras, como en una lengua.
-5. Prueba 51: buscar palabras comunes a todas las caras, como «y» o «de».
+1. Prueba 52: ver si las otras siete caras confirman el indicio de derecha a izquierda de la prueba 10.
+2. Prueba 53: ver si en las lenguas se marca más el principio o el final de las palabras.
+3. Prueba 54: comprobar si la receta imita también los renglones.
+4. Prueba 55: volver a separar las palabras, con lo que ya se sabe de los renglones.
+5. Prueba 56: buscar el orden de las dos caras de cada lámina.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -393,7 +417,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.
