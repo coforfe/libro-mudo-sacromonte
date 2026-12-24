@@ -1,0 +1,35 @@
+{
+ "prueba": 91,
+ "semilla": 20270091,
+ "medida_principal": "pendiente media de las once caras, de arriba abajo, frente a dar la vuelta a caras enteras; y cuánto varía de una a otra, frente a barajar los renglones de cada cara",
+ "detectado_en_controles": {
+  "sin cambios": {
+   "común": 0.04,
+   "propio": 0.05
+  },
+  "todas las caras cambian igual, poco": {
+   "común": 0.82,
+   "propio": 0.04
+  },
+  "todas las caras cambian igual, más": {
+   "común": 1.0,
+   "propio": 0.01
+  },
+  "cada cara cambia a su manera, poco": {
+   "común": 0.04,
+   "propio": 0.88
+  },
+  "cada cara cambia a su manera, más": {
+   "común": 0.06,
+   "propio": 1.0
+  }
+ },
+ "predicciones": {
+  "P1": "hay un cambio común a todas las caras: p de 0.05 o menos con las cinco medidas juntas",
+  "P2": "los signos se juntan hacia abajo: la distancia entre signos baja en al menos ocho de las once caras",
+  "P3": "cada cara tiene además un cambio propio: p de 0.05 o menos con las cinco medidas juntas"
+ },
+ "que_la_refutaria": "que las pendientes cambien de signo de una cara a otra como al barajar",
+ "limite_conocido": "las fotos se hicieron todas igual: si la luz o el objetivo cambian de arriba abajo, el cambio común puede venir de ahí y no de la mano",
+ "ya_visto": "que entre la mitad de arriba y la de abajo cambia algo el dibujo de unas formas respecto a otras (prueba 86); no estas pendientes"
+}
