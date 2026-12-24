@@ -1,0 +1,19 @@
+{
+ "prueba": 72,
+ "semilla": 20270072,
+ "medida_principal": "voto de una regla entre las cuatro mezclas, con las 22 medidas de la prueba 71",
+ "acierto_en_controles": {
+  "palabras inventadas, repetidas como en la receta": 0.96,
+  "palabras reales, repetidas como en la receta": 0.91,
+  "palabras inventadas, en el orden de un texto real": 0.81,
+  "palabras reales, en su orden": 0.81
+ },
+ "predicciones": {
+  "P1": "la mezcla más votada es una de las dos que repiten como la receta",
+  "P2": "el libro cabe en la mezcla de palabras reales repetidas como en la receta: al menos el 5 % de sus textos está tan lejos de su centro como él",
+  "P3": "esa mezcla recibe más voto que cualquiera de los dos modelos de la prueba 71"
+ },
+ "que_la_refutaria": "que gane un texto en su orden real, o que el libro no quepa en ninguna mezcla",
+ "limite_conocido": "las dos mezclas nuevas usan los ajustes de sus modelos de origen y no se han ajustado al libro, así que parten con desventaja; que encaje una mezcla con palabras reales no dice de qué lengua serían ni que se puedan leer",
+ "ya_visto": "las 22 medidas del libro y el voto de la prueba 71; nada con estas mezclas"
+}
