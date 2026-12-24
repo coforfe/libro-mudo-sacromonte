@@ -1,0 +1,21 @@
+caras,signo del borde según,renglones,hueco_izquierda,hueco_derecha,diferencia,p,diferencia_de_desigualdad,p_desigualdad
+las siete caras,las dos lecturas,61,0.0571,0.0507,0.0064,0.092,0.0005,0.8924
+las siete caras,cualquier lectura,61,0.0552,0.0485,0.0067,0.063,0.0009,0.8214
+caras a,las dos lecturas,19,0.067,0.0522,0.0148,0.1054,0.0015,0.933
+caras a,cualquier lectura,19,0.0622,0.0492,0.013,0.1108,0.0043,0.8092
+caras b,las dos lecturas,42,0.0526,0.05,0.0026,0.4761,-0.0009,0.8068
+caras b,cualquier lectura,42,0.052,0.0482,0.0038,0.3337,-0.0012,0.7469
+4b,las dos lecturas,10,0.0438,0.0404,0.0034,0.6685,0.0034,0.3161
+4b,cualquier lectura,10,0.0437,0.0397,0.004,0.6219,0.0036,0.2759
+5b,las dos lecturas,9,0.0474,0.0381,0.0093,0.2639,0.012,0.1406
+5b,cualquier lectura,9,0.0472,0.0367,0.0105,0.2116,0.0135,0.1328
+6a,las dos lecturas,10,0.0676,0.0391,0.0285,0.0016,-0.0001,0.9826
+6a,cualquier lectura,10,0.0674,0.0385,0.0289,0.0018,-0.0004,0.9184
+6b,las dos lecturas,9,0.0514,0.0439,0.0074,0.098,-0.0035,0.4165
+6b,cualquier lectura,9,0.0512,0.0424,0.0088,0.0782,-0.004,0.3713
+7a,las dos lecturas,9,0.0664,0.0668,-0.0005,0.994,0.0095,0.8408
+7a,cualquier lectura,9,0.0564,0.0611,-0.0047,0.6427,0.0137,0.6739
+7b,las dos lecturas,10,0.0636,0.064,-0.0004,0.9704,0.0049,0.6813
+7b,cualquier lectura,10,0.0618,0.06,0.0018,0.8702,0.0032,0.8526
+8b,las dos lecturas,4,0.0618,0.0794,-0.0176,0.1174,-0.0096,1.0
+8b,cualquier lectura,4,0.0612,0.0789,-0.0177,0.1254,-0.0093,1.0

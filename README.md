@@ -41,7 +41,7 @@ and open it in a browser)
   book and with repeated phrases (test 32). This does not prove that it is made up.
 - **Short pieces are repeated, like words** (test 39), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
 - **The lines end at the end of a word**, whether real or made up (tests 45, 47 and 49). Some signs are preferred at the right edge (test 50). The direction of writing
-  is not yet known: there is only a weak hint of right to left (test 10).
+  is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
 - **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
@@ -61,6 +61,25 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 52 to 56 · 24 December 2026
+
+**In one sentence:** a batch with little progress: the hint of writing from right to left weakens, and the lines, which do not split words, do not tell us either whether those words are real.
+
+- **The direction of writing is still unknown** (test 52). On the seven remaining sides, the gap on the left is not clearly larger than the one on the right.
+- **The marked right edge does not help to find out** (test 53). In Italian and Latin the end of words is marked more; in Arabic and in made-up words, neither end is.
+- **The lines do not separate language from invention** (test 54). The book fits among the texts of the recipe and also among the real ones.
+- **We still cannot separate the words** (test 55), even knowing that the lines end with them.
+- **It is not known which side of each sheet comes first** (test 56). The editors' order and the order by folios are tied.
+
+**A flaw corrected.** Seventeen signs that were illegible or had no code counted as signs in some tests, and several are right at the right edge. In test 54 they change the result, and both are given: the sealed one and the
+corrected one. Repeating tests 44, 45, 47, 48, 49, 55 and 56 without them changes no conclusion, although test 45 loses strength. The others will be reviewed in test 57.
+
+**Predictions that failed.** Eleven of 15: two in test 52, one in test 53, two in test 54 (because of that flaw), and all three in tests 55 and 56.
+
+**What cannot be claimed.** That there are no words because the method does not separate them: its comparison text is made from the pairs of signs of the book itself.
 
 ---
 
@@ -377,14 +396,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 49 | Do the repeated pieces cross from one line to the next? | **No**, not clearly, in either direction |
 | 50 | Are there signs that begin or end words? | **Yes, at the right edge** |
 | 51 | Are there pieces common to all sides and others found on only a few? | **It does not decide**: it changes when 3b is removed |
+| 52 | Do seven other sides confirm the hint of right to left? | **No**: the difference is a third of the size and not clear |
+| 53 | Is the beginning or the end of words marked more? | **It depends on the language**: it does not tell where the lines end |
+| 54 | Does the recipe imitate the lines as well? | **Yes, and so do the real texts**, once the illegible signs are removed |
+| 55 | Can the words be separated better using what is known about the lines? | **No** |
+| 56 | In what order are the two sides of each sheet? | **Unknown**: the two orders are tied |
 
 ## What comes next
 
-1. Test 52: see whether the other seven sides confirm the hint of right to left found in test 10.
-2. Test 53: see whether languages mark the beginning or the end of words more.
-3. Test 54: check whether the recipe imitates the lines as well.
-4. Test 55: try to separate the words again, using what is now known about the lines.
-5. Test 56: look for the order of the two sides of each sheet.
+1. Test 57: repeat the earlier tests without the illegible signs.
+2. Test 58: see whether the edges are read worse than the centre.
+3. Test 59: see whether what is repeated goes beyond the pairs of signs of each side.
+4. Test 60: compare the lines again, with the recipe and the real texts fitted to the book.
+5. Test 61: see whether the signs were squeezed or spread out to avoid splitting words.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -425,7 +449,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

@@ -1,0 +1,4 @@
+lengua,textos,z del principio,z del final,se marca más el final,acierta el lado con las otras dos,acierta con ventaja de 3,falla con ventaja de 3
+árabe,150,0.93 a 3.68 a 5.91,0.90 a 3.25 a 5.47,0.41,0.41,0.2,0.33
+castellano,150,0.79 a 3.33 a 5.47,2.53 a 4.26 a 6.34,0.72,0.72,0.09,0.01
+latín,150,-0.99 a 1.78 a 4.04,2.41 a 4.54 a 6.80,0.93,0.92,0.07,0.01

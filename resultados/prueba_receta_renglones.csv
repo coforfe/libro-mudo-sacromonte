@@ -1,0 +1,11 @@
+medida,libro,"receta, renglones enteros","receta, partiendo palabras","texto real, renglones enteros"
+pareja de la unión: suma,-1.0,-1.83 a 0.14 a 2.32,0.56 a 3.88 a 6.62,-2.16 a 0.27 a 2.01
+pareja de la unión: diferencia,2.13,0.08 a 1.09 a 2.91,1.67 a 4.75 a 8.16,0.13 a 0.95 a 2.61
+corte en la unión: suma,0.41,0.49 a 1.00 a 1.74,0.09 a 0.47 a 0.84,-0.00 a 0.34 a 0.64
+corte en la unión: diferencia,0.05,0.01 a 0.08 a 0.21,0.08 a 0.34 a 0.66,0.01 a 0.08 a 0.24
+trozos que cruzan: suma,0.12,-0.63 a 0.14 a 0.95,0.14 a 0.88 a 1.83,-5.73 a -0.02 a 5.94
+trozos que cruzan: diferencia,0.23,0.05 a 0.30 a 1.02,0.18 a 1.14 a 2.54,0.15 a 1.10 a 22.07
+borde según los demás renglones: suma,5.36,-2.85 a 1.48 a 4.74,-3.58 a -0.20 a 3.11,1.56 a 6.59 a 10.49
+borde según los demás renglones: diferencia,4.39,0.06 a 1.21 a 3.70,0.07 a 1.18 a 4.09,0.20 a 1.92 a 5.17
+borde según los trozos repetidos: suma,-4.35,-1.03 a 0.66 a 3.79,-2.15 a 0.06 a 2.18,-2.92 a 0.87 a 3.02
+borde según los trozos repetidos: diferencia,1.85,0.07 a 1.04 a 2.69,0.12 a 1.17 a 3.12,0.19 a 1.89 a 5.49

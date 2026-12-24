@@ -1,0 +1,7 @@
+control,signos cambiados (%),textos,ayuda de las piezas de todo el libro,ayuda dando más peso a la misma cara,"por debajo del libro, todo el libro","por debajo del libro, misma cara"
+"texto real, con los signos del libro",10,48,0.009 a 0.072 a 0.147,-0.056 a 0.024 a 0.096,0.0,0.0
+"texto real, con los signos del libro",20,48,0.083 a 0.117 a 0.169,0.020 a 0.071 a 0.131,0.0,0.0
+"texto real, con los signos del libro",30,48,0.105 a 0.141 a 0.191,0.057 a 0.107 a 0.155,0.0,0.0
+palabras inventadas,10,48,-0.084 a 0.039 a 0.140,-0.083 a 0.085 a 0.251,0.1,0.04
+palabras inventadas,20,48,-0.050 a 0.038 a 0.116,-0.065 a 0.052 a 0.184,0.04,0.0
+palabras inventadas,30,48,-0.002 a 0.054 a 0.108,-0.027 a 0.067 a 0.163,0.0,0.0

@@ -41,7 +41,7 @@ descargarlo y abrirlo en el navegador)
   ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea inventado.
 - **Se repiten trozos cortos, como palabras** (prueba 39), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
 - **Los renglones acaban en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49). En el borde derecho hay signos preferidos (prueba 50). No se
-  sabe aún en qué sentido se escribió: solo hay un indicio débil de derecha a izquierda (prueba 10).
+  sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
 - **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
@@ -61,6 +61,25 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 52 a 56 · 24 de diciembre de 2026
+
+**En una frase:** una tanda de pocos avances: el indicio de escritura de derecha a izquierda se debilita, y los renglones, que no parten palabras, tampoco dicen si esas palabras son reales.
+
+- **El sentido de la escritura sigue sin saberse** (prueba 52). En las siete caras que faltaban, el hueco de la izquierda no es claramente mayor que el de la derecha.
+- **El borde derecho marcado no ayuda a saberlo** (prueba 53). En italiano y latín se marca más el final de las palabras; en árabe y en palabras inventadas, ninguno de los dos extremos.
+- **Los renglones no separan lengua e invento** (prueba 54). El libro cabe entre los textos de la receta y también entre los reales.
+- **Seguimos sin poder separar las palabras** (prueba 55), ni sabiendo que los renglones acaban con ellas.
+- **No se sabe qué cara de cada lámina va primero** (prueba 56). El orden de los editores y el de los folios empatan.
+
+**Un defecto corregido.** Diecisiete signos ilegibles o sin código contaban como signos en algunas pruebas, y varios están justo en el borde derecho. En la 54 cambian el resultado, y se dan los dos: el sellado y el
+corregido. Repetidas sin ellos las pruebas 44, 45, 47, 48, 49, 55 y 56, ninguna conclusión cambia, aunque la 45 pierde fuerza. Las demás se revisarán en la prueba 57.
+
+**Predicciones que fallaron.** Once de 15: dos en la 52, una en la 53, dos en la 54 (por ese defecto), y las tres de la 55 y de la 56.
+
+**Lo que no se puede afirmar.** Que no haya palabras porque el método no las separe: su texto de comparación está hecho con las parejas de signos del propio libro.
 
 ---
 
@@ -372,14 +391,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 49 | ¿Cruzan los trozos repetidos de un renglón a otro? | **No** con claridad, en ningún sentido |
 | 50 | ¿Hay signos que empiezan o acaban las palabras? | **Sí, en el borde derecho** |
 | 51 | ¿Hay trozos comunes a todas las caras y otros propios de unas pocas? | **No decide**: cambia al quitar 3b |
+| 52 | ¿Confirman otras siete caras el indicio de derecha a izquierda? | **No**: la diferencia es la tercera parte y no es clara |
+| 53 | ¿Se marca más el principio o el final de las palabras? | **Depende de la lengua**: no dice de qué lado acaban los renglones |
+| 54 | ¿Imita la receta también los renglones? | **Sí, y los textos reales también**, una vez quitados los signos ilegibles |
+| 55 | ¿Se separan mejor las palabras con lo que se sabe de los renglones? | **No** |
+| 56 | ¿En qué orden van las dos caras de cada lámina? | **No se sabe**: los dos órdenes empatan |
 
 ## Lo siguiente
 
-1. Prueba 52: ver si las otras siete caras confirman el indicio de derecha a izquierda de la prueba 10.
-2. Prueba 53: ver si en las lenguas se marca más el principio o el final de las palabras.
-3. Prueba 54: comprobar si la receta imita también los renglones.
-4. Prueba 55: volver a separar las palabras, con lo que ya se sabe de los renglones.
-5. Prueba 56: buscar el orden de las dos caras de cada lámina.
+1. Prueba 57: repetir las pruebas antiguas sin los signos ilegibles.
+2. Prueba 58: ver si los bordes se leen peor que el centro.
+3. Prueba 59: ver si lo que se repite va más allá de las parejas de signos de cada cara.
+4. Prueba 60: volver a comparar los renglones, con la receta y los textos reales ajustados al libro.
+5. Prueba 61: ver si se apretaban o ensanchaban los signos para no partir palabras.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -417,7 +441,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

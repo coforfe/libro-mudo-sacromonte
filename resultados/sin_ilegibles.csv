@@ -1,0 +1,45 @@
+prueba,medida,como se selló,sin ilegibles
+44,misma mitad,3.11,3.08
+44,la otra mitad de la cara,2.36,2.35
+44,la otra cara de la lámina,1.51,1.52
+45,ayuda de las piezas,-0.118,-0.083
+45,cortes en los finales de renglón,0.267,0.209
+45,largo medio de las piezas,2.055,2.005
+47,"pareja de la unión, hacia la derecha",-1.551,-1.627
+47,"pareja de la unión, hacia la izquierda",0.537,0.444
+47,"corte, hacia la derecha",0.238,0.375
+47,"corte, hacia la izquierda",0.21,0.322
+48,el de los editores: correlación,-0.6973,-0.6973
+48,el de los editores: p,0.0028,0.0028
+48,el de los folios: correlación,-0.6491,-0.6491
+48,el de los folios: p,0.0056,0.0056
+49,"cruce, hacia la derecha: valor",-0.064,-0.145
+49,"cruce, hacia la derecha: p",0.647,0.779
+49,"cruce, hacia la izquierda: valor",0.175,0.176
+49,"cruce, hacia la izquierda: p",0.15,0.183
+54,pareja de la unión: suma,-1.0,-1.2
+54,pareja de la unión: diferencia,2.13,2.13
+54,corte en la unión: suma,0.41,0.56
+54,corte en la unión: diferencia,0.05,0.09
+54,trozos que cruzan: suma,0.12,0.05
+54,trozos que cruzan: diferencia,0.23,0.32
+54,borde según los demás renglones: suma,5.36,3.36
+54,borde según los demás renglones: diferencia,4.39,2.12
+54,borde según los trozos repetidos: suma,-4.35,-2.15
+54,borde según los trozos repetidos: diferencia,1.85,2.56
+54,"voto a: receta, renglones enteros",0.019,0.346
+54,"textos tan raros como el libro: receta, renglones enteros",0.0,0.15
+54,"textos con los bordes tan desiguales: receta, renglones enteros",0.017,0.233
+54,"voto a: receta, partiendo palabras",0.0,0.003
+54,"textos tan raros como el libro: receta, partiendo palabras",0.0,0.033
+54,"textos con los bordes tan desiguales: receta, partiendo palabras",0.025,0.3
+54,"voto a: texto real, renglones enteros",0.981,0.651
+54,"textos tan raros como el libro: texto real, renglones enteros",0.117,0.342
+54,"textos con los bordes tan desiguales: texto real, renglones enteros",0.083,0.467
+55,ayuda de las piezas de todo el libro,-0.076,-0.086
+55,ayuda dando más peso a la misma cara,-0.122,-0.121
+55,largo medio de las piezas,1.865,1.779
+56,el de los editores: correlación,-0.4919,-0.4919
+56,el de los editores: parte de las 32 igual o mejor,0.1562,0.1562
+56,el de los folios: correlación,-0.48,-0.48
+56,el de los folios: parte de las 32 igual o mejor,0.5625,0.5625

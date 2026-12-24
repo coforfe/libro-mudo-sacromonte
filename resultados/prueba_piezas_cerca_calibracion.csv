@@ -1,0 +1,12 @@
+control,medida,5 %,mediana,95 %
+"texto real, renglones enteros",ayuda de las piezas de todo el libro,0.004,0.054,0.112
+"texto real, renglones enteros",ayuda dando más peso a la misma cara,-0.042,0.012,0.088
+"texto real, renglones enteros",largo medio de las piezas,1.491,1.586,1.708
+"texto real, renglones enteros",acierto de los cortes (correlación),0.147,0.225,0.324
+"palabras inventadas, renglones enteros",ayuda de las piezas de todo el libro,-0.071,0.029,0.141
+"palabras inventadas, renglones enteros",ayuda dando más peso a la misma cara,-0.062,0.103,0.236
+"palabras inventadas, renglones enteros",largo medio de las piezas,1.47,1.661,1.887
+"palabras inventadas, renglones enteros",acierto de los cortes (correlación),0.108,0.261,0.428
+"sin palabras, cada cara con sus parejas",ayuda de las piezas de todo el libro,-0.18,-0.148,-0.108
+"sin palabras, cada cara con sus parejas",ayuda dando más peso a la misma cara,-0.159,-0.119,-0.068
+"sin palabras, cada cara con sus parejas",largo medio de las piezas,1.756,1.824,1.932
