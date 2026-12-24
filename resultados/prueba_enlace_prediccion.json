@@ -1,0 +1,13 @@
+{
+ "prueba": 42,
+ "semilla": 20270042,
+ "medida_principal": "a cuerpo igual, lo habitual que es la pareja que forman los signos con cola P y el de su derecha, frente a barajar las colas dentro de cada cuerpo",
+ "predicciones": {
+  "P1": "los signos con cola P forman parejas más habituales con el de su derecha: p de 0.05 o menos",
+  "P2": "con el de su izquierda no: p de más de 0.05",
+  "P3": "la z de la derecha llega al 5 % más bajo de las letras árabes que se unen"
+ },
+ "que_la_refutaria": "que con cola P la pareja de la derecha no sea más habitual",
+ "limite_conocido": "una cola que sea parte de la letra también puede dar parejas más habituales, por azar, en uno de los dos lados",
+ "ya_visto": "la prueba 20: la cola depende de los dos vecinos; las pruebas 34 y 40: P falta al final del renglón, y tras ella el hueco es algo menor. No esta medida"
+}

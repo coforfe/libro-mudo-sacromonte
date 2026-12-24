@@ -119,3 +119,5 @@ prueba	archivo	sha256	fecha	sellado
 40	resultados/prueba_sitio_al_registrar.py.txt	0b2d2502d42080ba08d6b976faf438b689065886a9d5a8d035fab0a0d86189a5	2026-12-24T02:53:21+01:00	commit local propio, antes de comprobar
 37	resultados/prueba_tres_modelos_prediccion.json	e372c362acf8c40a2d4416371d8ca6c70bd6728f9e81a1a50caa8cca56f5965e	2026-12-24T02:53:23+01:00	commit local propio, antes de comprobar
 37	resultados/prueba_tres_modelos_al_registrar.py.txt	4860275cab5ff5b2f9580ddcf43a190bd3dfd2fa4198ca6e63ff8cee7ca3479c	2026-12-24T02:53:23+01:00	commit local propio, antes de comprobar
+42	resultados/prueba_enlace_prediccion.json	cbb3eca1aae30767574cd1cac26d33f25fbbb501bb011a25d4699df06f3ec246	2026-12-24T03:35:13+01:00	commit local propio, antes de comprobar
+42	resultados/prueba_enlace_al_registrar.py.txt	74d361cdc692b09b2565b3ba089a985864dea2a2105674e9deca334c51d510e4	2026-12-24T03:35:13+01:00	commit local propio, antes de comprobar
