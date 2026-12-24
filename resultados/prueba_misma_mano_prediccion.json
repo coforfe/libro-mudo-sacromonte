@@ -1,0 +1,38 @@
+{
+ "prueba": 76,
+ "semilla": 20270076,
+ "cuerpos": [
+  "BA",
+  "CH",
+  "CR",
+  "D1",
+  "GR",
+  "LA",
+  "LI",
+  "LK",
+  "NN",
+  "OK",
+  "PC",
+  "PI",
+  "RO",
+  "TE",
+  "TR",
+  "UN"
+ ],
+ "medida_principal": "cuánto cambia de una cara a otra el sitio que ocupa cada forma, frente a repartir los renglones al azar entre las caras",
+ "detectado_en_controles": {
+  "una sola mano": 0.07,
+  "otra mano en tres láminas, con un 5 % de diferencia en el sitio de cada forma": 0.49,
+  "otra mano en tres láminas, con un 10 % de diferencia en el sitio de cada forma": 0.98,
+  "otra mano en tres láminas, con un 15 % de diferencia en el sitio de cada forma": 1.0,
+  "otra mano en tres láminas, con un 20 % de diferencia en el sitio de cada forma": 1.0
+ },
+ "predicciones": {
+  "P1": "el reparto del sitio entre formas no cambia de una cara a otra más que al azar: p de más de 0.05",
+  "P2": "tampoco de una lámina a otra: p de más de 0.05",
+  "P3": "lo irregular del espacio sí cambia de una cara a otra: p de 0.05 o menos"
+ },
+ "que_la_refutaria": "que el sitio de cada forma cambie de una lámina a otra",
+ "limite_conocido": "solo mide el espacio, no el trazo; dos personas que imiten el mismo modelo podrían dar el mismo reparto, y una sola puede cambiar por cansancio, por la herramienta o por la forma de la lámina",
+ "ya_visto": "la prueba 61: el espacio medio no cambia de un renglón a otro dentro de una cara; no el reparto entre formas"
+}
