@@ -211,3 +211,5 @@ prueba	archivo	sha256	fecha	sellado
 86	resultados/prueba_luz_al_registrar.py.txt	39be29f40fa8d9aeec9deb76dad3b27c136945a29ff01ed663cb912a1e7e9989	2026-12-24T09:36:49+01:00	commit local propio, antes de comprobar
 85	resultados/prueba_reales_partidos_prediccion.json	8895b8a30bdea7711eab3c5d3c3aa66e39f8bcd9f4007968a37d1659c333c15c	2026-12-24T09:41:19+01:00	commit local propio, antes de comprobar
 85	resultados/prueba_reales_partidos_al_registrar.py.txt	ff5ee06179c58e8b48403e021058bd6b4cb731ddf896ddfd5eb87bb6a2660aa3	2026-12-24T09:41:19+01:00	commit local propio, antes de comprobar
+87	resultados/prueba_formas_letra_prediccion.json	90bf14c0865a0afe65c4c173381db6ec2250fb0ddc2576ce9819645b0bf75363	2026-12-24T10:11:10+01:00	commit local propio, antes de comprobar
+87	resultados/prueba_formas_letra_al_registrar.py.txt	f58e3820aee7c3a70010349ccba3b7cac6d183f30f14f5f37a9a77c84d04c6d8	2026-12-24T10:11:10+01:00	commit local propio, antes de comprobar

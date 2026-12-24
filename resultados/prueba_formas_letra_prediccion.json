@@ -1,0 +1,39 @@
+{
+ "prueba": 87,
+ "semilla": 20270087,
+ "medida_principal": "información, en bits, entre la clase de un signo por su derecha y la del siguiente por su izquierda, medida en renglones no usados para aprender las clases",
+ "controles": {
+  "árabe, formas según la posición": [
+   "0.480 a 0.527 a 0.569",
+   "0.883 a 0.899 a 0.911"
+  ],
+  "árabe, solo la mitad de las letras cambian de forma": [
+   "0.105 a 0.147 a 0.181",
+   "0.685 a 0.717 a 0.744"
+  ],
+  "árabe, letras": [
+   "0.013 a 0.047 a 0.208",
+   "0.569 a 0.655 a 0.781"
+  ],
+  "castellano, letras": [
+   "0.124 a 0.156 a 0.187",
+   "0.704 a 0.726 a 0.748"
+  ],
+  "receta": [
+   "0.003 a 0.025 a 0.079",
+   "0.534 a 0.598 a 0.677"
+  ],
+  "texto real con los signos del libro": [
+   "0.026 a 0.109 a 0.191",
+   "0.591 a 0.685 a 0.750"
+  ]
+ },
+ "predicciones": {
+  "P1": "el libro queda por debajo del 5 % de los textos árabes con formas según la posición",
+  "P2": "queda también por debajo del 5 % de los que cambian de forma solo la mitad de las letras",
+  "P3": "no supera al 95 % de los textos de la receta: no hay dos clases que casen más de lo que da un invento"
+ },
+ "que_la_refutaria": "que el libro quede entre los textos árabes con formas, y por encima de la receta",
+ "limite_conocido": "solo ve formas que dependan de unirse por los dos lados, como en árabe; unas pocas letras con forma final propia, como en hebreo, pasarían sin verse",
+ "ya_visto": "el orden entre vecinos (pruebas 4 y 6) y que la cola informa sobre ellos (79); no estas clases"
+}
