@@ -1,0 +1,35 @@
+{
+ "prueba": 85,
+ "semilla": 20270085,
+ "medida_principal": "parte de palabras partidas con la que más textos reales son tan raros como el libro, y voto frente a la receta",
+ "controles": {
+  "texto real, sin partir palabras": [
+   "3.9 a 8.8 a 11.8",
+   0.97
+  ],
+  "texto real, parte una de cada cuatro": [
+   "3.3 a 7.0 a 10.2",
+   0.97
+  ],
+  "texto real, parte la mitad": [
+   "2.6 a 5.2 a 8.9",
+   0.97
+  ],
+  "texto real, parte tres de cada cuatro": [
+   "0.1 a 4.1 a 7.5",
+   0.93
+  ],
+  "texto real, las parte todas": [
+   "-1.1 a 2.8 a 6.0",
+   0.97
+  ]
+ },
+ "predicciones": {
+  "P1": "el libro cabe mejor en los textos que parten alguna palabra que en los que no parten ninguna",
+  "P2": "el mejor caso es partir una parte, no todas",
+  "P3": "en el mejor caso, el texto real gana a la receta: más de la mitad del voto"
+ },
+ "que_la_refutaria": "que partir palabras no acerque los textos reales al libro",
+ "limite_conocido": "elegir la mejor de cinco partes da algo de ventaja al texto real; también se puede no partir y elegir palabras que quepan (prueba 63)",
+ "ya_visto": "las 22 medidas del libro y que el borde es lo que más lo aleja de los textos reales (prueba 80)"
+}
