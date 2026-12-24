@@ -1,0 +1,8 @@
+textos,distancia del libro a su centro,textos tan raros como el libro,voto frente a la receta,borde según los demás renglones: suma
+"texto real, sin partir palabras",25.58,0.05,0.097,3.9 a 8.8 a 11.8
+"texto real, parte una de cada cuatro",24.81,0.083,0.577,3.3 a 7.0 a 10.2
+"texto real, parte la mitad",30.44,0.0,0.484,2.6 a 5.2 a 8.9
+"texto real, parte tres de cada cuatro",25.64,0.05,0.829,0.1 a 4.1 a 7.5
+"texto real, las parte todas",26.13,0.083,0.066,-1.1 a 2.8 a 6.0
+receta que repite sin cambiar,24.71,0.087,,-2.2 a 0.9 a 4.6
+libro,,,,3.0

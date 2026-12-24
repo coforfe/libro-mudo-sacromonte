@@ -1,0 +1,6 @@
+control,textos,borde según los demás renglones: suma,se distingue de la receta
+"texto real, sin partir palabras",60,3.9 a 8.8 a 11.8,0.97
+"texto real, parte una de cada cuatro",60,3.3 a 7.0 a 10.2,0.97
+"texto real, parte la mitad",60,2.6 a 5.2 a 8.9,0.97
+"texto real, parte tres de cada cuatro",60,0.1 a 4.1 a 7.5,0.93
+"texto real, las parte todas",60,-1.1 a 2.8 a 6.0,0.97

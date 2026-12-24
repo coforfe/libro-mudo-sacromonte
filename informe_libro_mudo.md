@@ -5,22 +5,23 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 81.
+- Hecho: estudio de viabilidad y pruebas 0 a 86.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
   vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). **Con 22 medidas a la vez el libro queda entre los dos modelos y cabe en ambos (prueba 71).** Mezclar palabras reales o inventadas con una u otra manera de repetirlas tampoco lo aclara (prueba 72), y un texto real que repite lo reciente, como un rezo, no encaja mejor (prueba 80). No demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44), aunque podría bastar con que cambien los signos (prueba 81).
+- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44), y no solo los signos (prueba 82).
 - **Los renglones parecen acabar en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49), aunque al final sobra menos sitio del esperado (pruebas 61 y 62): quizá
   se elegían palabras que cupieran, o se partía alguna (prueba 63). Si hay palabras, serían cortas: de tres o cuatro signos (prueba 67). El borde derecho tiene signos preferidos (prueba 50); allí se lee peor (58), pero al releerlo sigue igual (64). El sentido de la escritura sigue
   sin saberse: el indicio de la prueba 10 no se confirma en otras siete caras (prueba 52). Nada de esto separa lengua de invento (pruebas 53 y 54).
 - **Los trozos repetidos no caen en el mismo lugar del renglón** (prueba 65): no parece una letanía ni una lista con principios iguales. Tampoco se ven frases que se repitan (prueba 69), y siguen saliendo secuencias nuevas hasta la última cara (68).
 - **Las repeticiones y el parecido entre láminas no dependen de juntar dos lecturas** (prueba 66), ni de los signos que se confunden, mientras se mire la cola (prueba 70). **La cola es parte de los trozos que se repiten**, no un adorno (prueba 74), y un cuerpo con cola y sin ella se comportan como dos signos distintos (prueba 79). Los trozos repetidos aguantan aunque se añadan tantos errores como los que quedan (prueba 81).
 - **Las láminas seguidas comparten más secuencias que las lejanas** (prueba 48): encaja con que se grabaran más o menos en el orden conocido, o en el contrario. No se sabe por qué lámina se empezó (prueba 75).
-- **Hacia la mitad del libro cambia el sitio que se da a los signos**, entre las láminas 5 y 6 (prueba 76). Pero el texto no cambia de golpe (prueba 77), y el dibujo de los signos cambia de unas láminas a otras sin un corte limpio (prueba 78): dos manos, una en cada mitad, parece ahora menos probable.
+- **Hacia la mitad del libro cambia el sitio que se da a los signos**, entre las láminas 5 y 6 (prueba 76). Pero el texto no cambia de golpe (prueba 77), y el dibujo de los signos cambia de unas láminas a otras sin un corte limpio (prueba 78): dos manos, una en cada mitad, parece ahora menos probable. Parte del cambio de dibujo puede venir de la foto, pero no toda (prueba 86).
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
   ni cambiando la clave en cada cara (prueba 27).
+- **Hay unos 38 signos distintos, y al menos 29 seguros** (prueba 83): más que letras tiene un alfabeto y menos que formas tienen las letras árabes según su lugar.
 - **Los puntos dependen de la forma del signo**: unas formas los llevan casi siempre y otras casi nunca (prueba 25). Solo en una de nueve formas se nota
   que distingan signos (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). 3b usa los mismos signos en otra proporción (prueba 46). Copiar lo reciente bastaría para explicarlo (prueba 29).
@@ -29,7 +30,7 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 82 a 86, al final de «Pruebas».
+- Siguiente: las pruebas 87 a 91, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -2410,17 +2411,141 @@ Sellada en el commit `aa41f40`.
 
 **Límite.** Los errores se añaden al azar. Si los lectores se equivocaran según los signos de al lado, podrían crear un orden que aquí no se ve.
 
-### Pruebas preparadas (82 a 86)
+### Prueba 82 · ¿Qué cambia de una lámina a otra, los signos o las palabras? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_signos_o_palabras.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270082
+- **Orden:** `python3 -I analisis/prueba_signos_o_palabras.py . calibrar ; python3 -I analisis/prueba_signos_o_palabras.py . comprobar`
+- **Resultados:** `resultados/prueba_signos_o_palabras.csv` `resultados/prueba_signos_o_palabras_votos.csv` `resultados/prueba_signos_o_palabras_controles.csv` `resultados/prueba_signos_o_palabras_calibracion.csv` `resultados/prueba_signos_o_palabras_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_signos_o_palabras_prediccion.json`
+
+**Antes de mirar.** Las láminas seguidas comparten más secuencias (prueba 48), pero eso pasa también si solo cambian los signos y sus parejas (prueba 81). Aquí se divide lo que comparten dos láminas por lo que comparten textos hechos solo con las parejas de
+cada cara. Controles: la receta con memoria corta, en la que cambian las palabras; textos en que cambian los signos y las palabras son fijas; y la receta con memoria de todo el libro. La regla reconoce el 98 % de los textos en que cambian las palabras, y solo
+confunde con ellos al 0 y al 17 % de los otros. Predicciones: P1, gana que cambien las palabras; P2, descontadas las parejas, lo compartido baja con la distancia más que en el 90 % de los textos con palabras fijas; P3, el libro cabe en el caso más votado.
+Sellada en el commit `a32a445`.
+
+**Resultado.** **Cambian también las palabras, no solo los signos.** Se cumplen las tres.
+
+| Caso | Voto | Textos tan raros como el libro |
+|---|:---:|:---:|
+| Cambian las palabras | 86 % | 10 % |
+| Cambian los signos y las palabras son fijas | 3 % | 1 % |
+| No cambia nada | 11 % | 0 % |
+
+- **Resuelve la duda de la prueba 81** sobre las pruebas 44 y 48.
+- El reparto de signos cambia también, y más que en la mayoría de los controles.
+
+**Límite.** «Palabras» quiere decir trozos que se repiten; pueden ser inventados. Los textos con palabras fijas se hicieron añadiendo trozos a mano, y otra manera de hacerlos podría parecerse más.
+
+### Prueba 83 · ¿Cuántos signos distintos hay de verdad? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_cuantos_signos.py` `analisis/prueba_mas_errores.py` `analisis/prueba_que_lleva_cola.py`
+- **Semilla:** 20270083
+- **Orden:** `python3 -I analisis/prueba_cuantos_signos.py . calibrar ; python3 -I analisis/prueba_cuantos_signos.py . comprobar`
+- **Resultados:** `resultados/prueba_cuantos_signos.csv` `resultados/prueba_cuantos_signos_formas.csv` `resultados/prueba_cuantos_signos_controles.csv` `resultados/prueba_cuantos_signos_calibracion.csv` `resultados/prueba_cuantos_signos_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_cuantos_signos_prediccion.json`
+
+**Antes de mirar.** Los editores ven demasiados signos para un alfabeto, y no dan el recuento. Contar formas engaña: los errores de lectura crean formas falsas, y una cola que no distinga nada cuenta de más. Una forma cuenta como propia si sale más de lo que
+explicarían las confusiones de los lectores con un 10 % de errores; y con cola y sin ella cuentan aparte solo si cambian sus vecinos. En textos con 20, 25 y 30 signos verdaderos el recuento da 21, 26 y 30; con 40 se queda corto, en 34. Si la cola se
+pone al azar, la descarta. Predicciones: P1, menos de 40 formas propias; P2, más de 28, las letras árabes; P3, entre 20 y 32 signos que se distinguen con seguridad. Sellada en el commit `ba6f426`.
+
+**Resultado.** **Hay unos 38 signos, y al menos 29 se distinguen con seguridad.** Se cumplen las tres.
+
+| Recuento | En el libro |
+|---|:---:|
+| Formas vistas | 57 |
+| Formas que no explican los errores | 35 |
+| Signos que además se distinguen por sus vecinos | 29 |
+| Signos verdaderos que corresponden a 35 formas, según los controles | 38 (35 a 43) |
+
+- Son **más que las letras de un alfabeto y menos que las 49 formas del árabe según la posición** (prueba 3). El argumento de los editores se cumple a medias.
+- De las 57 formas vistas, 22 pueden ser errores de lectura.
+
+**Límite.** No se cuentan los puntos, que en árabe distinguen letras. Los controles no pasan de 40 signos, así que el tope es poco seguro. Un signo raro de verdad puede tomarse por un error.
+
+### Prueba 84 · ¿Por qué la cola informa tanto sobre el segundo signo de la derecha? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_cola_sentido.py` `analisis/prueba_cola_distingue.py`
+- **Semilla:** 20270084
+- **Orden:** `python3 -I analisis/prueba_cola_sentido.py . calibrar ; python3 -I analisis/prueba_cola_sentido.py . comprobar`
+- **Resultados:** `resultados/prueba_cola_sentido.csv` `resultados/prueba_cola_sentido_votos.csv` `resultados/prueba_cola_sentido_controles.csv` `resultados/prueba_cola_sentido_calibracion.csv` `resultados/prueba_cola_sentido_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_cola_sentido_prediccion.json`
+
+**Antes de mirar.** La cola informa mucho sobre el segundo signo de la derecha y poco sobre el segundo de la izquierda (prueba 79). Se mira si eso dice el sentido de la escritura, con textos de los dos modelos leídos en los dos sentidos. Los controles no lo
+distinguen: aciertan el 41 y el 47 %, como al azar. Predicciones: P1, la regla no dice el sentido (ya se ve en la calibración); P2, la diferencia viene de un solo cuerpo; P3, no viene de una sola cara. Sellada en el commit `6765c55`.
+
+**Resultado.** **No sabemos por qué, y no dice en qué sentido se escribió.** P1 y P3 se cumplen; P2 falla.
+
+- La z del segundo signo de la derecha es 6,9. Al quitar la cola de cualquiera de los cinco cuerpos que la cambian queda entre 6,0 y 7,3, y al quitar cualquier cara, entre 5,9 y 7,1. Es general.
+- Una diferencia así entre los dos lados sale en el 1 % de los textos de la receta y en el 3 % de los reales.
+- El voto por el sentido es de 40 a 60 con la receta y de 59 a 41 con los textos reales: nada.
+
+**Límite.** Se vio en la prueba 79 antes de preguntarlo, entre cuatro medidas; alguna parte puede ser casualidad.
+
+### Prueba 85 · ¿Se acercan los textos reales al libro si se parten algunas palabras al final del renglón? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_reales_partidos.py` `analisis/prueba_todo_junto.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270085
+- **Orden:** `python3 -I analisis/prueba_reales_partidos.py . calibrar ; python3 -I analisis/prueba_reales_partidos.py . comprobar`
+- **Resultados:** `resultados/prueba_reales_partidos.csv` `resultados/prueba_reales_partidos_controles.csv` `resultados/prueba_reales_partidos_calibracion.csv` `resultados/prueba_reales_partidos_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_reales_partidos_prediccion.json`
+
+**Antes de mirar.** Lo que más aleja a los textos reales del libro son los bordes del renglón (prueba 80). Se escriben partiendo una parte de las palabras que no caben y se miden con las 22 medidas de la prueba 71. Predicciones: P1, partir alguna acerca al
+libro; P2, el mejor caso es partir una parte, no todas; P3, en ese caso el texto real gana a la receta. Sellada en el commit `1536cad`.
+
+**Resultado.** **Apenas los acerca.** Las tres predicciones se cumplen, pero por diferencias demasiado pequeñas para fiarse.
+
+| Palabras partidas de las que no caben | Distancia del libro | Textos tan raros como el libro | Voto frente a la receta | Borde (en el libro, 3,0) |
+|---|:---:|:---:|:---:|:---:|
+| Ninguna | 25,6 | 5 % | 10 % | 8,8 |
+| Una de cada cuatro | 24,8 | 8 % | 58 % | 7,0 |
+| La mitad | 30,4 | 0 % | 48 % | 5,2 |
+| Tres de cada cuatro | 25,6 | 5 % | 83 % | 4,1 |
+| Todas | 26,1 | 8 % | 7 % | 2,8 |
+| Receta, sin partir | 24,7 | 9 % | | 0,9 |
+
+- Partir palabras sí arregla el borde, pero estropea otras medidas.
+- El voto salta de un caso a otro sin orden: con 60 textos por caso no es de fiar.
+
+**Límite.** Se eligió el mejor de cinco casos, y eso da ventaja a los textos reales.
+
+### Prueba 86 · ¿Cuánto del cambio de dibujo entre láminas viene de la luz de la foto? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_luz.py` `analisis/prueba_dibujo.py`
+- **Semilla:** 20270086
+- **Orden:** `python3 -I analisis/prueba_luz.py . calibrar ; python3 -I analisis/prueba_luz.py . comprobar`
+- **Resultados:** `resultados/prueba_luz.csv` `resultados/prueba_luz_calibracion.csv` `resultados/prueba_luz_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_luz_prediccion.json`
+
+**Antes de mirar.** El dibujo cambia de unas láminas a otras (prueba 78), pero cada foto tiene su luz. Se compara cuánto cambian el alto y el ancho de cada forma dentro de una foto, entre las dos caras de una lámina (dos fotos) y entre láminas. En los controles
+se distingue bien si cambia la mano en cada lámina, la luz en cada foto o la luz en cada lado. Predicciones: P1, entre láminas cambia más que sin cambios; P2, entre los dos lados de una foto cambia menos de la mitad que entre láminas; P3, entre las dos
+caras de una lámina, menos que entre láminas. Sellada en el commit `6522b9c`.
+
+**Resultado.** **Una parte puede venir de la foto, pero no toda.** Se cumplen las tres.
+
+| Se comparan | Cambio | Tope sin cambios (95 %) |
+|---|:---:|:---:|
+| Izquierda y derecha de una cara | 0,001 | 0,023 |
+| Arriba y abajo de una cara | 0,032 | 0,028 |
+| Las dos caras de una lámina | 0,026 | 0,014 |
+| Láminas distintas | 0,048 | 0,014 |
+
+- Entre las dos caras de una lámina hay algo más de la mitad del cambio que entre láminas: eso es lo que podría poner la foto.
+- De arriba abajo de una cara también cambia algo, muy cerca del tope.
+
+**Límite.** Las dos caras de una lámina también pudieron grabarse en momentos distintos. No dice si el resto viene de otra mano, de otro día o de otra plancha.
+
+### Pruebas preparadas (87 a 91)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 82 | ¿Qué cambia de una lámina a otra: los signos o las palabras? | Textos con las mismas palabras y signos que cambian; textos con palabras que cambian y signos fijos | Que los controles no se distingan | Once caras |
-| 83 | ¿Cuántos signos distintos hay de verdad, si la cola cuenta solo en algunos cuerpos? | Textos con un número conocido de signos, con errores de lectura | Que el recuento falle en los controles | Once caras y confusiones entre lecturas |
-| 84 | ¿Por qué la cola informa tanto sobre el segundo signo de la derecha? ¿Dice algo del sentido de la escritura? | Textos reales y de la receta leídos en los dos sentidos | Que los controles den lo mismo en los dos sentidos | Once caras |
-| 85 | ¿Se acercan los textos reales al libro si se parten algunas palabras al final del renglón? | Textos reales con distintas partes de palabras partidas; la receta | Que ni partiendo muchas se acerquen los bordes | Textos ya guardados |
-| 86 | ¿Cuánto del cambio de dibujo viene de la luz de la foto? | Mitad izquierda y mitad derecha de una misma cara, con distinta luz | Que las dos mitades de una cara cambien tanto como dos láminas | Fotos guardadas |
+| 87 | ¿Son algunos signos formas de una misma letra según su lugar en la palabra, como en árabe? | Texto árabe con formas según la posición y por letras; la receta | Que ninguna pareja de signos se reparta los sitios más que en la receta | Once caras y textos guardados |
+| 88 | ¿Encaja alguna clave sencilla con los signos bien contados (prueba 83)? | Textos en seis lenguas con esa misma cuenta de signos y sus errores | Que tampoco funcione en caras no usadas para buscarla | Once caras y textos guardados |
+| 89 | ¿Hay orden entre signos separados por otro, más allá de lo que explican las parejas? ¿Es igual hacia los dos lados? | Lenguas por letras, con y sin vocales; la receta | Que las parejas lo expliquen todo | Once caras |
+| 90 | ¿Vuelven las palabras que se dejaron de usar? | La receta, que las olvida; textos reales, en los que vuelven | Que los controles no se distingan | Once caras |
+| 91 | ¿Cambia el dibujo de arriba abajo de la misma manera en todas las caras, como si la mano se cansara? | Renglones barajados; un cambio fingido igual en todas | Que cada cara cambie a su manera | Fotos guardadas |
 
 Pendiente de la persona usuaria:
 
@@ -2559,6 +2684,11 @@ python3 -I analisis/prueba_dibujo.py . comprobar                  # prueba 78, u
 python3 -I analisis/prueba_cola_distingue.py . comprobar          # prueba 79, unos segundos; «calibrar», 1 minuto
 python3 -I analisis/prueba_rezo.py . comprobar                    # prueba 80, unos segundos; «calibrar», 2 minutos, después de «calibrar» de la 71
 python3 -I analisis/prueba_mas_errores.py . comprobar             # prueba 81, medio minuto; «calibrar», otro tanto
+python3 -I analisis/prueba_signos_o_palabras.py . comprobar       # prueba 82, unos segundos; «calibrar», medio minuto
+python3 -I analisis/prueba_cuantos_signos.py . comprobar          # prueba 83, unos segundos; «calibrar», medio minuto
+python3 -I analisis/prueba_cola_sentido.py . comprobar            # prueba 84, unos segundos; «calibrar», medio minuto
+python3 -I analisis/prueba_reales_partidos.py . comprobar         # prueba 85, unos segundos; «calibrar», 4 minutos, después de «calibrar» de la 71
+python3 -I analisis/prueba_luz.py . comprobar                     # prueba 86, unos segundos; necesita las fotos
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

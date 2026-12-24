@@ -40,7 +40,7 @@ descargarlo y abrirlo en el navegador)
   medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
   ajustados al libro y con frases repetidas (prueba 32), pero con 22 medidas a la vez el libro queda entre los dos y cabe en ambos (prueba 71). No
   demuestra que sea inventado.
-- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
+- **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco, y no solo los signos (pruebas 44 y 82).
 - **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (pruebas 61 a 63). Si hay palabras,
   serían cortas, de tres o cuatro signos (prueba 67). En el borde
   derecho hay signos preferidos (pruebas 50 y 64). No se
@@ -55,8 +55,8 @@ descargarlo y abrirlo en el navegador)
 - **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
   de que distingan un signo de otro (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38), que usa los mismos signos en otra proporción (prueba 46).
-- **El número de signos no descarta un alfabeto.** Hay más signos distintos que letras, pero menos que formas tienen las letras árabes
-  según su posición (prueba 3).
+- **Hay unos 38 signos distintos, y al menos 29 seguros** (prueba 83). Son más que las letras de un alfabeto, pero menos que las formas que toman las letras árabes
+  según su posición (prueba 3): el número de signos no descarta que haya un texto.
 - **Es viable.** Con ese tamaño se puede detectar si hay orden entre signos vecinos, incluso con un 20 % de errores de
   transcripción (prueba 0). **Orden no quiere decir lengua:** un texto inventado a mano también puede tenerlo.
 
@@ -67,6 +67,22 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 82 a 86 · 24 de diciembre de 2026
+
+**En una frase:** el libro usa unos 38 signos distintos, más que un alfabeto y menos que el árabe con todas sus formas, y de una lámina a otra cambian también las palabras, no solo los signos.
+
+- **Unos 38 signos, y al menos 29 seguros** (prueba 83). De las 57 formas vistas, 22 pueden ser errores de lectura. El argumento de los editores, demasiados signos para un alfabeto, se cumple a medias.
+- **Las palabras también cambian** (prueba 82). Descontado lo que cambian los signos, las láminas lejanas siguen compartiendo menos trozos. Resuelve la duda que dejó la prueba 81.
+- **Parte del cambio de dibujo puede venir de la foto, pero no toda** (prueba 86).
+- **La cola no dice en qué sentido se escribió** (prueba 84). Informa mucho sobre el segundo signo de la derecha, y no sabemos por qué.
+- **Partir palabras al final del renglón apenas acerca los textos reales al libro** (prueba 85).
+
+**Predicciones que fallaron.** Una de 15, en la 84. Las tres de la 85 se cumplen por muy poco y no cuentan como avance.
+
+**Lo que no se puede afirmar.** Que haya un texto que leer: 38 signos caben en una lengua escrita de varias maneras y también en un invento. «Palabras» son aquí trozos que se repiten.
 
 ---
 
@@ -512,14 +528,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 79 | ¿Distingue palabras la cola? | **Sí**: con cola y sin ella son como dos signos distintos |
 | 80 | ¿Encaja mejor un texto real que se repite mucho y cerca, como un rezo? | **No** |
 | 81 | ¿Aguantan los resultados con los errores que quedan? | **Sí** los trozos repetidos; algo menos lo de la cola |
+| 82 | ¿Qué cambia de una lámina a otra, los signos o las palabras? | **Las palabras también**, no solo los signos |
+| 83 | ¿Cuántos signos distintos hay de verdad? | **Unos 38**; al menos 29 seguros |
+| 84 | ¿Por qué la cola informa tanto sobre el segundo signo de la derecha? | **No se sabe**; no dice en qué sentido se escribió |
+| 85 | ¿Se acercan los textos reales al libro partiendo algunas palabras? | **Apenas** |
+| 86 | ¿Cuánto del cambio de dibujo viene de la luz de la foto? | **Una parte**, pero no todo |
 
 ## Lo siguiente
 
-1. Prueba 82: separar qué cambia de una lámina a otra, los signos o las palabras.
-2. Prueba 83: contar cuántos signos distintos hay de verdad.
-3. Prueba 84: averiguar por qué la cola informa tanto sobre el segundo signo de la derecha.
-4. Prueba 85: ver si los textos reales se acercan al libro partiendo algunas palabras al final del renglón.
-5. Prueba 86: medir cuánto del cambio de dibujo viene de la luz de la foto.
+1. Prueba 87: ver si algunos signos son formas de una misma letra según su lugar, como en árabe.
+2. Prueba 88: volver a buscar una clave sencilla con los signos bien contados.
+3. Prueba 89: medir el orden entre signos separados por otro, hacia los dos lados.
+4. Prueba 90: ver si vuelven las palabras que se dejaron de usar.
+5. Prueba 91: ver si el dibujo cambia de arriba abajo igual en todas las caras.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -557,7 +578,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

@@ -1,0 +1,6 @@
+medida,libro,textos con un valor igual o menor: cambian las palabras,textos con un valor igual o menor: cambian los signos y las palabras son fijas,textos con un valor igual o menor: no cambia nada
+reparto de signos: cuánto baja con la distancia,-0.231,0.05,0.03,0.0
+"de 3 signos, sobre las parejas: cuánto baja con la distancia",-0.09,0.48,0.0,0.04
+"de 4 signos, sobre las parejas: cuánto baja con la distancia",-0.276,0.3,0.0,0.02
+"de 3 signos, sobre las parejas: cuánto se comparte de más",0.295,0.91,0.07,0.35
+"de 4 signos, sobre las parejas: cuánto se comparte de más",0.656,0.97,0.05,0.35

@@ -40,7 +40,7 @@ and open it in a browser)
   once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
   book and with repeated phrases (test 32), but with 22 measures at once the book falls between the two and fits in both (test 71). This does not
   prove that it is made up.
-- **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
+- **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little, and not only the signs (tests 44 and 82).
 - **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (tests 61 to 63). If there are words,
   they would be short, three or four signs (test 67). Some signs are
   preferred at the right edge (tests 50 and 64). The direction of writing
@@ -55,8 +55,8 @@ and open it in a browser)
 - **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
   that they tell one sign from another (test 30).
 - **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38), which uses the same signs in different proportions (test 46).
-- **The number of signs does not rule out an alphabet.** There are more distinct signs than letters, but fewer than the shapes Arabic
-  letters take according to their position (test 3).
+- **There are about 38 different signs, at least 29 of them certain** (test 83). That is more than the letters of an alphabet, but fewer than the shapes Arabic letters
+  take according to their position (test 3): the number of signs does not rule out a text.
 - **It is feasible.** A text of that size is enough to detect order between neighbouring signs, even with 20% of transcription
   errors (test 0). **Order does not mean language:** a text made up by hand can have it too.
 
@@ -67,6 +67,22 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 82 to 86 · 24 December 2026
+
+**In one sentence:** the book uses about 38 different signs, more than an alphabet and fewer than Arabic with all its shapes, and from one sheet to another the words change too, not only the signs.
+
+- **About 38 signs, at least 29 of them certain** (test 83). Of the 57 shapes seen, 22 may be reading errors. The editors' argument, too many signs for an alphabet, holds only in part.
+- **The words change too** (test 82). Once the change in the signs is discounted, distant sheets still share fewer pieces. This settles the doubt left by test 81.
+- **Part of the change in the drawing may come from the photograph, but not all of it** (test 86).
+- **The tail does not tell the direction of writing** (test 84). It says a lot about the second sign to the right, and we do not know why.
+- **Splitting words at the end of the line hardly brings real texts closer to the book** (test 85).
+
+**Predictions that failed.** One of 15, in test 84. The three of test 85 hold by very little and do not count as progress.
+
+**What cannot be claimed.** That there is a text to read: 38 signs fit a language written in several ways, and also a made-up text. "Words" here are pieces that are repeated.
 
 ---
 
@@ -517,14 +533,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 79 | Does the tail tell words apart? | **Yes**: with and without it they are like two different signs |
 | 80 | Does a real text that repeats itself a lot and close by, like a prayer, fit better? | **No** |
 | 81 | Do the results hold with the errors that remain? | **Yes** for the repeated pieces; somewhat less for the tail |
+| 82 | What changes from one sheet to another, the signs or the words? | **The words too**, not only the signs |
+| 83 | How many different signs are there really? | **About 38**; at least 29 certain |
+| 84 | Why does the tail say so much about the second sign to the right? | **Not known**; it does not tell the direction of writing |
+| 85 | Do real texts come closer to the book when some words are split? | **Hardly** |
+| 86 | How much of the change in the drawing comes from the light in the photograph? | **Part of it**, but not all |
 
 ## What comes next
 
-1. Test 82: separate what changes from one sheet to another, the signs or the words.
-2. Test 83: count how many different signs there really are.
-3. Test 84: find out why the tail says so much about the second sign to the right.
-4. Test 85: see whether real texts come closer to the book when some words are split at the end of the line.
-5. Test 86: measure how much of the change in the drawing comes from the light in the photograph.
+1. Test 87: see whether some signs are shapes of the same letter according to their place, as in Arabic.
+2. Test 88: look again for a simple key with the signs properly counted.
+3. Test 89: measure the order between signs separated by another one, towards both sides.
+4. Test 90: see whether words that fell out of use come back.
+5. Test 91: see whether the drawing changes from top to bottom in the same way on all the sides.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -565,7 +586,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.
