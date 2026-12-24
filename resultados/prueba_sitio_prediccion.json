@@ -1,0 +1,21 @@
+{
+ "prueba": 40,
+ "semilla": 20270040,
+ "medida_principal": "colas P en el último signo de los renglones amplios (con más sitio que el que hay tras el 75 % de las colas P de dentro), frente a su frecuencia normal",
+ "renglones_amplios": [
+  61,
+  65
+ ],
+ "esperadas": [
+  7.7,
+  8.1
+ ],
+ "predicciones": {
+  "P1": "también faltan donde hay sitio: p de 0.05 o menos en las dos lecturas, así que no es solo falta de sitio",
+  "P2": "las otras colas que van hacia la derecha, D y B, no faltan en el borde: salen al menos lo esperado en las dos lecturas",
+  "P3": "el sitio no cambia lo que hay en el borde: en la mitad de renglones con menos sitio no hay menos colas P, D y B que en la otra mitad, p de más de 0.05 en las dos lecturas"
+ },
+ "que_la_refutaria": "que en los renglones amplios la cola P salga con normalidad",
+ "limite_conocido": "quien escribe puede dejar de poner el pie por costumbre al acercarse al borde, aunque quepa; son muy pocos casos",
+ "ya_visto": "la prueba 34: una sola cola P al final, y D y B no faltan. Al preparar esta se vieron por encima las colas de los últimos signos y una medida menos exacta del sitio: P1 y P2 no son a ciegas"
+}
