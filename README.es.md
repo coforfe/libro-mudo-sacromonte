@@ -38,9 +38,11 @@ descargarlo y abrirlo en el navegador)
 - **También se repiten secuencias enteras, y reaparecen en caras nuevas** (pruebas 7, 9, 13 y 21). Así se comporta una lengua. Un
   repertorio sencillo de palabras inventadas da otra cosa (prueba 12). Pero copiar palabras recientes con cambios da casi lo mismo que el libro en 25
   medidas a la vez (prueba 29), y si se copian sin cambios el libro cabe entre los textos inventados (prueba 37). Los textos reales quedan más lejos, también
-  ajustados al libro y con frases repetidas (prueba 32). No demuestra que sea inventado.
+  ajustados al libro y con frases repetidas (prueba 32), pero con 22 medidas a la vez el libro queda entre los dos y cabe en ambos (prueba 71). No
+  demuestra que sea inventado.
 - **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33) y cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
-- **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (pruebas 61 a 63). En el borde
+- **Los renglones parecen acabar en final de palabra**, sea real o inventada (pruebas 45, 47 y 49), aunque sobra menos sitio del esperado (pruebas 61 a 63). Si hay palabras,
+  serían cortas, de tres o cuatro signos (prueba 67). En el borde
   derecho hay signos preferidos (pruebas 50 y 64). No se
   sabe aún en qué sentido se escribió: el indicio débil de derecha a izquierda de la prueba 10 no se confirma en otras siete caras (prueba 52).
 - **Las láminas seguidas se parecen más que las lejanas** (prueba 48). Encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
@@ -62,6 +64,23 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 67 a 71 · 24 de diciembre de 2026
+
+**En una frase:** con todas las medidas a la vez, el libro queda entre un texto inventado con nuestra receta y un texto real, y cabe en los dos.
+
+- **Todo junto no decide** (prueba 71). La regla acierta el 99 y el 97 % de los controles, pero con el libro duda: 65 % para la receta y 35 % para los textos reales. Los renglones tiran hacia la receta; las
+  repeticiones, hacia el texto real. Esto rebaja la ventaja que daban a la receta las pruebas 32, 37 y 60.
+- **Si hay palabras, serían cortas**, de tres o cuatro signos (prueba 67). Eso solo no explica cómo acaban los renglones.
+- **No parece llevar frases que se repitan** (prueba 69). La prueba no llega a ver la gramática: en textos reales de este tamaño, sin frases repetidas, tampoco se ve casi nunca.
+- **Siguen saliendo secuencias nuevas hasta la última cara** (prueba 68): seis de cada diez.
+- **Los resultados principales no vienen de confundir signos parecidos** (prueba 70), mientras se mire la cola. Sin ella, los trozos repetidos dejan de destacar.
+
+**Predicciones que fallaron.** Siete de 15: una en la 68, dos en la 69, una en la 70 y las tres de la 71.
+
+**Lo que no se puede afirmar.** Que el libro sea inventado, ni que sea una lengua: ninguno de los dos modelos lo describe del todo.
 
 ---
 
@@ -443,14 +462,19 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 64 | ¿Sigue marcado el borde derecho al releerlo? | **Sí**, también a ciegas |
 | 65 | ¿Caen los trozos repetidos en el mismo lugar del renglón? | **No**: no parece una letanía |
 | 66 | ¿Dependen los resultados de haber juntado dos lecturas? | **No** |
+| 67 | ¿Cómo de largas serían las palabras? | **Cortas**: de tres o cuatro signos, si las hay |
+| 68 | ¿Se agota el vocabulario? | **No**, y no decide entre receta y texto real |
+| 69 | ¿Hay orden más allá de la palabra? | **No se ve con claridad**; tampoco frases que se repitan |
+| 70 | ¿Se mantienen los resultados si se juntan los signos que se confunden? | **Sí**, mientras se mire la cola |
+| 71 | ¿Qué dice todo junto, receta o texto real? | **No decide**: el libro queda entre los dos |
 
 ## Lo siguiente
 
-1. Prueba 67: estimar cómo de largas serían las palabras.
-2. Prueba 68: ver si el vocabulario se agota, como al inventar, o siguen saliendo palabras nuevas.
-3. Prueba 69: buscar orden más allá de la palabra.
-4. Prueba 70: repetir los resultados principales juntando los signos que los lectores confunden.
-5. Prueba 71: poner juntas todas las medidas que distinguen la receta de los textos reales.
+1. Prueba 72: ver qué acerca el libro a la receta, sus palabras o su manera de repetirlas.
+2. Prueba 73: calcular cuántos errores quedan donde coinciden las dos lecturas.
+3. Prueba 74: averiguar qué lleva la cola de los signos.
+4. Prueba 75: buscar por qué lámina se empezó.
+5. Prueba 76: ver si es la misma mano en todas las láminas.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -488,7 +512,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada.

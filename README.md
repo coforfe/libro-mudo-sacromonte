@@ -38,9 +38,11 @@ and open it in a browser)
 - **Whole sequences are repeated too, and they come back on new sides** (tests 7, 9, 13 and 21). A language behaves like that. A simple
   stock of made-up words gives something else (test 12). But copying recent words with changes gives almost the same as the book on 25 measures at
   once (test 29), and if they are copied unchanged the book fits among the made-up texts (test 37). Real texts are further away, even when fitted to the
-  book and with repeated phrases (test 32). This does not prove that it is made up.
+  book and with repeated phrases (test 32), but with 22 measures at once the book falls between the two and fits in both (test 71). This does not
+  prove that it is made up.
 - **Short pieces are repeated, like words** (tests 39 and 59), nearly always unchanged (test 33) and close by (test 41). The vocabulary seems to change little by little (test 44).
-- **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (tests 61 to 63). Some signs are
+- **The lines seem to end at the end of a word**, whether real or made up (tests 45, 47 and 49), although less room is left over than expected (tests 61 to 63). If there are words,
+  they would be short, three or four signs (test 67). Some signs are
   preferred at the right edge (tests 50 and 64). The direction of writing
   is not yet known: the weak hint of right to left in test 10 is not confirmed on seven other sides (test 52).
 - **Consecutive sheets resemble each other more than distant ones** (test 48). This fits their having been engraved more or less in the known order, or in the opposite one.
@@ -62,6 +64,23 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 67 to 71 · 24 December 2026
+
+**In one sentence:** with all the measures at once, the book falls between a text made up with our recipe and a real text, and it fits in both.
+
+- **Everything together does not decide** (test 71). The rule is right on 99% and 97% of the controls, but it hesitates with the book: 65% for the recipe and 35% for the real texts. The lines pull towards the recipe; the
+  repetitions, towards the real text. This reduces the advantage that tests 32, 37 and 60 gave to the recipe.
+- **If there are words, they would be short**, three or four signs (test 67). That alone does not explain how the lines end.
+- **It does not seem to contain repeated phrases** (test 69). The test cannot see grammar: in real texts of this size, without repeated phrases, it is hardly ever seen either.
+- **New sequences keep appearing up to the last side** (test 68): six in every ten.
+- **The main results do not come from confusing similar signs** (test 70), as long as the tail is taken into account. Without it, the repeated pieces no longer stand out.
+
+**Predictions that failed.** Seven of 15: one in test 68, two in test 69, one in test 70 and all three of test 71.
+
+**What cannot be claimed.** That the book is made up, or that it is a language: neither of the two models describes it fully.
 
 ---
 
@@ -448,14 +467,19 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 64 | Is the right edge still marked when reread? | **Yes**, also blind |
 | 65 | Do the repeated pieces fall at the same place in the line? | **No**: it does not look like a litany |
 | 66 | Do the results depend on having combined two readings? | **No** |
+| 67 | How long would the words be? | **Short**: three or four signs, if there are any |
+| 68 | Does the vocabulary run out? | **No**, and it does not decide between recipe and real text |
+| 69 | Is there order beyond the word? | **Not clearly**; no repeated phrases either |
+| 70 | Do the results hold if the signs that get confused are merged? | **Yes**, as long as the tail is taken into account |
+| 71 | What does everything together say, recipe or real text? | **It does not decide**: the book falls between the two |
 
 ## What comes next
 
-1. Test 67: estimate how long the words would be.
-2. Test 68: see whether the vocabulary runs out, as when making things up, or new words keep appearing.
-3. Test 69: look for order beyond the word.
-4. Test 70: repeat the main results merging the signs that the readers confuse.
-5. Test 71: put together all the measures that tell the recipe from real texts.
+1. Test 72: see what brings the book close to the recipe, its words or its way of repeating them.
+2. Test 73: work out how many errors remain where the two readings agree.
+3. Test 74: find out what the tail of the signs carries.
+4. Test 75: look for which sheet was engraved first.
+5. Test 76: see whether the same hand made all the sheets.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -496,7 +520,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares.

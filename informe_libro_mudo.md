@@ -5,17 +5,17 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 66.
+- Hecho: estudio de viabilidad y pruebas 0 a 71.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
-  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). No demuestra que sea inventado.
+  vez (prueba 29). Los textos reales, ajustados igual y con frases que se repiten, se acercan menos (prueba 32). Si la receta repite sin cambiar nada, el libro cabe entre sus textos (prueba 37), también en medidas nuevas, pero en esas caben igual los textos reales (prueba 43). **Con 22 medidas a la vez el libro queda entre los dos modelos y cabe en ambos (prueba 71).** No demuestra que sea inventado.
 - **Se repiten trozos cortos, como palabras** (pruebas 39 y 59), casi siempre iguales (prueba 33), y sobre todo cerca (prueba 41). El vocabulario parece cambiar poco a poco (prueba 44).
 - **Los renglones parecen acabar en final de palabra**, sea la palabra real o inventada (pruebas 45, 47 y 49), aunque al final sobra menos sitio del esperado (pruebas 61 y 62): quizá
-  se elegían palabras que cupieran, o se partía alguna (prueba 63). El borde derecho tiene signos preferidos (prueba 50); allí se lee peor (58), pero al releerlo sigue igual (64). El sentido de la escritura sigue
+  se elegían palabras que cupieran, o se partía alguna (prueba 63). Si hay palabras, serían cortas: de tres o cuatro signos (prueba 67). El borde derecho tiene signos preferidos (prueba 50); allí se lee peor (58), pero al releerlo sigue igual (64). El sentido de la escritura sigue
   sin saberse: el indicio de la prueba 10 no se confirma en otras siete caras (prueba 52). Nada de esto separa lengua de invento (pruebas 53 y 54).
-- **Los trozos repetidos no caen en el mismo lugar del renglón** (prueba 65): no parece una letanía ni una lista con principios iguales.
-- **Las repeticiones y el parecido entre láminas no dependen de juntar dos lecturas** (prueba 66).
+- **Los trozos repetidos no caen en el mismo lugar del renglón** (prueba 65): no parece una letanía ni una lista con principios iguales. Tampoco se ven frases que se repitan (prueba 69), y siguen saliendo secuencias nuevas hasta la última cara (68).
+- **Las repeticiones y el parecido entre láminas no dependen de juntar dos lecturas** (prueba 66), ni de los signos que se confunden, mientras se mire la cola (prueba 70).
 - **Las láminas seguidas comparten más secuencias que las lejanas** (prueba 48): encaja con que se grabaran más o menos en el orden conocido, o en el contrario.
 - **No encaja ninguna clave sencilla** en árabe, castellano, latín, italiano, catalán, hebreo ni en dos ortografías de castellano con letras
   árabes, con uno o dos signos por letra (pruebas 16, 18 y 23). Tampoco con signos nulos (prueba 19) ni con signos que valgan sílabas (prueba 24),
@@ -28,7 +28,7 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 67 a 71, al final de «Pruebas».
+- Siguiente: las pruebas 72 a 76, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -2022,17 +2022,146 @@ el 9 % de las veces con p de 0,01. Predicciones: P1, las ternas se mantienen en 
 
 **Límite.** Los dos lectores son el mismo modelo y pueden compartir errores. El otro modelo solo leyó dos caras.
 
-### Pruebas preparadas (67 a 71)
+### Prueba 67 · ¿Cómo de largas serían las palabras? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_largos.py` `analisis/prueba_partidas.py`
+- **Semilla:** 20270067
+- **Orden:** `python3 -I analisis/prueba_largos.py . calibrar ; python3 -I analisis/prueba_largos.py . comprobar`
+- **Resultados:** `resultados/prueba_largos.csv` `resultados/prueba_largos_controles.csv` `resultados/prueba_largos_calibracion.csv` `resultados/prueba_largos_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_largos_prediccion.json`
+
+**Antes de mirar.** Con palabras cortas, los renglones podrían acabar en final de palabra dejando poco sitio, sin elegir ni partir ninguna (pruebas 61 a 63). Se escriben 300 textos de los dos modelos con palabras de 1,5 a 7
+signos de media y renglones que nunca las parten. En los textos reales se parten o se juntan palabras hasta ese largo. En los controles el largo se recupera con un error medio de 0,6 o 0,7 signos.
+Predicciones: P1, en la receta saldrá entre 2 y 4 signos; P2, en los textos reales, menos de 4; P3, con ese largo el libro cabe en la receta. Sellada en el commit `f3d82d1`.
+
+**Resultado.** **Cortas, de unos tres o cuatro signos, si es que hay palabras.** Se cumplen las tres; P3, por poco.
+
+| | Receta | Texto real |
+|---|:---:|:---:|
+| Largo medio que mejor imita al libro | 3,2 (1,9 a 4,6) | 3,8 (1,8 a 5,5) |
+| Textos de ese largo tan raros como el libro | 7 % | 0 % |
+| Cuánto varía el sitio que sobra (en el libro, 0,98) | 1,0 a 1,9 | 1,5 a 2,6 |
+
+- Las palabras cortas no bastan para explicar los finales de renglón: con ese largo aún sobraría más sitio que en el libro. Hace falta además partir alguna o elegir la que cabe (prueba 63).
+
+**Límite.** Supone que ninguna palabra se parte ni se elige. En los textos reales la unidad corta es un trozo de palabra. Un largo parecido no indica ninguna lengua.
+
+### Prueba 68 · ¿Se agota el vocabulario? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_agota.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270068
+- **Orden:** `python3 -I analisis/prueba_agota.py . calibrar ; python3 -I analisis/prueba_agota.py . comprobar`
+- **Resultados:** `resultados/prueba_agota.csv` `resultados/prueba_agota_votos.csv` `resultados/prueba_agota_caras.csv` `resultados/prueba_agota_controles.csv` `resultados/prueba_agota_calibracion.csv` `resultados/prueba_agota_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_agota_prediccion.json`
+
+**Antes de mirar.** Se recorren las caras en el orden de las láminas y se cuenta qué parte de las secuencias de tres y cuatro signos no había salido antes. Al prepararla se suponía que quien inventa acabaría repitiéndose más;
+los controles dicen lo contrario: la receta estrena algo más que los textos reales. Una regla acierta el 79 y el 63 %. Predicciones, cambiadas por eso antes de sellar: P1, el libro cabe en la receta; P2, la regla
+no decide; P3, en las tres últimas caras estrena menos que la mitad de los textos reales. Sellada en el commit `d417a51`.
+
+**Resultado.** **No se agota, y no decide entre los modelos.** Se cumplen P1 y P2; falla P3.
+
+| De cada cien secuencias de tres signos | El libro | Receta | Texto real |
+|---|:---:|:---:|:---:|
+| Distintas, en todo el libro | 68 | 63 a 81 | 60 a 81 |
+| Nuevas en las tres últimas caras | 64 | 55 a 76 | 48 a 74 |
+
+- La regla da el 71 % a la receta, y el libro es un texto corriente en los dos modelos (67 y 53 % son tan raros como él).
+- Al llegar a la última cara, seis de cada diez secuencias siguen siendo nuevas.
+
+**Límite.** Los dos modelos se ajustaron a medidas de repetición del libro. Lo nuevo aquí es solo cómo se reparten por las caras.
+
+### Prueba 69 · ¿Hay orden más allá de la palabra? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_otra_palabra.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270069
+- **Orden:** `python3 -I analisis/prueba_otra_palabra.py . calibrar ; python3 -I analisis/prueba_otra_palabra.py . comprobar`
+- **Resultados:** `resultados/prueba_otra_palabra.csv` `resultados/prueba_otra_palabra_controles.csv` `resultados/prueba_otra_palabra_calibracion.csv` `resultados/prueba_otra_palabra_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_otra_palabra_prediccion.json`
+
+**Antes de mirar.** En una lengua unas palabras van delante de otras. Se mira si, entre signos del mismo renglón separados por 6 a 14 sitios, A sale antes que B más veces que al revés. El azar se hace dando la vuelta a
+renglones enteros. Se detecta el 85 % de los textos reales con frases repetidas, pero solo el 15 % de los que no las llevan, casi como con las palabras barajadas (12 %): **con este tamaño se ven frases repetidas, no la
+gramática**. En la receta, falsa alarma del 5 %. Predicciones: P1 y P2, no se ve orden, ni con signos sueltos ni con parejas; P3, la z es menor que en la mitad de los textos reales, con frases
+repetidas y sin ellas. Sellada en el commit `e480bef`.
+
+**Resultado.** **No se ve con claridad.** Se cumple P1; fallan P2 y P3.
+
+| Caras | Medida | z | p |
+|---|---|:---:|:---:|
+| Las once | Signos sueltos | 1,5 | 0,08 |
+| Las once | Parejas de signos | 1,7 | 0,048 |
+| Sin 3b | Signos sueltos | 1,6 | 0,06 |
+| Sin 3b | Parejas de signos | 1,2 | 0,11 |
+
+- Con parejas hay un indicio muy débil, que se pierde sin 3b. Una z así la da el 5 % de la receta, el 12 % de los textos con las palabras barajadas y el 15 % de los reales sin frases repetidas.
+- El 86 % de los textos reales con frases repetidas da más: el libro no parece llevar frases que se repiten.
+
+**Límite.** No ver orden aquí no va contra una lengua: en un texto real de este tamaño tampoco se vería casi nunca.
+
+### Prueba 70 · ¿Se mantienen los resultados si se juntan los signos que los lectores confunden? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_confundibles.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270070
+- **Orden:** `python3 -I analisis/prueba_confundibles.py . calibrar ; python3 -I analisis/prueba_confundibles.py . comprobar`
+- **Resultados:** `resultados/prueba_confundibles.csv` `resultados/prueba_confundibles_calibracion.csv` `resultados/prueba_confundibles_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_confundibles_prediccion.json`
+
+**Antes de mirar.** Se juntan en uno los signos que más confunden las dos lecturas, de tres maneras, y se repiten las pruebas 59, 48 y 50. Juntar signos crea por sí solo ternas que parecen repetirse: en textos hechos solo con
+parejas da falsa alarma el 22, el 37 y el 47 % de las veces. Por eso P1 exige además una z mayor que la del 95 % de esos textos. Predicciones: P1, las ternas se mantienen de las tres maneras; P2, también el parecido
+entre láminas; P3, el borde derecho, en al menos dos. Sellada en el commit `da6f0a2`.
+
+**Resultado.** **Sí, mientras se mire la cola.** Se cumplen P2 y P3; falla P1.
+
+| Manera de juntar | Formas distintas | Ternas: z (95 % de los controles) | Láminas seguidas: p | Borde derecho: p |
+|---|:---:|:---:|:---:|:---:|
+| Sin juntar | 57 | 11,0 (1,9) | 0,003 | 0,003 |
+| Las más parecidas | 35 | 9,5 (3,6) | 0,003 | 0,03 |
+| Grupos amplios | 24 | 8,5 (4,5) | 0,003 | 0,06 |
+| Las más parecidas, sin mirar la cola | 14 | 3,8 (4,4) | 0,003 | 0,002 |
+
+- Los tres resultados no vienen de confundir signos parecidos. El de las láminas aguanta siempre.
+- Sin la cola, los trozos repetidos dejan de destacar: quedan muy pocas formas, y la cola lleva parte de lo que se repite.
+
+**Límite.** Los grupos se eligieron a mano. Juntar signos también borra diferencias verdaderas.
+
+### Prueba 71 · ¿Qué dice todo junto, receta o texto real? (2026-12-24)
+
+- **Scripts:** `analisis/prueba_todo_junto.py` `analisis/textos_renglones.py`
+- **Semilla:** 20270071
+- **Orden:** `python3 -I analisis/prueba_todo_junto.py . calibrar ; python3 -I analisis/prueba_todo_junto.py . comprobar`
+- **Resultados:** `resultados/prueba_todo_junto.csv` `resultados/prueba_todo_junto_votos.csv` `resultados/prueba_todo_junto_controles.csv` `resultados/prueba_todo_junto_calibracion.csv` `resultados/prueba_todo_junto_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_todo_junto_prediccion.json`
+
+**Antes de mirar.** Por separado, las pruebas se inclinan por la receta o no deciden. Se miden a la vez, en los mismos textos, las repeticiones (prueba 59), los renglones (60), el vocabulario (68) y el orden lejano (69):
+22 medidas. La regla acierta el 99 y el 97 % de los controles. Predicciones: P1, más del 80 % del voto para la receta; P2, gana también al quitar cualquiera de los cuatro grupos; P3, el libro cabe en la receta y no
+en los textos reales. Sellada en el commit `3e3e1e1`.
+
+**Resultado.** **No decide: el libro queda entre los dos modelos.** Fallan las tres.
+
+| Medidas usadas | Voto a la receta | Voto al texto real | Aciertos en los controles |
+|---|:---:|:---:|:---:|
+| Todas | 65 % | 35 % | 99 y 97 % |
+| Sin las repeticiones | 93 % | 7 % | 99 y 97 % |
+| Sin los renglones | 29 % | 71 % | 95 y 87 % |
+| Sin el vocabulario | 48 % | 52 % | 99 y 97 % |
+| Sin el orden lejano | 45 % | 55 % | 98 y 95 % |
+
+- El libro cabe en los dos: el 9 % de los textos de la receta y el 25 % de los reales son tan raros como él. Una regla que casi nunca falla con los controles duda con el libro.
+- Los renglones y el orden lejano tiran hacia la receta; las repeticiones, hacia el texto real.
+- **Matiza las pruebas 32, 37 y 60:** la ventaja de la receta depende de qué se mida.
+
+**Límite.** Solo compara dos modelos. Quedar en medio puede querer decir que el libro es otra cosa: por ejemplo, palabras de una lengua repetidas como en un rezo, o un invento distinto de esta receta.
+
+### Pruebas preparadas (72 a 76)
 
 Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 67 | ¿Cómo de largas serían las palabras? Las cortas explicarían los finales de renglón sin elegir ni partir (pruebas 61 a 63) | Textos de los dos modelos con palabras de 2 a 7 signos de media | Que ningún largo dé a la vez los cortes, el sobrante y los trozos repetidos | Once caras |
-| 68 | ¿Se agota el vocabulario? Quien inventa repite; en un texto real siguen saliendo palabras nuevas | Los dos modelos ajustados, midiendo cuántos trozos nuevos trae cada cara | Que los dos modelos den la misma curva | Once caras |
-| 69 | ¿Hay orden más allá de la palabra? En una lengua, unas palabras llaman a otras | Texto real, el mismo con las palabras barajadas, y la receta | Que los signos separados por más de una palabra no tengan relación | Once caras |
-| 70 | ¿Se mantienen los resultados si se juntan los signos que los lectores confunden? | Textos con errores entre los mismos signos | Que las pruebas 48 o 59 cambien al juntarlos | Lecturas ya hechas |
-| 71 | ¿Qué dice todo junto, receta o texto real? | Los dos modelos, con las medidas de las pruebas 59, 60, 62, 68 y 69 a la vez | Que la regla no acierte los controles o que el libro no quepa en ninguno | Once caras |
+| 72 | ¿Qué acerca el libro a la receta: sus palabras o su manera de repetirlas? | Palabras reales repetidas como en la receta; palabras inventadas en el orden de un texto real | Que los dos cambios alejen o acerquen lo mismo | Once caras y textos ya guardados |
+| 73 | ¿Cuántos errores quedan donde coinciden las dos lecturas? | Los renglones dibujados de la prueba 22, donde se conoce la solución | Que las lecturas nuevas de la prueba 64 los contradigan más de lo que dicen los dibujos | Trozos del centro de la prueba 64 |
+| 74 | ¿Qué lleva la cola: parte de las palabras o un adorno? Sin ella los trozos repetidos no destacan (prueba 70) | Colas barajadas entre signos del mismo cuerpo; colas según el signo siguiente | Que barajar las colas no quite repeticiones | Once caras |
+| 75 | ¿Por qué lámina se empezó? Quien repite lo reciente deja una huella distinta hacia delante y hacia atrás | Textos de la receta en el orden de las láminas y en el contrario | Que los controles no se distingan, o que el libro quede en medio | Once caras |
+| 76 | ¿Es la misma mano en todas las láminas? | Caras partidas en dos mitades: tienen que parecerse más entre sí que a otras | Que el espacio y el tamaño de los signos cambien entre láminas más que dentro de una | Posiciones ya medidas y fotos guardadas |
 
 Pendiente de la persona usuaria:
 
@@ -2155,6 +2284,11 @@ python3 -I analisis/prueba_caben.py . comprobar                   # prueba 63, u
 python3 -I analisis/prueba_releer_bordes.py . comprobar           # prueba 64, unos segundos; «calibrar» recorta los trozos y necesita las fotos
 python3 -I analisis/prueba_mismo_lugar.py . comprobar             # prueba 65, unos segundos
 python3 -I analisis/prueba_una_lectura.py . comprobar             # prueba 66, unos segundos
+python3 -I analisis/prueba_largos.py . comprobar                  # prueba 67, unos segundos; «calibrar», 4 minutos
+python3 -I analisis/prueba_agota.py . comprobar                   # prueba 68, unos segundos; «calibrar», 1 minuto
+python3 -I analisis/prueba_otra_palabra.py . comprobar            # prueba 69, unos segundos; «calibrar», 1 minuto
+python3 -I analisis/prueba_confundibles.py . comprobar            # prueba 70, unos segundos
+python3 -I analisis/prueba_todo_junto.py . comprobar              # prueba 71, unos segundos; «calibrar», 4 minutos
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

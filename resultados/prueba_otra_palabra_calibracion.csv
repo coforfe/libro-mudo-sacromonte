@@ -1,0 +1,9 @@
+control,medida,textos,z,p de 0.05 o menos
+receta que repite sin cambiar,signos sueltos,150,-1.51 a 0.16 a 2.25,0.1
+receta que repite sin cambiar,parejas de signos,150,-1.32 a 0.16 a 1.75,0.05
+texto real con las palabras en otro orden,signos sueltos,150,-1.11 a 0.68 a 3.05,0.22
+texto real con las palabras en otro orden,parejas de signos,150,-1.45 a 0.14 a 2.22,0.12
+texto real con frases repetidas,signos sueltos,150,0.25 a 2.75 a 6.40,0.75
+texto real con frases repetidas,parejas de signos,150,0.41 a 4.04 a 8.76,0.85
+texto real sin frases repetidas,signos sueltos,150,-1.01 a 0.60 a 2.45,0.16
+texto real sin frases repetidas,parejas de signos,150,-1.36 a 0.47 a 2.31,0.15

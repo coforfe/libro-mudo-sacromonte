@@ -1,0 +1,20 @@
+medida,valor
+"libro: corte en la unión, el menor",0.28
+"libro: pareja de la unión, la mejor",0.43
+libro: desviación del sitio sobrante,0.98
+libro: ternas: veces más que por las parejas,1.23
+libro: cuaternas: veces más que por las ternas,1.2
+receta que repite sin cambiar: largo medio,1.9 a 3.2 a 4.6
+receta que repite sin cambiar: textos de ese largo tan raros como el libro,0.067
+"receta que repite sin cambiar, textos de ese largo: corte en la unión, el menor",0.10 a 0.36 a 0.74
+"receta que repite sin cambiar, textos de ese largo: pareja de la unión, la mejor",-0.48 a 0.90 a 2.29
+"receta que repite sin cambiar, textos de ese largo: desviación del sitio sobrante",1.03 a 1.40 a 1.89
+"receta que repite sin cambiar, textos de ese largo: ternas: veces más que por las parejas",1.05 a 1.17 a 1.33
+"receta que repite sin cambiar, textos de ese largo: cuaternas: veces más que por las ternas",0.95 a 1.08 a 1.21
+texto real con frases repetidas: largo medio,1.8 a 3.8 a 5.5
+texto real con frases repetidas: textos de ese largo tan raros como el libro,0.0
+"texto real con frases repetidas, textos de ese largo: corte en la unión, el menor",0.11 a 0.29 a 0.49
+"texto real con frases repetidas, textos de ese largo: pareja de la unión, la mejor",0.54 a 2.73 a 5.19
+"texto real con frases repetidas, textos de ese largo: desviación del sitio sobrante",1.53 a 1.98 a 2.57
+"texto real con frases repetidas, textos de ese largo: ternas: veces más que por las parejas",1.17 a 1.27 a 1.43
+"texto real con frases repetidas, textos de ese largo: cuaternas: veces más que por las ternas",1.06 a 1.12 a 1.21

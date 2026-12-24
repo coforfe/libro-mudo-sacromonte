@@ -1,0 +1,5 @@
+manera de juntar,textos hechos solo con parejas,z de las ternas,falsa alarma: p de 0.01 o menos
+sin juntar,60,-1.6 a 0.1 a 1.9,0.0
+las más parecidas,60,-0.1 a 1.6 a 3.6,0.22
+grupos amplios,60,0.6 a 2.0 a 4.5,0.37
+sin mirar la cola,60,0.4 a 2.4 a 4.4,0.47

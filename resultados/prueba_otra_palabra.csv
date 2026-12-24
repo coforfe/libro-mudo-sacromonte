@@ -1,0 +1,5 @@
+caras,medida,z,p,textos con z igual o mayor: receta que repite sin cambiar,textos con z igual o mayor: texto real con las palabras en otro orden,textos con z igual o mayor: texto real con frases repetidas,textos con z igual o mayor: texto real sin frases repetidas
+once caras,signos sueltos,1.48,0.0764,0.12,0.26,0.793,0.213
+once caras,parejas de signos,1.69,0.0482,0.053,0.12,0.86,0.153
+sin 3b,signos sueltos,1.58,0.058,0.113,0.233,0.78,0.193
+sin 3b,parejas de signos,1.23,0.1118,0.153,0.193,0.927,0.24

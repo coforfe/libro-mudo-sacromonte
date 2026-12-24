@@ -1,0 +1,10 @@
+medidas usadas,cuantas,acierta: receta que repite sin cambiar,acierta: texto real con frases repetidas
+todas las medidas,22,0.99,0.97
+sin repeticiones,18,0.99,0.97
+sin renglones,12,0.95,0.87
+sin vocabulario,16,0.99,0.97
+sin orden lejano,20,0.98,0.95
+solo repeticiones,4,0.82,0.81
+solo renglones,10,0.99,0.93
+solo vocabulario,6,0.81,0.58
+solo orden lejano,2,0.97,0.79
