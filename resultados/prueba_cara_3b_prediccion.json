@@ -1,0 +1,13 @@
+{
+ "prueba": 46,
+ "semilla": 20270046,
+ "medida_principal": "de 3b frente a las otras: signos que usa, costumbres en común y secuencias en común, descontando los signos",
+ "predicciones": {
+  "P1": "3b es la cara que más se aparta en los signos que usa",
+  "P2": "sigue las costumbres de las demás: su valor queda entre los de las otras caras",
+  "P3": "descontados los signos y las costumbres, comparte menos secuencias que cualquier otra cara: tiene palabras propias"
+ },
+ "que_la_refutaria": "para P2, que 3b sea la que menos sigue las costumbres: sería otro sistema u otra lengua, y no solo otras palabras",
+ "limite_conocido": "la medida de costumbres distingue mal los controles (el mismo texto y otra lengua se solapan), así que solo vale un valor extremo; las caras de referencia son nueve, sin 8b",
+ "ya_visto": "las pruebas 26, 38 y 41: 3b se aparta en los signos y comparte algo menos de secuencias, sin descontar una cosa de la otra"
+}
