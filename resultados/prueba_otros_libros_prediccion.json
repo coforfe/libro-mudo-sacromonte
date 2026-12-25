@@ -1,0 +1,44 @@
+{
+ "prueba": 94,
+ "semilla": 20270094,
+ "medida_principal": "sorpresa de cada tramo, en bits por signo, según las frecuencias de las formas del Libro Mudo; media de cuatro lectores que no saben qué leen",
+ "escala": "parecido = 1 si la sorpresa es la de los tramos mudos de control y 0 si es la de los tramos legibles del libro 16",
+ "controles": {
+  "acuerdo con la lectura guardada": 0.857,
+  "mayor diferencia de recuento": 2,
+  "sorpresa de los tramos mudos": [
+   4.81,
+   4.9,
+   4.36,
+   4.84
+  ],
+  "sorpresa de los tramos legibles": [
+   6.69,
+   6.32,
+   6.73,
+   5.39
+  ],
+  "cuerpos con barra, mudos": [
+   0.39,
+   0.35,
+   0.31,
+   0.32
+  ],
+  "cuerpos con barra, legibles": [
+   0.06,
+   0.05,
+   0.03,
+   0.13
+  ]
+ },
+ "predicciones": {
+  "P1": "los signos del sello del libro 18 se leen más como el Libro Mudo que como la letra legible: parecido medio mayor que 0,5 y sorpresa menor que la de los tramos legibles con p < 0,05",
+  "P2": "en el libro 16, la escritura muda sorprende menos que la letra legible de sus mismas dos líneas (en la figura impresa salió al revés)",
+  "P3": "la mediana de los cuatro recuentos de signos del pasaje mudo del libro 16 está entre 20 y 24. Se cuenta la parte muda de la línea 1 y, en la línea 2, la muda o dudosa del extremo derecho, por donde sigue el pasaje"
+ },
+ "que_la_refutaria": "P1 y P2: que sorprendan tanto como la letra legible, y entonces serían otra escritura inventada y no la del Libro Mudo. P3: un recuento lejos de 22",
+ "limite_conocido": "poco texto: unos ochenta signos en el sello y veintitantos en el libro 16; los lados del sello se cruzan; los lectores son modelos",
+ "regla_del_recuento": "fijada con las respuestas de los ayudantes a la vista y sin abrir ninguna lectura: los dos primeros dejaron en duda el extremo derecho de la línea 2, y se añadió un tercero para decidir por mayoría",
+ "ya_visto": "las dos fotos y los recortes, para situar las líneas: a simple vista, los signos del sello y los de esas partes del libro 16 parecen de la misma clase que los del Libro Mudo. De la prueba 93, que en la figura impresa salieron 24 signos, o hasta 28. De las lecturas nuevas, las del lector M2 en tres renglones (14, 15 y parte del 16, entre ellos un lado del sello), al comprobar que ningún lector había abierto archivos ajenos; ningún recuento del libro 16",
+ "revision_de_los_lectores": "el acuerdo con la lectura guardada es mucho mayor que en la prueba 92 (0,86 frente a 0,64), así que se revisó qué archivos abrió cada uno: solo sus hojas, el protocolo y la cartilla; M2 recuperó además sus propias lecturas de su registro de sesión. Los cuatro son del modelo claude-opus-5-6; los de la prueba 92 eran de otro modelo"
+}

@@ -225,3 +225,5 @@ prueba	archivo	sha256	fecha	sellado
 92	resultados/prueba_letra_legible_al_registrar.py.txt	cb0a384b92aa11aac3bdb9915b1eea8e7d9cbd673f15b5960d098a08cb0cb9cb	2026-12-24T12:30:41+01:00	commit local propio, antes de comprobar
 93	resultados/prueba_renglon_16_prediccion.json	a240b8d40a3b05282eec9091f1d0fa76cf8872091f4c895f62935ce32dbf12d6	2026-12-25T01:09:29+01:00	commit local propio, antes de comprobar
 93	resultados/prueba_renglon_16_al_registrar.py.txt	a2bd6036acf1e06ec704c27c3594d71ab29cddead732a6f01c485fe50fb8fdbd	2026-12-25T01:09:29+01:00	commit local propio, antes de comprobar
+94	resultados/prueba_otros_libros_prediccion.json	a9c55f6ac4f93c33f232f695b6ae2bfebaa5bcaf669fb3605ca1f803229f0842	2026-12-25T01:29:50+01:00	commit local propio, antes de comprobar
+94	resultados/prueba_otros_libros_al_registrar.py.txt	4f920a3583be5a12b4fc1fe1dd8c7c7321669be7bc78c9fa51983dc733dd9168	2026-12-25T01:29:50+01:00	commit local propio, antes de comprobar
