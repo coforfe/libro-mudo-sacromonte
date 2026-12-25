@@ -1,0 +1,43 @@
+{
+ "prueba": 93,
+ "semilla": 20270093,
+ "medida_principal": "signos que cuenta cada lector, tal cual está impresa la figura 35, en el tramo que un ayudante que no conoce la cifra señaló como escritura muda",
+ "tramos_de_escritura_muda_segun_el_ayudante": [
+  {
+   "línea": "línea 1",
+   "desde": 8.9,
+   "hasta": 470.7
+  },
+  {
+   "línea": "línea 2",
+   "desde": 1016.4,
+   "hasta": 1225.0
+  }
+ ],
+ "controles": {
+  "renglón mudo a la calidad de la figura, ocho lecturas: diferencia de recuento con la lectura guardada": {
+   "media en valor absoluto": 1.12,
+   "mayor": 2
+  },
+  "acuerdo en la forma con la lectura guardada": 0.592,
+  "sorpresa de ese renglón": [
+   4.931,
+   7.271
+  ],
+  "sorpresa del otro renglón mudo por postura": {
+   "boca abajo": 9.341,
+   "en espejo": 7.2,
+   "girado": 10.236,
+   "tal cual": 6.589
+  }
+ },
+ "predicciones": {
+  "P1": "los dos lectores que leen la figura tal cual cuentan entre 20 y 24 signos en la escritura muda",
+  "P2": "de las cuatro posturas, tal cual es la de menor sorpresa en la escritura muda: en el libro 16 está de pie igual que la leemos en el Libro Mudo",
+  "P3": "tal cual, la sorpresa de la escritura muda no supera la mayor de las ocho lecturas del renglón mudo de control"
+ },
+ "que_la_refutaria": "un recuento lejos de 22 (los autores no contaban como nosotros, o la cifra es simbólica), o formas que no son las del Libro Mudo",
+ "limite_conocido": "muy poco texto, leído en una figura impresa tres veces más pequeña que las fotos; los tramos los señaló un modelo; 22 es también el número de letras del alfabeto hebreo y puede ser una cifra simbólica",
+ "ya_visto": "nada de la figura ni de sus lecturas. Se sabe por un lector de la primera tanda que lleva dos líneas, y por un ayudante dónde está cada una y qué tramos son de cada escritura. También, por los avisos de los lectores, cuántas filas tiene cada archivo (de 169 a 175) y cuántas cada renglón del lector L12 (28, 38, 53 y 54): son líneas enteras, no la escritura muda por separado",
+ "incidencias": "los lectores se interrumpieron dos veces (límite de uso y pausa) y siguieron donde estaban; la persona usuaria cambió de modelo entre medias, así que parte de las lecturas puede haberse acabado con otro modelo"
+}
