@@ -304,6 +304,15 @@ def resumen():
             col = (228, 228, 228) if i == j else tuple(int(255 + (b - 255) * (0.06 + 0.94 * t)) for b in (18, 74, 150))
             d.rectangle([x0 + j * lado + 3, 90 + i * lado + 3, x0 + (j + 1) * lado - 3, 90 + (i + 1) * lado - 3], fill=col)
     guardar("resumen/3_laminas", W)
+    # 4. El pasaje del libro 16 que dice tener 22 letras: acaba un renglón por la izquierda (arriba) y empieza el siguiente por la derecha (abajo)
+    import prueba_letra_legible as leg
+    import prueba_otros_libros as otros
+    g = leg.realce(Image.open(otros.FOTO_16).convert("L"))
+    a, b = (otros.tira_16(g, otros.RAYAS[t], x0, x1).convert("RGB") for t, x0, x1 in (("línea 1", 195, 675), ("línea 2", 1120, 1300)))
+    W = Image.new("RGB", (a.width, a.height * 2 + 12), "white")
+    W.paste(a, (0, 0))
+    W.paste(b, (a.width - b.width, a.height + 12))
+    guardar("resumen/4_veintidos", W)
 
 
 if __name__ == "__main__":

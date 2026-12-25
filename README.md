@@ -13,7 +13,7 @@ and open it in a browser)
 
 ## Executive summary
 
-*Last updated: 24 December 2026, after test 91. The latest is under [Recent changes](#recent-changes-and-conclusions); each point is covered in more
+*Last updated: 25 December 2026, after test 94. The latest is under [Recent changes](#recent-changes-and-conclusions); each point is covered in more
 depth in the [detailed summary](#detailed-summary).*
 
 **Nobody has read the Mute Book yet, and neither have we.** What we do know is that its signs are not placed at random: they follow rules and form pieces that are
@@ -55,6 +55,14 @@ recognised the key in all 88 control texts that had one, and found none in the b
 
 **5. The lines seem to end at the end of a word** (tests 45, 47 and 49). Whoever engraved it worked with whole pieces, whether real words or made-up ones.
 
+**6. It is not the workshop's ordinary script, and its authors' own count holds.** The cover of this book carries a poem in Arabic that can be read. The mute signs are not those letters, neither
+mirrored nor upside down (test 92). Another book from the same workshop, number 16, shows a line in an unknown script and says it has twenty-two letters: we count 22 signs (test 94). It has yet
+to be shown that it is the same script.
+
+![Two strips of signs: the upper one ends a line on the left and the lower one begins the next on the right](docs/img/resumen/4_veintidos.jpg)
+
+*The passage in book 16, folio 6a: it ends a line on the left (above) and goes on at the start of the next, on the right (below). Some readable script shows at the edges. Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out.*
+
 ### What we do not know
 
 - **Whether there is a message.** With all the measures together, the book fits among real texts and also among made-up ones (test 71). The editors think there is none.
@@ -68,6 +76,27 @@ external file.
 ## Recent changes and conclusions
 
 *Latest first. Earlier sections are kept below as they were written.*
+
+---
+
+### Tests 92 to 94 · 25 December 2026
+
+![Four strips: a line of the Mute Book, two sides of the seal in book 18 and one side of the readable poem on the cover](docs/img/pruebas/092_096_dos_escrituras.jpg)
+
+*From top to bottom: a line of the Mute Book (side 6b), two sides of the seal in book 18, with pairs of marks between the signs (test 94), and the readable script of the cover (side 1a, test 92). Photos: Wiegers and Van Koningsveld (Brill, 2023), CC BY 4.0; cropped, with the light evened out.*
+
+**In one sentence:** we changed approach, compared the Mute Book with what the same workshop left in readable form, and the line said to have 22 letters has 22 signs.
+
+- **Why change.** After 91 tests, measuring the row of signs again no longer tells language from invention (test 71). Outside support is needed, and there is some: the other books from the same workshop can be read.
+- **The signs are not the workshop's readable script** (test 92), neither as it is, nor mirrored, nor upside down, nor turned round. Two out of three are bars with legs, triangles or other shapes that the script of the cover hardly has.
+- **The line of "22 letters" in book 16 has 22 signs** (test 94). Four blind readers count 23, 21, 21 and 22 in the original photograph. Stretches of the Mute Book of the same length have 28 on average, and only 9% have from 20
+  to 24. In the printed figure the count was 24, or up to 28, and nothing could be decided (test 93).
+- **The seal in book 18 has marks that look like separators** (test 94, seen after checking): pairs of marks between groups of one to three signs. The Mute Book has hardly any. They still need a test of their own.
+
+**Predictions that failed.** Three out of nine: one in test 93 and two in test 94. We expected the seal and book 16 to read like the Mute Book; they share the kind of strokes, but in different proportions.
+
+**What cannot be claimed.** That the three scripts are the same, although the editors think so. Nor that there is a message: the signs of a made-up script can be counted too. Next to the passage in book 16
+there are three or four signs that could not be assigned to either script.
 
 ---
 
@@ -573,6 +602,8 @@ The details, with page references to the edition, are in [`informe_viabilidad.md
 - **No simple key fits.** Replacing each sign with a letter does not work in any of the six languages tried, nor in two ways of writing
   Spanish in Arabic letters (tests 16, 18 and 23). Nor does it if some signs say nothing (test 19) or if each one stands for a syllable
   (test 24), nor with a different key for each side (test 27), nor with the signs properly counted (test 88).
+- **It is not the workshop's readable script**, in any position (test 92). The passage in book 16 said to have 22 letters has 22 signs, and the seal in book 18 has marks that look like separators
+  (test 94). Both share the kind of strokes of the Mute Book, but it has not been shown that the script is the same.
 - **The dots are not random.** Some shapes nearly always carry them and others hardly ever do (test 25). There is almost no sign
   that they tell one sign from another (test 30).
 - **The text changes from one side to another** more than a single running text does (test 26). The one that stands furthest apart is 3b (test 38), which uses the same signs in different proportions (test 46).

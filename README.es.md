@@ -13,7 +13,7 @@ descargarlo y abrirlo en el navegador)
 
 ## Resumen ejecutivo
 
-*Última actualización: 24 de diciembre de 2026, tras la prueba 91. Lo más nuevo está en [Cambios recientes](#cambios-recientes-y-conclusiones); cada punto,
+*Última actualización: 25 de diciembre de 2026, tras la prueba 94. Lo más nuevo está en [Cambios recientes](#cambios-recientes-y-conclusiones); cada punto,
 con más detalle, en el [resumen detallado](#resumen-detallado).*
 
 **Nadie ha leído todavía el Libro Mudo, y nosotros tampoco.** Lo que sí sabemos es que sus signos no están puestos al azar: siguen reglas y forman trozos que
@@ -55,6 +55,14 @@ reconoció la clave en los 88 textos de control que la tenían, y en el libro ni
 
 **5. Los renglones parecen acabar en final de palabra** (pruebas 45, 47 y 49). Quien grababa trabajaba con piezas enteras, sean palabras de verdad o inventadas.
 
+**6. No es la letra corriente del taller, y la cuenta de sus autores cuadra.** La portada de este libro lleva un poema en árabe que sí se lee. Los signos mudos no son esas letras, ni en espejo ni del
+revés (prueba 92). Otro libro del mismo taller, el 16, enseña un renglón en escritura desconocida y dice que tiene veintidós letras: contamos 22 signos (prueba 94). Falta demostrar que sea
+la misma escritura.
+
+![Dos tiras de signos: la de arriba acaba un renglón por la izquierda y la de abajo empieza el siguiente por la derecha](docs/img/resumen/4_veintidos.jpg)
+
+*El pasaje del libro 16, folio 6a: acaba un renglón por la izquierda (arriba) y sigue al principio del siguiente, por la derecha (abajo). En los bordes asoma algo de letra legible. Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas y con la luz igualada.*
+
 ### Lo que no sabemos
 
 - **Si hay un mensaje.** Con todas las medidas juntas, el libro cabe entre los textos reales y también entre los inventados (prueba 71). Los editores creen que no lo hay.
@@ -68,6 +76,27 @@ archivo externo.
 ## Cambios recientes y conclusiones
 
 *Lo último, arriba. Los apartados anteriores se conservan debajo, tal como se escribieron.*
+
+---
+
+### Pruebas 92 a 94 · 25 de diciembre de 2026
+
+![Cuatro tiras: un renglón del Libro Mudo, dos lados del sello del libro 18 y un lado del poema legible de la portada](docs/img/pruebas/092_096_dos_escrituras.jpg)
+
+*De arriba abajo: un renglón del Libro Mudo (cara 6b), dos lados del sello del libro 18, con pares de marcas entre los signos (prueba 94), y la letra legible de la portada (cara 1a, prueba 92). Fotos: Wiegers y Van Koningsveld (Brill, 2023), CC BY 4.0; recortadas y con la luz igualada.*
+
+**En una frase:** cambiamos de enfoque, comparamos el Libro Mudo con lo que el mismo taller dejó legible, y el renglón que decía tener 22 letras tiene 22 signos.
+
+- **Por qué cambiar.** Tras 91 pruebas, medir otra vez la fila de signos ya no separa lengua de invento (prueba 71). Hace falta un apoyo de fuera, y lo hay: los otros libros del mismo taller sí se leen.
+- **Los signos no son la letra legible del taller** (prueba 92), ni tal cual, ni en espejo, ni boca abajo, ni girada. Dos de cada tres son barras con patas, triángulos u otras formas que la letra de la portada apenas tiene.
+- **El renglón de «22 letras» del libro 16 tiene 22 signos** (prueba 94). Cuatro lectores a ciegas cuentan 23, 21, 21 y 22 en la foto original. En trozos del Libro Mudo igual de largos hay 28 de media, y solo el 9 % tiene de 20
+  a 24. En la figura impresa salían 24, o hasta 28, y no se podía decidir (prueba 93).
+- **El sello del libro 18 lleva marcas que parecen separadores** (prueba 94, visto después de comprobar): pares de marcas entre grupos de uno a tres signos. En el Libro Mudo casi no existen. Falta su propia prueba.
+
+**Predicciones que fallaron.** Tres de nueve: una en la 93 y dos en la 94. Esperábamos que el sello y el libro 16 se leyeran como el Libro Mudo; comparten la clase de trazos, pero en otra proporción.
+
+**Lo que no se puede afirmar.** Que las tres escrituras sean la misma, aunque los editores lo creen. Tampoco que haya mensaje: también se pueden contar los signos de una escritura inventada. Junto al pasaje del libro 16
+quedan tres o cuatro signos que no se supo a qué escritura asignar.
 
 ---
 
@@ -568,6 +597,8 @@ El detalle, con las páginas de la edición, está en [`informe_viabilidad.md`](
 - **No encaja una clave sencilla.** No funciona cambiar cada signo por una letra en ninguna de las seis lenguas probadas, ni en dos maneras de
   escribir castellano con letras árabes (pruebas 16, 18 y 23). Tampoco si algunos signos no dicen nada (prueba 19) o si cada uno vale por
   una sílaba (prueba 24), ni con una clave distinta en cada cara (prueba 27), ni con los signos bien contados (prueba 88).
+- **No es la letra legible del taller**, en ninguna postura (prueba 92). El pasaje del libro 16 que dice tener 22 letras tiene 22 signos, y el sello del libro 18 lleva marcas que parecen separadores
+  (prueba 94). Los dos comparten con el Libro Mudo la clase de trazos, pero no está demostrado que sea la misma escritura.
 - **Los puntos no son al azar.** Unas formas los llevan casi siempre y otras casi nunca (prueba 25). Casi no hay indicios
   de que distingan un signo de otro (prueba 30).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). La que más se aparta es 3b (prueba 38), que usa los mismos signos en otra proporción (prueba 46).
