@@ -5,7 +5,7 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 91.
+- Hecho: estudio de viabilidad y pruebas 0 a 93.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
@@ -27,10 +27,11 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). 3b usa los mismos signos en otra proporción (prueba 46). Copiar lo reciente bastaría para explicarlo (prueba 29).
 - **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados). La versión 5 del
   protocolo baja algo el error (prueba 36). Donde coinciden las dos lecturas quedaría alrededor de un 7 % de errores en el centro del renglón, y más en los bordes (prueba 73).
+- **Los signos no son la letra legible del taller**, ni tal cual, ni en espejo, ni del revés (prueba 92): dos de cada tres son formas que la letra de la portada apenas tiene. El renglón del libro 16 que dice tener 22 letras tendría 24 signos, o hasta 28; con la figura impresa no se puede decidir (prueba 93).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 92 a 96, al final de «Pruebas».
+- Siguiente: las pruebas 94 a 96, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -2676,21 +2677,116 @@ commit `e8c2d0e`.
 
 **Límite.** La luz y el lugar en la cara van tan unidos que no se pueden separar del todo.
 
-### Pruebas preparadas (92 a 96)
+### Prueba 92 · ¿Son los signos mudos la letra legible del taller, tal cual, en espejo o del revés? (2026-12-24)
 
-Diseñadas el 2026-12-24. No necesitan descargas. Cada una sellará su predicción antes de comprobarla.
+- **Scripts:** `analisis/prueba_letra_legible.py` `analisis/transcripcion.py` `analisis/renglones_dibujados.py`
+- **Semilla:** 20270092
+- **Orden:** `python3 -I analisis/prueba_letra_legible.py . calibrar ; python3 -I analisis/prueba_letra_legible.py . comprobar`
+- **Resultados:** `resultados/prueba_letra_legible.csv` `resultados/prueba_letra_legible_tiras.csv` `resultados/prueba_letra_legible_cuerpos.csv` `resultados/prueba_letra_legible_calibracion.csv` `resultados/prueba_letra_legible_plan.csv` `resultados/prueba_letra_legible_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_letra_legible_prediccion.json`
+
+**Antes de mirar.** Primera prueba del enfoque nuevo (véase «Decisiones»): en vez de volver a medir la fila de signos, se compara con lo que el mismo taller grabó en letra que sí se lee. La portada de este libro (cara 1a) lleva un
+poema en árabe sobre los seis lados de un sello, y, según la traducción de los editores, habla de un «signo invertido». Si los signos mudos fueran esa letra, tal cual o invertida, la letra legible puesta en la postura buena se
+leería como el Libro Mudo: las mismas formas, con las mismas frecuencias. Se recortan los seis lados y seis renglones mudos, uno por lámina, y cada uno se prepara en cuatro posturas: tal cual, en espejo, boca abajo y girado
+media vuelta. Ocho lectores los transcriben con el protocolo 5 sin saber de dónde sale cada renglón ni en qué postura está; cada renglón en cada postura lo leen dos. La medida es la sorpresa de cada lectura, en bits por signo,
+según las frecuencias de las formas del Libro Mudo (sin la cara propia, en los renglones mudos). Los renglones mudos dan la escala: tal cual, 5,6 bits; boca abajo, 10,1, y más boca abajo que tal cual en los seis.
+
+Dos cosas se cambiaron antes de sellar, mirando solo los renglones mudos de control, y constan en la predicción. El acuerdo mínimo de los lectores nuevos con la lectura guardada se había puesto en 0,70; salió 0,64 (de 0,51 a
+0,81) y la orden se detuvo. Los ocho leen el renglón que les toca (el recuento difiere en cuatro signos como mucho y la posición, en tres píxeles) y ninguno falla más que los demás, así que se bajó a 0,60 y se añadieron esos
+dos límites. Y la tercera predicción contaba cuántas formas de la tabla aparecían, cosa que en los controles distingue poco; se cambió por el peso de las formas con barra. Ya visto: los seis lados de la portada, a poco
+aumento, para poner las líneas y saber cuál es su postura de pie; se ve que llevan pocas barras. Predicciones: P1, en ninguna postura la letra legible se lee como el Libro Mudo; P2, de pie se parece más que invertida; P3, las
+formas con barra pesan en ella menos de la mitad que en los renglones mudos. Sellada en el commit `9e5ad80`.
+
+**Resultado.** **No: la letra legible no es la escritura del Libro Mudo en ninguna postura.** Se cumplen las tres predicciones.
+
+| Renglones | Postura | Sorpresa (bits por signo) | Parecido (0 a 1) | Formas sin código | Formas con barra |
+|:---:|:---:|:---:|:---:|:---:|:---:|
+| Mudos | tal cual | 5,6 | 1 | 3 % | 40 % |
+| Mudos | en espejo | 7,9 | 0,49 | 6 % | 41 % |
+| Mudos | boca abajo | 10,1 | 0 | 63 % | 6 % |
+| Mudos | girado | 10,0 | 0,03 | 64 % | 3 % |
+| Legibles | tal cual | 7,4 | 0,61 | 22 % | 3 % |
+| Legibles | en espejo | 6,9 | 0,72 | 16 % | 3 % |
+| Legibles | boca abajo | 10,4 | −0,06 | 88 % | 3 % |
+| Legibles | girado | 11,3 | −0,26 | 88 % | 1 % |
+
+- En las cuatro posturas, los seis renglones legibles sorprenden más que cualquiera de los seis mudos tal cual: p 0,001 en cada una, la menor posible con doce renglones.
+- De pie, tal cual o en espejo, la letra legible se parece al Libro Mudo más o menos lo que el Libro Mudo visto en un espejo: comparten la línea y los trazos sueltos, no los signos. Invertida, nada.
+- **Añadido después**, sin predicción (`analisis/anadido_letra_legible.py`, `resultados/prueba_letra_legible_clases.csv`): las formas de la tabla, por clases, en las lecturas tal cual. Entre paréntesis, el menor y el mayor de los
+  seis renglones.
+
+| Clase de forma | Renglones mudos | Letra legible |
+|---|:---:|:---:|
+| Vertical sola, alta o corta | 26 % (13 a 33) | 38 % (1 a 69) |
+| Ángulo u oblicua sola | 5 % (0 a 8) | 33 % (8 a 82) |
+| Barra con patas | 40 % (35 a 45) | 3 % (0 a 10) |
+| Otras formas de varios trazos (triángulo, rombo, media N…) | 26 % (21 a 31) | 3 % (0 a 6) |
+| Sin código | 3 % (0 a 13) | 22 % (9 a 37) |
+| Signos con cola | 40 % (29 a 52) | 19 % (9 a 29) |
+| Puntos encima, por signo | 0,42 (0,32 a 0,53) | 0,09 (0 a 0,17) |
+
+- **Dos de cada tres signos mudos son de clases que la letra legible apenas tiene**: barras con patas y formas de varios trazos, el 66 % frente al 6 %, sin que ningún renglón de una escritura llegue a los de la otra. Lo que
+  comparten son verticales y trazos sueltos, que tiene casi cualquier escritura.
+- Los signos mudos llevan cuatro o cinco veces más puntos encima que la letra legible, que va casi sin ellos.
+- Consecuencia: el «signo invertido» del poema no describe unas letras legibles dadas la vuelta. Lo propio del Libro Mudo no sale de la letra de su portada, y hay que buscarle otro origen.
+
+**Límite.** Son seis renglones legibles de una sola cara, y los lados del sello se cruzan y dejan trazos ajenos en cada recorte. La letra legible va ligada, así que partirla en «signos» es en parte decisión de cada lector: de un
+renglón a otro, la parte de verticales va del 1 al 69 %. Los lectores son modelos, encajan lo que ven en los códigos que tienen, y coinciden entre sí en el 71 % de los signos mudos tal cual. Compartieron una carpeta temporal y uno
+pisó por error un guion auxiliar de otro; los recuentos y las posiciones dicen que cada uno leyó su renglón, pero no se puede excluir del todo un recorte ajeno. P3 era en parte previsible por lo ya visto. Solo se compara con la
+letra de esta portada: no con la de los otros libros, que en alguna lámina es más redonda, ni con las escrituras de los sellos. Una medida automática de los trazos (barras tumbadas frente a verticales) no separó las dos
+escrituras y no se guarda. Los ocho lectores leyeron además la figura del libro 16 como un solo renglón; lleva dos, y esas lecturas no se usan (prueba 93).
+
+### Prueba 93 · ¿Tiene 22 signos el renglón del libro 16 que dice tener 22 letras? (2026-12-25)
+
+- **Scripts:** `analisis/prueba_renglon_16.py` `analisis/prueba_letra_legible.py`
+- **Semilla:** 20270093
+- **Orden:** `python3 -I analisis/prueba_renglon_16.py . calibrar ; python3 -I analisis/prueba_renglon_16.py . comprobar`
+- **Resultados:** `resultados/prueba_renglon_16.csv` `resultados/prueba_renglon_16_lectura.csv` `resultados/prueba_renglon_16_calibracion.csv` `resultados/prueba_renglon_16_plan.csv` `resultados/prueba_renglon_16_tramos.csv` `resultados/prueba_renglon_16_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_renglon_16_prediccion.json`
+
+**Antes de mirar.** El libro 16 cuenta una visión: un cordero lleva en la corona un renglón en la escritura desconocida, y el texto dice que son veintidós letras. Es lo único que se puede contar de lo que los autores dicen sobre
+esta escritura. La figura 35 de la edición reproduce el renglón: dos líneas, con escritura muda y letra legible mezcladas. Un ayudante que no conocía la cifra señaló qué tramos son de cada escritura: la muda está al
+principio de la primera línea y al final de la segunda, mirando la figura de izquierda a derecha. Ocho lectores nuevos transcribieron las dos líneas sin saber qué eran, en cuatro posturas y con dos lectores en cada una. De
+control llevaban dos renglones mudos rebajados a la calidad de la figura; en uno de ellos, de 36 signos, se equivocaron al contar en dos como mucho. Predicciones: P1, los dos que leen la figura tal cual cuentan entre 20 y 24
+signos mudos; P2, tal cual es la postura que menos sorprende; P3, su sorpresa no supera la mayor del renglón mudo de control. Ya visto: dónde están las líneas y los tramos, y cuántas filas tenía cada archivo, no los signos.
+Sellada en el commit `b6e36e8`.
+
+**Resultado.** **Puede ser, pero no se demuestra: los dos lectores cuentan 24, y hasta 28 según dónde se corte.** Se cumplen P1, por el borde, y P3; falla P2.
+
+| Postura | Signos mudos, cada lector | Con los tramos dudosos vecinos | Sorpresa (bits por signo) |
+|:---:|:---:|:---:|:---:|
+| Tal cual | 24 y 24 | 28 y 28 | 7,1 |
+| En espejo | 24 y 23 | 28 y 27 | 6,9 |
+| Boca abajo | 24 y 23 | 29 y 28 | 9,9 |
+| Girado | 23 y 23 | 27 y 26 | 10,4 |
+
+- El recuento encaja con que los autores contaran sus signos más o menos como nosotros. Pero la cifra depende de cuatro signos dudosos, y todas las cuentas quedan por encima de 22, ninguna por debajo.
+- **Añadido después**, sin predicción (`analisis/anadido_renglon_16.py`, `resultados/prueba_renglon_16_escrituras.csv`): los tramos **legibles** de la misma figura sorprenden menos (6,2) que los mudos (7,1). A esta calidad, nuestras
+  medidas no distinguen una escritura de la otra, así que P3 no prueba que esos signos sean los del Libro Mudo. Que lo son se apoya en lo que dice la edición y en lo que se ve: barras y cajas en unos tramos, letra ligada en
+  los demás.
+- Con el espacio que ocupan los signos en los dos renglones de control, en esos tramos cabrían de 25 a 32. Un recuento de veintitantos era, por tanto, esperable con solo mirar el largo.
+
+**Límite.** Es muy poco texto, y en una figura impresa casi tres veces más pequeña que las fotos: los lectores dudan en tres de cada cuatro signos. Los tramos los señaló un solo ayudante, que también es un modelo. El 22 puede ser una
+cifra simbólica: es el número de letras del alfabeto hebreo. Los lectores se interrumpieron dos veces y siguieron donde estaban, y entre medias cambió el modelo de la sesión: parte de las lecturas pudo acabarse con otro. Para
+decidirlo hace falta la foto original del folio 6a del libro 16.
+
+### Pruebas preparadas (94 a 96)
+
+Rediseñadas el 2026-12-24 con el enfoque nuevo: salir de la fila de signos y apoyarse en lo que el mismo taller dejó legible. No necesitan descargas, salvo que las figuras de la edición no basten. Cada una sellará su
+predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 92 | ¿Se reparten los signos en dos clases que se alternan, como vocales y consonantes? | Seis lenguas por letras, con uno y con varios signos por letra; la receta | Que en las lenguas con vocales tampoco se vean | Once caras y textos guardados |
-| 93 | ¿Cuántas palabras tendría que recordar quien inventara un texto así? | La receta con memorias de 15 a 3.000 palabras, medida con lo que piden a la vez las pruebas 82 y 90 | Que ninguna memoria encaje en las dos | Once caras |
-| 94 | ¿Queda algo del cambio de dibujo entre láminas al descontar la luz de cada foto? | Cambios fingidos de luz y de mano, por separado | Que al descontar la luz del plomo desaparezca el cambio de la prueba 78 | Fotos guardadas |
-| 95 | ¿Encaja una clave en que unos signos valgan por una letra y otros por dos? | Textos en las mismas lenguas con las parejas de letras más usadas en un solo signo | Que el método no recupere esas claves en los controles | Once caras y textos guardados |
-| 96 | ¿Se mantiene lo que la cola dice del segundo signo de la derecha en cada lectura por separado y en la de otro modelo? | Las colas barajadas entre signos del mismo cuerpo | Que salga solo al juntar las dos lecturas | Lecturas guardadas |
+| 94 | ¿Son del Libro Mudo los signos del sello del libro 18? | Renglones mudos y legibles rebajados a la calidad de la figura; en la prueba 93 esa calidad no bastó para distinguirlos, así que primero hay que ver si aquí basta | Que se lean como la letra legible, o que ni los renglones mudos se reconozcan a esa calidad | Figura 36 de la edición |
+| 95 | ¿Caben en el Libro Mudo las fórmulas que el taller repite en árabe, por su patrón de letras iguales y distintas, sin suponer ninguna clave? | Las mismas fórmulas puestas en textos cifrados a propósito; fórmulas con las letras barajadas | Que aparezcan tantas veces como las barajadas | Once caras y el árabe de la edición |
+| 96 | ¿Se parecen los signos a las escrituras de los sellos mágicos del taller? | Los renglones mudos y legibles de la prueba 92 | Que se parezcan menos que la letra de la portada | Figuras 12 y 13 de la edición |
+
+Aparcadas, por medir otra vez la misma fila de signos: dos clases de signos que se alternan, como vocales y consonantes; cuántas palabras tendría que recordar quien inventara el texto; el cambio de dibujo entre láminas sin la
+luz de la foto; una clave con signos de una y de dos letras; y lo que la cola dice del segundo signo de la derecha, en cada lectura por separado.
 
 Pendiente de la persona usuaria:
 
-- permiso para descargar la foto del renglón del libro 16, que según su propio texto tiene 22 letras;
+- permiso para descargar la foto del folio 6a del libro 16 (la figura de la edición no basta, prueba 93) y la del 14b del libro 18;
 - una lectura humana de unos renglones, y mejor si incluye finales de renglón, que son los que peor se leen (pruebas 58, 64 y 73).
 
 ## Decisiones
@@ -2715,6 +2811,7 @@ Pendiente de la persona usuaria:
 | 2026-12-24 | Descontar el largo del renglón al comparar renglones | En la calibración de la prueba 28, los textos al azar también daban parecido entre renglones seguidos |
 | 2026-12-24 | Seguir usando las primeras lecturas de 3b y 8a en las pruebas que ya las usaban | Las nuevas suben el acuerdo en 3b y lo bajan en 8a (prueba 38); cambiar solo una sería elegir a la vista del resultado |
 | 2026-12-24 | Usar la versión 5 del protocolo en las lecturas nuevas | En la prueba 36 reduce el error del 7,2 al 5,7 % y sube el acuerdo entre lectores |
+| 2026-12-24 | Cambiar de enfoque: comparar el Libro Mudo con lo que el mismo taller dejó legible, y aparcar las pruebas que solo miden la fila de signos | A petición de la persona usuaria. Tras 91 pruebas, esa fila ya no separa lengua de invento (prueba 71); hace falta un apoyo de fuera |
 | 2026-12-23 | Introducción en HTML; el resto, sin informes HTML por ahora | Con pocas pruebas bastan este registro y los README |
 
 ## Reproducir
@@ -2835,6 +2932,8 @@ python3 -I analisis/prueba_clave_contada.py . comprobar           # prueba 88, a
 python3 -I analisis/prueba_a_distancia.py . comprobar             # prueba 89, unos segundos; «calibrar», 20 s
 python3 -I analisis/prueba_vuelven.py . comprobar                 # prueba 90, medio minuto; «calibrar», otro tanto
 python3 -I analisis/prueba_cansancio.py . comprobar               # prueba 91, unos segundos; necesita las fotos; el añadido, prueba_cansancio_luz.py
+python3 -I analisis/prueba_letra_legible.py . comprobar           # prueba 92, unos segundos; el añadido, anadido_letra_legible.py
+python3 -I analisis/prueba_renglon_16.py . comprobar              # prueba 93, unos segundos; el añadido, anadido_renglon_16.py
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

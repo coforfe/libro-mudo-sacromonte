@@ -1,0 +1,6 @@
+control,renglón mudo,signos en la lectura guardada,signos que cuenta cada lector,acuerdo con la lectura guardada,sorpresa (bits por signo)
+renglón fijo tal cual,6b 6,36,37 38 36 38 35 37 37 37,0.592,5.648
+renglón en postura: boca abajo,7b 2,28,28 29,,9.341
+renglón en postura: en espejo,7b 2,28,28 28,,7.2
+renglón en postura: girado,7b 2,28,28 29,,10.236
+renglón en postura: tal cual,7b 2,28,29 28,,6.589

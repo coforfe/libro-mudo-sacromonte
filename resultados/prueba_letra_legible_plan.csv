@@ -1,0 +1,105 @@
+lector,renglon,clase,tira,postura
+L1,1,mudo,5a 4,girado
+L1,2,mudo,6b 5,tal cual
+L1,3,mudo,3b 7,girado
+L1,4,libro 16,figura 35,tal cual
+L1,5,legible,1a lado 3,tal cual
+L1,6,mudo,7b 8,boca abajo
+L1,7,legible,1a lado 1,tal cual
+L1,8,legible,1a lado 6,girado
+L1,9,mudo,8b 4,girado
+L1,10,legible,1a lado 5,boca abajo
+L1,11,mudo,4a 5,girado
+L1,12,legible,1a lado 2,boca abajo
+L1,13,legible,1a lado 4,boca abajo
+L2,1,mudo,5a 4,tal cual
+L2,2,mudo,4a 5,tal cual
+L2,3,legible,1a lado 1,en espejo
+L2,4,legible,1a lado 3,en espejo
+L2,5,legible,1a lado 2,girado
+L2,6,mudo,3b 7,tal cual
+L2,7,legible,1a lado 6,tal cual
+L2,8,legible,1a lado 4,girado
+L2,9,mudo,8b 4,tal cual
+L2,10,libro 16,figura 35,en espejo
+L2,11,mudo,7b 8,girado
+L2,12,legible,1a lado 5,girado
+L2,13,mudo,6b 5,en espejo
+L3,1,mudo,5a 4,en espejo
+L3,2,legible,1a lado 4,tal cual
+L3,3,legible,1a lado 5,tal cual
+L3,4,mudo,3b 7,en espejo
+L3,5,legible,1a lado 2,tal cual
+L3,6,legible,1a lado 1,boca abajo
+L3,7,legible,1a lado 6,en espejo
+L3,8,mudo,6b 5,boca abajo
+L3,9,mudo,4a 5,en espejo
+L3,10,legible,1a lado 3,boca abajo
+L3,11,mudo,7b 8,tal cual
+L3,12,libro 16,figura 35,boca abajo
+L3,13,mudo,8b 4,en espejo
+L4,1,legible,1a lado 1,girado
+L4,2,mudo,5a 4,boca abajo
+L4,3,mudo,6b 5,girado
+L4,4,legible,1a lado 4,en espejo
+L4,5,mudo,7b 8,en espejo
+L4,6,libro 16,figura 35,girado
+L4,7,legible,1a lado 2,en espejo
+L4,8,legible,1a lado 6,boca abajo
+L4,9,mudo,4a 5,boca abajo
+L4,10,legible,1a lado 3,girado
+L4,11,mudo,3b 7,boca abajo
+L4,12,mudo,8b 4,boca abajo
+L4,13,legible,1a lado 5,en espejo
+L5,1,legible,1a lado 4,boca abajo
+L5,2,mudo,3b 7,girado
+L5,3,mudo,8b 4,girado
+L5,4,libro 16,figura 35,tal cual
+L5,5,mudo,4a 5,girado
+L5,6,legible,1a lado 2,boca abajo
+L5,7,mudo,6b 5,tal cual
+L5,8,mudo,7b 8,boca abajo
+L5,9,legible,1a lado 3,tal cual
+L5,10,legible,1a lado 6,girado
+L5,11,legible,1a lado 5,boca abajo
+L5,12,legible,1a lado 1,tal cual
+L5,13,mudo,5a 4,girado
+L6,1,mudo,3b 7,tal cual
+L6,2,legible,1a lado 6,tal cual
+L6,3,legible,1a lado 5,girado
+L6,4,libro 16,figura 35,en espejo
+L6,5,mudo,5a 4,tal cual
+L6,6,legible,1a lado 1,en espejo
+L6,7,legible,1a lado 2,girado
+L6,8,mudo,6b 5,en espejo
+L6,9,legible,1a lado 4,girado
+L6,10,mudo,7b 8,girado
+L6,11,legible,1a lado 3,en espejo
+L6,12,mudo,8b 4,tal cual
+L6,13,mudo,4a 5,tal cual
+L7,1,mudo,5a 4,en espejo
+L7,2,legible,1a lado 2,tal cual
+L7,3,mudo,7b 8,tal cual
+L7,4,legible,1a lado 1,boca abajo
+L7,5,legible,1a lado 3,boca abajo
+L7,6,mudo,3b 7,en espejo
+L7,7,libro 16,figura 35,boca abajo
+L7,8,legible,1a lado 5,tal cual
+L7,9,legible,1a lado 4,tal cual
+L7,10,mudo,8b 4,en espejo
+L7,11,legible,1a lado 6,en espejo
+L7,12,mudo,6b 5,boca abajo
+L7,13,mudo,4a 5,en espejo
+L8,1,legible,1a lado 4,en espejo
+L8,2,mudo,3b 7,boca abajo
+L8,3,mudo,8b 4,boca abajo
+L8,4,legible,1a lado 3,girado
+L8,5,legible,1a lado 5,en espejo
+L8,6,mudo,4a 5,boca abajo
+L8,7,mudo,7b 8,en espejo
+L8,8,legible,1a lado 2,en espejo
+L8,9,legible,1a lado 6,boca abajo
+L8,10,legible,1a lado 1,girado
+L8,11,mudo,6b 5,girado
+L8,12,libro 16,figura 35,girado
+L8,13,mudo,5a 4,boca abajo

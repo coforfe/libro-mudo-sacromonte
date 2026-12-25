@@ -1,0 +1,9 @@
+clase,postura,signos por renglón,sin código (OT o XX),sorpresa (bits por signo),parejas que el libro repite,cuerpos con barra,con duda,acuerdo entre los dos lectores,parecido (0 a 1),p de más sorpresa que los mudos tal cual
+mudo,tal cual,36.25,0.033,5.584,0.576,0.395,0.438,0.707,1.0,
+mudo,en espejo,36.0,0.058,7.896,0.156,0.409,0.539,0.53,0.49,
+mudo,boca abajo,38.917,0.634,10.119,0.0,0.063,0.521,0.547,0.0,
+mudo,girado,37.083,0.642,9.979,0.007,0.033,0.576,0.51,0.031,
+legible,tal cual,37.917,0.217,7.352,0.161,0.034,0.564,0.632,0.61,0.0011
+legible,en espejo,37.667,0.155,6.866,0.23,0.028,0.614,0.622,0.717,0.0011
+legible,boca abajo,39.417,0.879,10.388,0.0,0.034,0.522,0.262,-0.059,0.0011
+legible,girado,39.25,0.876,11.282,0.0,0.01,0.582,0.578,-0.256,0.0011

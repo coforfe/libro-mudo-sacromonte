@@ -271,6 +271,12 @@ def tandas():
     for t, col in (("PI.I GR.0 D1.I PI.0 D1.I D1.0", AZUL), ("LA.P NN.D D1.0 PI.0 LA.P D1.I", NARANJA)):
         ims += [renglon_con(c, r, i, 6, color=col, ancho=1300) for c, r, i in buscar(F(t))]
     guardar("pruebas/087_091_vuelven", pila(ims))
+    # 92 a 96: la escritura muda (arriba) y la letra legible de la portada del mismo libro (abajo), a la misma escala
+    import prueba_letra_legible as leg
+    gris = {c: leg.realce(Image.open(FOTOS / f).convert("L")) for c, f in (("6b", aju.FOTOS["6b"]), ("1a", leg.PORTADA))}
+    ims = [rotulo(leg.recorte(gris["6b"], *leg.lineas()["6b", 5]).convert("RGB"), "6b", n=56)]
+    ims += [rotulo(leg.recorte(gris["1a"], *leg.PUNTAS[a], *leg.PUNTAS[b]).convert("RGB"), "1a", n=56) for a, b in (leg.LADOS[0], leg.LADOS[4])]
+    guardar("pruebas/092_096_dos_escrituras", pila(ims))
 
 
 def resumen():

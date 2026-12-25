@@ -1,0 +1,173 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+L14,4,1,50,XX,0,0,0,1,rastros gastados junto al borde: zigzag en la línea y arco
+L14,4,2,122,CH,S,0,0,1,cola tenue: mancha bajo la línea y rastro
+L14,4,3,190,TR,0,2,1,0,dos puntos en vertical; raya corta suelta debajo punto dudoso
+L14,4,4,287,OT,0,0,1,1,barra corta sobre ángulo desplazado a su izquierda: la barra asoma por la derecha; gastado; punto dudoso
+L14,4,5,417,LD,I,0,0,1,oblicua bajo la línea que llega desde la izquierda y acaba en lazo
+L14,4,6,487,HD,0,2,0,0,sin pata; dos marcas cortas arriba a la derecha puntos dudosos
+L14,4,7,560,LA,O,0,0,0,pie largo hacia la izquierda
+L14,4,8,618,PI,0,2,0,0,
+L14,4,9,703,TE,0,0,1,1,pata hacia el centro; cruza el corte de tramo; punto dudoso
+L14,4,10,757,LA,B,0,0,1,pie a los dos lados; el izquierdo más marcado
+L14,4,11,793,D1,D,0,0,0,
+L14,4,12,877,TE,S,0,0,0,
+L14,4,13,983,TE,0,2,0,0,pata solo a la izquierda
+L14,4,14,1052,CH,O,0,0,0,vertical que acaba en lazo hacia la izquierda
+L14,4,15,1135,OT,0,0,0,0,barra corta sobre ángulo desplazado a su izquierda: la barra asoma por la derecha
+L14,4,16,1238,TE,0,3,0,1,pata izquierda tenue; tercer punto dudoso
+L14,4,17,1310,CH,S,0,0,0,
+L14,4,18,1373,TR,S,0,0,0,
+L14,4,19,1432,CH,S,0,0,1,lado izquierdo confuso
+L14,4,20,1505,OT,0,0,0,1,barra corta sobre ángulo desplazado a su izquierda: la barra asoma por la derecha; posible vertical fina a la derecha
+L14,4,21,1587,TE,0,3,0,1,pata a la izquierda; marca central larga que baja hacia la barra y podría ser vertical; puntos dudosos
+L14,4,22,1668,TE,0,1,0,0,pata solo a la izquierda
+L14,4,23,1738,CH,S,0,0,0,
+L14,4,24,1800,HD,0,0,0,0,con pata al final
+L14,4,25,1853,D1,D,0,0,0,
+L14,4,26,1925,TE,0,2,0,0,pata solo a la izquierda
+L14,4,27,2007,PI,0,0,0,0,
+L14,4,28,2100,OT,0,0,0,0,barra corta sobre ángulo desplazado a su izquierda: la barra asoma por la derecha; junto al borde
+L14,3,1,27,CH,0,0,0,1,ángulo pequeño junto al borde
+L14,3,2,72,LI,0,0,0,0,
+L14,3,3,104,LA,P,0,0,0,
+L14,3,4,185,TR,0,1,0,0,
+L14,3,5,258,CH,0,0,0,0,
+L14,3,6,310,DK,0,0,0,0,
+L14,3,7,428,D1,I,0,0,1,la oblicua de abajo queda lejos del pie y sigue la del signo anterior; mancha más abajo no contada
+L14,3,8,470,NN,D,0,0,0,
+L14,3,9,548,CH,S,0,0,0,
+L14,3,10,641,D1,I,0,0,0,
+L14,3,11,689,PI,0,0,0,1,pata derecha corta que no llega a la barra
+L14,3,12,760,D1,I,0,0,0,
+L14,3,13,797,NN,D,0,0,0,
+L14,3,14,868,CH,S,0,0,0,
+L14,3,15,935,HD,0,0,1,0,con pata al final
+L14,3,16,1000,TE,0,0,2,1,pata tenue
+L14,3,17,1087,GR,0,2,0,0,
+L14,3,18,1130,NN,D,0,0,0,
+L14,3,19,1221,TE,S,0,0,0,
+L14,3,20,1273,LA,P,0,0,0,
+L14,3,21,1303,D1,0,2,0,0,dos puntos en vertical
+L14,3,22,1332,D1,0,1,0,0,marca a medio camino del signo siguiente punto dudoso
+L14,3,23,1367,D1,0,1,0,0,algo más alta que las dos anteriores
+L14,3,24,1393,LA,0,0,0,1,remate corto oblicuo en la punta que sube a la derecha
+L14,3,25,1432,NN,D,0,0,0,
+L14,3,26,1505,LA,P,0,0,0,pie tenue
+L14,3,27,1560,NN,D,2,0,0,dos puntos en vertical
+L14,3,28,1660,OK,0,0,0,1,oblicua larga con ángulo pequeño abajo a la derecha; alternativa CG
+L14,3,29,1708,LI,0,0,0,0,
+L14,3,30,1785,PI,I,0,0,1,la pata izquierda sigue bajo la línea y le llega una oblicua desde la izquierda
+L14,3,31,1860,CG,0,0,0,1,trazo corto horizontal dentro
+L14,3,32,1915,LA,P,0,0,1,pie corto
+L14,3,33,1942,D1,0,0,1,1,forma una V con la oblicua siguiente sin tocarla; punto dudoso
+L14,3,34,1976,SL,S,1,0,1,la vertical baja arranca en la línea a la derecha del pie de la oblicua; marca corta sobre la línea a la derecha punto dudoso; alternativa NN
+L14,3,35,2090,D1,I,0,0,0,
+L14,3,36,2122,NN,D,0,0,0,
+L14,3,37,2205,SL,0,0,0,1,junto al borde; posible lado derecho muy tenue: alternativa CH
+L14,2,1,80,XX,0,0,0,1,rastro muy tenue de ángulo grande a la izquierda del agujero
+L14,2,2,295,XX,0,0,0,1,trazo alto con gancho arriba pegado al borde del agujero que lo tapa en parte
+L14,2,3,348,OT,0,0,1,0,gancho: arco pequeño que baja a la línea por la derecha; marca curva debajo
+L14,2,4,426,OT,0,0,0,0,gancho como el anterior pero más alto
+L14,2,5,462,D1,0,0,0,1,trazo corto inclinado que baja a la derecha hasta la línea
+L14,2,6,489,OT,0,0,0,0,lazo redondo cerrado sobre la línea
+L14,2,7,555,OT,0,0,0,1,lambda: oblicua gruesa alta que baja a la derecha y pata fina que sale de su mitad hacia la izquierda y rebasa la línea; trazo corto dentro; parecido a CG
+L14,2,8,655,OT,O,0,0,1,sin cuerpo sobre la línea: gancho que cuelga de la línea y barre hacia la derecha con un lazo pequeño
+L14,2,9,687,OT,0,0,0,0,gancho: arco pequeño que baja a la línea
+L14,2,10,735,LA,S,0,0,1,inclinada; unida a la línea por los dos lados
+L14,2,11,778,LA,0,0,0,0,inclinada
+L14,2,12,828,OT,0,1,0,0,arco estrecho de dos patas (como n); marca curva encima
+L14,2,13,880,OT,P,0,0,1,dos trazos cortos casi paralelos unidos por la izquierda sobre la línea; debajo vertical con pie a la derecha
+L14,2,14,938,OT,O,0,0,1,sin cuerpo sobre la línea: vertical que cuelga de la línea con pie corto
+L14,2,15,983,LA,S,0,0,1,llega al borde superior del recorte
+L14,2,16,1011,LA,0,0,0,0,
+L14,2,17,1053,D1,0,0,0,1,diente fino unido a la línea
+L14,2,18,1070,D1,0,0,0,1,diente fino unido a la línea
+L14,2,19,1099,OT,0,0,0,0,arco corto de dos patas (como n)
+L14,2,20,1132,OT,0,0,0,0,arco corto de dos patas (como n)
+L14,2,21,1200,OT,0,0,0,1,lazo pequeño cerrado en la línea con asta alta que sube hasta el borde superior y barra corta arriba hacia la izquierda
+L14,2,22,1250,OT,O,0,0,0,arco cuya pata izquierda baja de la línea y se curva hacia la izquierda
+L14,2,23,1285,OT,0,0,0,1,arco pequeño
+L14,2,24,1340,OT,O,1,0,1,tramo horizontal en la línea con raya corta oblicua encima; debajo oblicua larga que baja hacia la izquierda
+L14,2,25,1418,OT,0,0,0,0,lazo grande cerrado sobre la línea (como D)
+L14,2,26,1487,OT,0,1,0,1,diente con lazo estrecho a su izquierda; marca corta encima punto dudoso
+L14,2,27,1527,LA,O,0,0,0,inclinada; baja de la línea y acaba en horquilla
+L14,2,28,1600,CH,0,0,0,0,alto; lado izquierdo fino
+L14,2,29,1665,D1,O,0,0,1,sigue bajo la línea como oblicua larga que baja a la derecha
+L14,2,30,1711,LA,0,0,0,1,altura media; unida a la línea por la derecha
+L14,2,31,1757,OT,0,0,1,0,lazo pequeño cerrado sobre la línea
+L14,2,32,1822,LA,S,0,0,1,vertical muy larga y recta que cruza todo el recorte: posible raya o grieta
+L14,2,33,1865,OT,0,0,0,1,raya corta horizontal suelta en la línea
+L14,2,34,1935,CG,0,0,0,1,ángulo alto con vertical corta dentro y lazo pequeño al pie izquierdo
+L14,2,35,1987,CH,0,0,0,1,pequeño; lado izquierdo fino y derecho grueso
+L14,2,36,2060,CH,O,0,0,1,cerrado por debajo con la línea; debajo vertical con pie hacia la izquierda
+L14,2,37,2105,LI,O,0,0,1,el trazo de la izquierda cae hasta la punta del signo anterior; la vertical baja de la línea y acaba en gancho
+L14,2,38,2185,OT,0,0,0,0,vertical alta con dos trazos a la izquierda: barra desde la punta y oblicua desde media altura (como LK en espejo)
+L14,2,39,2262,PC,0,0,0,1,pata derecha tenue; la vertical sube desde la barra
+L14,2,40,2368,OT,O,0,0,0,ángulo tumbado con la punta a la derecha: barra arriba y oblicua que baja a la izquierda hasta la línea; debajo vertical con pie a la izquierda
+L14,2,41,2458,TE,0,0,2,1,barra larga; pata a la izquierda del centro; puntos gruesos
+L14,2,42,2590,PI,0,0,0,1,barra larga y alta; pata izquierda corta; marca corta suelta bajo la barra a la izquierda; sobre el extremo izquierdo suben trazos hacia el borde
+L14,2,43,2660,CH,O,0,0,1,lado izquierdo fino y derecho curvo; debajo vertical con pie hacia la izquierda
+L14,2,44,2755,HD,S,0,0,1,sin pata; la punta se dobla a la derecha; la vertical baja de la línea
+L14,2,45,2828,TE,0,0,0,1,pequeña; pata a la izquierda; barra corta curva
+L14,2,46,2882,CG,0,0,0,1,ángulo con travesaño que sigue a la derecha hasta la vertical siguiente
+L14,2,47,2947,D1,S,0,0,1,gruesa; altura media
+L14,2,48,3015,OT,0,0,0,0,óvalo cerrado sobre la línea con remate triangular encima
+L14,2,49,3068,GR,0,0,0,0,
+L14,2,50,3160,TE,0,0,0,1,pata corta gruesa en el extremo izquierdo; barra partida con ganchito al final
+L14,2,51,3228,D1,0,0,0,1,trazo corto grueso inclinado
+L14,2,52,3275,LD,0,0,0,1,altura media; trazo fino que cae a la derecha desde la punta
+L14,2,53,3345,PI,0,0,0,1,pequeña; pata izquierda separada de la barra
+L14,1,1,95,OT,0,0,0,1,vertical alta con dos trazos a la izquierda: barra desde arriba y oblicua desde media altura (como LK en espejo); tenue y la punta sale del recorte
+L14,1,2,195,HI,0,0,0,1,bajo la barra un cuadrado pequeño: vertical corta con pie y otra fina; la vertical alta sigue por encima de la barra
+L14,1,3,305,NN,0,0,0,1,oblicua tenue; vertical gruesa
+L14,1,4,370,LI,0,0,0,1,el trazo de la izquierda es largo y pasa por encima de la punta hasta el signo anterior
+L14,1,5,433,OT,0,0,0,1,trazo sinuoso: arco grueso arriba; arco pequeño a media altura y bajada a la línea
+L14,1,6,550,LA,0,0,0,1,muy alta: llega al borde superior del recorte
+L14,1,7,585,SP,0,0,0,1,arco corto sobre la línea y arco corto debajo; el de abajo podría ser de otra línea
+L14,1,8,700,PI,O,0,0,1,barra muy larga que cierra un rectángulo con la línea; la pata izquierda sigue bajo la línea en arco; arco corto suelto sobre el extremo izquierdo
+L14,1,9,793,LA,0,0,0,1,muy alta: llega al borde superior del recorte
+L14,1,10,838,OT,0,0,0,0,gancho: arco pequeño que baja a la línea
+L14,1,11,893,NN,0,0,0,0,
+L14,1,12,966,GR,0,1,0,1,pequeña; marca en anillo encima
+L14,1,13,1008,OT,0,0,0,0,arco de dos patas (como n); marcas gruesas muy arriba no contadas
+L14,1,14,1042,OT,0,1,0,0,arco de dos patas (como n); marca en arco encima
+L14,1,15,1078,OT,0,0,0,0,arco de dos patas (como n) más ancho
+L14,1,16,1135,OT,0,0,0,0,como una d: asta alta con remate grueso arriba y ángulo abajo a la izquierda
+L14,1,17,1207,OT,0,0,0,0,gancho grueso: arco que baja a la línea por la derecha
+L14,1,18,1285,OT,0,2,0,1,arco de dos o tres patas (como n o m); dos marcas oblicuas encima a la derecha puntos dudosos
+L14,1,19,1340,D1,0,1,0,0,gruesa
+L14,1,20,1372,LA,0,0,0,1,muy alta: llega al borde superior del recorte; marca oblicua arriba a la derecha no contada
+L14,1,21,1435,OT,0,0,0,1,dos lazos alargados inclinados uno sobre otro
+L14,1,22,1548,GR,0,0,0,1,barra larga algo curva; cierra con la línea
+L14,1,23,1640,OT,0,0,0,1,lambda: oblicua gruesa alta que baja a la derecha desde el borde superior y pata corta a su izquierda que baja hacia la izquierda; parecido a CG
+L14,1,24,1705,D1,0,0,0,1,trazo corto grueso inclinado
+L14,1,25,1755,OT,O,0,0,0,arco con pata derecha gruesa; debajo oblicua larga que baja hacia la izquierda
+L14,1,26,1820,LA,0,0,0,1,inclinada: baja hacia la derecha; no llega a la línea
+L14,1,27,1863,LA,0,0,0,1,inclinada; más baja que la anterior; unida a la línea por la derecha
+L14,1,28,1948,OT,0,1,0,0,arco o gancho sobre la línea; marca gruesa encima a la izquierda
+L14,1,29,2027,OT,O,0,0,1,sin cuerpo sobre la línea: dos verticales gruesas que cuelgan de la línea; la derecha acaba en pie curvo
+L14,1,30,2103,D1,0,0,0,1,fina y tenue; raya fina larga oblicua encima: posible arañazo
+L14,1,31,2190,D1,0,0,1,1,fina; marca gruesa debajo algo a la izquierda
+L14,1,32,2264,LA,0,0,0,1,muy inclinada: baja hacia la derecha; ganchito arriba; no llega a la línea
+L14,1,33,2315,LA,0,0,0,0,
+L14,1,34,2366,LA,S,0,0,0,algo inclinada; baja mucho de la línea
+L14,1,35,2415,LA,0,0,0,1,inclinada y curva
+L14,1,36,2449,LA,0,0,0,1,inclinada
+L14,1,37,2488,LA,0,1,0,1,inclinada; más baja; marca gruesa encima
+L14,1,38,2526,LA,0,0,0,1,inclinada
+L14,1,39,2572,D1,0,0,0,1,trazo corto grueso y curvo
+L14,1,40,2605,OT,0,0,0,0,gancho: arco que baja a la línea por la derecha
+L14,1,41,2660,OT,0,0,0,1,asta muy alta que llega al borde superior con oblicua fina que le llega por la izquierda a media altura
+L14,1,42,2740,GR,0,0,0,1,rectángulo: barra arriba con pata derecha gruesa y otra barra dentro a media altura; cerrado por la línea
+L14,1,43,2870,XX,0,0,0,1,vertical muy tenue
+L14,1,44,2930,LD,0,0,0,1,altura media; el trazo de la punta casi horizontal
+L14,1,45,3005,TE,0,0,0,1,barra ondulada; pata gruesa a la izquierda separada de la barra
+L14,1,46,3060,LA,0,0,0,1,muy alta: llega al borde superior del recorte; algo inclinada
+L14,1,47,3105,OT,0,1,0,1,como un signo de interrogación: gancho grueso arriba y asta corta hasta la línea; otro gancho suelto arriba a la derecha
+L14,1,48,3158,LA,0,0,0,0,algo inclinada
+L14,1,49,3210,CH,0,0,0,1,lado izquierdo fino y largo; lado derecho grueso y corto; alternativa NN
+L14,1,50,3277,D1,0,0,0,0,gruesa
+L14,1,51,3303,D1,0,0,0,1,tenue
+L14,1,52,3325,LA,0,0,0,1,inclinada: baja hacia la derecha
+L14,1,53,3368,LA,S,0,0,1,fina e inclinada con remate grueso arriba a la izquierda; baja de la línea
+L14,1,54,3420,XX,0,0,0,1,trazo fino alto junto al borde que se pierde a media altura

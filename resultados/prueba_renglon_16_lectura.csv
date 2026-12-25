@@ -1,0 +1,854 @@
+postura,lector,línea,x en la figura,tramo,cuerpo,cola,arriba,abajo,duda
+tal cual,1,línea 1,47,muda,PI,S,0,0,1
+tal cual,1,línea 1,74,muda,LA,0,0,0,1
+tal cual,1,línea 1,89,muda,D1,0,0,0,1
+tal cual,1,línea 1,113,muda,GR,S,0,0,1
+tal cual,1,línea 1,148,muda,TE,0,0,0,0
+tal cual,1,línea 1,165,muda,PI,0,1,0,1
+tal cual,1,línea 1,190,muda,D1,S,0,0,1
+tal cual,1,línea 1,213,muda,CH,0,0,0,1
+tal cual,1,línea 1,232,muda,GR,0,0,0,1
+tal cual,1,línea 1,257,muda,HI,S,0,0,1
+tal cual,1,línea 1,290,muda,CH,P,0,0,1
+tal cual,1,línea 1,318,muda,DK,0,0,0,1
+tal cual,1,línea 1,363,muda,TE,S,0,2,1
+tal cual,1,línea 1,395,muda,TE,P,0,0,1
+tal cual,1,línea 1,433,muda,CR,0,0,0,1
+tal cual,1,línea 1,462,muda,LK,0,0,0,0
+tal cual,1,línea 1,484,dudoso,LD,S,0,0,0
+tal cual,1,línea 1,504,dudoso,TE,P,0,0,1
+tal cual,1,línea 1,532,legible,PI,0,0,0,1
+tal cual,1,línea 1,549,legible,CG,0,0,0,1
+tal cual,1,línea 1,590,legible,LA,S,0,0,1
+tal cual,1,línea 1,615,legible,PI,0,0,1,1
+tal cual,1,línea 1,632,legible,LA,0,0,0,1
+tal cual,1,línea 1,644,legible,SL,S,0,0,1
+tal cual,1,línea 1,672,legible,CG,0,0,0,1
+tal cual,1,línea 1,696,legible,LA,O,0,0,1
+tal cual,1,línea 1,712,legible,D1,0,2,0,1
+tal cual,1,línea 1,735,legible,PI,0,0,0,1
+tal cual,1,línea 1,763,legible,OT,0,0,0,1
+tal cual,1,línea 1,782,legible,TE,0,0,0,1
+tal cual,1,línea 1,796,legible,PI,S,0,0,1
+tal cual,1,línea 1,811,legible,HD,D,0,0,1
+tal cual,1,línea 1,836,legible,PI,0,0,0,1
+tal cual,1,línea 1,849,legible,PI,0,0,0,1
+tal cual,1,línea 1,862,legible,PI,0,0,0,1
+tal cual,1,línea 1,878,legible,LA,0,0,0,0
+tal cual,1,línea 1,890,dudoso,LA,S,0,0,1
+tal cual,1,línea 1,924,dudoso,GR,0,0,0,1
+tal cual,1,línea 1,945,legible,PI,0,1,0,1
+tal cual,1,línea 1,963,legible,LA,0,0,0,0
+tal cual,1,línea 1,978,legible,LA,0,0,0,0
+tal cual,1,línea 1,996,legible,TE,0,0,0,1
+tal cual,1,línea 1,1043,legible,OT,0,0,0,1
+tal cual,1,línea 1,1063,legible,PI,0,0,0,1
+tal cual,1,línea 1,1076,legible,D1,0,0,0,1
+tal cual,1,línea 1,1090,legible,PI,0,0,0,1
+tal cual,1,línea 1,1117,legible,PI,0,0,1,1
+tal cual,1,línea 1,1134,fuera,XX,0,0,0,1
+tal cual,2,línea 1,17,muda,XX,0,0,0,1
+tal cual,2,línea 1,48,muda,PI,0,0,0,1
+tal cual,2,línea 1,73,muda,LD,0,0,0,1
+tal cual,2,línea 1,89,muda,D1,0,0,0,1
+tal cual,2,línea 1,114,muda,GR,S,0,0,1
+tal cual,2,línea 1,154,muda,DK,0,1,0,1
+tal cual,2,línea 1,190,muda,LA,S,0,0,0
+tal cual,2,línea 1,212,muda,CG,0,0,0,1
+tal cual,2,línea 1,232,muda,GR,0,0,0,0
+tal cual,2,línea 1,255,muda,HI,S,0,0,1
+tal cual,2,línea 1,293,muda,CH,P,0,0,1
+tal cual,2,línea 1,317,muda,DK,0,0,0,1
+tal cual,2,línea 1,362,muda,TE,0,0,2,0
+tal cual,2,línea 1,401,muda,TE,P,0,0,1
+tal cual,2,línea 1,433,muda,PC,0,0,0,1
+tal cual,2,línea 1,460,muda,LK,S,0,0,0
+tal cual,2,línea 1,483,dudoso,LD,S,0,0,1
+tal cual,2,línea 1,506,dudoso,LD,P,0,0,1
+tal cual,2,línea 1,529,legible,LD,0,0,0,1
+tal cual,2,línea 1,538,legible,PI,0,0,0,1
+tal cual,2,línea 1,549,legible,CG,0,0,0,1
+tal cual,2,línea 1,591,legible,LI,S,0,0,1
+tal cual,2,línea 1,608,legible,SP,0,0,0,1
+tal cual,2,línea 1,616,legible,PI,0,0,0,1
+tal cual,2,línea 1,633,legible,LA,0,0,0,1
+tal cual,2,línea 1,646,legible,LA,S,0,0,1
+tal cual,2,línea 1,674,legible,CG,0,1,0,1
+tal cual,2,línea 1,697,legible,LA,B,0,0,1
+tal cual,2,línea 1,712,legible,PI,0,2,0,1
+tal cual,2,línea 1,735,legible,PI,0,0,0,1
+tal cual,2,línea 1,763,legible,CH,0,0,0,1
+tal cual,2,línea 1,778,legible,D1,0,0,0,1
+tal cual,2,línea 1,793,legible,PI,S,0,0,1
+tal cual,2,línea 1,810,legible,LA,0,0,0,1
+tal cual,2,línea 1,820,legible,XX,0,0,0,1
+tal cual,2,línea 1,838,legible,PI,0,0,0,1
+tal cual,2,línea 1,850,legible,PI,0,0,0,1
+tal cual,2,línea 1,862,legible,PI,0,0,0,1
+tal cual,2,línea 1,878,legible,LA,0,0,0,1
+tal cual,2,línea 1,889,dudoso,LA,S,0,0,1
+tal cual,2,línea 1,924,dudoso,OT,0,0,0,1
+tal cual,2,línea 1,946,legible,PI,0,1,0,1
+tal cual,2,línea 1,963,legible,LA,0,0,0,1
+tal cual,2,línea 1,977,legible,LA,S,0,0,1
+tal cual,2,línea 1,992,legible,D1,0,0,0,1
+tal cual,2,línea 1,1043,legible,OT,0,0,0,1
+tal cual,2,línea 1,1066,legible,PI,0,0,0,1
+tal cual,2,línea 1,1076,legible,LA,0,0,0,1
+tal cual,2,línea 1,1091,legible,PI,0,0,0,1
+tal cual,2,línea 1,1114,legible,D1,0,0,0,1
+tal cual,2,línea 1,1138,fuera,XX,0,0,0,1
+tal cual,1,línea 2,21,legible,LA,0,0,0,1
+tal cual,1,línea 2,40,legible,LA,0,0,0,0
+tal cual,1,línea 2,56,legible,LA,0,0,0,0
+tal cual,1,línea 2,63,legible,D1,0,0,0,1
+tal cual,1,línea 2,72,legible,D1,0,0,0,1
+tal cual,1,línea 2,96,legible,OT,0,0,0,1
+tal cual,1,línea 2,114,legible,LA,0,0,0,0
+tal cual,1,línea 2,131,legible,D1,0,2,0,1
+tal cual,1,línea 2,150,legible,LA,S,0,0,0
+tal cual,1,línea 2,174,legible,D1,0,0,0,1
+tal cual,1,línea 2,177,legible,GR,0,0,0,1
+tal cual,1,línea 2,218,dudoso,LA,0,0,0,1
+tal cual,1,línea 2,263,dudoso,TE,0,0,0,1
+tal cual,1,línea 2,287,legible,HD,0,0,0,1
+tal cual,1,línea 2,312,legible,OT,0,0,0,1
+tal cual,1,línea 2,323,legible,OT,0,0,0,1
+tal cual,1,línea 2,339,legible,LA,0,0,0,1
+tal cual,1,línea 2,352,legible,LA,0,0,0,0
+tal cual,1,línea 2,368,legible,LA,0,0,0,0
+tal cual,1,línea 2,381,legible,LA,0,0,0,0
+tal cual,1,línea 2,397,legible,LA,S,0,0,0
+tal cual,1,línea 2,415,legible,LA,0,0,0,0
+tal cual,1,línea 2,433,dudoso,SL,0,0,0,0
+tal cual,1,línea 2,461,dudoso,D1,S,0,0,1
+tal cual,1,línea 2,491,dudoso,D1,0,0,0,1
+tal cual,1,línea 2,511,dudoso,OT,S,0,0,1
+tal cual,1,línea 2,527,dudoso,D1,S,0,0,1
+tal cual,1,línea 2,548,dudoso,TE,0,1,0,1
+tal cual,1,línea 2,576,legible,LA,0,0,0,1
+tal cual,1,línea 2,592,legible,LA,0,0,0,0
+tal cual,1,línea 2,614,legible,OT,O,0,0,1
+tal cual,1,línea 2,633,legible,SL,0,0,0,1
+tal cual,1,línea 2,653,legible,OT,0,0,0,1
+tal cual,1,línea 2,690,legible,TE,0,0,0,1
+tal cual,1,línea 2,724,legible,LI,0,0,0,1
+tal cual,1,línea 2,734,legible,OT,0,0,0,1
+tal cual,1,línea 2,750,legible,LA,0,0,0,0
+tal cual,1,línea 2,763,legible,D1,0,1,0,1
+tal cual,1,línea 2,783,legible,PI,0,1,0,1
+tal cual,1,línea 2,810,legible,TE,0,0,0,1
+tal cual,1,línea 2,834,legible,LD,0,0,0,0
+tal cual,1,línea 2,857,legible,TE,0,0,0,1
+tal cual,1,línea 2,870,legible,PI,0,1,0,1
+tal cual,1,línea 2,881,legible,PI,0,1,0,1
+tal cual,1,línea 2,897,legible,TE,S,1,0,1
+tal cual,1,línea 2,921,legible,CH,0,0,0,1
+tal cual,1,línea 2,945,legible,OT,0,0,0,1
+tal cual,1,línea 2,959,dudoso,LA,0,0,0,0
+tal cual,1,línea 2,989,dudoso,TE,0,0,0,1
+tal cual,1,línea 2,1017,muda,D1,O,0,0,1
+tal cual,1,línea 2,1045,muda,LA,0,0,0,0
+tal cual,1,línea 2,1087,muda,LI,0,0,0,1
+tal cual,1,línea 2,1106,muda,LA,0,0,0,0
+tal cual,1,línea 2,1130,muda,HI,0,0,0,1
+tal cual,1,línea 2,1153,muda,XX,0,0,0,1
+tal cual,1,línea 2,1173,muda,OT,0,0,0,1
+tal cual,1,línea 2,1207,muda,LK,0,0,0,1
+tal cual,2,línea 2,21,legible,LA,0,0,0,1
+tal cual,2,línea 2,39,legible,LA,S,0,0,1
+tal cual,2,línea 2,55,legible,LA,0,0,0,0
+tal cual,2,línea 2,68,legible,PI,0,0,0,1
+tal cual,2,línea 2,95,legible,CH,0,0,0,1
+tal cual,2,línea 2,116,legible,LA,0,0,0,0
+tal cual,2,línea 2,131,legible,D1,0,2,0,0
+tal cual,2,línea 2,147,legible,LA,S,0,0,1
+tal cual,2,línea 2,174,legible,D1,0,0,0,1
+tal cual,2,línea 2,193,legible,GR,0,0,0,1
+tal cual,2,línea 2,216,dudoso,XX,0,0,0,1
+tal cual,2,línea 2,263,dudoso,TE,0,0,0,1
+tal cual,2,línea 2,290,legible,HD,0,0,0,1
+tal cual,2,línea 2,310,legible,D1,0,0,0,1
+tal cual,2,línea 2,324,legible,D1,0,0,0,1
+tal cual,2,línea 2,338,legible,LA,0,0,0,1
+tal cual,2,línea 2,354,legible,LA,0,1,0,1
+tal cual,2,línea 2,369,legible,LA,0,0,0,0
+tal cual,2,línea 2,381,legible,LA,0,0,0,0
+tal cual,2,línea 2,393,legible,LA,S,0,0,0
+tal cual,2,línea 2,415,legible,LA,0,0,0,0
+tal cual,2,línea 2,432,dudoso,SL,0,0,0,1
+tal cual,2,línea 2,461,dudoso,D1,0,0,0,1
+tal cual,2,línea 2,490,dudoso,D1,0,0,0,1
+tal cual,2,línea 2,519,dudoso,OT,0,0,0,1
+tal cual,2,línea 2,547,dudoso,TE,0,1,0,1
+tal cual,2,línea 2,574,legible,LA,0,0,0,1
+tal cual,2,línea 2,592,legible,LA,0,0,0,0
+tal cual,2,línea 2,611,legible,D1,O,0,0,1
+tal cual,2,línea 2,632,legible,SL,0,0,0,1
+tal cual,2,línea 2,654,legible,OT,0,0,0,1
+tal cual,2,línea 2,690,legible,TE,0,0,0,0
+tal cual,2,línea 2,723,legible,D1,0,0,0,1
+tal cual,2,línea 2,734,legible,OT,0,0,0,1
+tal cual,2,línea 2,751,legible,LA,0,0,0,1
+tal cual,2,línea 2,763,legible,D1,0,1,0,1
+tal cual,2,línea 2,783,legible,PI,0,1,0,1
+tal cual,2,línea 2,810,legible,D1,0,0,0,1
+tal cual,2,línea 2,836,legible,OT,0,0,0,1
+tal cual,2,línea 2,854,legible,D1,0,0,0,1
+tal cual,2,línea 2,870,legible,PI,0,1,0,1
+tal cual,2,línea 2,882,legible,PI,0,1,0,1
+tal cual,2,línea 2,897,legible,TE,0,0,0,1
+tal cual,2,línea 2,922,legible,CH,0,0,0,1
+tal cual,2,línea 2,944,legible,CH,0,0,0,1
+tal cual,2,línea 2,959,dudoso,LA,0,0,0,1
+tal cual,2,línea 2,990,dudoso,PI,O,0,0,1
+tal cual,2,línea 2,1033,muda,XX,0,0,0,1
+tal cual,2,línea 2,1045,muda,LA,0,0,0,0
+tal cual,2,línea 2,1087,muda,D1,0,1,0,1
+tal cual,2,línea 2,1106,muda,LA,0,0,0,0
+tal cual,2,línea 2,1123,muda,HI,0,0,0,1
+tal cual,2,línea 2,1147,muda,XX,0,0,0,1
+tal cual,2,línea 2,1172,muda,PI,0,0,0,0
+tal cual,2,línea 2,1208,muda,CH,0,0,0,1
+en espejo,1,línea 1,1214,fuera,XX,0,0,0,1
+en espejo,1,línea 1,1135,fuera,LD,0,0,0,1
+en espejo,1,línea 1,1117,legible,GR,0,0,1,1
+en espejo,1,línea 1,1089,legible,GR,0,0,0,1
+en espejo,1,línea 1,1078,legible,D1,0,0,0,1
+en espejo,1,línea 1,1065,legible,OT,0,0,0,1
+en espejo,1,línea 1,1045,legible,CH,O,0,0,1
+en espejo,1,línea 1,997,legible,GR,O,0,0,1
+en espejo,1,línea 1,979,legible,LA,0,0,0,0
+en espejo,1,línea 1,963,legible,LA,0,0,0,0
+en espejo,1,línea 1,946,legible,PI,0,1,0,1
+en espejo,1,línea 1,925,dudoso,OT,O,0,0,1
+en espejo,1,línea 1,892,dudoso,LA,0,0,0,0
+en espejo,1,línea 1,879,legible,LA,0,0,0,0
+en espejo,1,línea 1,862,legible,D1,0,0,0,1
+en espejo,1,línea 1,849,legible,PI,0,0,0,1
+en espejo,1,línea 1,836,legible,PI,0,0,0,1
+en espejo,1,línea 1,811,legible,HI,O,0,0,1
+en espejo,1,línea 1,793,legible,CH,0,0,0,1
+en espejo,1,línea 1,782,legible,GR,0,0,0,1
+en espejo,1,línea 1,766,legible,SL,O,0,0,1
+en espejo,1,línea 1,735,legible,OT,0,0,0,1
+en espejo,1,línea 1,712,legible,GR,0,1,0,1
+en espejo,1,línea 1,696,legible,LA,P,0,0,1
+en espejo,1,línea 1,670,legible,CH,0,0,0,1
+en espejo,1,línea 1,646,legible,D1,S,0,0,1
+en espejo,1,línea 1,632,legible,LA,0,0,0,0
+en espejo,1,línea 1,615,legible,PI,0,0,1,1
+en espejo,1,línea 1,591,legible,LA,S,0,0,1
+en espejo,1,línea 1,549,legible,CG,0,0,0,1
+en espejo,1,línea 1,537,legible,PI,0,0,0,1
+en espejo,1,línea 1,529,legible,D1,0,0,0,1
+en espejo,1,línea 1,507,dudoso,CG,I,0,0,1
+en espejo,1,línea 1,488,dudoso,NN,S,0,0,1
+en espejo,1,línea 1,462,muda,OT,0,0,0,0
+en espejo,1,línea 1,433,muda,PC,0,0,0,1
+en espejo,1,línea 1,396,muda,GR,I,0,0,1
+en espejo,1,línea 1,361,muda,TE,0,0,2,0
+en espejo,1,línea 1,317,muda,DT,0,0,0,1
+en espejo,1,línea 1,292,muda,CH,I,0,0,0
+en espejo,1,línea 1,257,muda,LK,0,0,0,1
+en espejo,1,línea 1,232,muda,TE,0,0,0,1
+en espejo,1,línea 1,214,muda,CH,0,0,0,1
+en espejo,1,línea 1,190,muda,D1,I,0,0,1
+en espejo,1,línea 1,165,muda,PI,0,1,0,1
+en espejo,1,línea 1,148,muda,GR,O,0,0,1
+en espejo,1,línea 1,116,muda,TE,S,0,0,1
+en espejo,1,línea 1,82,muda,OT,0,0,0,1
+en espejo,1,línea 1,48,muda,PI,0,0,0,0
+en espejo,2,línea 1,1213,fuera,XX,0,0,0,1
+en espejo,2,línea 1,1136,fuera,XX,0,0,0,1
+en espejo,2,línea 1,1117,legible,OT,0,0,1,0
+en espejo,2,línea 1,1089,legible,OT,0,0,0,0
+en espejo,2,línea 1,1076,legible,D1,0,0,0,1
+en espejo,2,línea 1,1067,legible,OT,0,0,0,0
+en espejo,2,línea 1,1043,legible,OT,0,0,0,1
+en espejo,2,línea 1,1007,legible,OT,O,0,0,1
+en espejo,2,línea 1,996,legible,OT,0,0,0,0
+en espejo,2,línea 1,979,legible,LA,S,0,0,1
+en espejo,2,línea 1,964,legible,LA,0,0,0,0
+en espejo,2,línea 1,946,legible,OT,0,1,0,0
+en espejo,2,línea 1,927,dudoso,OT,P,0,0,1
+en espejo,2,línea 1,907,dudoso,OT,O,0,0,1
+en espejo,2,línea 1,890,dudoso,LA,S,0,0,1
+en espejo,2,línea 1,880,legible,LA,0,0,0,0
+en espejo,2,línea 1,866,legible,D1,0,0,0,1
+en espejo,2,línea 1,859,legible,D1,0,0,0,1
+en espejo,2,línea 1,849,legible,OT,0,0,0,0
+en espejo,2,línea 1,837,legible,OT,0,0,0,0
+en espejo,2,línea 1,813,legible,OT,0,0,0,1
+en espejo,2,línea 1,795,legible,OT,O,0,0,0
+en espejo,2,línea 1,783,legible,OT,0,0,0,1
+en espejo,2,línea 1,763,legible,OT,O,1,0,1
+en espejo,2,línea 1,735,legible,OT,0,0,0,0
+en espejo,2,línea 1,711,legible,OT,0,1,0,1
+en espejo,2,línea 1,696,legible,LA,O,0,0,0
+en espejo,2,línea 1,670,legible,CH,0,0,0,0
+en espejo,2,línea 1,647,legible,D1,O,0,0,1
+en espejo,2,línea 1,631,legible,LA,0,0,0,1
+en espejo,2,línea 1,614,legible,OT,0,0,1,0
+en espejo,2,línea 1,591,legible,LA,S,0,0,1
+en espejo,2,línea 1,576,legible,OT,0,0,0,1
+en espejo,2,línea 1,551,legible,CG,0,0,0,1
+en espejo,2,línea 1,532,legible,CH,0,0,0,1
+en espejo,2,línea 1,506,dudoso,CH,O,0,0,1
+en espejo,2,línea 1,490,dudoso,LI,O,0,0,1
+en espejo,2,línea 1,462,muda,OT,0,0,0,0
+en espejo,2,línea 1,434,muda,PC,0,0,0,1
+en espejo,2,línea 1,397,muda,OT,O,0,0,0
+en espejo,2,línea 1,364,muda,TE,0,0,2,1
+en espejo,2,línea 1,317,muda,PI,0,0,0,1
+en espejo,2,línea 1,292,muda,CH,O,0,0,1
+en espejo,2,línea 1,259,muda,HD,S,0,0,1
+en espejo,2,línea 1,233,muda,TE,0,0,0,1
+en espejo,2,línea 1,213,muda,CG,0,0,0,1
+en espejo,2,línea 1,190,muda,D1,S,0,0,1
+en espejo,2,línea 1,166,muda,OT,0,0,0,0
+en espejo,2,línea 1,147,muda,GR,0,0,0,0
+en espejo,2,línea 1,114,muda,TE,0,0,0,1
+en espejo,2,línea 1,90,muda,D1,0,0,0,1
+en espejo,2,línea 1,73,muda,LD,0,0,0,1
+en espejo,2,línea 1,48,muda,PI,0,0,0,1
+en espejo,1,línea 2,1211,muda,OT,0,0,0,1
+en espejo,1,línea 2,1173,muda,OT,0,0,0,1
+en espejo,1,línea 2,1143,muda,XX,0,0,0,1
+en espejo,1,línea 2,1124,muda,HD,0,0,0,1
+en espejo,1,línea 2,1106,muda,LA,0,0,0,0
+en espejo,1,línea 2,1087,muda,OT,0,0,0,1
+en espejo,1,línea 2,1045,muda,LA,0,0,0,1
+en espejo,1,línea 2,1034,muda,OT,0,0,0,1
+en espejo,1,línea 2,1018,muda,D1,O,0,0,1
+en espejo,1,línea 2,991,dudoso,OT,0,0,0,1
+en espejo,1,línea 2,958,dudoso,LA,0,0,0,1
+en espejo,1,línea 2,942,legible,PI,0,0,0,1
+en espejo,1,línea 2,919,legible,CH,0,0,0,0
+en espejo,1,línea 2,898,legible,TE,0,1,0,1
+en espejo,1,línea 2,882,legible,PI,0,0,0,1
+en espejo,1,línea 2,871,legible,PI,0,1,0,1
+en espejo,1,línea 2,857,legible,PI,0,0,0,1
+en espejo,1,línea 2,836,legible,NN,0,0,0,1
+en espejo,1,línea 2,811,legible,GR,0,0,0,1
+en espejo,1,línea 2,791,legible,PI,0,0,0,1
+en espejo,1,línea 2,781,legible,PI,0,0,0,1
+en espejo,1,línea 2,764,legible,D1,0,1,0,1
+en espejo,1,línea 2,752,legible,LA,0,0,0,1
+en espejo,1,línea 2,733,legible,OT,0,0,0,1
+en espejo,1,línea 2,723,legible,GR,0,0,0,1
+en espejo,1,línea 2,695,legible,OT,0,0,0,1
+en espejo,1,línea 2,656,legible,CH,0,0,0,1
+en espejo,1,línea 2,634,legible,D1,0,0,0,1
+en espejo,1,línea 2,619,legible,CH,I,0,0,1
+en espejo,1,línea 2,592,legible,LA,0,0,0,0
+en espejo,1,línea 2,577,legible,LA,0,1,0,1
+en espejo,1,línea 2,547,dudoso,GR,0,0,0,1
+en espejo,1,línea 2,517,dudoso,OT,O,0,0,1
+en espejo,1,línea 2,490,dudoso,D1,0,0,0,1
+en espejo,1,línea 2,460,dudoso,D1,0,0,0,1
+en espejo,1,línea 2,431,dudoso,LA,0,0,0,1
+en espejo,1,línea 2,415,legible,LA,0,0,0,0
+en espejo,1,línea 2,397,legible,LA,S,0,0,0
+en espejo,1,línea 2,381,legible,LA,0,0,0,0
+en espejo,1,línea 2,369,legible,LA,0,0,0,0
+en espejo,1,línea 2,354,legible,LA,0,1,0,1
+en espejo,1,línea 2,340,legible,LA,0,0,0,1
+en espejo,1,línea 2,325,legible,D1,0,0,0,1
+en espejo,1,línea 2,313,legible,GR,0,0,0,1
+en espejo,1,línea 2,296,legible,OT,0,0,0,1
+en espejo,1,línea 2,286,legible,LA,0,0,0,0
+en espejo,1,línea 2,263,dudoso,GR,0,0,0,1
+en espejo,1,línea 2,218,dudoso,D1,0,0,0,1
+en espejo,1,línea 2,193,legible,TE,0,0,0,1
+en espejo,1,línea 2,175,legible,D1,0,0,0,1
+en espejo,1,línea 2,150,legible,LA,S,0,0,0
+en espejo,1,línea 2,132,legible,D1,0,2,0,1
+en espejo,1,línea 2,115,legible,LA,0,0,0,0
+en espejo,1,línea 2,95,legible,CH,0,0,0,1
+en espejo,1,línea 2,68,legible,PI,0,0,0,1
+en espejo,1,línea 2,55,legible,LA,0,0,0,0
+en espejo,1,línea 2,41,legible,LA,0,0,0,1
+en espejo,1,línea 2,19,legible,XX,0,0,0,1
+en espejo,2,línea 2,1207,muda,OT,0,0,0,1
+en espejo,2,línea 2,1172,muda,HI,0,0,0,1
+en espejo,2,línea 2,1132,muda,NN,0,0,0,1
+en espejo,2,línea 2,1109,muda,LI,0,0,0,1
+en espejo,2,línea 2,1087,muda,OT,0,0,0,1
+en espejo,2,línea 2,1045,muda,LA,0,0,0,1
+en espejo,2,línea 2,1032,muda,SP,0,0,0,1
+en espejo,2,línea 2,991,dudoso,PI,O,0,0,1
+en espejo,2,línea 2,958,dudoso,LA,0,0,0,1
+en espejo,2,línea 2,942,legible,OT,0,0,0,0
+en espejo,2,línea 2,923,legible,NN,0,0,0,0
+en espejo,2,línea 2,897,legible,GR,0,1,0,1
+en espejo,2,línea 2,882,legible,OT,0,0,0,0
+en espejo,2,línea 2,869,legible,OT,0,1,0,0
+en espejo,2,línea 2,857,legible,OT,0,0,0,0
+en espejo,2,línea 2,836,legible,OT,0,0,0,0
+en espejo,2,línea 2,811,legible,OT,0,0,0,0
+en espejo,2,línea 2,783,legible,OT,0,2,0,1
+en espejo,2,línea 2,763,legible,D1,0,1,0,0
+en espejo,2,línea 2,752,legible,LA,0,0,0,1
+en espejo,2,línea 2,729,legible,OT,0,0,0,1
+en espejo,2,línea 2,689,legible,GR,0,0,0,1
+en espejo,2,línea 2,656,legible,OT,0,0,0,1
+en espejo,2,línea 2,633,legible,D1,0,0,0,1
+en espejo,2,línea 2,615,legible,OT,O,0,0,0
+en espejo,2,línea 2,592,legible,LA,0,0,0,1
+en espejo,2,línea 2,577,legible,LA,0,0,0,1
+en espejo,2,línea 2,546,dudoso,OT,0,1,0,0
+en espejo,2,línea 2,518,dudoso,OT,O,0,0,1
+en espejo,2,línea 2,491,dudoso,D1,0,0,0,1
+en espejo,2,línea 2,460,dudoso,D1,0,0,1,1
+en espejo,2,línea 2,434,dudoso,LA,0,0,0,1
+en espejo,2,línea 2,415,legible,LA,0,0,0,0
+en espejo,2,línea 2,397,legible,LA,S,0,0,0
+en espejo,2,línea 2,380,legible,LA,0,0,0,1
+en espejo,2,línea 2,368,legible,LA,0,0,0,1
+en espejo,2,línea 2,354,legible,LA,0,1,0,1
+en espejo,2,línea 2,340,legible,LA,0,0,0,1
+en espejo,2,línea 2,324,legible,D1,0,0,0,1
+en espejo,2,línea 2,312,legible,OT,0,0,0,0
+en espejo,2,línea 2,292,legible,OT,0,0,0,1
+en espejo,2,línea 2,264,dudoso,GR,0,0,0,1
+en espejo,2,línea 2,218,dudoso,XX,0,0,0,1
+en espejo,2,línea 2,196,legible,LD,0,0,0,1
+en espejo,2,línea 2,169,legible,TE,0,0,0,1
+en espejo,2,línea 2,150,legible,LA,0,0,0,1
+en espejo,2,línea 2,134,legible,OT,0,1,0,1
+en espejo,2,línea 2,115,legible,LA,0,0,0,0
+en espejo,2,línea 2,96,legible,CH,0,0,0,1
+en espejo,2,línea 2,72,legible,D1,0,0,0,0
+en espejo,2,línea 2,63,legible,D1,0,0,0,1
+en espejo,2,línea 2,55,legible,LA,0,0,0,1
+en espejo,2,línea 2,40,legible,LA,S,0,0,1
+en espejo,2,línea 2,21,legible,XX,0,0,0,1
+boca abajo,1,línea 1,48,muda,OT,O,0,0,1
+boca abajo,1,línea 1,80,muda,OT,O,0,0,1
+boca abajo,1,línea 1,114,muda,OT,O,0,0,0
+boca abajo,1,línea 1,148,muda,SL,O,0,0,1
+boca abajo,1,línea 1,169,muda,OT,P,0,0,1
+boca abajo,1,línea 1,190,muda,D1,S,0,0,0
+boca abajo,1,línea 1,214,muda,OT,O,0,0,0
+boca abajo,1,línea 1,233,muda,OT,O,0,0,1
+boca abajo,1,línea 1,257,muda,OT,O,0,0,0
+boca abajo,1,línea 1,268,muda,OT,P,0,0,1
+boca abajo,1,línea 1,294,muda,TE,O,0,0,1
+boca abajo,1,línea 1,317,muda,D1,O,0,0,1
+boca abajo,1,línea 1,366,muda,D1,B,0,0,0
+boca abajo,1,línea 1,396,muda,OT,O,0,0,1
+boca abajo,1,línea 1,439,muda,OT,O,0,0,1
+boca abajo,1,línea 1,455,muda,D1,P,0,0,1
+boca abajo,1,línea 1,483,dudoso,D1,O,0,0,1
+boca abajo,1,línea 1,505,dudoso,D1,O,0,0,0
+boca abajo,1,línea 1,532,legible,OT,O,0,0,0
+boca abajo,1,línea 1,552,legible,OT,O,0,0,1
+boca abajo,1,línea 1,591,legible,LA,S,0,0,0
+boca abajo,1,línea 1,616,legible,OT,S,1,0,0
+boca abajo,1,línea 1,632,legible,OT,S,0,0,0
+boca abajo,1,línea 1,645,legible,LA,S,0,0,1
+boca abajo,1,línea 1,669,legible,OT,O,0,0,0
+boca abajo,1,línea 1,694,legible,NN,S,0,0,1
+boca abajo,1,línea 1,711,legible,OT,S,0,0,0
+boca abajo,1,línea 1,735,legible,OT,O,0,0,0
+boca abajo,1,línea 1,767,legible,OT,O,0,0,1
+boca abajo,1,línea 1,789,legible,OT,O,0,0,0
+boca abajo,1,línea 1,806,legible,D1,S,0,0,1
+boca abajo,1,línea 1,837,legible,OT,S,0,0,1
+boca abajo,1,línea 1,850,legible,OT,S,0,0,1
+boca abajo,1,línea 1,865,legible,XX,0,0,0,1
+boca abajo,1,línea 1,879,legible,OT,S,0,0,0
+boca abajo,1,línea 1,890,dudoso,OT,S,0,0,0
+boca abajo,1,línea 1,918,dudoso,DT,I,0,0,1
+boca abajo,1,línea 1,946,legible,OT,S,0,1,1
+boca abajo,1,línea 1,963,legible,OT,S,0,0,0
+boca abajo,1,línea 1,979,legible,OT,S,0,0,0
+boca abajo,1,línea 1,1003,legible,DT,P,0,0,1
+boca abajo,1,línea 1,1041,legible,OT,O,0,0,0
+boca abajo,1,línea 1,1066,legible,OT,S,0,0,1
+boca abajo,1,línea 1,1078,legible,OT,S,0,0,0
+boca abajo,1,línea 1,1091,legible,OT,S,0,0,1
+boca abajo,1,línea 1,1117,legible,OT,S,0,0,1
+boca abajo,1,línea 1,1134,fuera,OT,O,0,0,1
+boca abajo,2,línea 1,48,muda,OT,O,0,0,1
+boca abajo,2,línea 1,81,muda,OT,O,0,0,1
+boca abajo,2,línea 1,123,muda,OT,O,0,0,1
+boca abajo,2,línea 1,148,muda,OT,O,0,0,0
+boca abajo,2,línea 1,165,muda,OT,O,0,0,1
+boca abajo,2,línea 1,190,muda,LA,S,0,0,0
+boca abajo,2,línea 1,214,muda,OT,O,0,0,0
+boca abajo,2,línea 1,234,muda,OT,O,0,0,1
+boca abajo,2,línea 1,256,muda,OT,O,0,2,1
+boca abajo,2,línea 1,299,muda,TE,O,0,0,1
+boca abajo,2,línea 1,313,muda,OT,S,0,0,1
+boca abajo,2,línea 1,327,muda,OT,O,0,0,1
+boca abajo,2,línea 1,365,muda,D1,B,2,0,1
+boca abajo,2,línea 1,412,muda,TE,O,0,0,1
+boca abajo,2,línea 1,433,muda,OT,O,0,0,1
+boca abajo,2,línea 1,458,muda,OT,O,0,0,1
+boca abajo,2,línea 1,481,dudoso,LA,D,0,0,1
+boca abajo,2,línea 1,509,dudoso,TE,O,0,0,1
+boca abajo,2,línea 1,530,legible,OT,O,0,0,1
+boca abajo,2,línea 1,549,legible,OT,O,0,0,1
+boca abajo,2,línea 1,591,legible,LA,S,0,0,1
+boca abajo,2,línea 1,616,legible,OT,O,1,0,1
+boca abajo,2,línea 1,632,legible,OT,S,0,0,0
+boca abajo,2,línea 1,644,legible,LA,S,0,0,1
+boca abajo,2,línea 1,672,legible,OT,O,0,0,1
+boca abajo,2,línea 1,695,legible,LA,S,0,0,1
+boca abajo,2,línea 1,713,legible,OT,O,0,2,1
+boca abajo,2,línea 1,736,legible,OT,O,0,0,0
+boca abajo,2,línea 1,767,legible,OT,O,0,0,1
+boca abajo,2,línea 1,783,legible,OT,O,0,0,1
+boca abajo,2,línea 1,793,legible,OT,O,0,0,1
+boca abajo,2,línea 1,807,legible,OT,S,0,0,0
+boca abajo,2,línea 1,816,legible,OT,O,0,0,1
+boca abajo,2,línea 1,836,legible,OT,O,0,0,1
+boca abajo,2,línea 1,849,legible,OT,O,0,0,1
+boca abajo,2,línea 1,859,legible,OT,S,0,0,1
+boca abajo,2,línea 1,866,legible,OT,S,0,0,1
+boca abajo,2,línea 1,879,legible,OT,S,0,0,0
+boca abajo,2,línea 1,890,dudoso,D1,S,0,0,1
+boca abajo,2,línea 1,906,dudoso,TE,0,0,0,1
+boca abajo,2,línea 1,925,dudoso,GR,O,0,0,1
+boca abajo,2,línea 1,946,legible,OT,O,0,1,1
+boca abajo,2,línea 1,962,legible,OT,S,0,0,0
+boca abajo,2,línea 1,979,legible,OT,S,0,0,0
+boca abajo,2,línea 1,1004,legible,OT,P,0,0,1
+boca abajo,2,línea 1,1043,legible,OT,O,0,0,0
+boca abajo,2,línea 1,1065,legible,OT,O,0,0,0
+boca abajo,2,línea 1,1078,legible,OT,O,0,0,0
+boca abajo,2,línea 1,1091,legible,OT,O,0,0,0
+boca abajo,2,línea 1,1117,legible,OT,O,1,0,0
+boca abajo,2,línea 1,1135,fuera,OT,S,0,0,1
+boca abajo,1,línea 2,21,legible,OT,S,0,0,1
+boca abajo,1,línea 2,39,legible,D1,S,0,0,0
+boca abajo,1,línea 2,55,legible,OT,S,0,0,0
+boca abajo,1,línea 2,68,legible,OT,O,0,0,1
+boca abajo,1,línea 2,96,legible,OT,O,0,0,0
+boca abajo,1,línea 2,114,legible,OT,S,0,0,0
+boca abajo,1,línea 2,131,legible,OT,O,0,0,1
+boca abajo,1,línea 2,150,legible,D1,S,0,0,0
+boca abajo,1,línea 2,174,legible,OT,S,0,0,0
+boca abajo,1,línea 2,198,legible,OT,O,0,0,1
+boca abajo,1,línea 2,216,dudoso,OT,S,0,0,1
+boca abajo,1,línea 2,234,dudoso,OT,0,0,0,1
+boca abajo,1,línea 2,263,dudoso,OT,O,0,0,0
+boca abajo,1,línea 2,286,legible,OT,S,0,0,0
+boca abajo,1,línea 2,297,legible,OT,O,0,0,1
+boca abajo,1,línea 2,313,legible,OT,P,0,0,1
+boca abajo,1,línea 2,323,legible,OT,P,0,0,1
+boca abajo,1,línea 2,341,legible,OT,S,0,0,0
+boca abajo,1,línea 2,353,legible,OT,S,0,1,0
+boca abajo,1,línea 2,368,legible,OT,S,0,0,0
+boca abajo,1,línea 2,381,legible,OT,S,0,0,0
+boca abajo,1,línea 2,395,legible,LA,S,0,0,1
+boca abajo,1,línea 2,416,legible,OT,S,0,0,0
+boca abajo,1,línea 2,433,dudoso,OT,S,0,0,0
+boca abajo,1,línea 2,463,dudoso,D1,S,0,0,1
+boca abajo,1,línea 2,479,dudoso,OT,0,0,0,1
+boca abajo,1,línea 2,510,dudoso,LA,0,0,0,0
+boca abajo,1,línea 2,527,dudoso,LA,S,0,0,0
+boca abajo,1,línea 2,548,dudoso,OT,O,0,0,1
+boca abajo,1,línea 2,578,legible,OT,O,0,0,0
+boca abajo,1,línea 2,592,legible,OT,S,0,0,0
+boca abajo,1,línea 2,620,legible,SL,O,0,0,1
+boca abajo,1,línea 2,634,legible,OT,S,0,0,0
+boca abajo,1,línea 2,652,legible,OT,S,0,0,0
+boca abajo,1,línea 2,690,legible,OT,O,0,0,0
+boca abajo,1,línea 2,726,legible,OT,P,0,0,1
+boca abajo,1,línea 2,745,legible,OT,O,0,0,1
+boca abajo,1,línea 2,765,legible,OT,O,0,0,1
+boca abajo,1,línea 2,783,legible,OT,O,0,0,0
+boca abajo,1,línea 2,807,legible,OT,O,0,0,0
+boca abajo,1,línea 2,837,legible,OT,O,0,0,0
+boca abajo,1,línea 2,857,legible,OT,O,0,0,0
+boca abajo,1,línea 2,870,legible,OT,S,0,1,1
+boca abajo,1,línea 2,881,legible,OT,O,0,0,0
+boca abajo,1,línea 2,895,legible,OT,O,0,0,0
+boca abajo,1,línea 2,920,legible,OT,O,0,0,0
+boca abajo,1,línea 2,931,legible,D1,0,0,0,1
+boca abajo,1,línea 2,941,legible,OT,O,0,0,1
+boca abajo,1,línea 2,959,dudoso,OT,S,0,0,0
+boca abajo,1,línea 2,990,dudoso,OT,O,0,0,0
+boca abajo,1,línea 2,1015,dudoso,LA,S,0,0,1
+boca abajo,1,línea 2,1033,muda,SP,0,0,0,1
+boca abajo,1,línea 2,1045,muda,OT,S,0,0,1
+boca abajo,1,línea 2,1088,muda,OT,O,0,0,1
+boca abajo,1,línea 2,1106,muda,OT,O,0,0,0
+boca abajo,1,línea 2,1127,muda,OT,O,0,0,1
+boca abajo,1,línea 2,1145,muda,XX,0,0,0,1
+boca abajo,1,línea 2,1173,muda,OT,O,0,0,0
+boca abajo,1,línea 2,1207,muda,OT,O,0,0,0
+boca abajo,2,línea 2,20,legible,OT,S,0,0,1
+boca abajo,2,línea 2,39,legible,D1,S,0,0,1
+boca abajo,2,línea 2,55,legible,OT,S,0,0,1
+boca abajo,2,línea 2,68,legible,OT,O,0,0,1
+boca abajo,2,línea 2,96,legible,OT,O,0,0,1
+boca abajo,2,línea 2,114,legible,OT,S,0,0,0
+boca abajo,2,línea 2,131,legible,OT,S,0,2,1
+boca abajo,2,línea 2,150,legible,D1,S,0,0,1
+boca abajo,2,línea 2,174,legible,OT,S,0,0,1
+boca abajo,2,línea 2,178,legible,OT,O,0,0,1
+boca abajo,2,línea 2,216,dudoso,OT,S,0,0,1
+boca abajo,2,línea 2,263,dudoso,OT,O,0,0,1
+boca abajo,2,línea 2,291,legible,OT,O,0,0,1
+boca abajo,2,línea 2,312,legible,OT,P,0,0,1
+boca abajo,2,línea 2,324,legible,D1,P,0,0,1
+boca abajo,2,línea 2,340,legible,OT,S,0,0,0
+boca abajo,2,línea 2,353,legible,OT,S,0,1,0
+boca abajo,2,línea 2,367,legible,OT,S,0,0,0
+boca abajo,2,línea 2,380,legible,OT,S,0,0,0
+boca abajo,2,línea 2,396,legible,LA,S,0,0,0
+boca abajo,2,línea 2,415,legible,OT,S,0,0,0
+boca abajo,2,línea 2,433,dudoso,OT,O,0,0,1
+boca abajo,2,línea 2,461,dudoso,D1,S,0,0,1
+boca abajo,2,línea 2,481,dudoso,XX,0,0,0,1
+boca abajo,2,línea 2,510,dudoso,LA,0,0,0,1
+boca abajo,2,línea 2,528,dudoso,LA,S,0,0,1
+boca abajo,2,línea 2,547,dudoso,OT,P,0,1,1
+boca abajo,2,línea 2,576,legible,OT,S,0,0,0
+boca abajo,2,línea 2,592,legible,OT,S,0,0,0
+boca abajo,2,línea 2,613,legible,OT,P,0,0,1
+boca abajo,2,línea 2,633,legible,OT,S,0,0,1
+boca abajo,2,línea 2,654,legible,OT,O,0,0,1
+boca abajo,2,línea 2,691,legible,OT,O,0,0,1
+boca abajo,2,línea 2,725,legible,OT,O,0,0,1
+boca abajo,2,línea 2,750,legible,OT,S,0,0,0
+boca abajo,2,línea 2,763,legible,OT,O,0,0,1
+boca abajo,2,línea 2,783,legible,OT,O,0,0,1
+boca abajo,2,línea 2,807,legible,OT,O,0,0,1
+boca abajo,2,línea 2,834,legible,OT,O,0,0,1
+boca abajo,2,línea 2,856,legible,OT,P,0,0,1
+boca abajo,2,línea 2,870,legible,OT,S,0,1,1
+boca abajo,2,línea 2,881,legible,OT,O,0,1,1
+boca abajo,2,línea 2,896,legible,OT,O,0,0,1
+boca abajo,2,línea 2,918,legible,OT,O,0,0,0
+boca abajo,2,línea 2,944,legible,OT,O,0,0,1
+boca abajo,2,línea 2,958,dudoso,OT,S,0,0,1
+boca abajo,2,línea 2,978,dudoso,OT,O,0,0,1
+boca abajo,2,línea 2,1015,dudoso,OT,O,0,0,1
+boca abajo,2,línea 2,1032,muda,XX,0,0,0,1
+boca abajo,2,línea 2,1046,muda,LA,S,0,0,1
+boca abajo,2,línea 2,1087,muda,OT,O,0,0,1
+boca abajo,2,línea 2,1107,muda,OT,D,0,0,1
+boca abajo,2,línea 2,1131,muda,OT,O,0,0,1
+boca abajo,2,línea 2,1175,muda,OT,O,0,0,1
+boca abajo,2,línea 2,1208,muda,OT,O,0,0,1
+girado,1,línea 1,1137,fuera,OT,P,0,0,1
+girado,1,línea 1,1118,legible,OT,O,1,0,1
+girado,1,línea 1,1089,legible,OT,O,0,0,1
+girado,1,línea 1,1076,legible,OT,S,0,0,0
+girado,1,línea 1,1063,legible,OT,O,0,0,1
+girado,1,línea 1,1043,legible,OT,O,0,0,1
+girado,1,línea 1,1004,legible,TE,0,0,0,1
+girado,1,línea 1,996,legible,OT,O,0,0,1
+girado,1,línea 1,979,legible,OT,S,0,0,0
+girado,1,línea 1,963,legible,OT,S,0,0,0
+girado,1,línea 1,945,legible,OT,O,0,0,1
+girado,1,línea 1,925,dudoso,TE,D,0,0,1
+girado,1,línea 1,906,dudoso,LA,0,0,0,1
+girado,1,línea 1,889,dudoso,LA,S,0,0,1
+girado,1,línea 1,879,legible,OT,S,0,0,0
+girado,1,línea 1,864,legible,OT,S,0,0,1
+girado,1,línea 1,859,legible,OT,S,0,0,1
+girado,1,línea 1,849,legible,OT,O,0,0,1
+girado,1,línea 1,837,legible,OT,O,0,0,1
+girado,1,línea 1,824,legible,OT,O,0,0,1
+girado,1,línea 1,815,legible,OT,S,0,0,1
+girado,1,línea 1,808,legible,OT,S,0,0,0
+girado,1,línea 1,793,legible,D1,O,0,0,1
+girado,1,línea 1,782,legible,OT,O,0,0,1
+girado,1,línea 1,765,legible,OT,O,0,0,1
+girado,1,línea 1,735,legible,OT,O,0,0,1
+girado,1,línea 1,710,legible,OT,S,0,1,1
+girado,1,línea 1,696,legible,D1,S,0,0,1
+girado,1,línea 1,672,legible,OT,O,0,0,1
+girado,1,línea 1,644,legible,SL,O,0,0,1
+girado,1,línea 1,633,legible,OT,O,0,0,1
+girado,1,línea 1,615,legible,OT,S,1,0,1
+girado,1,línea 1,591,legible,LA,S,0,0,1
+girado,1,línea 1,551,legible,OT,O,0,0,1
+girado,1,línea 1,536,legible,OT,O,0,0,1
+girado,1,línea 1,528,legible,OT,S,0,0,1
+girado,1,línea 1,506,dudoso,LI,I,0,0,1
+girado,1,línea 1,483,dudoso,D1,I,0,0,1
+girado,1,línea 1,458,muda,OT,O,0,0,1
+girado,1,línea 1,432,muda,OT,O,0,0,1
+girado,1,línea 1,403,muda,GR,O,0,0,1
+girado,1,línea 1,366,muda,OT,B,2,0,1
+girado,1,línea 1,317,muda,OT,O,0,0,1
+girado,1,línea 1,300,muda,GR,0,0,0,1
+girado,1,línea 1,285,muda,OT,O,0,0,1
+girado,1,línea 1,263,muda,D1,P,0,0,1
+girado,1,línea 1,235,muda,D1,P,0,0,1
+girado,1,línea 1,213,muda,OT,O,0,0,1
+girado,1,línea 1,190,muda,D1,S,0,0,1
+girado,1,línea 1,171,muda,OT,O,0,1,1
+girado,1,línea 1,148,muda,OT,O,0,0,0
+girado,1,línea 1,116,muda,OT,P,0,0,1
+girado,1,línea 1,82,muda,OT,O,0,0,1
+girado,1,línea 1,48,muda,OT,O,0,0,1
+girado,2,línea 1,1138,fuera,OT,P,0,0,1
+girado,2,línea 1,1117,legible,OT,S,1,0,0
+girado,2,línea 1,1089,legible,OT,S,0,0,0
+girado,2,línea 1,1076,legible,OT,S,0,0,1
+girado,2,línea 1,1066,legible,OT,S,0,0,0
+girado,2,línea 1,1043,legible,OT,O,0,0,0
+girado,2,línea 1,1006,legible,TE,0,0,0,1
+girado,2,línea 1,994,legible,OT,O,0,0,1
+girado,2,línea 1,979,legible,D1,S,0,0,1
+girado,2,línea 1,963,legible,OT,S,0,0,0
+girado,2,línea 1,946,legible,OT,S,0,1,0
+girado,2,línea 1,925,dudoso,TE,O,0,0,1
+girado,2,línea 1,906,dudoso,CR,0,0,0,1
+girado,2,línea 1,890,dudoso,D1,S,0,0,1
+girado,2,línea 1,879,legible,OT,S,0,0,0
+girado,2,línea 1,863,legible,XX,0,0,0,1
+girado,2,línea 1,849,legible,OT,S,0,0,0
+girado,2,línea 1,837,legible,OT,S,0,0,0
+girado,2,línea 1,817,legible,OT,S,0,0,1
+girado,2,línea 1,808,legible,OT,S,0,0,1
+girado,2,línea 1,793,legible,OT,S,0,0,0
+girado,2,línea 1,781,legible,OT,S,0,0,1
+girado,2,línea 1,764,legible,OT,S,0,0,1
+girado,2,línea 1,735,legible,OT,O,0,0,1
+girado,2,línea 1,712,legible,OT,S,0,1,0
+girado,2,línea 1,695,legible,TE,S,0,0,1
+girado,2,línea 1,669,legible,OT,O,0,0,1
+girado,2,línea 1,644,legible,OT,S,0,0,1
+girado,2,línea 1,632,legible,OT,S,0,0,0
+girado,2,línea 1,615,legible,OT,S,1,0,0
+girado,2,línea 1,591,legible,LA,P,0,0,0
+girado,2,línea 1,557,legible,OT,O,0,0,1
+girado,2,línea 1,546,legible,OT,O,0,0,0
+girado,2,línea 1,529,legible,OT,S,0,0,1
+girado,2,línea 1,505,dudoso,GR,I,0,0,1
+girado,2,línea 1,483,dudoso,D1,I,0,0,1
+girado,2,línea 1,454,muda,D1,O,0,0,1
+girado,2,línea 1,433,muda,OT,O,0,0,1
+girado,2,línea 1,408,muda,GR,O,0,0,1
+girado,2,línea 1,365,muda,D1,B,3,0,1
+girado,2,línea 1,331,muda,OT,S,0,0,1
+girado,2,línea 1,318,muda,OT,O,0,0,1
+girado,2,línea 1,291,muda,GR,O,0,0,1
+girado,2,línea 1,263,muda,D1,P,0,2,1
+girado,2,línea 1,235,muda,D1,P,0,0,1
+girado,2,línea 1,214,muda,OT,O,0,0,1
+girado,2,línea 1,191,muda,D1,S,0,0,1
+girado,2,línea 1,170,muda,OT,S,0,1,1
+girado,2,línea 1,148,muda,OT,O,0,0,1
+girado,2,línea 1,124,muda,OT,P,0,0,1
+girado,2,línea 1,90,muda,OT,S,0,0,1
+girado,2,línea 1,74,muda,OT,I,0,0,1
+girado,2,línea 1,48,muda,OT,O,0,0,1
+girado,1,línea 2,1202,muda,OT,O,0,0,1
+girado,1,línea 2,1173,muda,OT,O,0,0,0
+girado,1,línea 2,1134,muda,OT,O,0,0,1
+girado,1,línea 2,1107,muda,OT,I,0,0,1
+girado,1,línea 2,1088,muda,OT,O,0,0,1
+girado,1,línea 2,1045,muda,OT,S,0,0,1
+girado,1,línea 2,1032,muda,OT,O,0,0,1
+girado,1,línea 2,990,dudoso,OT,O,0,0,1
+girado,1,línea 2,958,dudoso,OT,S,0,0,0
+girado,1,línea 2,944,legible,OT,O,0,0,1
+girado,1,línea 2,920,legible,OT,O,0,0,0
+girado,1,línea 2,896,legible,OT,O,0,1,1
+girado,1,línea 2,880,legible,OT,O,0,0,1
+girado,1,línea 2,869,legible,OT,S,0,1,1
+girado,1,línea 2,853,legible,OT,O,0,0,1
+girado,1,línea 2,833,legible,OT,O,0,0,1
+girado,1,línea 2,810,legible,OT,O,0,0,1
+girado,1,línea 2,783,legible,OT,O,0,0,1
+girado,1,línea 2,763,legible,OT,S,0,0,1
+girado,1,línea 2,750,legible,OT,S,0,0,0
+girado,1,línea 2,725,legible,OT,O,0,0,1
+girado,1,línea 2,690,legible,OT,O,0,0,1
+girado,1,línea 2,656,legible,OT,O,0,0,1
+girado,1,línea 2,634,legible,OT,O,0,0,1
+girado,1,línea 2,614,legible,OT,O,0,0,1
+girado,1,línea 2,592,legible,OT,S,0,0,1
+girado,1,línea 2,577,legible,OT,S,0,0,1
+girado,1,línea 2,548,dudoso,OT,O,0,1,1
+girado,1,línea 2,528,dudoso,D1,S,0,0,1
+girado,1,línea 2,510,dudoso,LA,0,0,0,1
+girado,1,línea 2,464,dudoso,D1,S,0,0,1
+girado,1,línea 2,433,dudoso,OT,O,0,0,1
+girado,1,línea 2,415,legible,OT,S,0,0,0
+girado,1,línea 2,397,legible,LA,S,0,0,1
+girado,1,línea 2,381,legible,OT,O,0,0,0
+girado,1,línea 2,368,legible,OT,O,0,0,0
+girado,1,línea 2,353,legible,OT,O,0,1,0
+girado,1,línea 2,340,legible,OT,O,0,0,0
+girado,1,línea 2,325,legible,OT,O,0,0,1
+girado,1,línea 2,314,legible,OT,O,0,0,1
+girado,1,línea 2,289,legible,OT,O,0,0,1
+girado,1,línea 2,264,dudoso,OT,O,0,0,1
+girado,1,línea 2,218,dudoso,OT,S,0,0,1
+girado,1,línea 2,198,legible,OT,P,0,0,1
+girado,1,línea 2,174,legible,OT,S,0,0,1
+girado,1,línea 2,151,legible,OT,S,0,0,0
+girado,1,línea 2,132,legible,OT,S,0,2,1
+girado,1,línea 2,116,legible,OT,S,0,0,0
+girado,1,línea 2,96,legible,OT,O,0,0,1
+girado,1,línea 2,70,legible,OT,O,0,0,1
+girado,1,línea 2,55,legible,OT,O,0,0,0
+girado,1,línea 2,39,legible,OT,O,0,0,1
+girado,1,línea 2,21,legible,OT,S,0,0,1
+girado,2,línea 2,1209,muda,OT,O,0,0,1
+girado,2,línea 2,1175,muda,OT,O,0,0,0
+girado,2,línea 2,1132,muda,OT,O,0,0,1
+girado,2,línea 2,1107,muda,OT,I,0,0,1
+girado,2,línea 2,1087,muda,OT,S,0,0,1
+girado,2,línea 2,1046,muda,OT,S,0,0,1
+girado,2,línea 2,995,dudoso,LA,O,0,0,1
+girado,2,línea 2,957,legible,D1,S,0,0,1
+girado,2,línea 2,940,legible,OT,S,0,0,0
+girado,2,línea 2,923,legible,OT,O,0,0,0
+girado,2,línea 2,897,legible,OT,P,0,1,1
+girado,2,línea 2,882,legible,OT,S,0,0,0
+girado,2,línea 2,870,legible,OT,S,0,1,0
+girado,2,línea 2,857,legible,OT,O,0,0,1
+girado,2,línea 2,833,legible,D1,I,0,0,1
+girado,2,línea 2,810,legible,OT,S,0,0,0
+girado,2,línea 2,783,legible,OT,O,0,0,1
+girado,2,línea 2,763,legible,OT,S,0,0,1
+girado,2,línea 2,752,legible,OT,S,0,0,0
+girado,2,línea 2,736,legible,OT,S,0,0,1
+girado,2,línea 2,723,legible,OT,P,0,0,1
+girado,2,línea 2,690,legible,OT,O,0,0,0
+girado,2,línea 2,663,legible,OT,S,0,0,1
+girado,2,línea 2,651,legible,OT,S,0,0,0
+girado,2,línea 2,633,legible,OT,S,0,0,0
+girado,2,línea 2,614,legible,OT,S,0,0,1
+girado,2,línea 2,592,legible,OT,S,0,0,0
+girado,2,línea 2,576,legible,OT,S,0,0,0
+girado,2,línea 2,548,dudoso,OT,O,0,1,1
+girado,2,línea 2,527,dudoso,LA,S,0,0,1
+girado,2,línea 2,508,dudoso,TE,0,0,0,1
+girado,2,línea 2,490,dudoso,OT,S,0,0,1
+girado,2,línea 2,479,dudoso,OT,0,2,0,1
+girado,2,línea 2,463,dudoso,D1,S,0,0,1
+girado,2,línea 2,433,dudoso,OT,S,0,0,0
+girado,2,línea 2,415,legible,OT,S,0,0,0
+girado,2,línea 2,395,legible,LA,S,0,0,1
+girado,2,línea 2,381,legible,OT,S,0,0,0
+girado,2,línea 2,367,legible,OT,S,0,0,0
+girado,2,línea 2,353,legible,OT,S,0,1,0
+girado,2,línea 2,341,legible,OT,S,0,0,0
+girado,2,línea 2,324,legible,D1,S,0,0,1
+girado,2,línea 2,313,legible,OT,S,0,0,0
+girado,2,línea 2,299,legible,OT,S,0,0,1
+girado,2,línea 2,287,legible,OT,S,0,0,0
+girado,2,línea 2,265,dudoso,OT,O,0,0,0
+girado,2,línea 2,218,dudoso,XX,0,0,0,1
+girado,2,línea 2,194,legible,OT,P,0,0,0
+girado,2,línea 2,175,legible,D1,S,0,0,1
+girado,2,línea 2,152,legible,D1,O,0,0,1
+girado,2,línea 2,132,legible,OT,S,0,2,0
+girado,2,línea 2,115,legible,OT,S,0,0,0
+girado,2,línea 2,96,legible,OT,O,0,0,1
+girado,2,línea 2,68,legible,OT,O,0,0,1
+girado,2,línea 2,55,legible,OT,S,0,0,0
+girado,2,línea 2,39,legible,D1,S,0,0,1

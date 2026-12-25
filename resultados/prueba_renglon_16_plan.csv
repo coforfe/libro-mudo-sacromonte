@@ -1,0 +1,33 @@
+lector,renglon,clase,tira,postura
+L9,1,libro 16,línea 2,tal cual
+L9,2,mudo rebajado,7b 2,tal cual
+L9,3,libro 16,línea 1,tal cual
+L9,4,mudo rebajado fijo,6b 6,tal cual
+L10,1,libro 16,línea 1,en espejo
+L10,2,mudo rebajado,7b 2,en espejo
+L10,3,libro 16,línea 2,en espejo
+L10,4,mudo rebajado fijo,6b 6,tal cual
+L11,1,mudo rebajado fijo,6b 6,tal cual
+L11,2,mudo rebajado,7b 2,boca abajo
+L11,3,libro 16,línea 1,boca abajo
+L11,4,libro 16,línea 2,boca abajo
+L12,1,libro 16,línea 2,girado
+L12,2,libro 16,línea 1,girado
+L12,3,mudo rebajado,7b 2,girado
+L12,4,mudo rebajado fijo,6b 6,tal cual
+L13,1,libro 16,línea 1,tal cual
+L13,2,mudo rebajado,7b 2,tal cual
+L13,3,libro 16,línea 2,tal cual
+L13,4,mudo rebajado fijo,6b 6,tal cual
+L14,1,libro 16,línea 2,en espejo
+L14,2,libro 16,línea 1,en espejo
+L14,3,mudo rebajado fijo,6b 6,tal cual
+L14,4,mudo rebajado,7b 2,en espejo
+L15,1,libro 16,línea 1,boca abajo
+L15,2,mudo rebajado fijo,6b 6,tal cual
+L15,3,mudo rebajado,7b 2,boca abajo
+L15,4,libro 16,línea 2,boca abajo
+L16,1,libro 16,línea 2,girado
+L16,2,mudo rebajado,7b 2,girado
+L16,3,mudo rebajado fijo,6b 6,tal cual
+L16,4,libro 16,línea 1,girado

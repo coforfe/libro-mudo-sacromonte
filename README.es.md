@@ -674,14 +674,16 @@ La prueba 0 es una medida previa hecha con otros textos. Las pruebas sobre el Li
 | 89 | ¿Hay orden entre signos separados por otro? | **Sí** a dos signos; más allá, casi nada |
 | 90 | ¿Vuelven las palabras que se dejaron de usar? | **Sí**: no se copiaba solo lo reciente |
 | 91 | ¿Cambia el dibujo de arriba abajo igual en todas las caras? | **Sí**, pero parece cosa de la foto |
+| 92 | ¿Son los signos la letra legible del taller, tal cual, en espejo o del revés? | **No**, en ninguna postura |
+| 93 | ¿Tiene 22 signos el renglón del libro 16 que dice tener 22 letras? | **No se sabe**: salen 24, o hasta 28 |
 
 ## Lo siguiente
 
-1. Prueba 92: ver si los signos se reparten en dos clases que se alternan, como vocales y consonantes.
-2. Prueba 93: calcular cuántas palabras tendría que recordar quien inventara un texto así.
-3. Prueba 94: ver si el dibujo sigue cambiando entre láminas al descontar la luz de cada foto.
-4. Prueba 95: buscar una clave en que unos signos valgan por una letra y otros por dos.
-5. Prueba 96: comprobar lo que dice la cola del segundo signo de la derecha en cada lectura por separado.
+Cambio de enfoque: en vez de volver a medir la fila de signos, compararla con lo que el mismo taller dejó legible.
+
+1. Prueba 94: ver si los signos del sello del libro 18 son los del Libro Mudo.
+2. Prueba 95: buscar las fórmulas que el taller repite en árabe por su patrón de letras iguales y distintas, sin suponer ninguna clave.
+3. Prueba 96: comparar los signos con las escrituras de los sellos mágicos del taller.
 
 El diseño de cada una está en [`informe_libro_mudo.md`](informe_libro_mudo.md).
 
@@ -719,7 +721,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93
 ```
 
 `repetir` vuelve a ejecutar la prueba en una carpeta temporal y compara el resultado con la huella publicada. Las imágenes de esta página salen de

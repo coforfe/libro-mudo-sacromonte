@@ -1,0 +1,492 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+L5,1,1,97,SP,0,0,0,0,marca gruesa sobre la línea y otra debajo; marca redonda suelta más arriba
+L5,1,2,150,OT,0,0,0,1,trazo largo curvo sobre la línea que baja hasta tocarla y acaba en marca gruesa; puede ser raya del dibujo
+L5,1,3,236,OT,S,0,0,0,oblicua larga que cae a la derecha y cruza la línea
+L5,1,4,318,OT,S,0,1,1,sin cuerpo; trazo grueso colgado que baja a la derecha; marca corta suelta bajo la línea a su izquierda (punto dudoso)
+L5,1,5,361,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,1,6,402,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,1,7,470,OT,O,0,0,0,V colgada; el brazo izquierdo rebasa un poco la línea y sigue más abajo del vértice; brazo derecho grueso
+L5,1,8,551,LA,0,0,0,1,trazo alto inclinado sobre la línea que cae a la derecha hasta tocarla; raya fina desde la punta hacia la izquierda
+L5,1,9,603,OT,S,0,0,0,sin cuerpo; trazo colgado
+L5,1,10,629,OT,S,0,0,0,trazo corto colgado que rebasa un poco la línea
+L5,1,11,685,OT,O,0,0,1,sin cuerpo; oblicua larga colgada que baja a la derecha; al pie se junta con un trazo grueso corto que baja desde la derecha
+L5,1,12,862,OT,O,0,0,1,sin cuerpo; marca gruesa corta suelta muy por debajo de la línea; puede ser de otro renglón
+L5,1,13,910,OT,O,0,0,0,sin cuerpo; dos trazos colgados que se acercan abajo (como U); raya fina arriba entre ellos
+L5,1,14,982,OT,O,0,0,0,sin cuerpo; dos trazos colgados que se juntan abajo (como U estrecha)
+L5,1,15,1028,OT,S,0,0,0,trazo largo colgado que baja hacia la izquierda; rebasa un poco la línea
+L5,1,16,1068,OT,O,0,0,1,sin cuerpo; V colgada; el brazo izquierdo arranca junto al trazo anterior y sigue mucho más abajo del vértice; brazo derecho corto y grueso
+L5,1,17,1098,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja a la derecha
+L5,1,18,1138,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,1,19,1180,OT,S,0,0,1,sin cuerpo; oblicua larga y débil colgada que baja a la derecha
+L5,1,20,1245,OT,O,0,0,0,sin cuerpo; V estrecha colgada
+L5,1,21,1288,OT,O,1,0,1,sin cuerpo; forma pequeña colgada como ángulo abierto a la derecha o lazo; marca encima dudosa
+L5,1,22,1332,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,1,23,1367,OT,O,0,0,1,forma pequeña colgada como triángulo o lazo: trazo corto que cruza la línea; oblicua que baja a la izquierda y barra corta abajo
+L5,1,24,1428,OT,O,0,0,0,V colgada; el brazo derecho rebasa un poco la línea
+L5,1,25,1563,OT,S,0,0,0,oblicua larga que cae a la derecha y cruza la línea
+L5,1,26,1587,OT,S,0,0,0,sin cuerpo; trazo corto colgado
+L5,1,27,1638,OT,S,1,0,0,sin cuerpo; oblicua gruesa colgada que baja hacia la izquierda
+L5,1,28,1697,OT,S,0,1,1,sin cuerpo; oblicua colgada que baja a la derecha; marca corta debajo (punto dudoso)
+L5,1,29,1725,OT,S,0,0,0,sin cuerpo; trazo largo colgado que baja hacia la izquierda
+L5,1,30,1766,OT,S,0,0,1,sin cuerpo; oblicua larga colgada que baja a la derecha; trazo corto pegado a su derecha a media altura
+L5,1,31,1810,OT,O,0,0,1,sin cuerpo; V grande colgada; brazo derecho débil
+L5,1,32,1872,OT,O,0,0,0,sin cuerpo; V colgada con el brazo derecho grueso
+L5,1,33,1925,OT,O,0,0,1,sin cuerpo; forma colgada: trazo corto desde la línea del que salen una barra gruesa hacia la izquierda y una oblicua hacia la derecha
+L5,1,34,1972,OT,S,0,0,0,oblicua colgada que baja a la derecha; rebasa un poco la línea
+L5,1,35,2025,OT,O,0,1,1,sin cuerpo; barra gruesa inclinada bajo la línea con un trazo que baja de su extremo derecho; marca gruesa debajo (punto dudoso)
+L5,1,36,2100,OT,S,0,0,1,sin cuerpo; oblicua gruesa y larga colgada que baja hacia la izquierda; no toca la línea
+L5,2,1,56,OT,S,0,0,1,sin cuerpo; vertical corta colgada; junto al borde
+L5,2,2,103,OT,O,0,0,0,sin cuerpo; V colgada con un trazo dentro; brazo izquierdo débil
+L5,2,3,180,OT,O,0,0,1,sin cuerpo; V colgada con un rombo dentro; el brazo derecho sigue sobre la línea como la oblicua del signo siguiente
+L5,2,4,240,NN,D,0,0,0,la oblicua viene de debajo de la línea: es el brazo derecho de la V anterior
+L5,2,5,305,OT,B,0,1,0,sin cuerpo; vertical corta colgada con barra al pie a los dos lados; raya fina y punto hondo debajo a la derecha
+L5,2,6,356,OT,S,0,0,0,sin cuerpo; vertical corta colgada
+L5,2,7,381,OT,D,0,0,0,sin cuerpo; vertical larga colgada con oblicua corta que sube desde el pie a la derecha
+L5,2,8,441,CH,B,0,2,1,ángulo grande; del pie izquierdo baja una vertical corta con barra a los dos lados; el brazo derecho sigue bajo la línea y es el brazo izquierdo de la V siguiente; puntos dudosos
+L5,2,9,510,OT,O,0,0,1,sin cuerpo; V colgada con un rombo dentro; el brazo izquierdo viene del ángulo anterior y el derecho rebasa un poco la línea
+L5,2,10,567,OT,S,0,1,1,sin cuerpo claro; trazo corto que cae a la derecha desde la punta del brazo derecho de la V anterior y cruza la línea; punto dudoso
+L5,2,11,646,LD,O,1,1,1,el trazo no toca la punta y llega hasta la línea; la vertical baja y tiene barra al pie hacia la izquierda; trazo corto suelto encima (punto dudoso)
+L5,2,12,716,NN,D,0,0,0,
+L5,2,13,790,OT,D,0,0,0,sin cuerpo; vertical larga colgada con oblicua corta que sube desde el pie a la derecha
+L5,2,14,827,OT,S,1,0,1,sin cuerpo; vertical corta colgada; muy gastado; restos de trazos a su izquierda
+L5,2,15,870,OT,O,0,1,1,sin cuerpo; caja colgada; muy gastada
+L5,2,16,946,OT,O,0,1,1,sin cuerpo; caja colgada; del centro de la barra de abajo baja un trazo corto grueso; muy gastada
+L5,2,17,994,OT,D,0,0,0,sin cuerpo; vertical larga colgada con oblicua corta que sube desde el pie a la derecha
+L5,2,18,1035,OT,O,0,0,0,sin cuerpo; V colgada con barra debajo que asoma por la derecha
+L5,2,19,1066,LI,S,0,0,1,trazo largo curvo que sale de la punta hacia la izquierda y sube; la vertical baja mucho
+L5,2,20,1130,OT,O,0,2,0,sin cuerpo; caja colgada; la barra de abajo asoma por los dos lados; puntos dudosos
+L5,2,21,1200,OT,O,0,1,1,sin cuerpo; V colgada con punto dentro y barra curva debajo que asoma por la derecha
+L5,2,22,1268,OT,O,0,0,0,sin cuerpo; dos verticales largas colgadas sobre una barra ancha abajo que asoma por los dos lados
+L5,2,23,1310,OT,S,1,0,1,sin cuerpo; vertical corta colgada con ganchito al pie hacia la izquierda; punto dudoso
+L5,2,24,1340,LI,S,0,0,1,trazo largo curvo que sale de la punta hacia la izquierda y sube; la vertical baja mucho
+L5,2,25,1432,OT,O,0,4,1,sin cuerpo; caja ancha colgada con vertical en medio que baja más que la barra; lado izquierdo corto; el lado derecho rebasa un poco la línea; puntos dudosos
+L5,2,26,1482,OT,0,0,0,0,oblicua sobre la línea que cae a la derecha hasta tocar la línea
+L5,2,27,1556,NN,D,0,0,1,la oblicua es corta y no toca la punta ni la línea; raya fina sobre la punta
+L5,2,28,1636,LD,S,0,0,1,el trazo arranca más arriba que la vertical y llega casi hasta la línea; la vertical es corta
+L5,2,29,1683,OT,P,0,0,0,sin cuerpo; vertical colgada con barra gruesa al pie hacia la derecha
+L5,2,30,1730,OT,O,0,0,0,caja colgada; los lados rebasan un poco la línea; dentro un trazo corto que cruza la línea
+L5,2,31,1815,OT,O,0,0,0,sin cuerpo; V colgada con barra gruesa debajo que asoma por la derecha
+L5,2,32,1878,OT,O,0,0,1,sin cuerpo; caja colgada con el lado izquierdo oblicuo y la barra de abajo inclinada
+L5,2,33,1946,OT,S,1,0,0,sin cuerpo; vertical corta colgada
+L5,2,34,1970,LI,O,0,0,1,trazo grueso curvo a la izquierda en la punta; la vertical baja mucho y al pie tiene barra hacia la izquierda de la que suben dos trazos cortos
+L5,2,35,2055,CH,D,0,0,1,ángulo con la punta arriba; el brazo derecho baja bajo la línea y del pie sube una oblicua a la derecha; podría ser NN
+L5,2,36,2155,OT,O,0,0,0,sin cuerpo; V grande colgada con un trazo dentro
+L5,2,37,2190,LI,S,0,0,1,trazo largo curvo que sale de la punta hacia la izquierda; la vertical baja mucho
+L5,2,38,2254,LD,S,0,0,1,el trazo sale por debajo de la punta y llega hasta la línea; ganchito a la izquierda en la punta; la vertical baja poco
+L5,2,39,2282,LI,O,0,2,1,trazo casi horizontal a la izquierda en la punta; la vertical baja y es el lado izquierdo de una caja colgada cuya barra no llega al lado derecho
+L5,2,40,2394,OT,0,0,0,1,oblicua fina sobre la línea que cae a la derecha y casi toca la línea; puede ser raya
+L5,2,41,2444,D1,S,0,0,1,vertical que sube poco sobre la línea y baja mucho; junto al borde; raya fina desde la punta hacia la izquierda
+L5,3,1,28,LA,S,0,0,1,vertical fina que cruza la línea
+L5,3,2,92,OT,S,0,1,0,sin cuerpo; vertical corta colgada
+L5,3,3,172,OT,O,0,0,1,sin cuerpo; vertical larga colgada; una oblicua baja desde la línea a la izquierda hasta media altura de la vertical
+L5,3,4,212,OT,B,0,0,1,sin cuerpo; vertical corta colgada y barra debajo a los dos lados
+L5,3,5,252,OT,O,0,1,1,sin cuerpo; vertical colgada a la derecha con barra al pie hacia la izquierda; del extremo izquierdo de la barra baja otra vertical; punto dudoso
+L5,3,6,293,OT,S,0,0,1,sin cuerpo; vertical larga colgada con ganchito al pie hacia la izquierda
+L5,3,7,360,OT,O,0,0,0,sin cuerpo; caja colgada; el lado izquierdo es corto y no llega a la barra
+L5,3,8,430,OT,P,0,2,0,sin cuerpo; vertical colgada con barra al pie hacia la derecha que asoma un poco por la izquierda; puntos dudosos
+L5,3,9,506,LD,S,0,1,0,el trazo de la punta llega casi hasta la línea; la vertical baja bajo la línea; punto dudoso
+L5,3,10,572,LA,B,0,0,1,vertical que cruza la línea y acaba en barra a los dos lados; menos alta que la vecina
+L5,3,11,638,OT,O,0,0,1,sin cuerpo; bajo la línea barra con dos patas hacia abajo; unida a la línea por una vertical corta y por una oblicua que baja desde la izquierda
+L5,3,12,702,NN,D,0,0,0,
+L5,3,13,773,LA,D,0,0,1,oblicua corta al pie; raya fina desde la punta hacia la derecha que parece borde de mancha
+L5,3,14,850,OT,O,0,0,0,sin cuerpo; triángulo colgado con la punta en la línea y la barra abajo; lado izquierdo corto
+L5,3,15,870,OT,0,0,0,0,oblicua sobre la línea que cae a la derecha hasta tocar la línea
+L5,3,16,935,OT,I,0,0,1,sin cuerpo; vertical larga colgada; dos oblicuas llegan desde la izquierda: una desde la línea hasta media altura y otra hasta el pie; marca corta sobre la línea
+L5,3,17,1000,OT,O,1,0,0,sin cuerpo; caja colgada; el lado derecho baja mucho más que la barra
+L5,3,18,1040,OT,D,0,0,0,sin cuerpo; vertical larga colgada con oblicua corta que sube desde el pie a la derecha
+L5,3,19,1123,LD,O,1,0,1,el trazo sale un poco por debajo de la punta y llega hasta la línea; la vertical baja y es el lado derecho de un triángulo colgado con la barra abajo; lado izquierdo débil
+L5,3,20,1191,NN,D,0,0,0,la oblicua no llega a tocar la punta; la oblicua de abajo cruza la línea
+L5,3,21,1285,OT,O,0,0,1,sin cuerpo; vertical larga colgada; una oblicua baja desde la línea a la izquierda hasta media altura; a la derecha caja pequeña a media profundidad
+L5,3,22,1362,OT,O,1,0,0,sin cuerpo; caja colgada; el lado derecho baja mucho más que la barra; la barra de abajo asoma por la izquierda
+L5,3,23,1421,LD,S,0,1,1,el trazo de la punta arranca más arriba que la vertical y llega casi hasta la línea; la vertical es corta
+L5,3,24,1483,OT,O,0,1,0,sin cuerpo; triángulo colgado con la punta en la línea y la barra abajo
+L5,3,25,1499,OT,0,0,0,0,oblicua sobre la línea que cae a la derecha hasta tocar la línea
+L5,3,26,1558,OT,I,0,0,1,sin cuerpo; vertical larga colgada; dos oblicuas llegan desde la izquierda: una desde la línea hasta media altura y otra hasta el pie
+L5,3,27,1618,OT,O,0,0,1,caja colgada; el lado izquierdo rebasa la línea y no llega a la barra de abajo; la barra asoma por la izquierda
+L5,3,28,1663,OT,S,0,1,0,sin cuerpo; vertical corta colgada
+L5,3,29,1719,OT,O,0,1,1,sin cuerpo; caja colgada con la barra de abajo débil; del centro de la barra baja un trazo corto grueso
+L5,3,30,1778,OT,O,0,0,1,sin cuerpo; vertical corta colgada con una V debajo de su pie
+L5,3,31,1835,OT,O,0,0,0,sin cuerpo; bajo la línea barra con dos patas hacia abajo; unida a la línea por un trazo corto curvo que no llega a la barra
+L5,3,32,1883,OT,S,1,0,0,sin cuerpo; vertical colgada; punto dudoso
+L5,3,33,1930,OT,S,0,1,1,sin cuerpo; vertical corta fina colgada que no toca la línea
+L5,3,34,1993,OT,P,0,0,0,sin cuerpo; vertical colgada con barra al pie hacia la derecha; bultos grises encima y debajo que no se cuentan
+L5,3,35,2044,LA,S,0,0,0,la vertical baja mucho bajo la línea
+L5,3,36,2071,OT,S,0,1,0,sin cuerpo; vertical corta colgada
+L5,3,37,2127,OT,O,0,1,0,sin cuerpo; caja colgada con la barra de abajo fina; del centro de la barra baja un trazo corto grueso
+L5,3,38,2180,LA,O,0,0,0,V; la vertical queda suelta sobre la V y no llega a la línea
+L5,3,39,2232,OT,O,0,0,0,sin cuerpo; V colgada con barra corta gruesa debajo a la derecha
+L5,3,40,2322,XX,0,0,0,1,junto al borde: trazo vertical débil al final de la línea; raya fina debajo y raya gruesa curva arriba; puede ser daño del borde
+L5,4,1,48,PI,0,0,0,1,el recorte muestra dos líneas de escritura y se transcribe la de arriba (su línea incisa queda más cerca del centro); barra con dos patas cortas
+L5,4,2,81,PI,0,0,0,1,caja inclinada; las patas no llegan a la línea
+L5,4,3,113,GR,0,0,0,1,la pata rebasa un poco la línea
+L5,4,4,149,PI,0,0,0,1,barra inclinada; pata izquierda larga y pata derecha en el extremo
+L5,4,5,171,D1,0,1,0,1,punto grueso
+L5,4,6,190,D1,0,0,0,1,vertical corta que rebasa la línea; de media altura sale una barra hacia el signo siguiente
+L5,4,7,213,CH,0,0,0,1,ángulo sobre una barra a media altura; no llega a la línea
+L5,4,8,235,D1,0,0,0,1,vertical corta al final de la barra
+L5,4,9,263,TE,0,0,0,1,segunda barra corta a media altura hacia la izquierda
+L5,4,10,290,OT,P,0,0,1,trazo curvo que sube a la derecha con arco arriba a la derecha; bajo la línea vertical con pie a la derecha
+L5,4,11,313,LA,0,0,0,1,barra encima
+L5,4,12,330,OT,0,0,0,1,vertical corta que cuelga de la barra de arriba con arco a la derecha
+L5,4,13,363,TE,0,0,2,1,barra fina con vertical bajo el centro
+L5,4,14,400,OT,O,0,0,1,zigzag de tres trazos que cruza la línea; acaba en barra bajo la línea
+L5,4,15,436,OT,0,0,0,1,forma pequeña: vertical corta alta; barra a media altura y pata a la derecha
+L5,4,16,460,LK,0,0,0,1,el trazo de media altura hace ángulo y vuelve a la vertical
+L5,4,17,490,LD,S,0,0,1,trazo alto algo curvo que baja bajo la línea
+L5,4,18,508,OT,P,0,0,1,vertical con barras cortas a la derecha arriba y en medio; baja y acaba en pie a la derecha
+L5,4,19,533,CH,0,0,0,1,ángulo pequeño
+L5,4,20,548,CH,0,0,0,1,ángulo alto; las patas no llegan a la línea
+L5,4,21,561,OT,0,0,0,1,círculo o lazo pequeño
+L5,4,22,588,LD,S,1,0,1,trazo corto a la derecha en la punta; la vertical baja bajo la línea; marca curva suelta encima a la izquierda
+L5,4,23,622,OT,0,0,0,1,gancho corto y trazo que sube a la derecha más alto; unidos abajo
+L5,4,24,645,SL,S,0,0,1,oblicua que cruza la línea y acaba en gancho abajo
+L5,4,25,672,CH,0,0,0,1,ángulo alto
+L5,4,26,697,LA,O,0,0,1,gancho corto en la punta; bajo la línea gira a la izquierda y acaba en ángulo
+L5,4,27,711,D1,0,1,0,1,
+L5,4,28,738,OT,0,1,0,1,dos arcos pequeños seguidos
+L5,4,29,768,XX,0,0,0,1,trazos cruzados poco claros que cruzan la línea
+L5,4,30,785,OT,0,0,0,1,dos arcos pequeños
+L5,4,31,808,LK,0,0,0,1,trazo alto inclinado con barra a la derecha en la punta y arco a media altura
+L5,4,32,835,D1,0,0,0,1,trazo corto con ganchito
+L5,4,33,843,D1,0,0,0,1,trazo corto con ganchito
+L5,4,34,851,D1,0,0,0,1,trazo corto con ganchito
+L5,4,35,863,D1,0,0,0,1,trazo corto
+L5,4,36,880,LA,0,0,0,0,
+L5,4,37,891,LA,0,0,0,0,
+L5,4,38,920,OT,O,0,0,1,trazos ondulados sobre la línea; bajo la línea caja abierta por arriba; barra larga a ras de la línea desde el signo anterior
+L5,4,39,945,OT,0,0,0,1,forma pequeña como n: dos patas cortas unidas arriba con ganchito encima
+L5,4,40,962,LA,0,0,0,0,lazo en la punta
+L5,4,41,980,LA,0,0,0,0,ganchito en la punta
+L5,4,42,995,D1,O,0,0,1,ganchito a la derecha en la punta; bajo la línea lazo y barra sueltos
+L5,4,43,1040,SL,0,0,0,1,oblicua larga con gancho en la punta
+L5,4,44,1050,OT,0,0,0,1,aspa pequeña
+L5,4,45,1068,OT,0,0,0,1,arco pequeño abierto por arriba
+L5,4,46,1088,OT,0,0,0,1,arco abierto por abajo
+L5,4,47,1117,OT,0,0,0,1,arco pequeño abierto a la derecha
+L5,5,1,18,XX,0,0,0,1,trazos gruesos junto al borde que cruzan la línea; quizá caja colgada
+L5,5,2,80,D1,S,1,0,1,vertical corta que cruza la línea; marca gruesa grande arriba a la izquierda (punto dudoso)
+L5,5,3,108,SL,S,0,0,1,oblicua corta que cruza la línea; junto al borde del agujero
+L5,5,4,171,OT,O,0,0,0,sin cuerpo; caja colgada; el lado derecho rebasa un poco la línea
+L5,5,5,250,OT,O,0,0,0,V colgada con un trazo dentro; el brazo derecho y el trazo de dentro rebasan un poco la línea
+L5,5,6,309,LA,S,0,0,1,de la punta sale una raya fina que sube hacia la izquierda; la vertical baja mucho bajo la línea
+L5,5,7,365,D1,B,2,0,0,vertical corta que cruza la línea y acaba en barra a los dos lados
+L5,5,8,433,OT,O,1,1,0,sin cuerpo; vertical colgada a la derecha con barra al pie hacia la izquierda; punto grueso sobre la línea
+L5,5,9,509,OT,O,0,0,0,sin cuerpo; caja colgada; la barra de abajo asoma por la izquierda
+L5,5,10,558,OT,D,0,0,0,sin cuerpo; vertical larga colgada con oblicua que sube desde el pie a la derecha
+L5,5,11,600,OT,P,0,0,0,oblicua que cae a la derecha y cruza la línea; acaba en barra hacia la derecha
+L5,5,12,695,OT,O,1,0,1,sin cuerpo; triángulo colgado con la punta en la línea y la barra abajo; lado izquierdo débil; marca honda encima (punto dudoso)
+L5,5,13,745,LA,S,0,0,1,de la punta sale una raya fina que sube hacia la izquierda; la vertical baja mucho bajo la línea
+L5,5,14,775,OT,D,0,0,0,sin cuerpo; vertical colgada con oblicua que sube desde el pie a la derecha
+L5,5,15,800,NN,D,0,0,0,la oblicua de abajo no toca el pie
+L5,5,16,862,LI,S,0,0,1,trazo corto a la izquierda en la punta y raya fina que sube hacia la izquierda; la vertical baja mucho
+L5,5,17,896,D1,P,0,2,0,vertical corta que cruza la línea; barra al pie hacia la derecha que asoma un poco por la izquierda
+L5,5,18,950,LI,S,0,0,0,trazo casi horizontal a la izquierda en la punta que sigue como raya fina hacia arriba; la vertical baja mucho
+L5,5,19,1003,OT,O,0,0,0,caja colgada; el lado izquierdo rebasa un poco la línea
+L5,5,20,1066,LD,S,0,0,1,el trazo de la punta arranca más arriba que la vertical y llega hasta la línea
+L5,5,21,1193,LD,O,0,1,0,el trazo de la punta llega hasta la línea; la vertical baja y es el lado derecho de una caja ancha colgada; el lado izquierdo de la caja sigue bajo la barra
+L5,5,22,1234,OT,D,0,0,0,sin cuerpo; vertical larga colgada con oblicua que sube desde el pie a la derecha; de media altura sale la barra del signo siguiente
+L5,5,23,1272,OT,O,1,0,1,sin cuerpo; triángulo colgado con la punta en la línea y la barra abajo; la barra llega a la vertical de su izquierda
+L5,5,24,1320,LA,O,0,0,0,V; la vertical queda suelta sobre la V y no llega a la línea
+L5,5,25,1382,OT,O,0,1,0,sin cuerpo; caja colgada; el lado izquierdo baja más que la barra
+L5,5,26,1444,OT,P,0,2,0,sin cuerpo; vertical colgada con barra al pie hacia la derecha
+L5,5,27,1510,OT,B,2,0,0,sin cuerpo; vertical colgada con barra al pie a los dos lados
+L5,5,28,1583,OT,P,0,1,1,sin cuerpo; vertical larga colgada con barra hacia la derecha a media profundidad; marca vertical suelta abajo a la izquierda
+L5,5,29,1675,LI,O,0,2,0,trazo curvo a la izquierda en la punta; la vertical baja y es el lado derecho de una caja colgada
+L5,5,30,1740,OT,O,0,1,0,sin cuerpo; triángulo colgado con la punta en la línea y la barra abajo
+L5,5,31,1787,LA,O,1,2,0,la vertical baja y es el lado izquierdo de una caja ancha colgada sin lado derecho; dentro otra vertical corta que rebasa la línea; un punto dudoso abajo
+L5,5,32,1900,DT,O,0,1,1,barra de arriba partida: curva a la izquierda y recta a la derecha; no toca las verticales; las dos verticales bajan hasta una barra bajo la línea
+L5,5,33,1992,OT,O,0,0,0,caja colgada; los lados rebasan un poco la línea y no llegan a la barra de abajo
+L5,5,34,2045,LI,S,0,0,1,trazo grueso en la punta que sube hacia la izquierda; la vertical baja mucho
+L5,5,35,2105,OT,O,0,0,1,sin cuerpo; V grande colgada: brazo izquierdo fino y débil; brazo derecho grueso que rebasa un poco la línea
+L5,5,36,2149,TE,S,0,0,1,barra corta gruesa sobre la punta de una vertical alta que baja mucho bajo la línea
+L5,5,37,2195,LD,S,0,0,1,el trazo arranca en una marca honda sobre la punta y llega casi hasta la línea
+L5,5,38,2235,LI,S,0,0,1,trazo corto grueso suelto arriba a la izquierda de la punta; la vertical baja mucho
+L5,5,39,2300,OT,O,0,1,0,sin cuerpo; V colgada: brazo izquierdo vertical y brazo derecho grueso oblicuo; un trazo fino los une por arriba; punto dentro
+L5,5,40,2362,TE,S,0,0,1,barra corta curva sobre la punta de una vertical alta que baja mucho bajo la línea
+L5,5,41,2401,OT,O,0,0,0,caja colgada baja; los dos lados rebasan la línea
+L5,5,42,2468,LD,S,0,2,1,el trazo arranca más arriba que la punta; la vertical baja poco; marcas gruesas debajo
+L5,5,43,2507,OT,S,0,0,1,oblicua sobre la línea que cae a la derecha; debajo vertical larga colgada con gancho al pie; barra corta a la derecha a la altura de la línea; junto al borde
+L5,6,1,58,SP,0,0,0,1,trazo corto grueso sobre la línea y otro suelto debajo algo a la derecha
+L5,6,2,105,OT,S,0,0,0,trazo alto inclinado que cruza la línea; de junto a su punta sale una barra gruesa que sube hacia la izquierda
+L5,6,3,170,OT,S,0,0,0,sin cuerpo; oblicua corta colgada que baja a la derecha
+L5,6,4,218,OT,S,0,0,0,sin cuerpo; trazo colgado
+L5,6,5,252,OT,S,0,0,0,sin cuerpo; trazo colgado
+L5,6,6,320,OB,0,0,0,1,dos marcas gruesas sobre la línea (la derecha como barra) y trazo corto colgado debajo entre ellas
+L5,6,7,378,OT,S,0,0,1,oblicua larga y ondulada que cruza la línea desde poco más arriba y baja hasta el borde del recorte; arranca junto a la barra del signo anterior; puede ser grieta o raya del dibujo
+L5,6,8,408,OT,P,0,0,0,sin cuerpo; trazo colgado con pie largo y fino a la derecha
+L5,6,9,522,OT,S,0,0,1,sin cuerpo; trazo largo colgado y ondulado que baja a la derecha hasta el borde del recorte; puede ser grieta o raya del dibujo
+L5,6,10,545,LI,0,0,0,1,trazo alto inclinado; barra corta casi horizontal a la izquierda desde la punta
+L5,6,11,596,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja a la derecha
+L5,6,12,622,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja a la derecha
+L5,6,13,655,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja a la derecha
+L5,6,14,668,OT,0,0,0,1,caja pequeña abierta por arriba suelta sobre la línea con punto hondo a su derecha; queda dentro de un triángulo del dibujo
+L5,6,15,690,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja a la derecha
+L5,6,16,803,OT,O,0,1,0,sin cuerpo; V colgada; punto grueso junto a la línea a su derecha
+L5,6,17,868,OT,O,0,0,0,sin cuerpo; V colgada: el brazo izquierdo no llega a la línea y el derecho es vertical
+L5,6,18,916,OT,S,0,0,1,sin cuerpo; oblicua larga colgada que baja a la derecha hasta el borde del recorte
+L5,6,19,972,OT,O,0,0,0,sin cuerpo; V grande colgada; el brazo izquierdo sigue más abajo del vértice
+L5,6,20,1034,OT,O,0,0,1,sin cuerpo; ángulo colgado con la punta arriba: trazo corto a la izquierda y oblicua larga a la derecha
+L5,6,21,1085,OT,S,0,0,1,sin cuerpo; oblicua larga y ondulada colgada que baja a la derecha hasta el borde del recorte
+L5,6,22,1111,OT,S,0,0,1,sin cuerpo; oblicua larga y ondulada colgada que baja a la derecha hasta el borde del recorte
+L5,6,23,1195,OT,O,0,0,0,V colgada con un trazo corto dentro; el brazo derecho es largo y rebasa la línea
+L5,6,24,1270,OB,0,0,0,1,dos marcas cortas sobre la línea; debajo oblicua larga y débil que baja hasta el borde del recorte
+L5,6,25,1304,OT,O,0,0,1,sin cuerpo; V estrecha o lazo colgado
+L5,6,26,1345,OT,S,1,0,1,sin cuerpo; oblicua larga y recta colgada que llega al borde del recorte; puede ser raya del dibujo; punto hondo arriba a su derecha
+L5,6,27,1615,OT,S,0,0,0,sin cuerpo; oblicua gruesa colgada que baja a la derecha; encima trazos de otro grupo inclinado no transcritos
+L5,6,28,1641,OT,S,1,0,1,sin cuerpo; oblicua larga y recta colgada que llega al borde del recorte; punto hondo arriba a su derecha
+L5,6,29,1748,OT,S,0,0,1,sin cuerpo; oblicua larga y ancha colgada que llega al borde del recorte
+L5,6,30,1784,OT,S,0,0,1,oblicua larga colgada que llega al borde del recorte; rebasa un poco la línea por arriba
+L5,6,31,1863,OT,O,0,0,0,sin cuerpo; V colgada con el brazo derecho grueso
+L5,6,32,1926,OT,O,0,0,0,sin cuerpo; V colgada
+L5,6,33,1975,OT,S,1,0,0,sin cuerpo; trazo corto colgado
+L5,6,34,1987,OT,S,0,0,1,sin cuerpo; oblicua colgada que baja a la derecha; sobre la línea rastro débil de oblicua que cae hacia ella
+L5,6,35,2015,OT,S,1,0,1,sin cuerpo; oblicua larga y ancha colgada que llega al borde del recorte
+L5,6,36,2055,OT,S,0,0,1,sin cuerpo; oblicua larga y gruesa colgada que llega al borde del recorte
+L5,7,1,52,PI,0,1,0,1,caja débil; trazo oblicuo suelto arriba a la izquierda: punto dudoso
+L5,7,2,125,TE,0,0,2,0,la barra baja un escalón a la derecha de la pata
+L5,7,3,200,GR,S,2,0,1,pata hacia los tres cuartos de la barra; baja poco bajo la línea; un punto dudoso
+L5,7,4,258,NN,D,0,0,0,
+L5,7,5,367,BA,0,0,0,0,barra corta gruesa; pata izquierda corta y oblicua derecha
+L5,7,6,411,LI,0,0,0,1,trazo grueso oblicuo sobre la punta: sube a la derecha y cae a la izquierda
+L5,7,7,442,NN,D,0,0,0,
+L5,7,8,535,CR,0,3,0,0,trazo corto en el extremo derecho; uno de los puntos es alargado
+L5,7,9,590,LA,I,1,0,0,la oblicua sale del pie del signo anterior
+L5,7,10,640,NN,D,0,0,0,
+L5,7,11,735,BA,0,0,0,0,
+L5,7,12,793,PI,0,0,0,0,
+L5,7,13,862,NN,D,0,0,1,oblicua corta y débil; vertical corta
+L5,7,14,962,LA,I,1,0,1,vertical ondulada; la marca de arriba puede ser su punta: punto dudoso
+L5,7,15,1035,HD,S,0,0,1,barra corta gruesa a la derecha a dos tercios de altura; sin pata
+L5,7,16,1108,GR,0,2,0,1,barra débil; pata corta oblicua en el extremo derecho
+L5,7,17,1162,D1,I,1,0,0,
+L5,7,18,1205,PI,0,0,0,0,
+L5,7,19,1283,D1,I,0,0,0,
+L5,7,20,1316,D1,0,0,0,0,parte de arriba fina
+L5,7,21,1347,LA,S,0,0,0,de su pie sale una oblicua fina que baja a la derecha
+L5,7,22,1408,LA,I,0,0,1,bajo la línea sigue débil y curva
+L5,7,23,1479,OT,0,3,0,1,barra a media altura sin patas con trazo corto vertical encima; puede seguir en la barra del signo siguiente
+L5,7,24,1550,GR,0,1,0,0,
+L5,7,25,1623,PI,0,1,0,1,barra rota en medio y más baja a la derecha; marca en zigzag encima: punto dudoso
+L5,7,26,1706,TR,0,1,0,0,rastros débiles bajo la punta
+L5,7,27,1792,D1,I,0,0,0,la vertical baja mucho
+L5,7,28,1820,NN,D,0,0,0,
+L5,7,29,1907,D1,I,0,0,0,
+L5,7,30,1944,TE,0,0,0,1,puede estar unida a la vertical de su izquierda (sería PI)
+L5,7,31,2058,HI,0,1,0,1,barra ancha con dos patas (izquierda y centro) que llega a la vertical derecha; la vertical rebasa la barra; punto dudoso
+L5,7,32,2140,NN,D,0,0,0,
+L5,7,33,2248,TE,B,0,0,0,barra del pie algo oblicua
+L5,8,1,32,OT,0,0,0,1,oblicua suelta débil que baja a la derecha; aquí no se ve la línea
+L5,8,2,99,OT,O,0,2,1,barra abajo con vertical corta que sube cerca de su extremo derecho; aquí no se ve la línea
+L5,8,3,182,OT,O,0,2,0,sin cuerpo; vertical colgada que acaba en barra curva hacia la izquierda; un punto dudoso
+L5,8,4,250,OT,O,0,0,0,sin cuerpo; bajo la línea barra inclinada con dos patas hacia abajo; unida a la línea por una vertical corta a su derecha
+L5,8,5,312,OT,O,0,0,0,sin cuerpo; V estrecha colgada
+L5,8,6,380,XX,0,0,0,1,trazos débiles sobre la línea (oblicuas que caen a la derecha) y mancha oscura
+L5,8,7,445,LA,P,0,0,1,vertical que cruza la línea; pie largo a la derecha; mancha oscura a la izquierda de la punta
+L5,8,8,540,OT,O,0,0,1,sin cuerpo; V grande colgada con una v pequeña y una oblicua dentro
+L5,8,9,626,OT,O,0,1,0,sin cuerpo; caja colgada con la barra de abajo gruesa
+L5,8,10,672,OT,I,1,0,0,sin cuerpo; vertical larga colgada; una oblicua llega a su pie desde la izquierda
+L5,8,11,730,OT,O,1,0,0,sin cuerpo; caja colgada cuyo lado izquierdo baja mucho más que la barra
+L5,8,12,810,LD,S,0,0,1,trazo horizontal doble a la derecha en la punta; la vertical baja mucho bajo la línea
+L5,8,13,875,OT,O,1,0,0,sin cuerpo; caja colgada; punto dudoso
+L5,8,14,977,LA,I,0,0,0,vertical de doble borde
+L5,8,15,1010,OT,0,0,0,0,oblicua sobre la línea que cae a la derecha hasta tocar la línea
+L5,8,16,1118,OT,O,0,0,1,caja colgada; su lado izquierdo sube sobre la línea como vertical débil
+L5,8,17,1213,OT,O,0,0,0,sin cuerpo; V grande colgada con una v más pequeña dentro
+L5,8,18,1316,OT,O,0,0,1,sin cuerpo claro; V colgada; barra gruesa debajo a la derecha; trazos débiles sobre la línea
+L5,8,19,1375,LD,S,0,0,1,trazo horizontal a la derecha en la punta; la vertical baja mucho bajo la línea
+L5,8,20,1450,LI,O,0,3,1,el trazo de la izquierda no toca la punta; la vertical baja y es el lado izquierdo de una caja ancha colgada con vertical en medio
+L5,8,21,1622,LD,S,0,0,1,trazo curvo que sube a la derecha desde la punta; la vertical baja mucho bajo la línea
+L5,8,22,1668,OT,O,0,0,1,sin cuerpo; caja colgada con trazos dentro
+L5,8,23,1733,NN,O,0,0,0,la vertical baja y es el lado izquierdo de una caja colgada
+L5,8,24,1843,OT,I,0,0,0,sin cuerpo; vertical larga colgada; una oblicua llega a su pie desde la izquierda
+L5,8,25,1907,OT,O,0,2,0,sin cuerpo; caja colgada
+L5,8,26,1985,OT,O,0,2,1,sin cuerpo; caja colgada con el lado derecho curvo; puntos dudosos
+L5,8,27,2085,OT,B,0,0,1,sin cuerpo; vertical colgada con barra al pie a los dos lados
+L5,8,28,2162,OT,B,0,0,1,sin cuerpo; vertical corta colgada y barra debajo separada
+L5,8,29,2225,XX,0,0,0,1,trazos cortos y oblicua débil; aquí no se ve la línea
+L5,8,30,2270,OT,0,0,0,1,oblicua larga que sube a la derecha con forma de hoja encima; raya corta más arriba; aquí no se ve la línea
+L5,9,1,163,OT,0,0,1,0,oblicua gruesa curva sobre la línea que cae a la derecha hasta la línea
+L5,9,2,262,OT,0,0,0,0,V grande con la punta en la línea: brazo izquierdo fino y brazo derecho grueso
+L5,9,3,303,SL,0,0,0,0,oblicua larga
+L5,9,4,390,OT,O,0,0,1,lazo o caja pequeña sobre la línea con marca dentro; bajo la línea oblicua fina que baja a la derecha
+L5,9,5,441,SL,0,0,0,0,oblicua corta
+L5,9,6,489,SL,0,0,0,0,oblicua media
+L5,9,7,565,OT,0,0,0,1,V con la punta en la línea: brazo izquierdo fino y doble; brazo derecho grueso
+L5,9,8,607,SL,0,2,0,0,oblicua corta
+L5,9,9,655,SL,0,0,0,1,oblicua muy larga y fina que llega al borde de arriba del recorte
+L5,9,10,682,SL,O,0,0,1,oblicua media junto a rayas del dibujo; bajo la línea baja hacia la izquierda y acaba en lazo
+L5,9,11,737,CH,0,0,0,0,brazo izquierdo grueso
+L5,9,12,812,CH,0,0,0,1,brazo izquierdo débil
+L5,9,13,845,TE,0,0,0,1,barra gruesa arriba; pata oblicua separada de la barra
+L5,9,14,906,SL,0,0,0,0,oblicua corta fina
+L5,9,15,950,OT,0,0,0,0,V con la punta en la línea: brazo izquierdo fino y brazo derecho grueso
+L5,9,16,987,SL,0,0,0,0,oblicua larga
+L5,9,17,1045,OT,O,0,0,0,como y: dos oblicuas que se juntan sobre la línea; la derecha sigue bajo la línea hacia la izquierda y acaba en gancho grueso
+L5,9,18,1128,SL,I,0,0,1,oblicua corta; bajo la línea una oblicua fina llega hacia su pie desde la izquierda
+L5,9,19,1160,SL,0,0,0,0,oblicua corta
+L5,9,20,1195,SL,0,1,0,0,oblicua corta; punto grueso alargado
+L5,9,21,1233,SL,0,0,1,0,oblicua corta; marca gruesa abajo
+L5,9,22,1271,SL,0,0,0,0,oblicua larga
+L5,9,23,1302,SL,0,1,0,0,oblicua larga
+L5,9,24,1345,OT,O,0,0,0,zigzag como 3 o z: trazo grueso arriba; oblicuas alternas; cruza la línea y baja hacia la izquierda
+L5,9,25,1398,CH,0,0,0,0,barra encima (gruesa y larga)
+L5,9,26,1480,SL,I,0,0,1,oblicua muy larga y fina que cruza la línea; otra oblicua llega a su pie desde la izquierda; debajo rasgo curvo grueso
+L5,9,27,1515,SL,0,0,0,1,oblicua corta débil
+L5,9,28,1586,SL,0,0,1,0,oblicua corta; gancho a la derecha en la punta
+L5,9,29,1636,SL,0,0,0,0,oblicua media
+L5,9,30,1670,SL,0,0,0,0,oblicua media
+L5,9,31,1720,SL,0,0,0,0,oblicua media; gancho a la derecha en la punta que llega al trazo siguiente
+L5,9,32,1760,SL,0,0,0,0,oblicua larga
+L5,9,33,1796,SL,S,0,0,1,oblicua larga; sigue débil bajo la línea
+L5,9,34,1838,SL,0,0,0,0,oblicua media; ganchito en la punta
+L5,9,35,1876,SL,O,0,0,1,oblicua media; bajo la línea trazo débil suelto que baja a su derecha
+L5,9,36,1982,SL,S,0,0,0,oblicua que cruza la línea y baja; punto grueso en la punta
+L5,9,37,2043,CH,0,1,0,0,ángulo grande cerrado abajo por la línea; punto junto a la punta dudoso
+L5,9,38,2130,CH,0,0,0,1,ángulo débil junto al borde
+L5,10,1,166,OT,O,0,0,1,oblicua larga sobre la línea que cae a la derecha hasta la línea; otra paralela bajo la línea más a la izquierda; pueden ser rayas del dibujo
+L5,10,2,228,OT,S,0,0,1,sin cuerpo; trazo largo débil colgado que baja hacia la izquierda; otro débil a su derecha
+L5,10,3,316,OT,S,0,0,0,sin cuerpo; trazo colgado que baja hacia la izquierda
+L5,10,4,342,OT,O,0,0,0,sin cuerpo; dos trazos gruesos cortos apilados bajo la línea (como s)
+L5,10,5,407,OT,O,1,0,1,sin cuerpo; dos trazos gruesos cortos apilados bajo la línea (como s); raya vertical débil que cruza la línea a su izquierda; marca ondulada encima dudosa
+L5,10,6,520,OT,O,1,0,1,sin cuerpo; forma débil colgada como aspa o ángulo; marca gruesa encima a la derecha dudosa
+L5,10,7,692,XX,O,0,0,1,trazos gruesos bajo la línea junto a las rayas del dibujo
+L5,10,8,765,OT,O,0,0,1,sin cuerpo; trazos gruesos cortos apilados bajo la línea
+L5,10,9,797,OT,S,0,0,0,sin cuerpo; trazo corto colgado
+L5,10,10,841,OT,S,0,0,0,sin cuerpo; trazo largo colgado que baja hacia la izquierda
+L5,10,11,880,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja hacia la izquierda
+L5,10,12,908,OT,O,0,0,1,sin cuerpo; trazo colgado con gancho o lazo abajo
+L5,10,13,935,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja hacia la izquierda
+L5,10,14,962,OT,S,0,0,0,sin cuerpo; oblicua gruesa colgada que baja hacia la izquierda
+L5,10,15,998,OT,S,0,0,1,sin cuerpo; trazo débil colgado que baja a la derecha
+L5,10,16,1027,OT,S,0,0,1,sin cuerpo claro; trazo débil colgado casi vertical
+L5,10,17,1107,OT,O,0,0,0,V colgada; el brazo derecho rebasa la línea
+L5,10,18,1147,CH,0,0,0,1,ángulo débil sobre la línea
+L5,10,19,1164,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja hacia la izquierda
+L5,10,20,1235,OT,O,0,0,0,sin cuerpo; trazo colgado con dos trazos gruesos cortos apilados a su derecha
+L5,10,21,1297,OT,O,0,0,0,V colgada; el brazo izquierdo rebasa un poco la línea
+L5,10,22,1348,OT,O,0,0,0,V colgada; el brazo izquierdo rebasa un poco la línea
+L5,10,23,1532,OT,S,0,0,1,sin cuerpo; trazo débil colgado que baja hacia la izquierda
+L5,10,24,1570,OT,S,0,0,0,sin cuerpo; trazo largo colgado que baja hacia la izquierda
+L5,10,25,1600,OT,S,0,0,0,sin cuerpo; trazo largo colgado que baja hacia la izquierda
+L5,10,26,1650,SL,0,1,0,1,oblicua sobre la línea que sube a la derecha; marca curva junto a su punta
+L5,10,27,1676,SL,O,1,0,1,oblicua que cruza la línea; abajo gancho y rama que baja a la derecha; raya corta encima
+L5,10,28,1787,OT,O,0,0,1,oblicua larga curva sobre la línea que cae a la derecha hasta la línea; otra paralela bajo la línea más a la izquierda
+L5,10,29,1860,D1,O,1,0,1,vertical que cruza la línea; bajo la línea dos trazos gruesos cortos apilados a su derecha; raya corta encima
+L5,10,30,1903,OT,S,0,0,0,trazo largo colgado que baja hacia la izquierda; rebasa un poco la línea
+L5,10,31,1931,OT,S,0,0,0,sin cuerpo; trazo largo colgado que baja hacia la izquierda
+L5,10,32,1962,OT,O,0,0,1,sin cuerpo; dos trazos colgados que se cruzan (aspa)
+L5,10,33,2018,OT,O,1,0,0,sin cuerpo; trazos gruesos cortos apilados bajo la línea; raya corta encima
+L5,10,34,2077,OT,O,0,0,1,sin cuerpo claro; trazos débiles colgados como ángulo o N
+L5,10,35,2108,OT,S,0,0,1,sin cuerpo; trazo largo débil colgado; marcas gruesas sobre la línea a su derecha
+L5,11,1,110,OT,O,0,0,1,sin cuerpo; dos trazos cortos colgados unidos junto a la línea
+L5,11,2,148,OT,O,0,0,1,sin cuerpo; caja pequeña colgada
+L5,11,3,172,OT,S,0,0,0,oblicua larga que cae a la derecha y cruza la línea
+L5,11,4,250,OT,S,0,2,1,sin cuerpo; oblicua colgada que baja a la derecha; dos marcas gruesas hondas bajo la línea a su izquierda (puntos dudosos)
+L5,11,5,283,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,11,6,318,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,11,7,377,OT,O,0,0,0,sin cuerpo; V colgada; el brazo derecho es grueso y más largo
+L5,11,8,420,OT,0,1,1,1,oblicua fina sobre la línea que cae a la derecha hasta la línea; punto grueso junto a su punta; punto dudoso abajo
+L5,11,9,485,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,11,10,513,OT,S,0,1,0,sin cuerpo; oblicua colgada que baja hacia la izquierda
+L5,11,11,571,OT,S,0,0,0,sin cuerpo; oblicua colgada que baja hacia la izquierda
+L5,11,12,630,OT,S,0,0,1,sin cuerpo; oblicua larga colgada que baja a la derecha; doble arriba
+L5,11,13,828,OT,S,0,2,1,sin cuerpo; trazo corto colgado; puntos dudosos
+L5,11,14,845,OT,S,0,0,0,sin cuerpo claro; trazo colgado casi vertical que rebasa un poco la línea
+L5,11,15,875,OT,O,0,0,0,sin cuerpo; V estrecha colgada
+L5,11,16,908,OT,S,1,0,0,sin cuerpo; oblicua colgada que baja a la derecha
+L5,11,17,928,OT,S,1,0,0,sin cuerpo claro; trazo colgado que rebasa un poco la línea
+L5,11,18,1002,OT,S,0,1,1,sin cuerpo claro; trazo largo colgado y grueso; marca gruesa bajo la línea a su izquierda
+L5,11,19,1030,OT,S,0,0,1,sin cuerpo; trazo colgado
+L5,11,20,1050,OT,S,0,0,1,oblicua larga colgada que rebasa la línea por arriba
+L5,11,21,1072,OT,S,0,0,0,sin cuerpo; oblicua larga colgada que baja a la derecha
+L5,11,22,1165,OT,O,0,0,0,V colgada; el brazo derecho es grueso y rebasa la línea
+L5,11,23,1228,OT,O,0,0,1,sin cuerpo; dos trazos colgados que se juntan abajo
+L5,11,24,1263,OT,S,0,0,0,trazo largo colgado que rebasa la línea por arriba
+L5,11,25,1340,SL,S,0,0,1,oblicua gruesa ondulada que sube a la derecha; sigue bajo la línea hacia la izquierda
+L5,11,26,1385,OT,O,0,0,1,sin cuerpo; lazo o gancho colgado
+L5,11,27,1562,OT,S,0,0,0,sin cuerpo; oblicua corta colgada
+L5,11,28,1598,OT,S,0,0,0,sin cuerpo; trazo corto colgado
+L5,11,29,1618,OT,S,0,0,0,oblicua que cae a la derecha y cruza la línea
+L5,11,30,1670,OT,O,1,0,1,oblicua fina sobre la línea que cae a la derecha; punto grueso junto a su punta; bajo la línea trazo grueso que baja hacia la izquierda
+L5,11,31,1717,OT,S,0,0,0,sin cuerpo; oblicua gruesa colgada que baja hacia la izquierda
+L5,11,32,1763,OT,S,0,0,0,sin cuerpo; trazo colgado
+L5,11,33,1801,OT,S,0,0,0,sin cuerpo; trazo largo colgado
+L5,11,34,1832,OT,S,0,0,0,sin cuerpo; trazo largo colgado
+L5,11,35,1851,SL,0,0,0,1,oblicua gruesa y larga; arranca en la línea junto a los trazos colgados
+L5,11,36,1873,OT,S,0,0,0,sin cuerpo; trazo corto colgado
+L5,11,37,1910,OT,O,0,0,1,sin cuerpo; lazo pequeño colgado
+L5,11,38,1937,OT,S,0,0,0,sin cuerpo; trazo corto y grueso colgado
+L5,11,39,1976,OT,O,0,0,0,sin cuerpo; V colgada con el brazo derecho grueso
+L5,11,40,2037,OT,S,1,0,0,sin cuerpo; oblicua gruesa colgada que baja hacia la izquierda
+L5,11,41,2086,OT,O,0,1,1,sin cuerpo; lazo o caja pequeña colgada
+L5,11,42,2145,OT,S,0,0,1,sin cuerpo; trazo corto y grueso colgado junto al borde
+L5,12,1,100,SL,S,0,0,0,oblicua corta; sigue bajo la línea en curva
+L5,12,2,127,SL,0,0,0,0,oblicua corta
+L5,12,3,154,SL,0,0,0,0,oblicua corta
+L5,12,4,178,OT,0,0,0,1,oblicua corta con trazo corto que cae a la derecha desde media altura
+L5,12,5,220,OT,0,0,0,0,curva abierta a la derecha (como c)
+L5,12,6,253,SL,0,1,0,0,oblicua corta; marca larga oblicua encima
+L5,12,7,275,SL,0,1,0,0,oblicua corta; marca en cuña encima
+L5,12,8,305,SL,0,0,0,0,oblicua larga
+L5,12,9,337,SL,0,0,0,0,oblicua larga
+L5,12,10,385,SL,I,0,0,0,oblicua corta que cruza la línea; otra oblicua fina llega a su pie desde la izquierda
+L5,12,11,432,CH,0,0,0,0,el brazo izquierdo baja un poco de la línea
+L5,12,12,510,OT,O,0,0,1,oblicua gruesa suelta en alto que no llega a la línea; bajo la línea oblicua fina suelta que baja a la derecha
+L5,12,13,575,CH,0,0,0,0,ángulo grande cerrado abajo por la línea
+L5,12,14,636,SL,0,0,0,0,oblicua corta; baja un poco de la línea
+L5,12,15,677,SL,P,0,0,1,oblicua larga; cola curva separada del cuerpo; pie suelto hacia la derecha
+L5,12,16,865,CH,0,1,0,0,punta redondeada
+L5,12,17,935,CH,0,0,0,1,brazo izquierdo curvo y grueso (como a)
+L5,12,18,995,SL,O,0,0,1,oblicua larga débil; baja bajo la línea y acaba en pie hacia la izquierda
+L5,12,19,1045,SL,0,0,0,0,oblicua larga; ganchito en la punta
+L5,12,20,1093,SL,0,0,0,0,oblicua larga
+L5,12,21,1132,SL,O,0,0,1,oblicua larga; cola bajo la línea desplazada a la derecha; pie suelto hacia la izquierda
+L5,12,22,1202,CH,0,0,0,0,
+L5,12,23,1268,CH,0,0,0,1,brazo izquierdo curvo y grueso (como a)
+L5,12,24,1405,SL,S,0,0,0,oblicua que cruza la línea y baja mucho
+L5,12,25,1438,CH,0,0,0,0,el brazo derecho baja un poco de la línea
+L5,12,26,1698,SL,O,0,0,1,oblicua corta; baja hacia la izquierda bajo la línea; pie suelto hacia la izquierda
+L5,12,27,1745,SL,0,0,0,0,oblicua corta
+L5,12,28,1782,SL,0,0,0,0,oblicua corta
+L5,12,29,1857,SL,0,2,1,0,oblicua corta; segundo punto de arriba dudoso
+L5,12,30,1925,OK,0,0,0,1,oblicua larga con trazo que cae desde la punta y arco desde media altura hasta la línea
+L5,12,31,1993,SL,0,0,0,0,oblicua larga
+L5,12,32,2030,SL,O,0,0,0,oblicua larga; oblicua suelta que baja a la derecha desde el pie
+L5,12,33,2095,CH,0,0,0,0,brazo derecho largo
+L5,12,34,2175,OT,0,0,0,1,como Z inclinada: barra arriba; oblicua; barra abajo hacia la izquierda; rayas largas del dibujo a su derecha
+L5,13,1,60,OT,O,0,0,0,sin cuerpo sobre la línea; caja colgada bajo la línea
+L5,13,2,105,D1,S,0,0,1,vertical corta que cruza la línea y baja sin pie
+L5,13,3,118,OT,0,0,0,1,oblicua sobre la línea que cae a la derecha hasta tocar la línea; marca corta suelta a su izquierda
+L5,13,4,205,OT,O,0,0,1,sin cuerpo; barra abajo unida a la línea por tres verticales y una oblicua a cada lado
+L5,13,5,330,OT,O,0,0,0,sin cuerpo; caja colgada baja; la barra de abajo asoma por la izquierda
+L5,13,6,425,OT,O,0,0,0,sin cuerpo; V colgada; el brazo derecho rebasa un poco la línea
+L5,13,7,487,LA,O,0,0,1,vertical sobre la línea; debajo una oblicua suelta que baja hacia la izquierda
+L5,13,8,548,OT,O,0,1,0,sin cuerpo; triángulo colgado con la punta en la línea y la barra abajo; vertical corta pegada a su derecha; punto dudoso
+L5,13,9,599,LA,S,0,0,0,
+L5,13,10,662,OT,D,1,0,1,sin cuerpo; vertical colgada con oblicua que sube desde el pie a la derecha; punto dudoso
+L5,13,11,722,OT,O,0,0,0,sin cuerpo; caja colgada baja
+L5,13,12,765,LI,S,0,0,1,trazo corto horizontal a la izquierda en la punta; la vertical baja mucho bajo la línea
+L5,13,13,807,OT,S,0,1,0,sin cuerpo; vertical corta colgada
+L5,13,14,855,OT,P,0,2,0,sin cuerpo; vertical colgada con barra al pie hacia la derecha
+L5,13,15,908,LD,S,0,0,1,el trazo de la punta sube un poco antes de caer a la derecha
+L5,13,16,975,OT,O,0,0,1,caja colgada; el lado izquierdo rebasa un poco la línea y baja más que la barra; lado derecho débil
+L5,13,17,1037,LA,D,0,0,0,
+L5,13,18,1123,OT,O,0,0,0,oblicua larga que cae a la derecha y cruza la línea; otra oblicua corta sale bajo la línea hacia la izquierda
+L5,13,19,1188,OT,O,0,0,0,sin cuerpo; caja colgada; el lado izquierdo rebasa un poco la línea
+L5,13,20,1275,OT,O,0,0,0,N grande que cruza la línea: vertical alta a la izquierda y oblicua desde su punta hasta el pie de una vertical colgada a la derecha
+L5,13,21,1364,OT,B,2,0,0,sin cuerpo; vertical colgada con barra al pie a los dos lados
+L5,13,22,1408,SL,0,0,0,0,oblicua larga
+L5,13,23,1438,OT,D,0,0,1,sin cuerpo claro; vertical colgada con oblicua que sube desde el pie a la derecha
+L5,13,24,1490,LD,S,0,1,1,el trazo de la punta llega hasta la línea; punto dudoso
+L5,13,25,1547,OT,O,0,0,0,sin cuerpo; V colgada con barra corta debajo que asoma por la derecha
+L5,13,26,1612,NN,D,0,0,0,
+L5,13,27,1725,OT,O,0,0,1,sin cuerpo; caja colgada con oblicua que llega desde la izquierda a su esquina de abajo; dos verticales siguen bajo la barra de abajo
+L5,13,28,1810,OT,O,0,2,0,sin cuerpo; caja colgada; puntos dudosos
+L5,13,29,1884,OT,P,0,2,0,sin cuerpo; vertical colgada con barra al pie hacia la derecha
+L5,13,30,1920,LA,D,0,0,1,mancha junto a la punta
+L5,13,31,1992,NN,D,0,0,1,vertical doble
+L5,13,32,2086,OT,O,0,0,0,sin cuerpo; caja colgada baja
+L5,13,33,2127,OT,S,0,1,0,sin cuerpo; vertical corta colgada
+L5,13,34,2183,OT,P,0,0,1,sin cuerpo; vertical colgada con barra larga hacia la derecha a media profundidad; marca corta sobre la línea
+L5,13,35,2253,LD,S,0,2,1,el trazo de la punta llega hasta la línea; puntos dudosos
+L5,13,36,2292,LA,S,0,0,1,trazo largo inclinado junto al borde; puede ser raya del borde

@@ -1,0 +1,174 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+L10,1,1,75,XX,0,0,0,1,rastros muy tenues entre el borde y el agujero
+L10,1,2,298,LD,0,0,0,1,junto al agujero; gancho a la derecha en la punta
+L10,1,3,348,GR,0,0,1,1,diente curvo con gancho a la izquierda en la punta; marca en gancho debajo
+L10,1,4,425,GR,0,0,0,1,arco curvo: barra corta y pata a la derecha
+L10,1,5,457,D1,0,0,0,1,diente inclinado con punta curva
+L10,1,6,493,OT,0,0,0,1,lazo pequeño cerrado sobre la linea
+L10,1,7,550,CH,O,0,0,1,como lambda: oblicua izquierda fina nace a media altura y rebasa la linea por debajo
+L10,1,8,685,GR,O,0,0,1,barra curva con pata; bajo la linea vertical que baja a su izquierda y curva a la derecha con marca corta
+L10,1,9,735,LA,0,0,0,0,remate corto a la izquierda en la punta
+L10,1,10,780,LA,0,0,0,0,
+L10,1,11,828,PI,0,1,0,1,arco estrecho de dos patas; marca curva encima
+L10,1,12,885,OT,O,0,0,1,zigzag como un 2 y barra sobre la linea; bajan dos verticales con pie a la derecha
+L10,1,13,980,LA,0,0,0,0,interrumpida a media altura
+L10,1,14,1015,LA,0,0,0,0,inclinada
+L10,1,15,1062,D1,0,0,0,1,diente tenue
+L10,1,16,1100,PI,0,0,0,1,arco con dos patas
+L10,1,17,1135,PI,0,0,0,1,arco con dos patas
+L10,1,18,1205,HI,O,0,0,1,vertical alta con barra a la izquierda en la punta y lazo cerrado a su izquierda al pie; cola curva hacia la izquierda
+L10,1,19,1255,CH,0,0,0,1,arco redondeado ancho
+L10,1,20,1287,GR,0,0,0,1,barra curva con pata
+L10,1,21,1332,SL,O,0,0,1,oblicua corta que sube a la derecha; oblicua suelta bajo la linea
+L10,1,22,1420,OT,0,0,0,1,lazo cerrado en forma de D con vertical a la izquierda
+L10,1,23,1483,GR,0,1,0,1,diente con gancho a la izquierda en la punta; punto dudoso
+L10,1,24,1528,LA,P,0,0,1,inclinada; baja y se abre en horquilla con rama larga a la derecha
+L10,1,25,1600,CH,0,0,0,1,angulo grande; pata izquierda tenue; la derecha rebasa algo la linea
+L10,1,26,1668,D1,S,0,0,1,oblicua corta que cruza la linea y baja mucho
+L10,1,27,1708,LA,0,0,0,0,
+L10,1,28,1755,PI,0,0,1,1,arco pequeño con dos patas
+L10,1,29,1823,LA,S,0,0,1,vertical muy larga que cruza toda la franja con barra corta arriba; quiza no sea signo
+L10,1,30,1940,CG,0,0,0,1,angulo grande con trazo corto dentro y lazo en la pata izquierda
+L10,1,31,1973,PI,0,0,0,1,arco pequeño
+L10,1,32,1997,D1,0,0,0,1,diente con punta curva
+L10,1,33,2058,CG,I,0,0,1,arco con marca dentro; baja vertical con arco al pie desde la izquierda
+L10,1,34,2112,NN,S,0,0,1,oblicua doble sube hasta la punta de una vertical muy alta que rebasa la linea
+L10,1,35,2185,OT,0,0,0,0,vertical alta con barra a la izquierda desde la punta y oblicua a la izquierda desde media altura (LK en espejo)
+L10,1,36,2265,PC,0,0,0,1,pata derecha corta
+L10,1,37,2370,GR,I,0,0,1,barra larga con oblicua desde el extremo derecho (como un 7); baja vertical con pie a la izquierda
+L10,1,38,2468,TE,0,0,2,0,pata hacia la izquierda
+L10,1,39,2590,DT,0,0,0,1,primera vertical corta; trazo oblicuo corto a la izquierda; trazo alto sube desde el extremo izquierdo de la barra
+L10,1,40,2662,CH,I,0,0,0,pata izquierda doble
+L10,1,41,2758,LK,0,0,0,1,como P angular: barras a la derecha en la punta y a media altura
+L10,1,42,2830,TE,0,0,0,1,vertical corta con barra curva a la derecha desde la punta
+L10,1,43,2880,CH,0,0,0,1,pata izquierda doble; unido por barra al signo siguiente
+L10,1,44,2947,D1,I,0,0,1,unido por barra a media altura al angulo anterior
+L10,1,45,3018,PI,0,1,0,1,arco estrecho de patas gruesas; marca gruesa encima a la izquierda
+L10,1,46,3065,GR,O,0,0,1,oblicua suelta bajo la linea que baja a la izquierda
+L10,1,47,3155,TE,S,0,0,1,pata en el extremo izquierdo que baja bajo la linea
+L10,1,48,3250,OT,0,0,0,1,oblicua corta y vertical mas alta unidas arriba por linea tenue
+L10,1,49,3345,PI,0,0,0,0,pata izquierda corta; posible trazo suelto debajo
+L10,2,1,55,XX,0,0,0,1,rastros tenues de trazos curvos junto al borde
+L10,2,2,128,CH,0,1,1,1,angulo estrecho con pata derecha curva; punto en la punta
+L10,2,3,190,TR,0,2,1,0,arco suelto a la izquierda desde el extremo de la barra; el punto de abajo es una raya corta
+L10,2,4,292,TE,0,0,1,1,barra con trazo grueso corto debajo y pata; marcas tenues a la izquierda
+L10,2,5,417,NN,O,0,1,1,vertical a la izquierda y oblicua ancha que cae a la derecha hasta la linea; oblicua suelta bajo la linea que acaba en lazo
+L10,2,6,487,HD,0,2,0,1,sin pata al final; grupo de marcas encima del extremo derecho
+L10,2,7,558,LA,I,0,0,1,baja y dobla a la izquierda en zigzag
+L10,2,8,620,PI,0,2,0,0,una marca de arriba es un trazo corto oblicuo
+L10,2,9,711,TR,0,1,1,0,la punta rebasa algo la linea
+L10,2,10,756,LA,B,0,0,1,pie a la izquierda con gancho y linea fina a la derecha
+L10,2,11,791,D1,D,0,0,0,
+L10,2,12,876,TE,S,0,0,0,
+L10,2,13,983,TE,0,2,0,1,pata a la izquierda; sin pata derecha visible
+L10,2,14,1053,CH,O,0,0,0,cola: vertical corta que acaba en lazo; punto dudoso en la punta
+L10,2,15,1130,BA,0,0,0,1,barra corta arriba que asoma por la derecha del angulo (BA en espejo)
+L10,2,16,1239,TE,0,3,0,1,pata a la izquierda; sin pata derecha visible
+L10,2,17,1310,CH,O,0,0,0,cola: punto y lazo; punto dudoso en la punta
+L10,2,18,1372,TR,S,0,0,1,cola corta
+L10,2,19,1433,CH,O,0,0,1,rayas dentro: quiza CG; cola en lazo estrecho
+L10,2,20,1492,BA,0,0,0,1,barra asoma por la derecha del angulo (BA en espejo); oblicua extra a la izquierda
+L10,2,21,1588,UN,0,0,0,1,las dos verticales rebasan mucho la barra (como H); punto dudoso arriba a la derecha
+L10,2,22,1667,TE,0,1,0,1,pata a la izquierda
+L10,2,23,1733,CH,O,0,0,0,cola en lazo; punto dudoso en la punta
+L10,2,24,1800,HD,0,0,0,1,con pata al final; quiza UN
+L10,2,25,1853,D1,D,0,0,0,
+L10,2,26,1925,TE,0,1,0,1,pata a la izquierda; marca vertical corta encima
+L10,2,27,2007,PI,0,0,0,0,
+L10,2,28,2092,BA,0,0,0,1,barra asoma por la derecha; cortado por el borde
+L10,3,1,85,OT,0,0,0,1,barra curva arriba que acaba en vertical corta; debajo oblicua y vertical tenues en triangulo
+L10,3,2,190,OT,0,0,0,1,caja doble: barra larga con pata a la derecha y raya de base; dentro caja pequeña
+L10,3,3,275,XX,0,0,0,1,rastros tenues de trazos en zigzag
+L10,3,4,328,HD,0,0,0,1,vertical alta con barra tenue a la derecha a media altura; sin pata
+L10,3,5,378,LA,0,0,0,0,
+L10,3,6,432,OT,0,0,0,1,trazo curvo con gancho arriba y lazo a media altura (como una h); el pie sigue en raya larga a la derecha
+L10,3,7,550,LA,0,0,0,1,vertical muy larga desde arriba de la franja que cruza una raya horizontal larga; forma en U invertida bajo la linea; quiza no sea signo
+L10,3,8,580,OT,0,0,0,1,trazo pequeño en V sobre la raya; arco corto bajo la linea
+L10,3,9,625,D1,O,0,0,1,vertical corta que cruza la linea y sigue en curva larga hacia la derecha
+L10,3,10,700,OT,0,0,0,1,caja alargada cerrada con punta a la izquierda; cierra a la derecha con gancho; vertical corta dentro
+L10,3,11,795,LA,0,0,0,1,vertical fina muy larga desde arriba de la franja; quiza no sea signo
+L10,3,12,838,PI,0,0,0,1,arco pequeño de dos patas
+L10,3,13,902,CH,0,0,0,0,pata izquierda doble; pata derecha gruesa
+L10,3,14,963,TE,0,1,0,1,barra con pata hacia la izquierda; anillo pequeño encima
+L10,3,15,1007,PI,0,0,0,1,arco con pata derecha gruesa
+L10,3,16,1038,PI,0,1,0,1,arco estrecho; marca curva encima
+L10,3,17,1077,PI,0,0,0,1,arco ancho de dos patas
+L10,3,18,1135,NN,0,0,0,1,oblicua doble a la izquierda sube hasta media altura de una vertical alta con remate grueso arriba; pie a la derecha sobre la linea
+L10,3,19,1205,GR,0,0,0,1,diente grueso con gancho a la izquierda en la punta
+L10,3,20,1263,PI,0,0,0,1,arco; unido al siguiente
+L10,3,21,1290,PI,0,0,0,1,arco; unido al anterior
+L10,3,22,1338,D1,0,1,0,1,diente curvo; marcas encima a la izquierda
+L10,3,23,1372,LA,0,0,0,1,alta y algo torcida
+L10,3,24,1425,OT,0,0,0,1,lazo cerrado alto e inclinado
+L10,3,25,1452,GR,0,0,0,1,arco con pata derecha gruesa; sigue en raya a la derecha
+L10,3,26,1530,OT,0,0,0,1,caja alargada cerrada con punta a la izquierda; cierra a la derecha en curva
+L10,3,27,1640,CH,0,0,0,1,como lambda: oblicua larga desde arriba de la franja cae a la derecha; otra doble sale de su mitad hacia la izquierda
+L10,3,28,1702,D1,0,0,0,1,oblicua corta que cae a la derecha; no llega a la linea
+L10,3,29,1745,CH,I,0,0,1,arco con pata izquierda doble y derecha gruesa; oblicua larga bajo la linea hacia la izquierda desde el pie
+L10,3,30,1820,LA,0,0,0,0,inclinada
+L10,3,31,1863,LA,0,1,0,1,inclinada y algo mas baja; pie a la derecha sobre la linea; marca encima a la derecha
+L10,3,32,1945,GR,0,0,0,1,arco pequeño con pata derecha corta
+L10,3,33,2030,OT,O,0,0,1,raya sobre la linea; bajan dos trazos bajo ella con arco al pie a la derecha
+L10,3,34,2105,D1,0,0,0,1,quiza mas alta: trazo tenue encima; punto dudoso debajo y otra marca alargada a su derecha
+L10,3,35,2190,D1,0,0,0,1,vertical corta sobre raya larga
+L10,3,36,2272,LA,0,0,0,1,oblicua alta que cae a la derecha desde arriba de la franja
+L10,3,37,2316,LA,0,0,0,0,remate corto a la izquierda en la punta; pie a la derecha sobre la linea
+L10,3,38,2368,LA,S,0,0,0,inclinada; baja mucho bajo la linea
+L10,3,39,2413,LA,0,0,0,0,inclinada
+L10,3,40,2445,LA,0,0,0,0,inclinada
+L10,3,41,2486,LA,0,1,0,1,inclinada y algo mas baja; marca gruesa encima
+L10,3,42,2527,LA,0,0,0,1,inclinada y algo mas baja
+L10,3,43,2570,D1,0,0,0,1,diente curvo grueso
+L10,3,44,2603,GR,0,0,0,1,gancho corto que no llega a la linea
+L10,3,45,2650,OT,0,0,0,1,dos rayas cortas a la izquierda de la vertical larga: una a media altura y otra al pie; oblicua de entrada
+L10,3,46,2677,LA,0,0,0,0,vertical muy larga e inclinada desde arriba de la franja
+L10,3,47,2742,GR,0,0,0,1,barra con pata gruesa en el extremo derecho; no toca la vertical larga; raya de base la une a ella
+L10,3,48,2870,D1,0,0,0,1,diente muy tenue sobre raya larga; punto dudoso debajo; raya corta bajo la linea a su izquierda
+L10,3,49,2938,TE,0,0,0,1,pata en el extremo izquierdo; barra desde la punta que cae algo a la derecha
+L10,3,50,2990,D1,0,0,0,1,trazo corto grueso y curvo que cruza algo la linea; barra suelta encima que cae a la derecha
+L10,3,51,3060,LA,S,0,0,0,vertical muy larga desde arriba de la franja; rebasa la linea
+L10,3,52,3110,D1,0,2,0,1,dos marcas en gancho encima
+L10,3,53,3157,LA,0,0,0,0,
+L10,3,54,3215,CH,0,0,0,1,pata izquierda doble y tendida; pata derecha gruesa
+L10,3,55,3290,PI,0,0,0,1,arco tenue de dos patas
+L10,3,56,3325,LA,0,0,0,0,inclinada
+L10,3,57,3365,LA,0,0,0,1,remate grueso arriba; pie a la derecha sobre la linea
+L10,3,58,3428,XX,0,0,0,1,trazo curvo tenue junto al borde
+L10,4,1,27,CH,0,0,0,1,angulo pequeño junto al borde
+L10,4,2,70,LI,0,0,0,0,
+L10,4,3,104,LA,D,0,0,0,hueco entre la vertical y la oblicua; linea fina a la izquierda del pie
+L10,4,4,186,TR,I,1,0,1,la barra solo cubre la mitad izquierda; oblicua suelta bajo la linea que baja a la derecha hasta debajo de la punta
+L10,4,5,258,CH,0,0,0,0,
+L10,4,6,310,DK,0,0,0,0,la oblicua parece seguir bajo la linea hasta el pie del signo siguiente
+L10,4,7,430,D1,I,0,1,0,gancho corto a la derecha en la punta; punto bajo el pie de la cola
+L10,4,8,468,NN,D,0,0,0,
+L10,4,9,548,CH,S,0,0,0,la vertical de la cola nace bajo la punta
+L10,4,10,641,D1,I,0,1,1,la oblicua es tenue y pasa bajo el pie; punto bajo el pie de la cola
+L10,4,11,688,PI,0,0,0,1,pata derecha corta y gruesa que no toca la barra
+L10,4,12,760,D1,I,0,1,0,punto bajo el pie de la cola
+L10,4,13,792,NN,D,0,0,0,
+L10,4,14,877,CH,S,0,0,1,pata izquierda casi vertical
+L10,4,15,915,LA,0,0,0,0,barra a media altura a su derecha separada por un hueco pequeño: quiza HD
+L10,4,16,941,GR,0,0,1,1,trazo corto grueso bajo el extremo derecho que no toca la barra; segundo punto dudoso debajo
+L10,4,17,997,TE,0,0,2,1,pata tenue a la derecha del centro
+L10,4,18,1087,GR,0,2,0,0,pata corta
+L10,4,19,1130,NN,D,0,0,0,
+L10,4,20,1222,TE,S,0,0,0,
+L10,4,21,1274,LA,D,0,0,1,el pie se curva a la derecha y sigue en oblicua fina
+L10,4,22,1304,D1,0,2,0,0,
+L10,4,23,1333,D1,0,1,0,0,punto a media distancia del signo siguiente
+L10,4,24,1366,D1,0,1,0,0,
+L10,4,25,1393,LA,0,1,0,0,marca corta oblicua en la punta hacia la derecha
+L10,4,26,1430,NN,D,0,0,0,
+L10,4,27,1506,LA,S,0,0,0,
+L10,4,28,1556,NN,D,2,0,0,el punto de arriba es una raya corta
+L10,4,29,1658,CG,0,0,0,1,pata derecha muy tenue; dentro oblicua corta que sube hasta ella; la pata izquierda sigue la cola del signo anterior
+L10,4,30,1708,LI,0,0,0,0,
+L10,4,31,1787,PI,S,0,0,1,la pata izquierda baja mucho bajo la linea; pata derecha tenue; marcas tenues a la izquierda del pie
+L10,4,32,1858,CG,0,0,0,1,pata derecha tenue; trazo corto dentro
+L10,4,33,1915,LA,P,0,0,1,pie corto y tenue
+L10,4,34,1941,D1,0,0,1,0,
+L10,4,35,1972,SL,S,0,0,1,bajo su punta baja una vertical desde la linea; quiza NN con la vertical gastada
+L10,4,36,2089,D1,I,0,1,0,oblicua tenue; punto bajo el pie de la cola
+L10,4,37,2125,NN,D,0,0,0,
+L10,4,38,2203,NN,S,0,0,1,vertical y cola muy tenues; junto al borde

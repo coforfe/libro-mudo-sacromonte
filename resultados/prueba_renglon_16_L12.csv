@@ -1,0 +1,174 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+L12,1,1,110,OT,O,0,0,1,sin cuerpo sobre la linea; cuelga vertical larga con pie a la izquierda y oblicua que le llega por la izquierda
+L12,1,2,190,OT,O,0,0,0,sin cuerpo sobre la linea; cuelga caja de dos verticales con barra abajo que asoma a la izquierda
+L12,1,3,300,OT,O,0,0,1,cuelga vertical con barra a media altura hacia la derecha; trazos confusos a su izquierda
+L12,1,4,376,OT,I,0,0,1,cuelga vertical sola; oblicua suelta llega cerca de su pie desde la izquierda
+L12,1,5,430,OT,O,0,0,1,cuelga trazo corto curvo y debajo marca oblicua gruesa
+L12,1,6,549,OT,S,0,0,1,cuelga vertical muy larga; encima hay otra vertical que no toca la linea y parece de otro renglon
+L12,1,7,585,OT,O,0,0,1,oblicua corta que cuelga hacia la derecha
+L12,1,8,705,OT,O,0,0,1,cuelga caja ancha con punta a la izquierda; barra abajo y vertical a la derecha; un arco sube sobre la linea desde la punta; oblicua corta suelta debajo
+L12,1,9,795,OT,S,0,0,0,cuelga vertical muy larga
+L12,1,10,832,OT,O,0,0,1,V pequeña que cuelga: oblicua y vuelta corta
+L12,1,11,900,OT,O,0,0,0,V grande que cuelga
+L12,1,12,967,OT,O,0,1,1,cuelga diente corto con pie a la izquierda; punto dudoso
+L12,1,13,1012,OT,O,0,0,1,cuelga diente grueso con pie a la izquierda
+L12,1,14,1042,OT,S,0,1,1,cuelga diente corto; punto dudoso
+L12,1,15,1088,OT,O,0,0,1,cuelga diente con pie largo a la izquierda
+L12,1,16,1145,OT,O,0,0,1,cuelga vertical larga con pie a la izquierda y oblicua que le llega por la izquierda
+L12,1,17,1210,OT,O,0,0,1,cuelga gancho: vertical corta que gira a la izquierda
+L12,1,18,1283,OT,O,0,0,1,cuelga caja pequeña en U; oblicua suelta debajo
+L12,1,19,1341,OT,S,0,0,1,cuelga diente corto grueso
+L12,1,20,1376,OT,S,0,0,0,cuelga vertical muy larga
+L12,1,21,1447,OT,O,0,0,1,cuelga diente grueso de pie curvo; oblicua larga suelta debajo a la izquierda
+L12,1,22,1545,OT,O,0,0,1,cuelga vertical corta a la derecha con pie muy largo hacia la izquierda
+L12,1,23,1640,OT,O,0,0,1,cuelga forma de y: brazo corto a la izquierda y oblicua larga que baja a la izquierda
+L12,1,24,1703,OT,O,0,0,1,cuelga diente corto oblicuo
+L12,1,25,1758,OT,O,0,0,1,cuelga diente corto curvo; una oblicua larga baja desde arriba hasta la linea y puede ser de otro renglon
+L12,1,26,1820,OT,S,0,0,1,cuelga trazo largo algo inclinado
+L12,1,27,1863,OT,S,0,0,1,cuelga diente largo grueso
+L12,1,28,1943,OT,O,0,1,1,barra corta bajo la linea con el extremo derecho doblado hacia arriba; punto dudoso
+L12,1,29,2000,D1,S,0,0,1,vertical que cruza la linea; sobresale poco por encima
+L12,1,30,2050,LA,0,0,0,1,vertical sobre la linea sin nada debajo; arco encima a la derecha; puede ser de otro renglon
+L12,1,31,2178,D1,S,0,0,1,vertical corta que cruza la linea
+L12,1,32,2265,OT,O,0,0,1,cuelga oblicua larga que baja hacia la izquierda
+L12,1,33,2317,OT,S,0,0,0,cuelga vertical larga
+L12,1,34,2366,LA,S,0,0,1,vertical muy larga algo inclinada que cruza la linea; arriba llega al borde del recorte
+L12,1,35,2413,OT,O,0,0,0,cuelga oblicua larga hacia la izquierda
+L12,1,36,2448,OT,O,0,0,0,cuelga oblicua larga hacia la izquierda
+L12,1,37,2490,OT,O,0,1,0,cuelga oblicua larga hacia la izquierda; punto dudoso
+L12,1,38,2527,OT,O,0,0,0,cuelga oblicua larga hacia la izquierda
+L12,1,39,2568,OT,O,0,0,1,cuelga diente corto grueso con pie a la izquierda
+L12,1,40,2600,OT,O,0,0,1,marca oblicua gruesa bajo la linea
+L12,1,41,2670,OT,O,0,0,1,cuelga trazo muy largo inclinado; oblicua le llega desde la izquierda a media altura
+L12,1,42,2740,OT,O,0,0,1,cuelga caja abierta a la izquierda: vertical a la derecha con barra abajo y otra a media altura
+L12,1,43,2870,OT,S,0,0,1,rastro tenue de vertical que cuelga
+L12,1,44,2924,OT,P,0,0,1,cuelga vertical corta con pie muy largo hacia la derecha
+L12,1,45,2993,OT,S,0,0,1,diente corto grueso que cuelga
+L12,1,46,3057,OT,S,0,0,0,cuelga vertical muy larga
+L12,1,47,3111,OT,S,0,2,1,cuelga diente grueso; dos marcas debajo; puntos dudosos
+L12,1,48,3155,OT,S,0,0,0,cuelga vertical muy larga
+L12,1,49,3210,OT,O,0,0,1,V que cuelga: oblicua larga y vuelta corta
+L12,1,50,3285,OT,O,0,0,1,dos marcas cortas que cuelgan juntas
+L12,1,51,3327,OT,O,0,0,0,cuelga oblicua larga gruesa
+L12,1,52,3370,OT,O,0,0,1,cuelga trazo largo con pie a la izquierda
+L12,1,53,3420,OT,S,0,0,1,rastro tenue junto al borde
+L12,2,1,292,OT,P,0,0,1,sin cuerpo sobre la linea; cuelga trazo largo junto al agujero con pie a la derecha; puede ser el reborde
+L12,2,2,345,OT,O,1,0,1,cuelga diente corto con pie a la izquierda; punto dudoso
+L12,2,3,425,OT,O,0,0,1,cuelga diente con pie redondeado a la izquierda
+L12,2,4,463,OT,S,0,0,0,cuelga diente oblicuo
+L12,2,5,500,OT,O,0,0,1,cuelga diente corto con pie a la izquierda
+L12,2,6,555,OT,O,0,0,1,cuelga forma de y: brazo corto desde la izquierda y oblicua larga que baja a la izquierda
+L12,2,7,665,TE,0,0,0,1,barra larga con una sola pata alta a la izquierda sobre la linea; trazo corto suelto bajo la barra
+L12,2,8,688,OT,O,0,0,1,cuelga gancho: vertical corta con pie a la izquierda
+L12,2,9,735,OT,S,0,0,0,cuelga vertical muy larga inclinada
+L12,2,10,780,OT,S,0,0,0,cuelga vertical muy larga inclinada
+L12,2,11,830,OT,O,0,0,1,cuelga diente ancho; marca oblicua suelta debajo
+L12,2,12,885,TE,D,0,0,1,barra con una sola pata a la izquierda sobre la linea; oblicua gruesa sale del pie hacia la derecha bajo la linea
+L12,2,13,940,LA,0,0,0,1,vertical alta sobre la linea; llega al borde del recorte y puede ser de otro renglon
+L12,2,14,987,LA,S,0,0,1,vertical muy larga que cruza la linea
+L12,2,15,1015,OT,S,0,0,0,cuelga vertical muy larga
+L12,2,16,1058,OT,S,0,0,1,diente tenue que cuelga
+L12,2,17,1072,OT,S,0,0,1,diente que cuelga
+L12,2,18,1100,OT,O,0,0,1,cuelga caja pequeña en U
+L12,2,19,1132,OT,O,0,0,1,cuelga diente grueso o U estrecha
+L12,2,20,1170,OT,O,0,0,1,oblicua corta que cuelga hacia la derecha
+L12,2,21,1196,OT,S,0,0,1,marca gruesa corta que cuelga pegada a la vertical siguiente
+L12,2,22,1213,OT,S,0,0,0,cuelga vertical muy larga
+L12,2,23,1255,D1,O,0,0,1,V que cuelga; su lado izquierdo es una vertical que asoma sobre la linea
+L12,2,24,1288,OT,O,0,0,1,cuelga gancho: vertical corta con pie a la izquierda
+L12,2,25,1336,OT,O,0,0,1,oblicua gruesa corta bajo la linea que baja a la derecha
+L12,2,26,1418,OT,O,0,0,1,cuelga copa en U redondeada
+L12,2,27,1488,OT,S,0,1,1,cuelga diente; punto dudoso
+L12,2,28,1527,D1,S,0,0,1,vertical larga que cruza la linea; arco en la punta hacia la derecha
+L12,2,29,1595,OT,O,0,0,1,V grande que cuelga; brazo derecho largo
+L12,2,30,1675,SL,O,0,0,1,oblicua larga que cruza la linea de arriba derecha a abajo izquierda
+L12,2,31,1705,OT,O,0,0,1,cuelga oblicua larga paralela a la anterior
+L12,2,32,1756,OT,S,1,0,1,cuelga diente corto grueso; marca suelta encima; punto dudoso
+L12,2,33,1823,LA,S,0,0,1,vertical muy larga que cruza la linea
+L12,2,34,1935,OT,O,0,0,1,V grande que cuelga con lazo pequeño arriba a la izquierda y diente corto dentro
+L12,2,35,1978,OT,O,0,0,1,gancho pequeño que cuelga
+L12,2,36,1999,OT,S,0,0,1,cuelga diente grueso
+L12,2,37,2060,LI,I,0,0,1,vertical que cruza la linea con trazo corto en arco desde la punta hacia la izquierda; oblicua llega al pie desde la izquierda
+L12,2,38,2125,D1,I,0,0,1,vertical larga que cruza la linea; oblicua llega a su pie desde la izquierda
+L12,2,39,2195,OT,O,0,0,1,cuelga vertical larga con pie largo a la izquierda y oblicua que le llega desde la izquierda a media altura
+L12,2,40,2268,OT,O,0,0,1,barra bajo la linea unida a ella por una vertical a la izquierda y cruzada por un trazo corto grueso
+L12,2,41,2350,GR,O,0,0,1,barra arriba con una pata en el extremo derecho; bajo la linea sigue en oblicua a la derecha y vuelve con barra a la izquierda
+L12,2,42,2453,OT,B,2,0,1,cuelga vertical corta que acaba en barra a los dos lados; puntos dudosos
+L12,2,43,2590,OT,O,0,0,1,barra larga muy por debajo de la linea con dos verticales que suben de ella; una llega a la linea; diente corto suelto a la izquierda
+L12,2,44,2640,GR,0,0,0,1,barra arriba con una pata en el extremo derecho
+L12,2,45,2682,OT,O,0,0,1,cuelga oblicua gruesa curva hacia la izquierda
+L12,2,46,2743,D1,P,0,0,1,vertical gruesa corta que cruza la linea y acaba en pie hacia la derecha; dos marcas debajo
+L12,2,47,2821,D1,P,0,0,1,vertical gruesa corta que cruza la linea; pie curvo a la derecha
+L12,2,48,2882,OT,O,0,0,1,V que cuelga con marca dentro
+L12,2,49,2946,D1,S,0,0,1,vertical gruesa que cruza la linea
+L12,2,50,3000,OT,O,0,1,1,ovalo que cuelga; punto dudoso
+L12,2,51,3065,OT,O,0,0,0,cuelga caja: dos verticales y barra abajo
+L12,2,52,3155,OT,P,0,0,1,cuelga diente corto con pie largo hacia la derecha
+L12,2,53,3250,OT,O,0,0,1,V gruesa que cuelga
+L12,2,54,3345,OT,O,0,0,1,cuelga caja baja y ancha
+L12,3,1,58,OT,O,0,0,1,sin cuerpo sobre la linea; rastro tenue de caja u ovalo colgante con anillo dentro; quiza no sea signo
+L12,3,2,123,LA,O,0,0,1,vertical ondulada con anillo en la base; debajo V
+L12,3,3,190,OT,O,1,2,0,sin cuerpo sobre la linea; cuelga triangulo con la punta en la linea y barra abajo; punto dudoso arriba
+L12,3,4,290,OT,O,1,1,1,sin cuerpo; cuelga forma en Z: oblicua desde la linea hasta barra inferior; muesca sobre la linea; otro punto abajo dudoso
+L12,3,5,385,SL,O,1,0,1,oblicua doble con rizo en la punta; a su derecha cuelga vertical con oblicua que vuelve a la linea (V); punto dudoso
+L12,3,6,490,OT,O,0,2,1,sin cuerpo; cuelga vertical larga a la izquierda con barra hacia la derecha a media altura; dos trazos cortos bajo el extremo de la barra
+L12,3,7,550,GR,S,0,0,1,vertical que cruza la linea; de su punta sale barra doble inclinada que sube a la izquierda
+L12,3,8,618,OT,O,0,2,0,sin cuerpo; cuelgan dos trazos cortos oblicuos y barra inferior
+L12,3,9,710,OT,O,1,0,1,sin cuerpo; cuelga triangulo con la punta en la linea y barra abajo; el punto esta sobre la linea a su izquierda
+L12,3,10,745,GR,S,0,0,1,vertical que cruza la linea; de su punta sale gancho curvo hacia la izquierda y arriba
+L12,3,11,820,LD,S,0,0,1,oblicua larga desde la punta hasta la linea a la derecha; cola con ganchito a la izquierda
+L12,3,12,880,LA,B,0,0,1,vertical de doble trazo o lazo muy estrecho; baja hasta barra a los dos lados
+L12,3,13,985,OT,O,0,2,0,sin cuerpo; cuelga caja cerrada con barra inferior
+L12,3,14,1053,OT,O,0,0,0,lazo cerrado en gota sobre la linea; debajo V
+L12,3,15,1133,OT,O,0,0,1,sin cuerpo; debajo V con barra que sale de la punta hacia la derecha; linea rota
+L12,3,16,1239,OT,O,0,3,0,sin cuerpo; cuelga caja con barra inferior; tres puntos en fila bajo la barra
+L12,3,17,1306,OT,O,0,0,0,lazo cerrado en gota sobre la linea; debajo V
+L12,3,18,1372,OT,O,1,0,1,sin cuerpo; cuelga forma en Z: oblicua desde la linea hasta barra inferior; marca corta suelta arriba
+L12,3,19,1435,OT,O,0,0,1,horquilla o lazo abierto sobre la linea; debajo V
+L12,3,20,1498,OT,O,0,0,0,sin cuerpo; debajo V con barra que sale de la punta hacia la derecha
+L12,3,21,1590,OT,O,0,1,1,sin cuerpo; cuelga barra unida a la linea por la izquierda con pata hacia abajo en el extremo derecho
+L12,3,22,1666,OT,P,0,1,1,sin cuerpo sobre la linea; cuelga vertical corta con pie a la derecha
+L12,3,23,1728,OT,O,0,0,1,lazo en gota sobre la linea; debajo V ancha
+L12,3,24,1800,OT,O,0,1,0,sin cuerpo; cuelga caja con barra inferior; el lado izquierdo sigue bajo la barra
+L12,3,25,1875,LD,S,0,0,1,oblicua desde la punta hacia la derecha que no llega a la linea
+L12,3,26,1905,D1,P,0,1,1,vertical corta que baja hasta pie largo a la derecha
+L12,3,27,2008,OT,O,0,0,0,sin cuerpo; cuelga caja con barra inferior
+L12,3,28,2100,OT,O,0,0,1,sin cuerpo; debajo V con barra que sale de la punta hacia la derecha; junto a la esquina rota
+L12,4,1,27,CH,0,0,0,1,triangulo pequeno con la punta arriba junto al borde de la lamina
+L12,4,2,68,LI,0,0,0,0,trazo largo que cae a la izquierda desde la punta
+L12,4,3,104,LA,B,0,0,1,al pie trazo horizontal a la izquierda y oblicua que baja a la derecha
+L12,4,4,188,TR,O,1,0,1,la barra no llega al lado derecho; oblicua suelta bajo la linea a la izquierda de la punta
+L12,4,5,258,CH,0,0,0,0,
+L12,4,6,310,DK,O,0,0,1,las verticales no llegan a tocar la barra; la oblicua derecha sigue bajo la linea hasta el pie del signo siguiente
+L12,4,7,428,D1,S,0,0,1,ganchito a la derecha en la punta; cola fina larga con engrosamiento al final; la oblicua del signo anterior llega a su pie
+L12,4,8,468,NN,D,0,0,0,
+L12,4,9,550,CH,S,0,0,0,el lado izquierdo rebasa la punta; cola vertical bajo el angulo
+L12,4,10,641,D1,I,0,0,1,cola fina; curva larga que llega bajo su pie desde la izquierda y acaba en engrosamiento
+L12,4,11,687,PI,0,0,0,1,pata derecha corta que no llega a la barra
+L12,4,12,760,D1,I,0,0,1,cola fina; curva larga que llega bajo su pie desde la izquierda y acaba en engrosamiento
+L12,4,13,796,NN,D,0,0,0,
+L12,4,14,875,CH,S,0,0,0,cola vertical bajo el angulo
+L12,4,15,936,HD,0,0,1,1,hueco pequeno entre la vertical y la barra; pata corta al final; posible segundo punto abajo
+L12,4,16,998,TE,B,0,2,1,pata y cola muy gastadas; cola corta con barrita
+L12,4,17,1087,GR,0,2,0,0,pata corta que no toca la barra
+L12,4,18,1131,NN,D,0,0,0,
+L12,4,19,1223,TE,S,0,0,0,la pata no toca la barra
+L12,4,20,1273,LA,P,0,0,0,pie que gira a la derecha y baja en oblicua
+L12,4,21,1304,D1,0,2,0,0,dos puntos uno sobre otro
+L12,4,22,1333,D1,0,1,0,0,marca corta alta a su derecha a medio camino del siguiente
+L12,4,23,1367,D1,0,1,0,0,
+L12,4,24,1393,LA,0,1,0,0,marca corta oblicua en la punta; punto dudoso
+L12,4,25,1430,NN,D,0,0,0,
+L12,4,26,1506,LA,S,0,0,0,vertical muy alta que cruza la linea
+L12,4,27,1558,NN,D,1,0,0,otra marca mas arriba que parece de otra linea
+L12,4,28,1641,SL,0,0,0,1,oblicua larga; su base toca el final de la cola del signo anterior
+L12,4,29,1680,CH,0,0,0,0,angulo pequeno
+L12,4,30,1708,LI,0,0,0,0,el trazo de la punta asoma tambien un poco a la derecha
+L12,4,31,1785,PI,I,0,0,1,la pata izquierda baja como cola; oblicua corta tenue llega a su pie desde la izquierda
+L12,4,32,1862,CH,0,0,0,1,angulo grande; marca corta dentro que podria hacerlo CG
+L12,4,33,1917,LA,B,0,0,1,vertical muy alta; barrita corta al pie
+L12,4,34,1945,D1,0,0,1,1,trazo corto algo inclinado; forma una V abierta con la oblicua siguiente sin tocarla
+L12,4,35,1975,SL,S,0,0,1,oblicua; bajo su punta cuelga de la linea una vertical sin cuerpo encima; marca corta suelta en la linea a su derecha
+L12,4,36,2089,D1,I,0,0,1,cola fina; oblicua que llega bajo su pie desde la izquierda
+L12,4,37,2122,NN,D,0,0,0,
+L12,4,38,2206,NN,B,0,0,1,vertical ondulada y gastada junto al borde; barrita al pie

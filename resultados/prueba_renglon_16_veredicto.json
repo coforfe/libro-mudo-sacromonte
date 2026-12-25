@@ -1,0 +1,53 @@
+{
+ "prueba": 93,
+ "signos_tal_cual": [
+  24,
+  24
+ ],
+ "signos_por_postura": {
+  "tal cual": [
+   24,
+   24
+  ],
+  "en espejo": [
+   24,
+   23
+  ],
+  "boca abajo": [
+   24,
+   23
+  ],
+  "girado": [
+   23,
+   23
+  ]
+ },
+ "signos_contando_los_tramos_dudosos_vecinos": {
+  "tal cual": [
+   28,
+   28
+  ],
+  "en espejo": [
+   28,
+   27
+  ],
+  "boca abajo": [
+   29,
+   28
+  ],
+  "girado": [
+   27,
+   26
+  ]
+ },
+ "sorpresa": {
+  "tal cual": 7.129,
+  "en espejo": 6.873,
+  "boca abajo": 9.901,
+  "girado": 10.435
+ },
+ "mayor_sorpresa_del_control": 7.271,
+ "P1": true,
+ "P2": false,
+ "P3": true
+}

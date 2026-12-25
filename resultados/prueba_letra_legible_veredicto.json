@@ -1,0 +1,47 @@
+{
+ "prueba": 92,
+ "sorpresa": {
+  "mudo": {
+   "tal cual": 5.584,
+   "en espejo": 7.896,
+   "boca abajo": 10.119,
+   "girado": 9.979
+  },
+  "legible": {
+   "tal cual": 7.352,
+   "en espejo": 6.866,
+   "boca abajo": 10.388,
+   "girado": 11.282
+  }
+ },
+ "parecido": {
+  "tal cual": 0.61,
+  "en espejo": 0.717,
+  "boca abajo": -0.059,
+  "girado": -0.256
+ },
+ "p": {
+  "tal cual": 0.0011,
+  "en espejo": 0.0011,
+  "boca abajo": 0.0011,
+  "girado": 0.0011
+ },
+ "sin_codigo": {
+  "mudo tal cual": 0.033,
+  "legible tal cual": 0.217,
+  "legible en espejo": 0.155,
+  "legible boca abajo": 0.879,
+  "legible girado": 0.876
+ },
+ "cuerpos_con_barra": {
+  "mudo tal cual": 0.395,
+  "legible tal cual": 0.034,
+  "legible en espejo": 0.028,
+  "legible boca abajo": 0.034,
+  "legible girado": 0.01
+ },
+ "cuerpos_de_la_tabla_en_el_legible_tal_cual": 11,
+ "P1": true,
+ "P2": true,
+ "P3": true
+}

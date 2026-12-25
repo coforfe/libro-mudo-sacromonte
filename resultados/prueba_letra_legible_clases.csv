@@ -1,0 +1,11 @@
+medida,mudo tal cual,mudo tal cual: menor de seis renglones,mudo tal cual: mayor de seis renglones,legible tal cual,legible tal cual: menor de seis renglones,legible tal cual: mayor de seis renglones,legible en espejo,legible en espejo: menor de seis renglones,legible en espejo: mayor de seis renglones
+signos leídos (dos lectores por renglón),435,,,455,,,452,,
+"parte de signos: vertical sola, alta o corta (LA, D1)",0.263,0.128,0.326,0.378,0.013,0.694,0.547,0.378,0.685
+"parte de signos: ángulo u oblicua sola (CH, SL)",0.046,0.0,0.081,0.33,0.08,0.824,0.19,0.127,0.264
+"parte de signos: barra con patas (TE, GR, PI, CR, PC, UN, HD, HI, DT, DK)",0.395,0.347,0.452,0.034,0.0,0.101,0.028,0.0,0.047
+"parte de signos: otras formas de varios trazos (LD, LK, LI, TR, CG, OK, RO, NN, BA)",0.262,0.21,0.306,0.027,0.0,0.059,0.064,0.023,0.148
+"parte de signos: marcas sin cuerpo (SP, OB)",0.0,0.0,0.0,0.014,0.0,0.041,0.016,0.0,0.068
+"parte de signos: sin código (OT, XX)",0.033,0.0,0.128,0.217,0.091,0.374,0.155,0.068,0.268
+parte de signos con cola,0.395,0.291,0.515,0.188,0.094,0.286,0.201,0.127,0.277
+"puntos encima, por signo",0.422,0.323,0.526,0.089,0.0,0.168,0.072,0.0,0.164
+"puntos debajo, por signo",0.102,0.066,0.163,0.106,0.053,0.294,0.093,0.042,0.263

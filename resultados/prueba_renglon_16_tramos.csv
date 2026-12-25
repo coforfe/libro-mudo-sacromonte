@@ -1,0 +1,13 @@
+línea,x0,x1,tipo,desde en la hoja,hasta en la hoja
+línea 1,8.9,470.7,muda,25,1320
+línea 1,470.7,513.5,dudoso,1320,1440
+línea 1,513.5,888.0,legible,1440,2490
+línea 1,888.0,937.9,dudoso,2490,2630
+línea 1,937.9,1130.5,legible,2630,3170
+línea 2,16.0,208.6,legible,45,585
+línea 2,208.6,278.2,dudoso,585,780
+línea 2,278.2,422.6,legible,780,1185
+línea 2,422.6,567.0,dudoso,1185,1590
+línea 2,567.0,957.5,legible,1590,2685
+línea 2,957.5,1016.4,dudoso,2685,2850
+línea 2,1016.4,1225.0,muda,2850,3435

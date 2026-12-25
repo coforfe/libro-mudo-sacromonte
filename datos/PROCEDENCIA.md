@@ -24,3 +24,8 @@ cada uno de su URL en `datos/` con el nombre de la tabla y comprobar la huella. 
 
 El repositorio añade una portada con la fecha de descarga: otra copia del PDF puede tener una huella distinta. OAPEN y Brill
 no permitieron la descarga el 2026-12-23.
+
+Del PDF se sacan figuras sin descargar nada nuevo. La figura 35 (página 520 del PDF, 498 de la edición: dos líneas del libro 16, folio 6a, con un
+pasaje en la escritura desconocida) la extrae `analisis/prueba_letra_legible.py . preparar` a `datos/derivados/lectura_ciega/fuente_figura_35.jpeg`
+(1.241 × 182 píxeles, SHA-256 `8ff5cf1aafaf92fe6854fe0b43151d7125603408809d7c55bc7e558f72d5e617`), para las pruebas 92 y 93. Tiene los derechos del PDF
+y tampoco va al repositorio.
