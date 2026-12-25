@@ -5,7 +5,7 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 
 ## Estado (2026-12-24)
 
-- Hecho: estudio de viabilidad y pruebas 0 a 93.
+- Hecho: estudio de viabilidad y pruebas 0 a 94.
 - **Transcritas dos veces las once caras con renglones:** 98 renglones, unos 3.050 signos; las dos lecturas coinciden en el 89 %.
 - **Los signos siguen un orden y se repiten secuencias enteras, también en caras nuevas** (pruebas 4, 6, 7, 9, 13 y 21).
 - **Se parecía a una lengua más que a los inventos de la prueba 12.** Una receta que copia palabras recientes con cambios casi lo imita en 25 medidas a la
@@ -27,11 +27,11 @@ estudio previo, en [`informe_viabilidad.md`](informe_viabilidad.md).
 - **El texto cambia de una cara a otra** más que un solo texto seguido (prueba 26). Se apartan sobre todo 3b, y menos 6a, 7b y 8b (prueba 38). 3b usa los mismos signos en otra proporción (prueba 46). Copiar lo reciente bastaría para explicarlo (prueba 29).
 - **Los lectores fallan en uno de cada diez signos, y suelen fallar juntos** (prueba 22, con signos dibujados). La versión 5 del
   protocolo baja algo el error (prueba 36). Donde coinciden las dos lecturas quedaría alrededor de un 7 % de errores en el centro del renglón, y más en los bordes (prueba 73).
-- **Los signos no son la letra legible del taller**, ni tal cual, ni en espejo, ni del revés (prueba 92): dos de cada tres son formas que la letra de la portada apenas tiene. El renglón del libro 16 que dice tener 22 letras tendría 24 signos, o hasta 28; con la figura impresa no se puede decidir (prueba 93).
+- **Los signos no son la letra legible del taller**, ni tal cual, ni en espejo, ni del revés (prueba 92): dos de cada tres son formas que la letra de la portada apenas tiene. **El renglón del libro 16 que dice tener 22 letras tiene 22 signos** en la foto original (prueba 94; con la figura impresa no se podía decidir, prueba 93). Sus signos y los del sello del libro 18 son de la misma clase de trazos, pero no está demostrado que sean la misma escritura. El sello lleva marcas que parecen separadores (prueba 94, sin predicción).
 - **Nada está leído.** La transcripción anota formas, no letras.
 - Punto débil: todos los lectores son modelos de Claude, y uno de otro modelo coincide en el 79 % de los signos (prueba 2). Falta una
   lectura humana.
-- Siguiente: las pruebas 94 a 96, al final de «Pruebas».
+- Siguiente: las pruebas 95 a 97, al final de «Pruebas».
 
 ## Cómo se lee cada prueba
 
@@ -2770,23 +2770,59 @@ Sellada en el commit `b6e36e8`.
 cifra simbólica: es el número de letras del alfabeto hebreo. Los lectores se interrumpieron dos veces y siguieron donde estaban, y entre medias cambió el modelo de la sesión: parte de las lecturas pudo acabarse con otro. Para
 decidirlo hace falta la foto original del folio 6a del libro 16.
 
-### Pruebas preparadas (94 a 96)
+### Prueba 94 · Con las fotos originales, ¿son del Libro Mudo los signos del libro 16 y del sello del libro 18? (2026-12-25)
 
-Rediseñadas el 2026-12-24 con el enfoque nuevo: salir de la fila de signos y apoyarse en lo que el mismo taller dejó legible. No necesitan descargas, salvo que las figuras de la edición no basten. Cada una sellará su
+- **Scripts:** `analisis/prueba_otros_libros.py` `analisis/prueba_letra_legible.py` `analisis/prueba_renglon_16.py`
+- **Semilla:** 20270094
+- **Orden:** `python3 -I analisis/prueba_otros_libros.py . calibrar ; python3 -I analisis/prueba_otros_libros.py . comprobar`
+- **Resultados:** `resultados/prueba_otros_libros.csv` `resultados/prueba_otros_libros_lectura.csv` `resultados/prueba_otros_libros_calibracion.csv` `resultados/prueba_otros_libros_plan.csv` `resultados/prueba_otros_libros_tramos.csv` `resultados/prueba_otros_libros_veredicto.json`
+- **Predicción sellada:** `resultados/prueba_otros_libros_prediccion.json`
+
+**Antes de mirar.** Se usan dos fotos nuevas, descargadas con permiso: el folio 6a del libro 16 y el 14b del libro 18, que lleva un sello de seis lados. Cuatro lectores transcriben a ciegas los seis lados del sello, las dos líneas del
+libro 16 con escritura muda, cuatro tramos del Libro Mudo y cuatro de letra legible del mismo folio del libro 16. Los ocho últimos son los controles: los mudos sorprenden de 4,4 a 4,9 bits por signo y los legibles, de 5,4 a 6,7; el
+acuerdo con la lectura guardada es del 86 %, y el recuento falla en dos signos como mucho. Tres ayudantes que no conocen la cifra de 22 señalaron qué partes del libro 16 son mudas; decide la mayoría. En la línea 2, dos dejaron en
+duda el extremo derecho, por donde sigue el pasaje al leer de derecha a izquierda; se decidió contarlo antes de abrir ninguna lectura. Predicciones: P1, el sello se lee más como el Libro Mudo que como la letra legible; P2, en
+el libro 16, la escritura muda sorprende menos que la legible; P3, la mediana de los recuentos del pasaje está entre 20 y 24. Ya visto: las dos fotos, en las que los signos parecían de la misma clase, y, al revisar qué
+archivos había abierto cada lector, tres renglones de uno de ellos. Sellada en el commit `c24120d`.
+
+**Resultado.** **El renglón de «22 letras» tiene 22 signos; que sean los del Libro Mudo no queda demostrado.** Se cumple P3; fallan P1 y P2.
+
+| Qué se lee | Signos por lector | Sorpresa (bits por signo) | Formas con barra | Sin código |
+|---|:---:|:---:|:---:|:---:|
+| Tramos del Libro Mudo | 122 | 4,7 | 34 % | 0 % |
+| Sello del libro 18 | 89 | 7,1 | 32 % | 3 % |
+| Parte muda del libro 16 (línea 1) | 17 | 7,2 | 49 % | 7 % |
+| Letra legible del libro 16 | 122 | 6,3 | 7 % | 16 % |
+
+- **El recuento.** Los cuatro lectores cuentan 23, 21, 21 y 22 signos. No es solo cosa del largo: en trozos del Libro Mudo igual de largos hay 28 de media, y solo el 9 % tiene de 20 a 24. Queda un margen: entre el pasaje y la letra
+  legible hay otros tres o cuatro signos que los ayudantes no supieron clasificar.
+- Es la primera vez que algo que los autores dicen de esta escritura se comprueba: contaban sus signos más o menos como nosotros. No son 22 signos distintos: varios se repiten, así que no es un alfabeto.
+- **Por qué fallan P1 y P2.** La sorpresa premia los trazos sencillos, frecuentes en el Libro Mudo y con los que también se anota la letra legible. El sello y el libro 16 usan otras formas de la tabla y en otra proporción.
+- **Añadido después**, sin predicción (`analisis/anadido_otros_libros.py`, `resultados/prueba_otros_libros_comparacion.csv`, `resultados/prueba_otros_libros_cuerpos.csv`, `resultados/prueba_otros_libros_azar22.csv`,
+  `resultados/prueba_otros_libros_marcas.csv`): por la clase de trazos, los dos pasajes se parecen al Libro Mudo y no a la letra legible. Tienen barras (el 46 y el 47 % de los signos, sin contar las marcas sueltas, frente al 7 %),
+  colas en la misma proporción (41 y 39 %; Libro Mudo, 42 %; letra legible, 21 %) y casi todas sus formas están en la tabla. Encaja con la misma escritura y otro texto, pero también con otra parecida: no se puede afirmar.
+- **El sello lleva marcas que parecen separadores.** Uno de cada tres signos anotados es un par de marcas sueltas, una sobre la raya y otra debajo, y casi siempre quedan entre ellas uno, dos o tres signos. En el Libro Mudo ese
+  par es el 0,4 % de los signos. Si separan algo, es la primera pista de fuera sobre dónde empieza y acaba una unidad de esta escritura.
+
+**Límite.** Son unos sesenta signos del sello, sin las marcas, y veintidós del libro 16. Los lados del sello se cruzan. La regla del recuento se fijó con las respuestas de los ayudantes a la vista, y se sabía por la prueba 93 que saldrían
+unos 24. Lo de las formas y los separadores se vio después de comprobar, así que necesita su propia prueba. Todos los lectores son del mismo modelo.
+
+### Pruebas preparadas (95 a 97)
+
+Rediseñadas el 2026-12-24 con el enfoque nuevo: salir de la fila de signos y apoyarse en lo que el mismo taller dejó legible. La 97 puede necesitar fotos originales. Cada una sellará su
 predicción antes de comprobarla.
 
 | N | Pregunta | Controles | Qué la refutaría | Datos |
 |:---:|---|---|---|---|
-| 94 | ¿Son del Libro Mudo los signos del sello del libro 18? | Renglones mudos y legibles rebajados a la calidad de la figura; en la prueba 93 esa calidad no bastó para distinguirlos, así que primero hay que ver si aquí basta | Que se lean como la letra legible, o que ni los renglones mudos se reconozcan a esa calidad | Figura 36 de la edición |
 | 95 | ¿Caben en el Libro Mudo las fórmulas que el taller repite en árabe, por su patrón de letras iguales y distintas, sin suponer ninguna clave? | Las mismas fórmulas puestas en textos cifrados a propósito; fórmulas con las letras barajadas | Que aparezcan tantas veces como las barajadas | Once caras y el árabe de la edición |
-| 96 | ¿Se parecen los signos a las escrituras de los sellos mágicos del taller? | Los renglones mudos y legibles de la prueba 92 | Que se parezcan menos que la letra de la portada | Figuras 12 y 13 de la edición |
+| 96 | ¿Separan algo las marcas sueltas del sello del libro 18? | Los grupos que dejan, buscados en el Libro Mudo; los mismos grupos con las marcas puestas al azar | Que los grupos no se repitan en el Libro Mudo más que los cortados al azar | Lecturas de la prueba 94 y once caras |
+| 97 | ¿Se parecen los signos a las escrituras de los sellos mágicos del taller? | Los renglones mudos y legibles de la prueba 92 | Que se parezcan menos que la letra de la portada | Figuras 12 y 13 de la edición |
 
 Aparcadas, por medir otra vez la misma fila de signos: dos clases de signos que se alternan, como vocales y consonantes; cuántas palabras tendría que recordar quien inventara el texto; el cambio de dibujo entre láminas sin la
 luz de la foto; una clave con signos de una y de dos letras; y lo que la cola dice del segundo signo de la derecha, en cada lectura por separado.
 
 Pendiente de la persona usuaria:
 
-- permiso para descargar la foto del folio 6a del libro 16 (la figura de la edición no basta, prueba 93) y la del 14b del libro 18;
 - una lectura humana de unos renglones, y mejor si incluye finales de renglón, que son los que peor se leen (pruebas 58, 64 y 73).
 
 ## Decisiones
@@ -2934,6 +2970,7 @@ python3 -I analisis/prueba_vuelven.py . comprobar                 # prueba 90, m
 python3 -I analisis/prueba_cansancio.py . comprobar               # prueba 91, unos segundos; necesita las fotos; el añadido, prueba_cansancio_luz.py
 python3 -I analisis/prueba_letra_legible.py . comprobar           # prueba 92, unos segundos; el añadido, anadido_letra_legible.py
 python3 -I analisis/prueba_renglon_16.py . comprobar              # prueba 93, unos segundos; el añadido, anadido_renglon_16.py
+python3 -I analisis/prueba_otros_libros.py . comprobar            # prueba 94, unos segundos; el añadido, anadido_otros_libros.py
 python3 -I analisis/generar_intro.py .                   # informes/intro_es.html e intro_en.html
 python3 -I analisis/construir_indice_pruebas.py .        # docs/pruebas.csv
 python3 -I analisis/verificar_resultados.py . comprobar  # compara resultados/ con sus huellas

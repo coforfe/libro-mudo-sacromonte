@@ -1,0 +1,433 @@
+cara,renglon,orden,x,cuerpo,cola,arriba,abajo,duda,nota
+M2,1,1,138,SP,0,0,0,1,
+M2,1,2,247,CR,0,0,0,0,
+M2,1,3,466,SP,0,0,0,0,
+M2,1,4,560,OT,0,0,0,1,vertical alta con barra a la izquierda hasta vertical corta con gancho arriba y oblicua a la derecha desde media altura
+M2,1,5,742,CR,0,2,0,0,
+M2,1,6,875,OB,0,0,0,1,dos marcas sobre la línea a los lados de una raya diagonal
+M2,1,7,967,SP,0,0,0,0,
+M2,1,8,1035,PC,P,0,0,0,
+M2,1,9,1125,LK,0,0,0,0,
+M2,1,10,1282,HI,0,0,1,0,
+M2,1,11,1605,SP,0,0,0,0,
+M2,1,12,1692,PC,P,0,0,0,
+M2,1,13,1752,D1,0,0,0,0,
+M2,1,14,1772,LK,0,1,1,0,
+M2,2,1,10,D1,0,0,0,1,
+M2,2,2,65,CH,0,0,0,1,
+M2,2,3,178,D1,0,2,0,0,
+M2,2,4,300,OT,0,0,0,1,arco grande con trazo bajo a la izquierda
+M2,2,5,362,LA,0,0,0,0,
+M2,2,6,412,OT,0,2,1,1,arco sobre otro arco; punto dudoso
+M2,2,7,520,OT,0,0,1,1,oblicua que baja a la derecha con base hacia la izquierda
+M2,2,8,637,D1,I,0,0,1,
+M2,2,9,685,D1,0,0,0,0,
+M2,2,10,742,D1,S,0,0,0,
+M2,2,11,795,D1,0,0,0,0,
+M2,2,12,825,D1,0,0,0,0,
+M2,2,13,862,D1,0,0,0,0,
+M2,2,14,935,OT,0,0,0,1,vertical con barra a la derecha y raya baja que la cierra
+M2,2,15,1012,D1,S,1,0,1,arco encima
+M2,2,16,1100,D1,I,0,0,0,
+M2,2,17,1137,D1,0,1,0,0,
+M2,2,18,1185,D1,0,1,0,0,anillo pequeño a la derecha
+M2,2,19,1275,OT,0,0,0,1,dos oblicuas abiertas arriba que se juntan abajo
+M2,2,20,1335,LA,0,0,1,0,
+M2,2,21,1375,D1,0,0,0,0,
+M2,2,22,1442,UN,0,0,0,1,
+M2,2,23,1508,D1,0,2,0,0,
+M2,2,24,1572,PI,0,0,0,0,
+M2,2,25,1640,D1,0,2,0,1,
+M2,2,26,1775,OT,S,0,0,1,lazo con vertical que baja
+M2,2,27,1840,D1,0,0,0,1,cortado por el borde
+M2,3,1,78,CH,0,0,0,1,
+M2,3,2,135,D1,0,0,0,0,
+M2,3,3,178,D1,0,0,0,0,
+M2,3,4,203,LA,S,0,0,1,arco a la derecha hacia la vertical siguiente
+M2,3,5,245,LA,0,0,1,0,punto dudoso
+M2,3,6,365,GR,0,0,0,1,barra doble
+M2,3,7,425,D1,0,0,0,1,
+M2,3,8,507,D1,0,0,0,0,
+M2,3,9,585,OT,S,0,0,1,vertical solo bajo la línea
+M2,3,10,645,D1,0,0,0,0,
+M2,3,11,685,D1,0,0,0,0,
+M2,3,12,715,D1,0,0,0,0,
+M2,3,13,763,D1,0,1,0,0,
+M2,3,14,818,LA,S,0,0,0,
+M2,3,15,885,CH,0,0,0,1,
+M2,3,16,965,OT,0,0,0,1,oblicua larga que baja a la derecha
+M2,3,17,1043,D1,0,0,1,0,
+M2,3,18,1125,LA,0,0,0,0,
+M2,3,19,1160,D1,0,1,0,0,
+M2,3,20,1220,LA,0,0,0,0,
+M2,3,21,1265,LA,0,0,0,0,
+M2,3,22,1310,D1,S,0,0,0,
+M2,3,23,1370,LA,0,0,0,0,
+M2,3,24,1430,OT,O,0,0,1,ángulo abierto a la derecha; cola curva que baja a la derecha
+M2,3,25,1590,LA,0,0,1,0,
+M2,3,26,1640,D1,0,0,0,0,
+M2,3,27,1695,OT,0,1,0,1,barra con oblicua que baja a la derecha desde su extremo izquierdo
+M2,3,28,1810,CH,0,2,0,1,
+M2,3,29,1845,OT,0,0,0,1,ángulo abierto a la derecha cortado por el borde
+M2,4,1,60,PI,O,0,0,1,oblicua suelta bajo la línea a la izquierda quizá de un signo cortado
+M2,4,2,147,D1,I,1,0,0,
+M2,4,3,200,PI,0,0,0,0,
+M2,4,4,265,GR,0,2,0,0,
+M2,4,5,340,NN,D,0,0,0,
+M2,4,6,445,TE,B,0,0,0,
+M2,4,7,514,LA,P,0,0,0,
+M2,4,8,560,UN,0,2,0,1,
+M2,4,9,635,NN,D,0,0,0,
+M2,4,10,725,PI,0,2,0,0,
+M2,4,11,780,LA,P,0,0,0,
+M2,4,12,830,RO,0,0,0,0,
+M2,4,13,880,D1,0,0,1,0,
+M2,4,14,942,PC,0,0,0,0,
+M2,4,15,1012,D1,0,1,0,0,
+M2,4,16,1065,GR,0,1,0,0,
+M2,4,17,1118,NN,D,0,0,0,
+M2,4,18,1225,CH,0,0,0,0,
+M2,4,19,1260,DK,0,0,0,0,
+M2,4,20,1348,BA,0,0,0,1,raya clara vertical a la derecha
+M2,4,21,1412,GR,0,2,0,0,
+M2,4,22,1452,LA,P,0,0,0,
+M2,4,23,1510,TR,I,1,0,1,
+M2,4,24,1595,D1,I,0,1,0,
+M2,4,25,1645,NN,D,0,0,0,
+M2,4,26,1730,CH,S,0,0,0,
+M2,4,27,1778,TE,0,0,0,1,cortado por el borde
+M2,5,1,30,GR,0,1,0,1,punto dudoso
+M2,5,2,82,D1,S,1,0,1,punto dudoso
+M2,5,3,150,CR,0,0,0,0,
+M2,5,4,243,BA,0,0,0,0,
+M2,5,5,268,LI,0,0,0,0,
+M2,5,6,365,PC,I,3,0,1,la cola sale de la pata izquierda
+M2,5,7,465,GR,0,2,0,0,
+M2,5,8,500,LI,0,0,0,0,
+M2,5,9,540,NN,D,0,0,0,
+M2,5,10,642,TE,S,0,0,0,
+M2,5,11,705,BA,0,0,0,0,
+M2,5,12,740,LI,0,0,0,0,
+M2,5,13,783,CH,S,0,1,0,
+M2,5,14,822,LK,0,0,0,0,
+M2,5,15,906,D1,I,0,2,0,
+M2,5,16,950,PI,0,0,0,0,
+M2,5,17,1027,BA,0,0,0,0,
+M2,5,18,1060,D1,0,1,0,0,
+M2,5,19,1113,D1,I,0,0,0,
+M2,5,20,1162,D1,I,0,0,0,
+M2,5,21,1207,PC,0,1,0,1,
+M2,5,22,1280,TE,0,0,2,0,
+M2,5,23,1362,GR,0,2,0,1,
+M2,5,24,1417,LA,P,0,0,1,
+M2,5,25,1465,GR,0,2,0,0,
+M2,5,26,1525,LI,0,0,0,0,punto dudoso
+M2,5,27,1560,NN,D,0,0,0,
+M2,5,28,1645,CH,P,0,0,0,
+M2,6,1,52,SP,0,0,0,0,
+M2,6,2,175,CH,O,0,0,0,V
+M2,6,3,283,SP,0,0,0,0,
+M2,6,4,360,OK,0,0,0,0,
+M2,6,5,455,SP,0,0,0,0,
+M2,6,6,537,HI,0,0,0,0,
+M2,6,7,643,SP,0,0,0,0,
+M2,6,8,710,PI,P,0,0,1,la cola sale de la pata izquierda
+M2,6,9,878,SP,0,0,0,0,
+M2,6,10,928,LA,P,0,0,0,
+M2,6,11,995,SP,0,0,0,0,
+M2,6,12,1095,CH,O,0,0,0,V
+M2,6,13,1157,SP,0,0,0,0,
+M2,6,14,1220,D1,I,0,0,0,
+M2,6,15,1248,D1,0,0,0,0,
+M2,6,16,1292,LA,P,0,0,0,
+M2,6,17,1345,SP,0,0,0,0,
+M2,6,18,1405,PC,P,0,0,1,
+M2,6,19,1458,SP,0,0,0,1,la marca inferior se confunde con una oblicua
+M2,6,20,1515,LI,I,0,0,0,
+M2,6,21,1605,NN,D,0,0,0,punto dudoso
+M2,6,22,1722,TR,0,0,0,0,punto dudoso
+M2,6,23,1850,TE,0,2,0,0,
+M2,7,1,120,SP,0,0,0,1,
+M2,7,2,205,SP,0,0,0,1,
+M2,7,3,318,PI,0,0,0,1,trazo tenue en medio bajo la barra
+M2,7,4,425,LK,0,0,1,0,punto dudoso
+M2,7,5,982,SP,0,0,0,1,la marca inferior se confunde con una oblicua
+M2,7,6,1020,D1,I,0,0,0,
+M2,7,7,1110,PC,0,0,0,0,
+M2,7,8,1433,SP,0,0,0,0,
+M2,7,9,1492,PI,0,0,0,0,
+M2,7,10,1621,SP,0,0,0,1,cortado por el borde
+M2,8,1,48,CH,0,0,1,1,
+M2,8,2,115,SL,0,0,0,1,junto a la vertical siguiente
+M2,8,3,178,DK,0,0,0,0,
+M2,8,4,321,SP,0,0,0,0,
+M2,8,5,397,D1,I,0,0,1,también pie largo a la derecha
+M2,8,6,587,SP,0,0,0,0,
+M2,8,7,650,PC,P,0,0,0,
+M2,8,8,701,SP,0,0,0,0,
+M2,8,9,755,SL,0,0,0,0,
+M2,8,10,830,DK,0,0,0,0,
+M2,8,11,1025,OT,0,2,0,1,barra sobre un ángulo con otro trazo que baja de su extremo derecho
+M2,8,12,1245,OT,0,0,0,1,vertical alta con barra a la izquierda hasta vertical corta con gancho arriba y oblicua a la derecha desde media altura
+M2,8,13,1405,BA,0,0,0,0,
+M2,8,14,1492,LI,0,0,0,0,
+M2,8,15,1615,GR,O,2,0,1,arco bajo la línea
+M2,9,1,12,LA,0,0,0,0,
+M2,9,2,65,LA,0,0,0,0,
+M2,9,3,112,D1,0,0,0,0,
+M2,9,4,180,LA,0,1,0,0,
+M2,9,5,245,D1,0,0,0,0,
+M2,9,6,280,D1,0,1,0,0,
+M2,9,7,318,D1,0,1,0,0,
+M2,9,8,347,D1,0,1,0,0,
+M2,9,9,380,LA,0,0,0,0,
+M2,9,10,422,LA,0,0,0,0,
+M2,9,11,480,OT,S,1,0,1,lazo con vertical que baja
+M2,9,12,620,CH,0,0,1,1,
+M2,9,13,705,OT,0,0,0,1,oblicua larga que baja a la derecha
+M2,9,14,772,D1,O,2,0,1,curva que baja a la derecha
+M2,9,15,890,OT,0,0,0,1,lazo abierto con oblicua dentro
+M2,9,16,1032,D1,S,0,0,0,
+M2,9,17,1073,LA,0,0,0,0,
+M2,9,18,1107,LA,0,0,0,0,
+M2,9,19,1140,OT,S,0,0,1,vertical solo bajo la línea
+M2,9,20,1225,LK,0,0,0,1,solo se ve claro el trazo de media altura
+M2,9,21,1295,D1,0,0,0,0,
+M2,9,22,1327,D1,0,0,0,0,
+M2,9,23,1370,D1,0,0,0,0,
+M2,9,24,1405,LA,0,0,0,0,
+M2,9,25,1440,LA,0,0,0,0,
+M2,9,26,1493,LA,0,0,0,1,
+M2,9,27,1547,CH,0,0,0,1,raya fina encima
+M2,9,28,1640,OT,S,0,3,1,lazo con vertical que baja; punto dudoso
+M2,9,29,1835,OT,S,0,0,1,vertical bajo la línea junto al borde
+M2,10,1,120,PI,O,0,0,1,oblicua que baja a la derecha; punto dudoso
+M2,10,2,218,OT,0,0,0,1,lazo cerrado de varios trazos
+M2,10,3,312,GR,S,0,0,0,
+M2,10,4,410,PI,O,0,0,1,oblicua curva que baja a la derecha
+M2,10,5,470,D1,0,1,0,0,
+M2,10,6,530,D1,I,0,0,0,
+M2,10,7,598,CH,0,0,0,1,no llega a la línea; barra corta a la izquierda
+M2,10,8,658,TE,0,0,0,0,
+M2,10,9,725,GR,0,2,0,0,
+M2,10,10,822,CH,P,0,0,0,
+M2,10,11,905,DK,0,0,0,0,
+M2,10,12,1030,TE,0,0,2,0,trazo corto a la derecha de la barra
+M2,10,13,1118,OT,P,0,0,1,barra con oblicua que baja a la derecha desde su extremo izquierdo
+M2,10,14,1228,PC,0,0,0,0,punto dudoso
+M2,10,15,1290,LK,0,0,0,0,
+M2,10,16,1375,LD,P,0,0,1,
+M2,10,17,1435,CH,P,0,0,0,
+M2,10,18,1502,D1,0,0,0,0,
+M2,10,19,1525,D1,0,0,0,1,
+M2,10,20,1570,CG,0,0,0,1,el lado izquierdo no llega a la línea
+M2,10,21,1682,LA,S,0,0,1,
+M2,10,22,1748,D1,0,0,1,0,
+M2,10,23,1803,LA,0,0,0,1,
+M2,10,24,1845,D1,S,0,0,0,
+M2,10,25,1920,CH,0,1,0,0,
+M2,10,26,1988,LA,S,0,0,0,
+M2,10,27,2030,D1,0,3,0,0,
+M2,10,28,2098,PI,0,0,0,0,
+M2,10,29,2230,D1,0,1,0,0,
+M2,10,30,2265,D1,0,0,2,1,arco ancho
+M2,10,31,2308,LA,0,0,0,0,
+M2,10,32,2328,D1,0,0,0,1,
+M2,10,33,2387,D1,0,0,0,0,
+M2,10,34,2425,D1,0,0,0,0,
+M2,10,35,2460,D1,0,0,0,0,
+M2,10,36,2510,LA,0,0,0,0,
+M2,10,37,2543,LA,0,0,0,1,trazo interrumpido
+M2,10,38,2592,OT,S,0,0,1,vertical solo bajo la línea
+M2,10,39,2645,OT,O,0,0,1,ángulo abierto a la derecha; vertical que baja con pie a la izquierda
+M2,10,40,2705,D1,0,1,0,0,
+M2,10,41,2750,LA,0,0,0,0,
+M2,10,42,2795,LA,0,0,0,0,
+M2,10,43,2850,TE,0,0,1,1,pata a la izquierda
+M2,10,44,2905,OT,O,0,0,1,vertical solo bajo la línea con pie curvo a la izquierda
+M2,10,45,2985,LK,0,0,0,1,solo se ve el trazo de media altura
+M2,10,46,3045,D1,0,0,0,0,
+M2,10,47,3083,D1,0,0,0,0,
+M2,10,48,3120,D1,0,0,0,0,
+M2,10,49,3195,D1,0,0,1,0,
+M2,11,1,95,LA,0,0,0,0,
+M2,11,2,140,LA,0,0,0,0,
+M2,11,3,178,CH,0,0,0,1,
+M2,11,4,260,CH,0,0,0,1,
+M2,11,5,310,LA,0,0,0,0,
+M2,11,6,357,D1,0,2,0,0,
+M2,11,7,412,LA,0,0,0,0,
+M2,11,8,480,TE,0,0,0,1,pata corta
+M2,11,9,545,GR,0,0,0,1,
+M2,11,10,740,TE,0,0,0,0,pata a la izquierda
+M2,11,11,805,LA,0,0,0,0,
+M2,11,12,837,D1,0,0,0,1,
+M2,11,13,877,D1,0,0,0,0,
+M2,11,14,913,D1,0,0,0,0,
+M2,11,15,957,D1,0,1,0,0,
+M2,11,16,993,D1,0,1,0,0,
+M2,11,17,1035,LA,0,0,0,0,
+M2,11,18,1075,LA,0,0,0,0,
+M2,11,19,1120,LA,S,0,0,0,
+M2,11,20,1175,LA,0,0,0,0,
+M2,11,21,1225,LA,0,1,0,1,muy inclinada
+M2,11,22,1305,D1,0,0,0,1,
+M2,11,23,1393,D1,0,0,2,0,
+M2,11,24,1450,OT,O,0,0,1,vertical solo bajo la línea con pie curvo a la izquierda
+M2,11,25,1503,D1,S,0,0,0,
+M2,11,26,1560,OT,0,1,0,1,arco sobre otro arco
+M2,11,27,1640,D1,0,0,0,1,
+M2,11,28,1683,LA,0,0,0,0,
+M2,11,29,1765,CH,O,0,0,1,curva que baja a la derecha
+M2,11,30,1805,D1,0,0,0,0,
+M2,11,31,1865,LK,0,0,0,1,solo se ve el trazo de media altura
+M2,11,32,1965,TE,0,0,0,0,pata a la izquierda
+M2,11,33,2068,D1,0,3,0,0,
+M2,11,34,2142,LA,0,0,0,0,
+M2,11,35,2180,D1,0,3,0,0,
+M2,11,36,2237,PI,0,0,0,0,
+M2,11,37,2310,D1,0,0,0,0,
+M2,11,38,2388,LK,0,0,0,1,solo se ve el trazo de media altura
+M2,11,39,2445,D1,0,0,0,0,
+M2,11,40,2485,D1,0,1,0,0,
+M2,11,41,2515,D1,0,1,0,0,
+M2,11,42,2565,D1,0,1,0,0,
+M2,11,43,2632,CH,0,0,0,0,
+M2,11,44,2690,D1,0,0,0,0,
+M2,11,45,2743,LA,0,0,0,0,
+M2,11,46,2790,TE,0,0,0,1,pata a la izquierda; barra que se curva a la derecha
+M2,11,47,2895,OT,S,0,1,1,ángulo abierto a la derecha con vertical que baja
+M2,11,48,2955,D1,0,0,1,0,
+M2,11,49,2990,LA,0,0,1,0,punto dudoso
+M2,11,50,3115,D1,0,1,0,0,
+M2,11,51,3167,LA,0,0,0,1,oblicua gruesa encima
+M2,11,52,3238,CR,0,2,0,1,
+M2,11,53,3352,PI,0,0,0,0,
+M2,11,54,3447,LK,0,0,0,0,
+M2,12,1,20,OK,0,0,0,0,cortado por el borde
+M2,12,2,59,D1,0,0,1,0,
+M2,12,3,128,TR,0,1,0,0,
+M2,12,4,185,GR,0,2,0,0,
+M2,12,5,248,OK,0,0,0,0,
+M2,12,6,305,LA,P,0,0,1,
+M2,12,7,342,NN,D,0,0,0,
+M2,12,8,398,LI,0,0,0,0,
+M2,12,9,431,LA,P,0,0,0,
+M2,12,10,475,TR,0,0,1,1,
+M2,12,11,572,BA,0,1,0,0,punto dudoso
+M2,12,12,640,GR,0,2,0,0,
+M2,12,13,678,LK,0,0,0,0,
+M2,12,14,752,TE,0,0,2,0,
+M2,12,15,806,D1,I,1,0,0,
+M2,12,16,862,CR,0,0,0,1,
+M2,12,17,920,LA,P,0,0,0,
+M2,12,18,968,TR,0,1,0,0,
+M2,12,19,1046,TE,B,0,0,0,
+M2,12,20,1106,LA,P,0,0,0,
+M2,12,21,1150,GR,0,3,0,0,punto dudoso
+M2,12,22,1243,PC,0,0,0,1,
+M2,12,23,1320,D1,0,1,0,0,
+M2,12,24,1395,OK,0,0,0,0,
+M2,12,25,1478,PI,0,0,0,0,
+M2,12,26,1522,LA,P,0,0,0,
+M2,12,27,1576,TE,0,0,2,0,
+M2,12,28,1622,D1,0,0,0,0,
+M2,12,29,1657,LA,P,0,0,0,
+M2,12,30,1715,OK,0,0,0,0,
+M2,12,31,1792,LA,P,0,0,0,
+M2,12,32,1845,PI,0,1,0,0,punto dudoso
+M2,13,1,42,SP,0,0,0,1,
+M2,13,2,125,OK,0,0,0,1,
+M2,13,3,262,TR,O,2,2,1,barra corta bajo la línea; una raya diagonal lo cruza
+M2,13,4,472,SP,0,0,0,0,
+M2,13,5,630,LI,I,0,0,0,
+M2,13,6,810,OK,0,0,0,0,
+M2,13,7,960,NN,D,0,0,0,
+M2,13,8,1175,SP,0,0,0,0,
+M2,13,9,1238,CR,0,0,0,1,
+M2,13,10,1340,TE,0,0,3,0,trazo corto en el extremo derecho de la barra
+M2,13,11,1490,PC,0,2,0,1,
+M2,13,12,1598,TE,0,0,2,0,
+M2,13,13,1692,SP,0,0,0,0,
+M2,14,1,45,D1,O,1,0,1,curva que baja a la derecha
+M2,14,2,112,LA,0,0,0,0,
+M2,14,3,155,OT,0,0,0,1,trazo fino que baja a la derecha
+M2,14,4,183,D1,0,0,0,0,
+M2,14,5,245,D1,0,1,0,0,
+M2,14,6,281,D1,0,0,0,0,
+M2,14,7,348,D1,O,0,0,1,curva interrumpida que baja a la derecha
+M2,14,8,473,D1,S,0,0,1,arco a la izquierda
+M2,14,9,522,D1,0,0,0,0,
+M2,14,10,577,LA,0,0,0,0,
+M2,14,11,605,OT,S,0,0,1,vertical solo bajo la línea
+M2,14,12,657,D1,0,0,0,0,
+M2,14,13,712,D1,0,0,0,0,
+M2,14,14,742,D1,0,0,0,0,
+M2,14,15,767,D1,0,0,0,0,
+M2,14,16,815,LA,0,0,0,1,
+M2,14,17,860,LA,0,0,0,0,
+M2,14,18,930,LA,0,0,0,0,
+M2,14,19,980,LA,0,0,0,0,
+M2,14,20,1018,D1,S,1,0,0,
+M2,14,21,1080,OT,S,0,0,1,vertical solo bajo la línea
+M2,14,22,1165,OT,0,0,0,1,dos trazos que bajan a la derecha y se juntan en la línea
+M2,14,23,1222,D1,0,0,0,0,
+M2,14,24,1305,CH,0,0,0,0,
+M2,14,25,1350,D1,0,0,0,0,
+M2,14,26,1397,LA,0,0,0,0,
+M2,14,27,1447,LA,0,0,2,1,punto dudoso
+M2,14,28,1512,PI,0,0,0,1,
+M2,14,29,1575,LD,0,0,0,1,
+M2,14,30,1635,LA,0,0,0,1,
+M2,14,31,1692,OT,S,1,1,1,ángulo abierto a la derecha con vertical que baja; punto dudoso
+M2,14,32,1830,LA,0,0,0,0,
+M2,15,1,105,SP,0,0,0,0,
+M2,15,2,228,UN,0,0,0,0,
+M2,15,3,380,SP,0,0,0,0,
+M2,15,4,450,CH,P,0,0,0,
+M2,15,5,675,SP,0,0,0,0,
+M2,15,6,727,D1,0,0,0,0,
+M2,15,7,788,UN,S,0,2,0,la cola sale de la vertical izquierda; punto dudoso
+M2,15,8,895,SP,0,0,0,0,
+M2,15,9,990,PC,P,0,0,0,
+M2,15,10,1075,GR,0,2,0,0,
+M2,15,11,1343,SP,0,0,0,0,
+M2,15,12,1428,UN,P,1,0,0,punto dudoso
+M2,15,13,1545,SP,0,0,0,1,la marca inferior no se ve clara
+M2,15,14,1613,PC,P,0,0,0,
+M2,15,15,1718,SP,0,0,0,0,
+M2,15,16,1782,CH,P,0,0,0,
+M2,16,1,8,GR,0,1,0,1,cortado por el borde
+M2,16,2,45,LA,P,0,0,0,
+M2,16,3,100,NN,D,0,0,0,
+M2,16,4,177,LA,P,0,0,0,
+M2,16,5,203,D1,0,0,1,0,
+M2,16,6,242,D1,I,1,0,0,
+M2,16,7,297,UN,0,0,1,0,
+M2,16,8,350,LA,P,0,0,0,
+M2,16,9,395,NN,D,0,0,0,
+M2,16,10,460,LA,P,0,0,0,
+M2,16,11,512,D1,0,0,1,0,
+M2,16,12,543,LI,0,0,0,0,
+M2,16,13,598,NN,D,0,0,0,
+M2,16,14,656,UN,0,0,0,0,
+M2,16,15,742,LA,P,0,0,0,
+M2,16,16,805,CH,S,2,0,0,
+M2,16,17,862,GR,0,0,0,0,
+M2,16,18,937,PC,0,0,0,0,
+M2,16,19,975,LA,S,0,0,1,
+M2,16,20,1004,D1,I,0,1,1,
+M2,16,21,1045,NN,D,0,0,0,
+M2,16,22,1130,OK,0,0,1,0,punto dudoso
+M2,16,23,1186,TE,0,0,2,0,
+M2,16,24,1246,LA,P,0,0,0,
+M2,16,25,1300,PI,0,0,0,0,
+M2,16,26,1350,HI,0,1,0,1,punto dudoso
+M2,16,27,1408,LA,0,0,0,0,
+M2,16,28,1475,D1,I,0,0,0,
+M2,16,29,1522,PI,0,0,0,0,
+M2,16,30,1600,BA,0,0,0,0,
+M2,16,31,1678,CH,S,2,0,0,
+M2,16,32,1750,HI,0,1,0,1,punto dudoso
+M2,16,33,1798,PI,0,0,0,1,
+M2,16,34,1848,LA,P,0,0,0,cortado por el borde

@@ -1,0 +1,65 @@
+lector,renglon,clase,tira,desde
+M1,1,libro 16,línea 2,190
+M1,2,mudo,6b 3,62
+M1,3,mudo,7a 7,12
+M1,4,libro 16,línea 1,190
+M1,5,legible,legible d,438
+M1,6,sello 18,lado 2,0
+M1,7,sello 18,lado 1,0
+M1,8,sello 18,lado 3,0
+M1,9,legible,legible a,343
+M1,10,legible,legible b,539
+M1,11,mudo,4a 6,137
+M1,12,sello 18,lado 6,0
+M1,13,mudo,5b 4,158
+M1,14,sello 18,lado 5,0
+M1,15,sello 18,lado 4,0
+M1,16,legible,legible c,473
+M2,1,sello 18,lado 6,0
+M2,2,legible,legible c,473
+M2,3,legible,legible a,343
+M2,4,mudo,6b 3,62
+M2,5,mudo,7a 7,12
+M2,6,sello 18,lado 1,0
+M2,7,sello 18,lado 3,0
+M2,8,sello 18,lado 2,0
+M2,9,legible,legible b,539
+M2,10,libro 16,línea 1,190
+M2,11,libro 16,línea 2,190
+M2,12,mudo,4a 6,137
+M2,13,sello 18,lado 4,0
+M2,14,legible,legible d,438
+M2,15,sello 18,lado 5,0
+M2,16,mudo,5b 4,158
+M3,1,legible,legible b,539
+M3,2,legible,legible c,473
+M3,3,sello 18,lado 3,0
+M3,4,mudo,6b 3,62
+M3,5,legible,legible d,438
+M3,6,sello 18,lado 5,0
+M3,7,libro 16,línea 2,190
+M3,8,mudo,7a 7,12
+M3,9,sello 18,lado 1,0
+M3,10,sello 18,lado 4,0
+M3,11,legible,legible a,343
+M3,12,mudo,5b 4,158
+M3,13,sello 18,lado 6,0
+M3,14,sello 18,lado 2,0
+M3,15,libro 16,línea 1,190
+M3,16,mudo,4a 6,137
+M4,1,legible,legible b,539
+M4,2,sello 18,lado 1,0
+M4,3,mudo,7a 7,12
+M4,4,mudo,5b 4,158
+M4,5,legible,legible d,438
+M4,6,mudo,4a 6,137
+M4,7,legible,legible a,343
+M4,8,sello 18,lado 5,0
+M4,9,sello 18,lado 4,0
+M4,10,libro 16,línea 2,190
+M4,11,legible,legible c,473
+M4,12,sello 18,lado 2,0
+M4,13,mudo,6b 3,62
+M4,14,sello 18,lado 3,0
+M4,15,sello 18,lado 6,0
+M4,16,libro 16,línea 1,190

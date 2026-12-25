@@ -1,6 +1,7 @@
 """Descarga las láminas de un libro plúmbeo desde figshare (CC BY 4.0) y comprueba su MD5.
 
 Uso: python3 -I analisis/descargar_laminas.py . XVII
+     python3 -I analisis/descargar_laminas.py . XVI "XVI 6a.jpg"     # solo las fotos nombradas
 No sobrescribe: si el archivo ya existe, solo comprueba su huella.
 
 La lista de fotos sale de la ficha de figshare (datos/raw/figshare/metadatos_24138933.json). Si no está, como en una copia
@@ -9,7 +10,7 @@ del repositorio, sale de datos/huellas_<libro>.csv; entonces ese archivo no se r
 import csv, hashlib, json, re, subprocess, sys
 from pathlib import Path
 
-raiz, libro = Path(sys.argv[1]), sys.argv[2]
+raiz, libro, solo = Path(sys.argv[1]), sys.argv[2], set(sys.argv[3:])
 base = raiz / "datos/raw/figshare"
 ficha = base / "metadatos_24138933.json"
 salida = raiz / f"datos/huellas_{libro}.csv"
@@ -36,9 +37,11 @@ if not ficha.exists():
     sys.exit(1 if mal else 0)
 
 meta = json.loads(ficha.read_text())
+if solo - {f["name"] for f in meta["files"]}:
+    sys.exit("No están en la ficha: " + ", ".join(sorted(solo - {f["name"] for f in meta["files"]})))
 filas = []
 for f in sorted(meta["files"], key=lambda x: x["name"]):
-    if re.split(r"[ _]", f["name"])[0] != libro:
+    if re.split(r"[ _]", f["name"])[0] != libro or (solo and f["name"] not in solo):
         continue
     ruta = destino / re.sub(r"[/:]", "_", f["name"])
     datos = bajar(ruta, f["download_url"])

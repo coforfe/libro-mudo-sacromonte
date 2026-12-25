@@ -1,0 +1,50 @@
+{
+ "prueba": 94,
+ "sorpresa_media": {
+  "mudo": 4.727,
+  "legible": 6.285,
+  "sello 18": 7.09
+ },
+ "parecido_del_sello": -0.516,
+ "p_sello_menos_que_legible": 0.9,
+ "p_sello_mas_que_mudo": 0.0048,
+ "cuerpos_con_barra": {
+  "mudo": 0.344,
+  "legible": 0.065,
+  "sello 18": 0.322
+ },
+ "signos_del_sello": [
+  87,
+  91,
+  92,
+  87
+ ],
+ "libro_16": {
+  "sorpresa_escritura_muda": 7.151,
+  "sorpresa_letra_legible": 5.833,
+  "parecido_muda": -0.555,
+  "barra_muda": 0.493,
+  "barra_legible": 0.123,
+  "signos_del_pasaje_por_lector": [
+   23,
+   21,
+   21,
+   22
+  ],
+  "de_ellos_en_partes_mudas_segun_la_mayoria": [
+   18,
+   17,
+   17,
+   17
+  ],
+  "otros_signos_dudosos_por_lector": [
+   4,
+   3,
+   3,
+   3
+  ]
+ },
+ "P1": false,
+ "P2": false,
+ "P3": true
+}

@@ -2,7 +2,7 @@
 
 Uso: python3 -I analisis/imagenes_readme.py .      → docs/img/pruebas/*.jpg y docs/img/resumen/*.jpg
 
-Usa solo las fotos ya guardadas en datos/raw/figshare/XVII (Wiegers y Van Koningsveld, Brill, CC BY 4.0) y no descarga nada. Las marcas no se ponen a mano: salen de las posiciones que anotaron las dos
+Usa solo las fotos ya guardadas en datos/raw/figshare (Wiegers y Van Koningsveld, Brill, CC BY 4.0) y no descarga nada. Las marcas no se ponen a mano: salen de las posiciones que anotaron las dos
 lecturas, y los ejemplos se eligen por ser claros. Casi no llevan texto (solo el nombre de la cara o de la lámina), para que sirvan en los dos idiomas. No es una prueba: no mide nada nuevo.
 """
 import csv
@@ -271,11 +271,14 @@ def tandas():
     for t, col in (("PI.I GR.0 D1.I PI.0 D1.I D1.0", AZUL), ("LA.P NN.D D1.0 PI.0 LA.P D1.I", NARANJA)):
         ims += [renglon_con(c, r, i, 6, color=col, ancho=1300) for c, r, i in buscar(F(t))]
     guardar("pruebas/087_091_vuelven", pila(ims))
-    # 92 a 96: la escritura muda (arriba) y la letra legible de la portada del mismo libro (abajo), a la misma escala
+    # 92 a 96: la escritura muda, un lado del sello del libro 18 y la letra legible de la portada del Libro Mudo
     import prueba_letra_legible as leg
     gris = {c: leg.realce(Image.open(FOTOS / f).convert("L")) for c, f in (("6b", aju.FOTOS["6b"]), ("1a", leg.PORTADA))}
     ims = [rotulo(leg.recorte(gris["6b"], *leg.lineas()["6b", 5]).convert("RGB"), "6b", n=56)]
-    ims += [rotulo(leg.recorte(gris["1a"], *leg.PUNTAS[a], *leg.PUNTAS[b]).convert("RGB"), "1a", n=56) for a, b in (leg.LADOS[0], leg.LADOS[4])]
+    ims += [rotulo(leg.recorte(gris["1a"], *leg.PUNTAS[a], *leg.PUNTAS[b]).convert("RGB"), "1a", n=56) for a, b in (leg.LADOS[0],)]
+    import prueba_otros_libros as otros
+    sello = leg.realce(Image.open(otros.FOTO_18).convert("L"))
+    ims[1:1] = [rotulo(leg.recorte(sello, *otros.PUNTAS[a], *otros.PUNTAS[b]).convert("RGB"), "18", n=56) for a, b in (leg.LADOS[0], leg.LADOS[4])]
     guardar("pruebas/092_096_dos_escrituras", pila(ims))
 
 

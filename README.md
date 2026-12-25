@@ -680,15 +680,16 @@ Test 0 is a preliminary measurement on other texts. Tests on the Mute Book itsel
 | 90 | Do words that fell out of use come back? | **Yes**: it was not copied only from what was recent |
 | 91 | Does the drawing change from top to bottom in the same way on all the sides? | **Yes**, but it seems to come from the photograph |
 | 92 | Are the signs the workshop's readable script, as it is, mirrored or upside down? | **No**, in no position |
-| 93 | Does the line in book 16 that says it has 22 letters have 22 signs? | **Not known**: 24 are counted, or up to 28 |
+| 93 | Does the line in book 16 that says it has 22 letters have 22 signs? | **Not known**: 24 are counted, or up to 28, in the printed figure |
+| 94 | With the original photographs, are the signs in book 16 and on the seal of book 18 those of the Mute Book? | **Not shown**; the line of “22 letters” does have 22 signs |
 
 ## What comes next
 
 A change of approach: instead of measuring the row of signs again, compare it with what the same workshop left in readable form.
 
-1. Test 94: see whether the signs on the seal of book 18 are those of the Mute Book.
-2. Test 95: look for the formulas the workshop repeats in Arabic by their pattern of equal and different letters, without assuming any key.
-3. Test 96: compare the signs with the scripts of the workshop's magic seals.
+1. Test 95: look for the formulas the workshop repeats in Arabic by their pattern of equal and different letters, without assuming any key.
+2. Test 96: see whether the loose marks on the seal of book 18 separate words or other units.
+3. Test 97: compare the signs with the scripts of the workshop's magic seals.
 
 The design of each one is in [`informe_libro_mudo.md`](informe_libro_mudo.md) (in Spanish).
 
@@ -729,7 +730,7 @@ python3 -I analisis/descargar_laminas.py . XVII
 python3 -I analisis/potencia.py .
 python3 -I analisis/recortar_renglones.py .
 python3 -I analisis/verificar_resultados.py . comprobar
-python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93
+python3 -I analisis/verificar_resultados.py . repetir 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94
 ```
 
 `comprobar` checks the results against the published checksums; `repetir` runs the test again in a temporary folder and compares. The images on this page come from
